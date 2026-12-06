@@ -1,0 +1,9 @@
+msgid "@niko It's a clover."
+msgstr "@niko Bu bir yonca."
+
+msgid "@alula_oh Do you want to go back, Niko?"
+msgstr "@alula_oh Geri dönmek mi istiyorsun, Niko?"
+
+msgid "@niko ...Nah."
+msgstr "@niko ...Hayır."
+

@@ -1,0 +1,399 @@
+msgid "@silver [Ready to leave?]"
+msgstr "@silver [Ayrılmaya hazır mısın?]"
+
+msgid "@niko Mhm."
+msgstr "@niko Hı hı."
+
+msgid "@niko It'd be rude to leave now..."
+msgstr "@niko Şimdi ayrılmak kabalık olur..."
+
+msgid "@niko_speak Safety violation!"
+msgstr "@niko_speak Güvenlik ihlali!"
+
+msgid "@niko The yellow light is gone now."
+msgstr "@niko Sarı ışık kayboldu."
+
+msgid "@niko_eyeclosed Must've imagined it..."
+msgstr "@niko_eyeclosed Hayal görmüş olmalıyım..."
+
+msgid "@niko_shock ..."
+msgstr "@niko_shock ..."
+
+msgid "@silver2 [Are you okay?]"
+msgstr "@silver2 [İyi misin?]"
+
+msgid "@silver [You were starting to black out...]"
+msgstr "@silver [Bayılacak gibiydin...]"
+
+msgid "@niko_speak I...\\>\\n\\@niko I saw something?"
+msgstr "@niko_speak Şey...\\>\\n\\@niko Bir şey gördüm galiba?"
+
+msgid "@silver2 [?]"
+msgstr "@silver2 [?]"
+
+msgid "@niko It was like a really short dream, just now."
+msgstr "@niko Az önce sanki kısacık bir rüya gördüm."
+
+msgid "@silver2 [Oh?]"
+msgstr "@silver2 [Öyle mi?]"
+
+msgid "@niko_speak I saw something like...\\>\\n\\@niko A robot, with a yellow eye..."
+msgstr "@niko_speak Gördüğüm şey...\\>\\n\\@niko Sarı gözlü bir robota benziyordu..."
+
+msgid "@silver [...that's...\\>\\n\\@silver_eyeclosed ...strange.]"
+msgstr "@silver [...Bu...\\>\\n\\@silver_eyeclosed ...tuhaf.]"
+
+msgid "@silver2 [Are you sure you're okay?]"
+msgstr "@silver2 [İyi olduğuna emin misin?]"
+
+msgid "@niko ...yeah."
+msgstr "@niko ...Evet."
+
+msgid "@silver [...You know, now that you have mentioned it.]"
+msgstr "@silver [...Bunu söyleyince aklıma geldi.]"
+
+msgid "@silver [There is a robot who always insisted on going back to the abandoned mines.]"
+msgstr "@silver [Terk edilmiş madenlere dönmekte hep ısrar eden bir robot var.]"
+
+msgid "@silver2 [...despite how long the mines have been in disrepair.]"
+msgstr "@silver2 [...O madenler çok uzun süredir harap hâlde olsa da.]"
+
+msgid "@silver_eyeclosed [I hope he's okay.]"
+msgstr "@silver_eyeclosed [Umarım iyidir.]"
+
+msgid "@niko He doesn't look broken or anything..."
+msgstr "@niko Bozulmuş gibi durmuyor..."
+
+msgid "@niko_eyeclosed ...but I didn't really... SEE him see him, yknow?"
+msgstr "@niko_eyeclosed ...Ama onu gerçekten GÖRDÜM denemez, anlatabiliyor muyum?"
+
+msgid "@niko Like I said, it was kinda like a dream..."
+msgstr "@niko Dedim ya, rüya gibiydi..."
+
+msgid "@niko_speak And he was up close!"
+msgstr "@niko_speak Hem de çok yakındaydı!"
+
+msgid "@silver2 [Sounds like some kind of visual glitch.]"
+msgstr "@silver2 [Bir görüntü arızasına benziyor.]"
+
+msgid "@silver_eyeclosed [Or... hallucination.]\\>\\n\\@silver [Whatever it is that living beings have.]"
+msgstr "@silver_eyeclosed [Ya da... halüsinasyon.] \\>\\n\\@silver [Canlılar her ne yaşıyorsa işte.]"
+
+msgid "@niko Hm..."
+msgstr "@niko Hım..."
+
+msgid "@niko_speak Does the robot you know of have a yellow eye?"
+msgstr "@niko_speak Sözünü ettiğin robotun gözü sarı mı?"
+
+msgid "@niko I don't think I've seen any other robots like that..."
+msgstr "@niko Sarı gözlü başka bir robot gördüğümü sanmıyorum..."
+
+msgid "@silver_eyeclosed [I would not know.]"
+msgstr "@silver_eyeclosed [Onu bilemem.]"
+
+msgid "@silver [I never met him myself. Only heard of him from a friend of mine.]"
+msgstr "@silver [Onunla hiç tanışmadım. Bir arkadaşım anlatmıştı.]"
+
+msgid "@niko Your friend, huh..."
+msgstr "@niko Arkadaşın demek, ha..."
+
+msgid "@niko Hold on... something in my pocket is..."
+msgstr "@niko Dur... cebimdeki bir şey..."
+
+msgid "@niko2 What's..."
+msgstr "@niko2 Bu ne..."
+
+msgid "@niko_speak That wasn't glowing before!"
+msgstr "@niko_speak Az önce parlamıyordu bu!"
+
+msgid "@niko3 What IS this...?"
+msgstr "@niko3 Bu NE böyle...?"
+
+msgid "@silver2 [That... was going to be my question.]"
+msgstr "@silver2 [Ben de bunu soracaktım.]"
+
+msgid "@silver [Where did you... get that book?]"
+msgstr "@silver [O kitabı... nereden aldın?]"
+
+msgid "@niko2 Oh, uh..."
+msgstr "@niko2 Aa, şey..."
+
+msgid "@niko It was with me when I woke up back at the house."
+msgstr "@niko O evde uyandığımda yanımdaydı."
+
+msgid "@niko_eyeclosed I didn't really question it at the time..."
+msgstr "@niko_eyeclosed O zaman hiç sorgulamadım..."
+
+msgid "@niko2 I flipped through a couple of pages, but I don't understand a word!"
+msgstr "@niko2 Birkaç sayfaya baktım ama tek bir kelimeyi bile anlamadım!"
+
+msgid "@niko Is that just something messiahs are supposed to wake up with?"
+msgstr "@niko Mesihler böyle bir kitapla mı uyanır?"
+
+msgid "@silver_eyeclosed [No... I have never heard of anything like that.]"
+msgstr "@silver_eyeclosed [Hayır... hiç böyle bir şey duymamıştım.]"
+
+msgid "@silver [But I... \\.\\.know who wrote the book.]"
+msgstr "@silver [Ama... \\.\\.kitabı kimin yazdığını biliyorum.]"
+
+msgid "@niko2 Oh?"
+msgstr "@niko2 Öyle mi?"
+
+msgid "@silver [However...]"
+msgstr "@silver [Ama...]"
+
+msgid "@silver2 [I've only seen his books with a black clover on the cover.]"
+msgstr "@silver2 [Sadece kapağında kara yonca olan kitaplarını gördüm.]"
+
+msgid "@silver_lookup [If he went through the trouble of putting yellow phosphor in it...]"
+msgstr "@silver_lookup [Eğer içine sarı fosfor koyma zahmetine girdiyse...]"
+
+msgid "@silver [And the fact that you woke up with it in the first place...]"
+msgstr "@silver [Üstelik sen uyandığında kitap yanındaymış...]"
+
+msgid "@silver2 [...Really has me intrigued.]"
+msgstr "@silver2 [...Gerçekten ilgimi çekti.]"
+
+msgid "@niko Yellow... phosphor?"
+msgstr "@niko Sarı... fosfor?"
+
+msgid "@niko_speak Oh yeah! That's the rare phosphor that people think the sun is made of, right?"
+msgstr "@niko_speak Aa, evet! Güneş'in o nadir fosfordan yapıldığını düşünüyorlar, değil mi?"
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko_what2 ...wait a minute, how do I know this?"
+msgstr "@niko_what2 ...Bir dakika, ben bunu nereden biliyorum?"
+
+msgid "@niko_eyeclosed I don't think anyone's told me about it..."
+msgstr "@niko_eyeclosed Kimsenin bana bundan bahsettiğini sanmıyorum..."
+
+msgid "@silver [Ah... \\.\\.I can show you if you'd like.]"
+msgstr "@silver [Ah... \\.\\.İstersen sana gösterebilirim.]"
+
+msgid "@silver [My friend gave me this a long time ago.]"
+msgstr "@silver [Arkadaşım bunu bana uzun zaman önce vermişti.]"
+
+msgid "@niko_pancakes Pretty!"
+msgstr "@niko_pancakes Ne güzel!"
+
+msgid "@niko_speak Oh! Looks like there's a clover in the necklace too!"
+msgstr "@niko_speak Aa! Kolyede de bir yonca var galiba!"
+
+msgid "@niko6 ...like the book!"
+msgstr "@niko6 ...Kitaptaki gibi!"
+
+msgid "@silver2 [Well... it IS the same person.]"
+msgstr "@silver2 [Eh... İkisi de aynı kişiden.]"
+
+msgid "@niko Oooh."
+msgstr "@niko Ooo."
+
+msgid "@silver_eyeclosed [That's... why I think this journal would be important.]"
+msgstr "@silver_eyeclosed [Bu yüzden... günlüğün önemli olabileceğini düşünüyorum.]"
+
+msgid "@silver2 [You said it JUST started glowing?]"
+msgstr "@silver2 [DAHA ŞİMDİ parlamaya başladığını söyledin, değil mi?]"
+
+msgid "@niko_speak Yeah?"
+msgstr "@niko_speak Evet?"
+
+msgid "@silver2 [That was right after your vision, then...]"
+msgstr "@silver2 [Demek o görüntünün hemen ardından...]"
+
+msgid "@silver2 [...This HAS to mean something.]"
+msgstr "@silver2 [...Bunun bir anlamı olmalı.]"
+
+msgid "@silver2 [Maybe you should at least try to read it again...]"
+msgstr "@silver2 [Belki en azından tekrar okumayı denemelisin...]"
+
+msgid "@niko I can see a faint yellow glow in the distance..."
+msgstr "@niko Uzakta soluk sarı bir ışık görüyorum..."
+
+msgid "@silver [Don't stand so close to the edge.]"
+msgstr "@silver [Kenara bu kadar yakın durma.]"
+
+msgid "@niko Oh! Sorry!"
+msgstr "@niko Ah! Affedersin!"
+
+msgid "@silver [Looks like even the entrance tunnel collapsed off.]"
+msgstr "@silver [Görünüşe göre giriş tüneli bile çökmüş.]"
+
+msgid "@silver [Without a vehicle, we can't proceed.]"
+msgstr "@silver [Araç olmadan devam edemeyiz.]"
+
+msgid "@niko Can't we walk?"
+msgstr "@niko Yürüyemez miyiz?"
+
+msgid "@silver [I can.]"
+msgstr "@silver [Ben yürüyebilirim.]"
+
+msgid "@silver [But for you it's a safety violation. I won't allow it.]"
+msgstr "@silver [Ama senin için güvenlik kurallarına aykırı. İzin veremem.]"
+
+msgid "@niko What's ahead, anyway?"
+msgstr "@niko İleride ne var ki?"
+
+msgid "@silver [It's a huge network of underground mines, the source of this world's metal and non-phosphor fuel.]"
+msgstr "@silver [Devasa bir yer altı maden ağı. Dünyamızın metali de fosfor dışındaki yakıtı da buradan geliyordu.]"
+
+msgid "@silver [This is what propelled the world into the industrial age.]"
+msgstr "@silver [Dünyayı sanayi çağına taşıyan şey bu.]"
+
+msgid "@niko_eyeclosed So now it's lost forever?"
+msgstr "@niko_eyeclosed Yani orası artık sonsuza dek kayıp mı?"
+
+msgid "@silver [It's been for a while now.]"
+msgstr "@silver [Epeydir öyle.]"
+
+msgid "@silver [When the sun went out, the mines were the first to be abandoned amidst the initial panic.]"
+msgstr "@silver [Güneş sönünce yaşanan ilk panikte, ilk terk edilen yerler madenler oldu.]"
+
+msgid "@silver [Even the robots have been all cleared out and repurposed.]"
+msgstr "@silver [Robotları bile toplayıp başka işlere verdiler.]"
+
+msgid "@niko_eyeclosed That makes sense..."
+msgstr "@niko_eyeclosed Öyle tabii..."
+
+msgid "@silver [Though there was one that always insisted on going back...]"
+msgstr "@silver [Gerçi bir robot hep geri dönmek isterdi...]"
+
+msgid "@niko Oh?"
+msgstr "@niko Öyle mi?"
+
+msgid "@silver [I hope he's okay...]"
+msgstr "@silver [Umarım iyidir...]"
+
+msgid "@niko2 ...what... just happened?"
+msgstr "@niko2 ...Az önce... ne oldu?"
+
+msgid "@silver [I'm not sure... I wasn't looking.]"
+msgstr "@silver [Emin değilim... Bakmıyordum.]"
+
+msgid "@niko_eyeclosed To be honest... neither was I..."
+msgstr "@niko_eyeclosed Doğrusu... ben de bakmıyordum..."
+
+msgid "@niko I was just taking a closer look at the journal..."
+msgstr "@niko Günlüğe yakından bakıyordum sadece..."
+
+msgid "@niko2 And then I found this page that looks like a drawing of this room..."
+msgstr "@niko2 Sonra bir sayfa buldum. Üstündeki çizim bu odaya benziyor..."
+
+msgid "@niko3 When I looked back up, this minecart just... showed up out of thin air!"
+msgstr "@niko3 Başımı kaldırdım, vagon bir anda... yoktan var oldu!"
+
+msgid "@niko_what2 Should I be... worried?"
+msgstr "@niko_what2 Endişelenmeli miyim...?"
+
+msgid "@silver [Hmm...]"
+msgstr "@silver [Hım...]"
+
+msgid "@niko_speak Did you see that, \\p?"
+msgstr "@niko_speak Bunu gördün mü, \\p?"
+
+msgid "@niko3 This minecart just... showed up out of thin air!"
+msgstr "@niko3 Bu vagon az önce... yoktan var oldu!"
+
+msgid "@niko_eyeclosed I wasn't looking, though... I was just looking at the journal like you told me..."
+msgstr "@niko_eyeclosed Ama ben o sırada bakmıyordum... Dediğin gibi günlüğe dalmıştım..."
+
+msgid "@niko ...\\>\\nMaybe we should go find that robot lady."
+msgstr "@niko ...\\>\\nBelki gidip robot hanımı bulmalıyız."
+
+msgid "@niko When I looked back up, this minecart just... showed up out of thin air!"
+msgstr "@niko Başımı kaldırdım, vagon bir anda... yoktan var oldu!"
+
+msgid "@silver2 [This looks like a standard issue minecart, though.]"
+msgstr "@silver2 [Bildik bir maden vagonuna benziyor gerçi.]"
+
+msgid "@silver [...which means it likely detected the motion in this room and sent itself over.]"
+msgstr "@silver [...yani odadaki hareketi algılayıp herhâlde kendi kendine buraya gelmiş.]"
+
+msgid "@niko_eyeclosed Ah... that does make sense."
+msgstr "@niko_eyeclosed Aa... demek öyle."
+
+msgid "@silver_eyeclosed [I'm just surprised it still works.]"
+msgstr "@silver_eyeclosed [Hâlâ çalıştığına şaşırdım.]"
+
+msgid "@silver [Guess that means we'll have a working vehicle now.]"
+msgstr "@silver [Artık çalışan bir aracımız var demek.]"
+
+msgid "@silver_eyeclosed [Not sure why you would want to visit the deeper mines, but...]"
+msgstr "@silver_eyeclosed [Madenin derinlerine niye gitmek isteyesin, bilmem ama...]"
+
+msgid "@silver [If you wanted to, we now have that option.]"
+msgstr "@silver [İstersen artık gidebiliriz.]"
+
+msgid "@niko_speak Is the minecart even going to fit both of us?"
+msgstr "@niko_speak İkimiz de bu vagona sığabilecek miyiz?"
+
+msgid "@silver_lookup [No.]"
+msgstr "@silver_lookup [Hayır.]"
+
+msgid "@niko But I wanted you to come with us..."
+msgstr "@niko Senin de gelmeni isterdim..."
+
+msgid "@niko I know I've got \\p, but...\\>\\n\\@niko_eyeclosed ...honestly? This place gives me the creeps!"
+msgstr "@niko Biliyorum, \\p yanımda ama...\\>\\n\\@niko_eyeclosed ...Doğrusu, burada tüylerim diken diken oluyor!"
+
+msgid "@silver2 [Oh. I can still come with.]"
+msgstr "@silver2 [Ah. Yine de seninle gelebilirim.]"
+
+msgid "@silver [I would just have to follow along on the rails.]"
+msgstr "@silver [Rayların üzerinde seni takip ederim.]"
+
+msgid "@niko_what But doesn't it look a little... \\.\\.precarious...?"
+msgstr "@niko_what Bu birazcık... \\.\\.riskli görünmüyor mu...?"
+
+msgid "@silver [The magnetic rails can hold me in place.]"
+msgstr "@silver [Mıknatıslı raylar beni yerimde tutar.]"
+
+msgid "@silver_eyeclosed [It's only ever dangerous to walk on if you're an organic being.]"
+msgstr "@silver_eyeclosed [Raylarda yürümek yalnız organik canlılar için tehlikeli.]"
+
+msgid "@silver [Which you are.]"
+msgstr "@silver [Yani senin için.]"
+
+msgid "@niko_eyeclosed Gotcha."
+msgstr "@niko_eyeclosed Anladım."
+
+msgid "@niko_speak There's a little gadget on the ground."
+msgstr "@niko_speak Yerde küçük bir aygıt var."
+
+msgid "@niko It looks kinda like a camera..."
+msgstr "@niko Fotoğraf makinesine benziyor..."
+
+msgid "@silver [What's left of a camera, anyway...]"
+msgstr "@silver [Fotoğraf makinesinden geriye ne kaldıysa...]"
+
+msgid "@silver_eyeclosed [Probably even part of a robot, at one point.]"
+msgstr "@silver_eyeclosed [Muhtemelen bir zamanlar bir robotun parçasıydı.]"
+
+msgid "@niko_what Oh..."
+msgstr "@niko_what Aa..."
+
+msgid "@silver_eyeclosed [...or not. I don't know.]"
+msgstr "@silver_eyeclosed [...Ya da değil. Bilmiyorum.]"
+
+msgid "@niko It's another one of those shrimp jars."
+msgstr "@niko İçi karides dolu kavanozlardan bir tane daha."
+
+msgid "@niko Okay, here we go."
+msgstr "@niko Tamam, hadi bakalım."
+
+msgid "@niko It's a clover."
+msgstr "@niko Bu bir yonca."
+
+msgid "@silver2 [I'll be waiting here if you need me.]"
+msgstr "@silver2 [Bir şeye ihtiyacın olursa ben burada bekliyor olacağım.]"
+
+msgid "@silver2 [Maybe you should inspect the journal a bit closer....]"
+msgstr "@silver2 [Belki günlüğü biraz daha yakından incelemelisin....]"
+
+msgid "@silver [Do be careful in here.]"
+msgstr "@silver [Burada dikkatli ol.]"
+
+msgid "@silver [Let's go.]"
+msgstr "@silver [Haydi gidelim.]"
+

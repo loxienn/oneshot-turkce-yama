@@ -1,0 +1,18 @@
+msgid "@ed [There's no water in the toilet.]"
+msgstr "@ed [Tuvalette hiç su yok.]"
+
+msgid "@ed [The tub won't run.]"
+msgstr "@ed [Küvetin musluğundan su gelmiyor.]"
+
+msgid "@ed [A \\c[7]withered plant\\c[0] sits here, stiff and dry.]"
+msgstr "@ed [Burada sert, kupkuru bir \\c[7]solmuş bitki\\c[0] var.]"
+
+msgid "@ed [There's no need to do anything else to it.]"
+msgstr "@ed [Bununla başka bir şey yapmaya gerek yok.]"
+
+msgid "@ed [A branch snaps off.]"
+msgstr "@ed [Bir dal kopuyor.]"
+
+msgid "@ed [A pair of \\c[3]luminous, yellow eyes\\c[0] stares back at Niko.]"
+msgstr "@ed [Bir çift \\c[3]parlak sarı göz\\c[0] Niko'ya bakıyor.]"
+

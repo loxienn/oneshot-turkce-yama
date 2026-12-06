@@ -1,0 +1,150 @@
+msgid "@ed [There's a \\c[7]TV remote\\c[0] here.]"
+msgstr "@ed [Burada bir \\c[7]televizyon kumandası\\c[0] var.]"
+
+msgid "@ed [Niko picks it up.]"
+msgstr "@ed [Niko kumandayı alıyor.]"
+
+msgid "@ed [In the faint light,\\nNiko can glimpse the face of the remote...]"
+msgstr "@ed [Niko, loş ışıkta\\nkumandanın tuşlarını güçlükle seçebiliyor...]"
+
+msgid "@ed [All of the numbers except \\v[51], \\v[52], \\v[53], and \\v[54] are missing.]"
+msgstr "@ed [\\v[51], \\v[52], \\v[53] ve \\v[54] dışında hiçbir rakam görünmüyor.]"
+
+msgid "@ed [All of the numbers except \\c[3]\\v[54]\\c[0], \\c[1]\\v[53]\\c[0], \\c[2]\\v[52]\\c[0], and \\c[4]\\v[51]\\c[0] are missing.]"
+msgstr "@ed [\\c[3]\\v[54]\\c[0], \\c[1]\\v[53]\\c[0], \\c[2]\\v[52]\\c[0] ve \\c[4]\\v[51]\\c[0] dışında hiçbir rakam görünmüyor.]"
+
+msgid "@ed [All of the numbers except \\c[1]\\v[53]\\c[0], \\c[3]\\v[54]\\c[0], \\c[4]\\v[51]\\c[0], and \\c[2]\\v[52]\\c[0] are missing.]"
+msgstr "@ed [\\c[1]\\v[53]\\c[0], \\c[3]\\v[54]\\c[0], \\c[4]\\v[51]\\c[0] ve \\c[2]\\v[52]\\c[0] dışında hiçbir rakam görünmüyor.]"
+
+msgid "@ed [All of the numbers except \\c[2]\\v[52]\\c[0], \\c[4]\\v[51]\\c[0], \\c[3]\\v[54]\\c[0], and \\c[1]\\v[53]\\c[0] are missing.]"
+msgstr "@ed [\\c[2]\\v[52]\\c[0], \\c[4]\\v[51]\\c[0], \\c[3]\\v[54]\\c[0] ve \\c[1]\\v[53]\\c[0] dışında hiçbir rakam görünmüyor.]"
+
+msgid "@ed [All of the numbers except \\c[1]\\v[53]\\c[0], \\c[4]\\v[51]\\c[0], \\c[3]\\v[54]\\c[0], and \\c[2]\\v[52]\\c[0] are missing.]"
+msgstr "@ed [\\c[1]\\v[53]\\c[0], \\c[4]\\v[51]\\c[0], \\c[3]\\v[54]\\c[0] ve \\c[2]\\v[52]\\c[0] dışında hiçbir rakam görünmüyor.]"
+
+msgid "@ed [They're marked in bright colors.]"
+msgstr "@ed [Rakamlar canlı renklerle işaretlenmiş.]"
+
+msgid "@ed [A soft glowing light trickles through the window.]"
+msgstr "@ed [Pencereden yumuşak bir ışık süzülüyor.]"
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko_speak H-hello?"
+msgstr "@niko_speak M-merhaba?"
+
+msgid "@niko .....\\p?"
+msgstr "@niko .....\\p?"
+
+msgid "@niko_shock ...\\>\\n\\@niko_what ...wait, why did I... say that word..."
+msgstr "@niko_shock ...\\>\\n\\@niko_what ...Bir dakika, niye... o kelimeyi söyledim...?"
+
+msgid "@niko_eyeclosed ...\"\\p\"."
+msgstr "@niko_eyeclosed ...\"\\p\"."
+
+msgid "@niko_distressed2 ....why does that sound so familiar?"
+msgstr "@niko_distressed2 ....Niye bu kadar tanıdık geliyor?"
+
+msgid "@niko ....."
+msgstr "@niko ....."
+
+msgid "@ed [Dusty books.]"
+msgstr "@ed [Tozlu kitaplar.]"
+
+msgid "@ed [It's too dark to read in here.]"
+msgstr "@ed [Burası kitap okumak için fazla karanlık.]"
+
+msgid "@ed [Niko just woke up here.]"
+msgstr "@ed [Niko az önce burada uyandı.]"
+
+msgid "@niko It won't turn on."
+msgstr "@niko Açılmıyor."
+
+msgid "Input Password:\\n(Password Hint: Documents)"
+msgstr "Parolayı gir:\\n(İpucu: Belgeler klasörü)"
+
+msgid "Input Password:"
+msgstr "Parolayı gir:"
+
+msgid "\\v[57] \\v[58] \\v[59] \\v[60] \\..\\..\\.."
+msgstr "\\v[57] \\v[58] \\v[59] \\v[60] \\..\\..\\.."
+
+msgid "\\c[4]\\v[57] \\c[2]\\v[58] \\c[1]\\v[59] \\c[3]\\v[60] \\c[0]\\..\\..\\.."
+msgstr "\\c[4]\\v[57] \\c[2]\\v[58] \\c[1]\\v[59] \\c[3]\\v[60] \\c[0]\\..\\..\\.."
+
+msgid "\\c[2]Access Granted."
+msgstr "\\c[2]Erişim onaylandı."
+
+msgid "@desktop ..."
+msgstr "@desktop ..."
+
+msgid "@desktop You found me."
+msgstr "@desktop Beni buldun."
+
+msgid "@desktop ....Why?"
+msgstr "@desktop ....Neden?"
+
+msgid "@desktop You're already too late.\\nNot much of the world\\nremains."
+msgstr "@desktop Çok geç kaldın.\\nBu dünyadan geriye\\npek bir şey kalmadı."
+
+msgid "@desktop This will be apparent\\nonce you go outside."
+msgstr "@desktop Dışarı çıkınca\\ngörürsün."
+
+msgid "@desktop This place was never\\nworth saving."
+msgstr "@desktop Bu yer hiçbir zaman\\nkurtarılmaya değmedi."
+
+msgid "@desktop ...Do you still want to try?"
+msgstr "@desktop ...Yine de deneyecek misin?"
+
+msgid "@desktop Then, remember this:"
+msgstr "@desktop Öyleyse şunu unutma:"
+
+msgid "@desktop Your actions here\\nwill affect Niko."
+msgstr "@desktop Burada yaptıkların\\nNiko'yu etkileyecek."
+
+msgid "@desktop Your \"mission\" is\\nto help Niko leave."
+msgstr "@desktop \"Görevin\", Niko'yu\\nburadan çıkarmak."
+
+msgid "@desktop And most importantly..."
+msgstr "@desktop En önemlisi de..."
+
+msgid "@desktop No. This does\\nnot feel right at all."
+msgstr "@desktop Hayır. Bu iş hiç\\ndoğru gelmiyor."
+
+msgid "@desktop Have we...\\nalready been through this,\\n\\p?"
+msgstr "@desktop Biz...\\nbunu daha önce yaşamadık mı,\\n\\p?"
+
+msgid "@desktop But that should be\\nimpossible..."
+msgstr "@desktop Ama bu mümkün\\nolamaz..."
+
+msgid "@desktop You only had one shot.\\nI wasn't supposed to\\nexist after that..."
+msgstr "@desktop Tek bir şansın vardı.\\nSonrasında ben artık\\nvar olmamalıydım..."
+
+msgid "You only have one shot, \\p."
+msgstr "Tek bir şansın var, \\p."
+
+msgid "@ed [Niko hears the sound of a door unlocking.]"
+msgstr "@ed [Niko kapının kilidinin açıldığını duyuyor.]"
+
+msgid "@niko ...\"\\p\"...?"
+msgstr "@niko ...\"\\p\"...?"
+
+msgid "@niko That sounds so... familiar."
+msgstr "@niko Bu çok... tanıdık geliyor."
+
+msgid "\\c[1]Access Denied."
+msgstr "\\c[1]Erişim reddedildi."
+
+msgid "@ed [The door is locked.]"
+msgstr "@ed [Kapı kilitli.]"
+
+msgid "@ed [It doesn't respond to the remote.]"
+msgstr "@ed [Kumandaya tepki vermiyor.]"
+
+msgid "@ed [Niko looks at the buttons on the remote, but they cannot be read in the dark.]"
+msgstr "@ed [Niko kumandanın tuşlarına bakıyor ama karanlıkta okunmuyor.]"
+
+msgid "@ed [Perhaps a \\c[4]light\\c[0] would help?]"
+msgstr "@ed [Belki biraz \\c[4]ışık\\c[0] işe yarar?]"
+

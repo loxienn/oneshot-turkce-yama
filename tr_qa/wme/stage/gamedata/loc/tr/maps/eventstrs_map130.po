@@ -1,0 +1,45 @@
+msgid "@niko Well that was fun."
+msgstr "@niko Eğlenceliydi ama."
+
+msgid "@niko Hello..."
+msgstr "@niko Merhaba..."
+
+msgid "[ROOM UNDER CONSTRUCTION]"
+msgstr "[ODA YAPIM AŞAMASINDA]"
+
+msgid "[TILES HAVE NOT BEEN FULLY PLACED]"
+msgstr "[KAROLARIN DÖŞENMESİ BİTMEDİ]"
+
+msgid "[YOU SHOULD NOT BE HERE YET]"
+msgstr "[HENÜZ BURADA OLMAMALISINIZ.]"
+
+msgid "@niko ...alright."
+msgstr "@niko ...peki."
+
+msgid "[\"Again! Again!\", \"Once is enough!\"]"
+msgstr "[\"Tekrar! Tekrar!\", \"Bir kez yeter!\"]"
+
+msgid "@niko Okay!"
+msgstr "@niko Peki!"
+
+msgid "@niko I'm not sure what this is."
+msgstr "@niko Bunun ne olduğundan emin değilim."
+
+msgid "@niko_speak It's like a little car!"
+msgstr "@niko_speak Küçük bir arabaya benziyor!"
+
+msgid "[\"You should ride on it!\", \"Resist urge to ride on it.\"]"
+msgstr "[\"Binsene!\", \"Binme isteğine karşı koy.\"]"
+
+msgid "@niko ... \\>\\n\\@niko_speak What?"
+msgstr "@niko ... \\>\\n\\@niko_speak Ne?"
+
+msgid "[\"Do it!\"]"
+msgstr "[\"Bin işte!\"]"
+
+msgid "@niko Um...."
+msgstr "@niko Şey...."
+
+msgid "@niko_eyeclosed I wasn't going to, \\p..."
+msgstr "@niko_eyeclosed Zaten yapmayacaktım, \\p..."
+

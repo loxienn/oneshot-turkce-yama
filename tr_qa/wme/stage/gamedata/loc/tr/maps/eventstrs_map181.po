@@ -1,0 +1,12 @@
+msgid "@niko Just a toilet..."
+msgstr "@niko Sadece bir tuvalet..."
+
+msgid "@niko It's a metal bathtub."
+msgstr "@niko Metal bir küvet."
+
+msgid "@niko It's a little tree."
+msgstr "@niko Küçük bir ağaç."
+
+msgid "@niko_speak It's a mirror!"
+msgstr "@niko_speak Ayna bu!"
+

@@ -1,0 +1,24 @@
+msgid "@ed [What's left of a robot.]"
+msgstr "@ed [Bir robottan geriye kalanlar.]"
+
+msgid "@niko A robot."
+msgstr "@niko Bir robot."
+
+msgid "@niko_eyeclosed It's beyond repair."
+msgstr "@niko_eyeclosed Onarılacak hâli yok."
+
+msgid "@niko A depowered robot."
+msgstr "@niko Elektriği kesilmiş bir robot."
+
+msgid "@ed [A robot. It no longer has power.]"
+msgstr "@ed [Bir robot. Artık elektrik almıyor.]"
+
+msgid "[I AM FUNCTIONAL!]"
+msgstr "[ÇALIŞIYORUM!]"
+
+msgid "@niko M-hm!"
+msgstr "@niko H-hı!"
+
+msgid "@niko_what Just a head, yikes..."
+msgstr "@niko_what Eyvah... Geriye başı kalmış."
+

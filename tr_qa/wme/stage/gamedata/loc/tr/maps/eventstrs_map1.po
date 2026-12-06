@@ -1,0 +1,3 @@
+msgid "@ed [Please enter your name.]"
+msgstr "@ed [Lütfen adını gir.]"
+

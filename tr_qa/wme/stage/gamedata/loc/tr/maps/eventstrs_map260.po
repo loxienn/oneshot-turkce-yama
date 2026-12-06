@@ -1,0 +1,27 @@
+msgid "@niko This elevator won't open."
+msgstr "@niko Bu asansörün kapısı açılmıyor."
+
+msgid "@niko Looks like it's stuck on another floor?"
+msgstr "@niko Başka bir katta takılı kaldı galiba."
+
+msgid "@ed [\\p, I don't know who put this bed here...]"
+msgstr "@ed [\\p, bu yatağı buraya kimin koyduğunu bilmiyorum...]"
+
+msgid "@ed [But this bed will bring you back to the beginning of your journey.]"
+msgstr "@ed [Ama bu yatak seni yolculuğunun başına götürecek.]"
+
+msgid "@ed [Keep this in mind before you decide to let Niko sleep here.]"
+msgstr "@ed [Niko'nun burada uyumasına karar vermeden önce bunu aklında bulundur.]"
+
+msgid "@niko_eyeclosed I'm a little tired from walking."
+msgstr "@niko_eyeclosed Yürümekten biraz yoruldum."
+
+msgid "@niko_speak Is it alright if I take a nap?"
+msgstr "@niko_speak Biraz kestirsem olur mu?"
+
+msgid "[\"Yes\", \"No\"]"
+msgstr "[\"Evet\", \"Hayır\"]"
+
+msgid "@niko_eyeclosed Ah, well... \\>\\n\\@niko I suppose there's more work to do."
+msgstr "@niko_eyeclosed Eh, neyse... \\>\\n\\@niko Galiba daha yapacak iş var."
+

@@ -1,0 +1,87 @@
+msgid "@niko A couple of fireflies are buzzing about in this jar."
+msgstr "@niko Kavanozun içinde birkaç ateş böceği vızıldıyor."
+
+msgid "[DO WHAT YOU MUST.]"
+msgstr "[GEREKENİ YAP.]"
+
+msgid "[HELLO, PERSON.]"
+msgstr "[MERHABA, İNSAN.]"
+
+msgid "[THIS IS THE MAIN GENERATOR OF THE GLEN.]"
+msgstr "[BU, VADİ'NİN ANA JENERATÖRÜ.]"
+
+msgid "@niko Hello..."
+msgstr "@niko Merhaba..."
+
+msgid "@niko Would you happen to know where I can find a battery for a flying machine?"
+msgstr "@niko Uçan makineye nereden pil bulabileceğimi biliyor musun?"
+
+msgid "@niko2 It's... kind of an emergency."
+msgstr "@niko2 Biraz... acelemiz var."
+
+msgid "[I DO NOT KNOW WHAT A FLYING MACHINE IS.]"
+msgstr "[UÇAN MAKİNE NE DEMEK BİLMİYORUM.]"
+
+msgid "[BUT ANY SORT OF LARGE MACHINERY WOULD REQUIRE A HIGH CAPACITY POWER CELL.]"
+msgstr "[BÜYÜK MAKİNELER İÇİN YÜKSEK KAPASİTELİ GÜÇ HÜCRESİ GEREKİR.]"
+
+msgid "[FOR EXAMPLE, THE GENERATOR IN THIS ROOM UTILIZES SUCH A DEVICE.]"
+msgstr "[ÖRNEĞİN BU ODADAKİ JENERATÖRDE BÖYLE BİR HÜCRE VAR.]"
+
+msgid "@niko_eyeclosed Oh right... I almost forgot..."
+msgstr "@niko_eyeclosed Aa, doğru... Neredeyse unutmuşum..."
+
+msgid "@niko We had to fix the battery for this thing in the Barrens, didn't we, \\p?"
+msgstr "@niko Bu makinenin pilini Çorak Topraklar'da onarmıştık, değil mi, \\p?"
+
+msgid "[IF THIS IS AN EMERGENCY FOR LIVING BEINGS...] \\>\\n[YOU CAN USE THE BATTERY FROM THE GENERATOR.]"
+msgstr "[CANLILAR İÇİN ACİL BİR DURUM VARSA...] \\>\\n[JENERATÖRÜN PİLİNİ KULLANABİLİRSİN.]"
+
+msgid "@niko_speak Oh!"
+msgstr "@niko_speak Ah!"
+
+msgid "@niko2 Wait... \\.\\.but if we take the battery here..."
+msgstr "@niko2 Bekle... \\.\\.Ama pili buradan alırsak..."
+
+msgid "@niko3 ...all of you guys would lose power, wouldn't you?"
+msgstr "@niko3 ...Hepiniz elektriksiz kalırsınız, değil mi?"
+
+msgid "@niko4 Maybe \\p and I should go find another one."
+msgstr "@niko4 Belki \\p ile başka bir pil bulsak daha iyi olur."
+
+msgid "[NEGATIVE.]"
+msgstr "[OLUMSUZ.]"
+
+msgid "[THIS IS THE ONLY BATTERY IN THE GLEN POWERFUL ENOUGH TO BE USED AS A STANDALONE UNIT.]"
+msgstr "[VADİ'DE TEK BAŞINA YETECEK KADAR GÜÇLÜ TEK PİL BU.]"
+
+msgid "[IF IT IS A DIRE SITUATION, THEN DO WHAT YOU MUST.]"
+msgstr "[DURUM VAHİMSE GEREKENİ YAP.]"
+
+msgid "@niko4 Oh..."
+msgstr "@niko4 Ah..."
+
+msgid "@niko_eyeclosed ...we depowered it..."
+msgstr "@niko_eyeclosed ...Elektriğini kestik..."
+
+msgid "@niko3 ...I guess we have no choice but to take this, \\p..."
+msgstr "@niko3 ...Galiba bunu almaktan başka çaremiz yok, \\p..."
+
+msgid "@niko_eyeclosed ..."
+msgstr "@niko_eyeclosed ..."
+
+msgid "@niko Looks like a generator..."
+msgstr "@niko Jeneratör gibi görünüyor..."
+
+msgid "[PLEASE DO NOT STAND TOO CLOSE TO THE GENERATOR.]"
+msgstr "[LÜTFEN JENERATÖRE ÇOK YAKIN DURMA.]"
+
+msgid "[IF YOU HAVE INQUIRIES, PLEASE ASK ME INSTEAD.]"
+msgstr "[SORULARIN VARSA LÜTFEN BANA DANIŞ.]"
+
+msgid "@niko The battery's gone now..."
+msgstr "@niko Pil artık yerinde yok..."
+
+msgid "@niko_speak We should remember to bring it back once we're done with it!"
+msgstr "@niko_speak İşimiz bittiğinde onu geri getirmeyi unutmamalıyız!"
+

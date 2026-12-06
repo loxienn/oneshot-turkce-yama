@@ -1,0 +1,9 @@
+msgid "[WATER SAMPLE COLLECTION IN PROGRESS...]"
+msgstr "[SU ÖRNEĞİ ALINIYOR...]"
+
+msgid "@niko_speak Oh no!\\>\\nThe bridge is out!"
+msgstr "@niko_speak Eyvah!\\>\\nKöprü yıkılmış!"
+
+msgid "@niko There sure are a lot of vines growing around here now though..."
+msgstr "@niko Ama her yeri sarmaşık sarmış..."
+

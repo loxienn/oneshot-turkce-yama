@@ -1,0 +1,297 @@
+msgid "@niko It looks like Proto is in the purple portal now.\\>\\n...\\>\\@niko_83c Proto in the purple portal."
+msgstr "@niko Proto şimdi parıltılı mor geçidin içinde galiba.\\>\\n...\\> \\@niko_83c Parıltılı mor geçitte Proto."
+
+msgid "@niko Some weird square light on the floor.\\>\\nIt glows blue."
+msgstr "@niko Yerde tuhaf, kare biçimli bir ışık var.\\>\\nMavi parlıyor."
+
+msgid "@proto2 [This one would be configured to my code.]"
+msgstr "@proto2 [Bu, benim koduma göre ayarlanmış olmalı.]"
+
+msgid "@proto_eyeclosed [Having never done this before...\\>\\n\\@proto2b I can't help but feel a bit uneasy.]"
+msgstr "@proto_eyeclosed [Bunu daha önce hiç yapmadığımdan...\\>\\n\\@proto2b Biraz huzursuz olmadan edemiyorum.]"
+
+msgid "@niko_eyeclosed I'm a little nervous too, to be honest..."
+msgstr "@niko_eyeclosed Açıkçası ben de biraz gerginim..."
+
+msgid "@proto1b [Misery loves company, I suppose.\\>\\n\\@proto1c Or in this case, anxiety.]"
+msgstr "@proto1b [Dertli, kendine dert ortağı ararmış.\\>\\n\\@proto1c Gerçi bu durumda, kaygı ortağı.]"
+
+msgid "@niko Is that Cedric?\\>\\nHe looks... different."
+msgstr "@niko Bu Cedric mi?\\>\\nBiraz... farklı görünüyor."
+
+msgid "@niko Some weird square light on the floor.\\>\\nIt glows green."
+msgstr "@niko Yerde tuhaf, kare biçimli bir ışık var.\\>\\nYeşil parlıyor."
+
+msgid "@cedric_hmm This one is configured to my code, I think."
+msgstr "@cedric_hmm Galiba bunu benim koduma göre ayarlamışlar."
+
+msgid "@cedric_hmm To be honest, I AM somewhat curious to see what's on the other side of these things."
+msgstr "@cedric_hmm Açıkçası bunların öte yanında ne olduğunu ben de MERAK ediyorum."
+
+msgid "@niko2 Wait, do you... not know?"
+msgstr "@niko2 Dur, sen... bilmiyor musun?"
+
+msgid "@cedric_hmm Nope!\\> This is the first time I've even seen them in person."
+msgstr "@cedric_hmm Yok!\\> Ben de onları ilk kez yakından görüyorum."
+
+msgid "@niko I think this one is Rue."
+msgstr "@niko Bu da Rue galiba."
+
+msgid "@niko Some weird square light on the floor.\\>\\nIt glows red."
+msgstr "@niko Yerde tuhaf, kare biçimli bir ışık var.\\>\\nKırmızı parlıyor."
+
+msgid "@rue_talk This one is meant for me, then."
+msgstr "@rue_talk Öyleyse bu benim için."
+
+msgid "@rue We have faith in you, Niko and \\p.\\>\\n\\@rue_smile Just do the best you can."
+msgstr "@rue Size güveniyoruz, Niko ve \\p.\\>\\n\\@rue_smile Elinizden geleni yapın, yeter."
+
+msgid "@niko_eyeclosed Thank you..."
+msgstr "@niko_eyeclosed Teşekkür ederim..."
+
+msgid "@niko_eyeclosed The squares are here too now..."
+msgstr "@niko_eyeclosed Kareler artık burada da var..."
+
+msgid "@niko This elevator won't open."
+msgstr "@niko Bu asansörün kapısı açılmıyor."
+
+msgid "@niko Looks like it's stuck on another floor?"
+msgstr "@niko Başka bir katta takılı kaldı galiba."
+
+msgid "@niko_eyeclosed There's squares here too, now..."
+msgstr "@niko_eyeclosed Burada da kareler var..."
+
+msgid "@niko We need to find a way to reach that lever up there."
+msgstr "@niko Yukarıdaki kola ulaşmanın bir yolunu bulmalıyız."
+
+msgid "@niko6 We might need a grownup for this..."
+msgstr "@niko6 Belki bir yetişkin yardımcı olabilir..."
+
+msgid "@niko This elevator has no button panel."
+msgstr "@niko Bu asansörde düğme paneli yok."
+
+msgid "@niko Tapping the door doesn't open it either, hmm..."
+msgstr "@niko Hım... Tıklatınca da açılmıyor."
+
+msgid "@niko_eyeclosed That usually works..."
+msgstr "@niko_eyeclosed Normalde işe yarar..."
+
+msgid "@niko6 Wait..."
+msgstr "@niko6 Bir dakika..."
+
+msgid "@niko_speak There's a lever hanging from the ceiling!"
+msgstr "@niko_speak Tavandan sarkan bir kol var!"
+
+msgid "@niko_eyeclosed ...can't reach it."
+msgstr "@niko_eyeclosed ...yetişemiyorum."
+
+msgid "@rue_talk ..."
+msgstr "@rue_talk ..."
+
+msgid "@rue Where...\\.\\. are the other two?"
+msgstr "@rue Diğer...\\.\\. ikisi nerede?"
+
+msgid "@rue Prototype? Cedric?"
+msgstr "@rue Prototip? Cedric?"
+
+msgid "@rue_sad They're supposed to be here already..."
+msgstr "@rue_sad Çoktan burada olmaları gerekiyordu..."
+
+msgid "@niko3 ..."
+msgstr "@niko3 ..."
+
+msgid "@niko_distressed2 They..."
+msgstr "@niko_distressed2 Onlar..."
+
+msgid "@niko_eyeclosed Prototype's body was destroyed back in the Barrens."
+msgstr "@niko_eyeclosed Prototip'in bedeni Çorak Topraklar'da yok oldu."
+
+msgid "@rue_oh ..."
+msgstr "@rue_oh ..."
+
+msgid "@niko_eyeclosed Cedric was going to bring him back with the memory disk, but..."
+msgstr "@niko_eyeclosed Cedric onu bellek diskiyle geri getirecekti ama..."
+
+msgid "@niko_distressed2 He was in the lab complex when it collapsed..."
+msgstr "@niko_distressed2 Laboratuvar kompleksi çöktüğünde Cedric içerideydi..."
+
+msgid "@niko_distressed I... \\.\\.don't think he made it..."
+msgstr "@niko_distressed Sanırım... \\.\\.kurtulamadı..."
+
+msgid "@rue_oh Oh.."
+msgstr "@rue_oh Ah.."
+
+msgid "@rue_sad No..."
+msgstr "@rue_sad Olamaz..."
+
+msgid "@niko_upset2 ..."
+msgstr "@niko_upset2 ..."
+
+msgid "@rue_sad There goes our only chance..."
+msgstr "@rue_sad Tek şansımız da gitti..."
+
+msgid "@niko_upset2 I... \\.\\.I'm sorry..."
+msgstr "@niko_upset2 Ben... \\.\\.özür dilerim..."
+
+msgid "@rue_sigh It's not your fault, Niko..."
+msgstr "@rue_sigh Bu senin hatan değil, Niko..."
+
+msgid "@rue_sad If anything... \\.\\.I should be apologizing to you."
+msgstr "@rue_sad Aslında burada... \\.\\.özür dilemesi gereken kişi benim."
+
+msgid "@rue_sad ..."
+msgstr "@rue_sad ..."
+
+msgid "@rue ...There's..."
+msgstr "@rue ...Benim..."
+
+msgid "@rue One last thing I want to do."
+msgstr "@rue Yapmak istediğim son bir şey var."
+
+msgid "@rue_talk Come on, let's go upstairs."
+msgstr "@rue_talk Haydi gel, üst kata çıkalım."
+
+msgid "@cedric_talk Oh...\\.\\. this is..."
+msgstr "@cedric_talk Ah...\\.\\. bu..."
+
+msgid "@proto1 [...no wonder he wanted us to all be here for this.]"
+msgstr "@proto1 [...demek bu yüzden hepimizin burada olmasını istemiş.]"
+
+msgid "@niko2 Um... what are these things, anyway?"
+msgstr "@niko2 Şey... bunlar da ne?"
+
+msgid "@proto2 [Code portals.]"
+msgstr "@proto2 [Kod geçitleri.]"
+
+msgid "@proto1c [They... \\.\\.temporarily remove us from the world.]"
+msgstr "@proto1c [Bizi... \\.\\.geçici olarak dünyadan uzaklaştırırlar.]"
+
+msgid "@niko2 ....what?"
+msgstr "@niko2 ....Ne?"
+
+msgid "@cedric_hmm It's... a bit hard to explain..."
+msgstr "@cedric_hmm Bunu... açıklamak biraz zor..."
+
+msgid "@cedric2 But... basically, my father has hidden a decryption key in our code, with a .txt file as its shell..."
+msgstr "@cedric2 Kısaca... babam kodumuza bir şifre çözme anahtarı saklamış. Kılıfı da bir .txt dosyası..."
+
+msgid "@proto2 [...But to get to them, we have to be removed from the world and decompiled.]"
+msgstr "@proto2 [...Ama anahtarlara ulaşmak için bizi dünyadan çıkarıp kodumuzu tersine derlemek gerek.]"
+
+msgid "@proto2b [...When our keys are combined into a central location, it will activate an encrypted part of this world, which will...]"
+msgstr "@proto2b [...Anahtarlarımız bir yerde birleşince dünyanın şifreli bir bölümü açılacak. Böylece...]"
+
+msgid "@niko_what *confused cat noises*"
+msgstr "@niko_what *kafası karışmış kedi sesleri*"
+
+msgid "@proto_eyeclosed [...]"
+msgstr "@proto_eyeclosed [...]"
+
+msgid "@proto2b [...Rue, maybe it's better if you explain.]"
+msgstr "@proto2b [...Rue, belki sen daha iyi anlatırsın.]"
+
+msgid "@rue_sigh I'll attempt."
+msgstr "@rue_sigh Deneyeceğim."
+
+msgid "@rue Basically... these portals all represent a physical location on \\p's machine."
+msgstr "@rue Kısacası... bu geçitler sistemdeki gerçek konumlara karşılık geliyor. O sistemi \\p kullanıyor."
+
+msgid "@niko2 ...oooh."
+msgstr "@niko2 ...aaah."
+
+msgid "@rue_talk And... when we enter these portals, we will be sent to that location..."
+msgstr "@rue_talk Bu geçitlerden geçince... kendimizi orada bulacağız..."
+
+msgid "@proto2 [...Wherever that is.]"
+msgstr "@proto2 [...Her neresiyse.]"
+
+msgid "@rue I'm... sure \\p is already pretty familiar with retrieving puzzle pieces from this world on their computer."
+msgstr "@rue Eminim... \\p bu dünyadaki bulmaca parçalarını sistemde bulmaya çoktan alışmıştır."
+
+msgid "@rue_talk ...But this time, \\p would need to move around some things, as well."
+msgstr "@rue_talk ...ama bu kez \\p bazı dosyaları başka yere taşımak zorunda."
+
+msgid "@cedric_talk ...specifically, by moving the keys from the small portal to the big one."
+msgstr "@cedric_talk ...yani anahtarları küçük geçitten büyük geçide taşıyacak."
+
+msgid "@cedric_hmm I... don't know what happens next, though."
+msgstr "@cedric_hmm Ama... sonra ne olacağını bilmiyorum."
+
+msgid "@niko I see..."
+msgstr "@niko Anlıyorum..."
+
+msgid "@niko_speak Does \\p know where these portals lead, at least?"
+msgstr "@niko_speak En azından \\p bu geçitlerin nereye açıldığını biliyor mu?"
+
+msgid "@rue You should probably ask \\p on this..."
+msgstr "@rue Buna en iyi \\p cevap verir herhâlde..."
+
+msgid "@niko_eyeclosed Right."
+msgstr "@niko_eyeclosed Peki."
+
+msgid "@niko2 ...Hold on."
+msgstr "@niko2 ...Bekle biraz."
+
+msgid "@niko6 The journal is glowing again, \\p..."
+msgstr "@niko6 Günlük yine parlıyor, \\p..."
+
+msgid "@niko A big rectangle-light on the floor.\\>\\nIt glows purple."
+msgstr "@niko Yerde dikdörtgen biçimli kocaman bir ışık var.\\>\\nMor parlıyor."
+
+msgid "@niko_eyeclosed The lever won't do much for us now, \\p..."
+msgstr "@niko_eyeclosed Kolun artık pek işimize yarayacağını sanmıyorum, \\p..."
+
+msgid "@niko There's a lever hanging from the ceiling..."
+msgstr "@niko Tavandan sarkan bir kol var..."
+
+msgid "@niko_speak We should find someone tall to reach it for us, \\p!"
+msgstr "@niko_speak Kolu çekebilecek kadar uzun birini bulalım, \\p!"
+
+msgid "@plight_worry ...This room gives me the creeps, man..."
+msgstr "@plight_worry ...Bu oda beni ürkütüyor dostum..."
+
+msgid "@niko_speak Oh, same!"
+msgstr "@niko_speak Ah, beni de!"
+
+msgid "@plight_worry ....yup."
+msgstr "@plight_worry ....evet."
+
+msgid "@plight3 So um... \\>\\@plight_2b what did you need help with again?"
+msgstr "@plight3 Ee, şey...\\> \\@plight_2b ne için yardım istemiştin?"
+
+msgid "@niko Can you reach the lever up there?"
+msgstr "@niko Yukarıdaki kola uzanabilir misin?"
+
+msgid "@plight_worry Oh, right..."
+msgstr "@plight_worry Ha, evet..."
+
+msgid "@plight_worry2 Wait..."
+msgstr "@plight_worry2 Bekle..."
+
+msgid "@plight_why ...I'm not THAT tall!"
+msgstr "@plight_why ...O kadar UZUN değilim!"
+
+msgid "@niko_eyeclosed Oh... at least it was worth a shot..."
+msgstr "@niko_eyeclosed Eh... en azından denemiş olduk..."
+
+msgid "@plight_worry2 ..."
+msgstr "@plight_worry2 ..."
+
+msgid "@plight_2b ...wait, I got this."
+msgstr "@plight_2b ...dur, hallederim."
+
+msgid "@niko_speak Nice!"
+msgstr "@niko_speak Güzel!"
+
+msgid "@niko Thank you, mister!"
+msgstr "@niko Teşekkür ederim!"
+
+msgid "@plight No prob, kid."
+msgstr "@plight Sorun değil, evlat."
+
+msgid "@plight3 So... you coming?"
+msgstr "@plight3 Ee... geliyor musun?"
+
+msgid "@niko Mhm!"
+msgstr "@niko Hı hı!"
+

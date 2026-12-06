@@ -1,0 +1,303 @@
+msgid "@niko I think I have something I'd like to trade!\\>\\n\\@niko_speak You'll take wool, right?\\>\\n\\@niko What can this wool get me?"
+msgstr "@niko Takas edecek bir şeyim var galiba!\\>\\n\\@niko_speak Yün alırsın, değil mi?\\>\\n\\@niko Bu yüne karşılık ne verirsin?"
+
+msgid "@magpie_hm Wool, huh?"
+msgstr "@magpie_hm Yün demek, ha?"
+
+msgid "@magpie That'll get you.\\..\\..\\.\\. This fine vial of..."
+msgstr "@magpie Buna karşılık.\\.\\.\\.\\. şu güzel şişedeki..."
+
+msgid "@magpie_smile I'm not sure what this is, actually!\\>\\nSome sort of fabric dye?"
+msgstr "@magpie_smile Ne olduğunu tam çıkaramadım!\\>\\nBir çeşit kumaş boyası mı?"
+
+msgid "@niko Hmm... How about it, \\p?"
+msgstr "@niko Hmm... Buna ne dersin, \\p?"
+
+msgid "[\"Take the offer!\", \"Ehh...\"]"
+msgstr "[\"Teklifi kabul et!\", \"Eeh...\"]"
+
+msgid "@niko_speak I'll do it!"
+msgstr "@niko_speak Anlaştık!"
+
+msgid "@magpie_smile Pleasure doing business!"
+msgstr "@magpie_smile Seninle iş yapmak güzeldi!"
+
+msgid "@niko Wait, \\p... you want to... haggle?\\>\\n\\@niko_what ...really?"
+msgstr "@niko Dur, \\p... Pazarlık mı yapmak istiyorsun?\\>\\n\\@niko_what ...Gerçekten mi?"
+
+msgid "@niko_eyeclosed Alright then..."
+msgstr "@niko_eyeclosed Tamam o zaman..."
+
+msgid "@niko_speak \\p said they wanted a better offer!"
+msgstr "@niko_speak \\p daha iyi bir teklif istediğini söyledi!"
+
+msgid "@magpie_oh ...holy smokes!\\>\\n\\@magpie_smile Forgot I was doing a trade with god for a second there..."
+msgstr "@magpie_oh ...Aman yıldızlar!\\>\\n\\@magpie_smile Bir an tanrıyla pazarlık ettiğimi unuttum..."
+
+msgid "@magpie Okay, okay...\\>\\n\\@magpie_smile In that case, I'll also throw in this commemorative T-shirt!"
+msgstr "@magpie Peki, peki...\\>\\n\\@magpie_smile O zaman şu hatıra tişörtü de cabası!"
+
+msgid "@niko Uh..."
+msgstr "@niko Eh..."
+
+msgid "[\"Yes\", \"No\"]"
+msgstr "[\"Evet\", \"Hayır\"]"
+
+msgid "@magpie Oh well, then.\\nCome back anytime."
+msgstr "@magpie Neyse, peki.\\nİstediğin zaman uğra."
+
+msgid "@niko_eyeclosed \\p, no..."
+msgstr "@niko_eyeclosed \\p, hayır..."
+
+msgid "@magpie_oh Hey! I just gave that to you!"
+msgstr "@magpie_oh Hey! Bunu sana daha yeni verdim!"
+
+msgid "@magpie_smile What, you wanna trade it back?"
+msgstr "@magpie_smile Ne o, geri mi vermek istiyorsun?"
+
+msgid "@niko_eyeclosed Not really..."
+msgstr "@niko_eyeclosed Pek sayılmaz..."
+
+msgid "@magpie Good, cuz I wasn't gonna!"
+msgstr "@magpie İyi, zaten geri almazdım!"
+
+msgid "@magpie I ain't takin that back!"
+msgstr "@magpie Onu geri almam!"
+
+msgid "@magpie_hm The shepherd was handing those out a while ago.\\>\\n\\@magpie_smile But does it LOOK like it'll fit me?"
+msgstr "@magpie_hm Bir süre önce çoban bunları dağıtıyordu.\\>\\n\\@magpie_smile Ama bana uyacakmış gibi GÖRÜNÜYOR MU?"
+
+msgid "@niko Huh?"
+msgstr "@niko Ha?"
+
+msgid "@magpie_smile T-Shirts aren't exactly made for people with wings!"
+msgstr "@magpie_smile Tişörtler kanatlılara göre değil ki!"
+
+msgid "@niko Wait, trade this?"
+msgstr "@niko Dur, bunu mu takas edeceğiz?"
+
+msgid "@niko_speak Don't you want to find out what it says first, \\p?"
+msgstr "@niko_speak Önce ne yazdığına baksak olmaz mı, \\p?"
+
+msgid "@magpie What's that? A book?"
+msgstr "@magpie Bu ne? Bir kitap?"
+
+msgid "@magpie_smile Uh, not sure if I wanna take books, I can't read!"
+msgstr "@magpie_smile Şey, kitap işine girmesem? Okuma yazmam yok!"
+
+msgid "@magpie_oh I can't take this!"
+msgstr "@magpie_oh Bunu alamam!"
+
+msgid "@niko_eyeclosed I'm not trading that, \\p!"
+msgstr "@niko_eyeclosed Bunu takas etmeyeceğim, \\p!"
+
+msgid "@magpie You're not trading what?"
+msgstr "@magpie Neyi takas etmiyorsun?"
+
+msgid "@magpie What's that? A feather?"
+msgstr "@magpie O ne? Tüy mü?"
+
+msgid "@niko Mhm!"
+msgstr "@niko Hı hı!"
+
+msgid "@magpie_hm Wait... \\.\\.\\@magpie_oh Oh my stars!"
+msgstr "@magpie_hm Dur bakalım... \\.\\.\\@magpie_oh Aman yıldızlar!"
+
+msgid "@magpie_oh That is NOT \"a\" feather!"
+msgstr "@magpie_oh Bu SIRADAN bir tüy değil!"
+
+msgid "@magpie That is a feather from the late Prophet!"
+msgstr "@magpie Bu, merhum Kâhin'in tüyü!"
+
+msgid "@magpie_oh Probably one of the most sacred items there is!"
+msgstr "@magpie_oh Dünyadaki en kutsal eşyalardan biri olabilir!"
+
+msgid "@magpie_oh How in the WORLD did you get a hold of THAT?"
+msgstr "@magpie_oh NEREDEN buldun sen ONU?!"
+
+msgid "@magpie_hm ...Wait, I guess it would make sense for you to have one."
+msgstr "@magpie_hm ...Dur, aslında sende olmasına şaşmamalı."
+
+msgid "@magpie_smile Y'know, with you being the savior and all."
+msgstr "@magpie_smile Malum, dünyayı kurtaracak kişi sensin."
+
+msgid "@niko Um... okay."
+msgstr "@niko Şey... peki."
+
+msgid "@niko The seed left behind by the plant lady?"
+msgstr "@niko Bitki hanımın bıraktığı tohum mu?"
+
+msgid "@niko_huh Oh, but what if...\\. it's like...\\. her baby..."
+msgstr "@niko_huh Ama ya...\\. şey...\\. bu onun bebeğiyse..."
+
+msgid "@niko_speak I can't give away someone's baby like that!"
+msgstr "@niko_speak Birinin bebeğini öylece başkasına veremem ki!"
+
+msgid "@niko_wtf2 Especially not to a bird..."
+msgstr "@niko_wtf2 Hele bir kuşa hiç..."
+
+msgid "@magpie_oh ...hey!"
+msgstr "@magpie_oh ...hey!"
+
+msgid "@niko_eyeclosed I don't think it's right to trade this away, \\p ..."
+msgstr "@niko_eyeclosed Bence bununla takas yapmasak daha iyi, \\p..."
+
+msgid "@magpie_oh Oh hey! You have one of those coin things!"
+msgstr "@magpie_oh Vay! Şu para dedikleri şeylerden var sende!"
+
+msgid "@magpie I've dug up a couple of these before."
+msgstr "@magpie Ben de bir iki tane kazıp çıkarmıştım."
+
+msgid "@niko Oh?"
+msgstr "@niko Öyle mi?"
+
+msgid "@magpie_smile Yeah! There's this guy who would trade me the BEST things for them."
+msgstr "@magpie_smile Hem de ne! Bunlara karşılık bana EN GÜZEL şeyleri veren biri var."
+
+msgid "@magpie Like, one time he brought me this little machine that plays music!"
+msgstr "@magpie Mesela bir keresinde müzik çalan ufacık bir makine getirdi!"
+
+msgid "@magpie_hm I don't know what it's called, but you have to wind it up..."
+msgstr "@magpie_hm Adını bilmiyorum ama önce kurmak gerekiyor..."
+
+msgid "@niko_speak Music box?"
+msgstr "@niko_speak Müzik kutusu?"
+
+msgid "@magpie_smile That's it!"
+msgstr "@magpie_smile Evet, işte o!"
+
+msgid "@magpie I wish that guy would come back soon, I haven't seen him in forever."
+msgstr "@magpie Keşke yakında yine uğrasa. Yüzünü görmeyeli asırlar oldu."
+
+msgid "@magpie_smile I wanna do more trades with him!"
+msgstr "@magpie_smile Onunla yine takas yapmak istiyorum!"
+
+msgid "@niko How about this... glass tube full of water I got from a robot?"
+msgstr "@niko Bir robottan aldığım su dolu cam tüpe ne dersin?"
+
+msgid "@niko Do you like glass?"
+msgstr "@niko Cam sever misin?"
+
+msgid "@magpie_smile Do I!"
+msgstr "@magpie_smile Sevmez miyim!"
+
+msgid "@niko ...do you?"
+msgstr "@niko ...Sever misin?"
+
+msgid "@magpie I LOVE glass!"
+msgstr "@magpie Cama BAYILIRIM!"
+
+msgid "@magpie_smile SO much."
+msgstr "@magpie_smile HEM DE NE!"
+
+msgid "@magpie_hm ...so much that I have too much glass and not enough other things."
+msgstr "@magpie_hm ...Elimde gereğinden çok cam var ama öbür mallar yetmiyor."
+
+msgid "@magpie_hm I gotta get rid of some of my old bottles and vials to make room for new stuff!"
+msgstr "@magpie_hm Yeni mallara yer açmak için eski şişelerden, tüplerden birkaçını elden çıkarmam lazım!"
+
+msgid "@magpie That's why I set up a tradepost in the first place."
+msgstr "@magpie Takas tezgâhını baştan bu yüzden açtım zaten."
+
+msgid "@niko_eyeclosed So I guess that's a no-go..."
+msgstr "@niko_eyeclosed Demek bunu almazsın..."
+
+msgid "@niko_eyeclosed \\p... wasn't the whole point of trading was so that we could make a pen?"
+msgstr "@niko_eyeclosed \\p... bütün bu takası kalem yapmak için yapmamış mıydık?"
+
+msgid "@niko Let's not trade this away..."
+msgstr "@niko Haydi bunu takas etmeyelim..."
+
+msgid "@magpie Heya!\\>\\nYou here to trade?"
+msgstr "@magpie Selam!\\>\\nTakasa mı geldin?"
+
+msgid "@niko Trade?"
+msgstr "@niko Takas?"
+
+msgid "@magpie_smile Yeah!\\>\\n\\@magpie Is there anything you want to get rid of?"
+msgstr "@magpie_smile Evet!\\>\\n\\@magpie Elden çıkarmak istediğin bir eşyan var mı?"
+
+msgid "@magpie Make me an offer and I'll give you something in return!"
+msgstr "@magpie Bir şey öner, ben de karşılığında bir şey vereyim!"
+
+msgid "@niko Hm...\\>\\n\\@niko_speak Do we have something like that, \\p?"
+msgstr "@niko Hmm...\\>\\n\\@niko_speak Böyle bir şeyimiz var mı, \\p?"
+
+msgid "@niko It's a wagon stuffed with stuff!"
+msgstr "@niko Ağzına kadar ıvır zıvır dolu bir araba!"
+
+msgid "@magpie_smile It sure is!"
+msgstr "@magpie_smile Aynen öyle!"
+
+msgid "@niko Shiny things are spread out on the rug."
+msgstr "@niko Parlak şeyleri halıya yaymışlar."
+
+msgid "@niko They glimmer in the sunlight."
+msgstr "@niko Güneş ışığında parıldıyorlar."
+
+msgid "@niko They glimmer in the light of the lamp."
+msgstr "@niko Lambanın ışığında parıldıyorlar."
+
+msgid "@niko_speak Whoa!"
+msgstr "@niko_speak Vay!"
+
+msgid "@niko_speak That's a lotta shiny things!"
+msgstr "@niko_speak Ne çok parlak şey var!"
+
+msgid "@niko Glass shards, glass marbles..."
+msgstr "@niko Cam kırıkları, cam misketler..."
+
+msgid "@niko ...empty glass bottles, mostly-empty glass bottles, glass bottles filled with different things..."
+msgstr "@niko ...Boş cam şişeler, neredeyse boş cam şişeler, çeşit çeşit şeyle dolu cam şişeler..."
+
+msgid "@niko ...bits of string, colored wool, plain wool, fabric scraps..."
+msgstr "@niko ...İp parçaları, boyalı yün, sade yün, kumaş kırpıntıları..."
+
+msgid "@niko ...a rusty bucket, scrap metal, shells, some rocks..."
+msgstr "@niko ...Paslı kova, hurda, deniz kabukları, birkaç taş..."
+
+msgid "@niko_speak What's all this for, by the way?"
+msgstr "@niko_speak Bu arada bunlar ne işe yarıyor?"
+
+msgid "@magpie I just think they're neat!"
+msgstr "@magpie Hoşuma gidiyorlar, o kadar!"
+
+msgid "@niko_eyeclosed The doorway is full of vines, \\p..."
+msgstr "@niko_eyeclosed Girişi sarmaşıklar sarmış, \\p..."
+
+msgid "@alula_oh Oh!"
+msgstr "@alula_oh Ah!"
+
+msgid "@alula_oh This is the shrine where the old prophet used to live..."
+msgstr "@alula_oh Burası eski kâhinin yaşadığı türbe..."
+
+msgid "@niko_speak Oh?"
+msgstr "@niko_speak Öyle mi?"
+
+msgid "@alula_pout I don't remember the last time I was here..."
+msgstr "@alula_pout Buraya en son ne zaman geldiğimi hatırlamıyorum..."
+
+msgid "@alula_speak Back when she was still alive, I think?"
+msgstr "@alula_speak Kâhin hayattayken gelmiştim galiba?"
+
+msgid "The flood can take away our farmlands..."
+msgstr "Sel tarlalarımızı alıp götürebilir..."
+
+msgid "...but it can't take away our fish!"
+msgstr "...ama balıklarımızı alamaz!"
+
+msgid "@niko These look like herrings."
+msgstr "@niko Bunlar ringa balığına benziyor."
+
+msgid "@niko_speak Or... anchovies?"
+msgstr "@niko_speak Ya da... hamsi?"
+
+msgid "@niko Maybe sardines..."
+msgstr "@niko Belki sardalya..."
+
+msgid "@niko_eyeclosed I honestly have no clue!"
+msgstr "@niko_eyeclosed Gerçekten hiçbir fikrim yok!"
+
+msgid "@niko A couple of fireflies are buzzing about in this jar."
+msgstr "@niko Kavanozun içinde birkaç ateş böceği vızıldıyor."
+

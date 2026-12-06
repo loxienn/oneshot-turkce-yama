@@ -1,0 +1,249 @@
+msgid "@calamus_unknown Alula?\\>\\nAlula? Where did you go?"
+msgstr "@calamus_unknown Alula?\\>\\nAlula? Nereye gittin?"
+
+msgid "@niko_speak \\p, did you hear that?"
+msgstr "@niko_speak Bunu duydun mu, \\p?"
+
+msgid "@calamus_unknown Alula!"
+msgstr "@calamus_unknown Alula!"
+
+msgid "@niko I think it's coming from south-east of here."
+msgstr "@niko Sanırım buranın güneydoğusundan geliyor."
+
+msgid "@niko It's full of eels!"
+msgstr "@niko İçi yılan balığı dolu!"
+
+msgid "@niko_what Wait, no..."
+msgstr "@niko_what Bekle, hayır..."
+
+msgid "@niko_wtf2 It's full of snakes..."
+msgstr "@niko_wtf2 Tamamen yılanlarla dolu..."
+
+msgid "@niko_eyeclosed Snakes..."
+msgstr "@niko_eyeclosed Yılanlar..."
+
+msgid "[WATER SAMPLE COLLECTION IN PROGRESS...]"
+msgstr "[SU ÖRNEĞİ ALINIYOR...]"
+
+msgid "@calamus_speak Hey! You there!"
+msgstr "@calamus_speak Hey! Oradaki!"
+
+msgid "@calamus Have you seen a little girl?"
+msgstr "@calamus Küçük bir kız gördün mü?"
+
+msgid "@calamus She's a little bit shorter than you, and-"
+msgstr "@calamus Senden biraz daha kısa, bir de-"
+
+msgid "@calamus_speak Wait...\\.! That's... the sun."
+msgstr "@calamus_speak Dur...\\.! Bu... Güneş."
+
+msgid "@calamus Are you our savior?"
+msgstr "@calamus Sen kurtarıcımız mısın?"
+
+msgid "@niko I... yeah?"
+msgstr "@niko Ben... öyleyim?"
+
+msgid "@calamus_shame Oh my stars!"
+msgstr "@calamus_shame Yıldızlar aşkına!"
+
+msgid "@calamus_shame Sorry for my rudeness!"
+msgstr "@calamus_shame Kabalaştım, kusura bakma!"
+
+msgid "@niko Huh? It's alright..."
+msgstr "@niko Ha? Sorun değil..."
+
+msgid "@niko_speak Are you looking for someone?"
+msgstr "@niko_speak Birini mi arıyorsun?"
+
+msgid "@calamus_sad My little sister... she's been gone for three days now."
+msgstr "@calamus_sad Kız kardeşim... üç gündür kayıp."
+
+msgid "@calamus I've been looking all over, but..."
+msgstr "@calamus Her yerde arıyorum ama..."
+
+msgid "@niko What does she look like?"
+msgstr "@niko Nasıl görünüyor?"
+
+msgid "@calamus_speak Um...\\. a little shorter than you, long blue hair, two blue feathers on top of her head..."
+msgstr "@calamus_speak Şey...\\. senden biraz daha kısa. Uzun mavi saçları, başında iki mavi tüyü var..."
+
+msgid "@niko I'm sorry, I haven't seen anyone like that..."
+msgstr "@niko Üzgünüm, öyle birini görmedim..."
+
+msgid "@niko_speak Where was the last place you saw her?"
+msgstr "@niko_speak Onu gördüğün son yer neresiydi?"
+
+msgid "@calamus_speak Back inside the ruins."
+msgstr "@calamus_speak Harabelerin içindeydi."
+
+msgid "@calamus She said she was headed towards the forest, so I'm waiting here now."
+msgstr "@calamus Ormana gittiğini söylemişti, bu yüzden şimdi burada bekliyorum."
+
+msgid "@calamus_sad I ran out of places to look..."
+msgstr "@calamus_sad Bakacak yer kalmadı..."
+
+msgid "@alula_gasp Calamus!"
+msgstr "@alula_gasp Calamus!"
+
+msgid "@calamus_speak Alula!"
+msgstr "@calamus_speak Alula!"
+
+msgid "@calamus You're okay!"
+msgstr "@calamus İyiymişsin!"
+
+msgid "@calamus_sad Thank goodness..."
+msgstr "@calamus_sad Çok şükür..."
+
+msgid "@niko Are you from the village?"
+msgstr "@niko Sen köyden misin?"
+
+msgid "@calamus No..."
+msgstr "@calamus Hayır..."
+
+msgid "@calamus_speak I don't remember why, but our father left the village while we were still young."
+msgstr "@calamus_speak Nedenini hatırlamıyorum ama biz küçükken babamız köyden ayrıldı."
+
+msgid "@calamus We've lived in the ruins ever since."
+msgstr "@calamus O zamandan beri harabelerde yaşıyoruz."
+
+msgid "@calamus_sad ...Well, it's just Alula and I now."
+msgstr "@calamus_sad ...Şimdi bir tek Alula'yla ben kaldık."
+
+msgid "@calamus_sad I can't lose her too..."
+msgstr "@calamus_sad Onu da kaybedemem..."
+
+msgid "@calamus_speak Alula is all I have.\\nI can't lose her..."
+msgstr "@calamus_speak Bir tek Alula'm var.\\nOnu da kaybedemem..."
+
+msgid "@alula_pout I was trapped inside this room and it was really scary..."
+msgstr "@alula_pout O odada mahsur kaldım, çok korktum..."
+
+msgid "@alula ...but then, the messiah saved me!"
+msgstr "@alula ...Ama sonra Mesih beni kurtardı!"
+
+msgid "@calamus ...trapped?\\> In the ruins?"
+msgstr "@calamus ...Mahsur mu kaldın?\\> Harabelerde mi?"
+
+msgid "@alula_oh Yeah!\\|"
+msgstr "@alula_oh Evet!\\|"
+
+msgid "@alula_pout There was that weird stuff in the door!"
+msgstr "@alula_pout Kapıda garip şeyler vardı!"
+
+msgid "@alula_oh You know, the floating squares we see next to the ocean sometimes?"
+msgstr "@alula_oh Hani şu okyanus kıyısında bazen havada gördüğümüz kareler var ya?"
+
+msgid "@alula_oh The stuff you told me to stay away from?"
+msgstr "@alula_oh Bana uzak durmamı söylediğin şeyler?"
+
+msgid "@calamus_shock What!?"
+msgstr "@calamus_shock Ne!?"
+
+msgid "@calamus_shock It's... spread to the ruins now?"
+msgstr "@calamus_shock Şimdi de... harabelere mi yayıldı?"
+
+msgid "@calamus_sad This isn't good..."
+msgstr "@calamus_sad Bu iyi değil..."
+
+msgid "@alula_speak Don't worry! I didn't touch it!"
+msgstr "@alula_speak Merak etme! Ona dokunmadım!"
+
+msgid "@alula I'm not hurt or anything..."
+msgstr "@alula Bir yerime bir şey olmadı..."
+
+msgid "@calamus_sad Still... If it gets any worse, we might have to find somewhere else to live..."
+msgstr "@calamus_sad Yine de... işler daha kötüye giderse yaşayacak başka bir yer bulmamız gerekebilir..."
+
+msgid "@niko What is this... square... stuff, exactly?"
+msgstr "@niko Peki bu... kare dedikleriniz tam olarak ne?"
+
+msgid "@calamus_sad Bad."
+msgstr "@calamus_sad Kötü."
+
+msgid "@calamus Anything that touches them just... sorta..."
+msgstr "@calamus Onlara dokunan her şey... nasıl desem..."
+
+msgid "@calamus_sad ...Gets... messed up."
+msgstr "@calamus_sad ...Darmadağın oluyor."
+
+msgid "@calamus_sad Whenever you hear people say the world is decaying, that's what they meant..."
+msgstr "@calamus_sad İnsanlar \"dünya çürüyor\" derken onu kastediyor..."
+
+msgid "@calamus_speak Obviously, you should avoid them too."
+msgstr "@calamus_speak Sen de onlardan uzak dur tabii."
+
+msgid "@niko_speak I will!"
+msgstr "@niko_speak Peki!"
+
+msgid "@calamus_speak Anyway, ah..."
+msgstr "@calamus_speak Neyse, şey..."
+
+msgid "@calamus I can't thank you enough for rescuing my sister, savior..."
+msgstr "@calamus Kız kardeşimi kurtardığın için ne kadar teşekkür etsem az, kurtarıcı..."
+
+msgid "@niko_speak Just call me Niko!"
+msgstr "@niko_speak Bana sadece Niko de!"
+
+msgid "@calamus_shame Oh gosh! Would it not be rude to call you by name?"
+msgstr "@calamus_shame Ay! Sana adınla seslenmek kabalık olmaz mı?"
+
+msgid "@niko Huh?\\>\\n\\@niko_speak Why would it be?"
+msgstr "@niko Ha?\\>\\n\\@niko_speak Niye kabalık olsun?"
+
+msgid "@niko I mean, I'm just a kid like you guys..."
+msgstr "@niko Yani, ben sizin gibi bir çocuğum..."
+
+msgid "@calamus_shame Ah..."
+msgstr "@calamus_shame Aa..."
+
+msgid "@calamus_smile Then... would you like to visit our house, Niko?"
+msgstr "@calamus_smile O zaman... evimizi ziyaret etmek ister misin, Niko?"
+
+msgid "[\"Yes\", \"No\"]"
+msgstr "[\"Evet\", \"Hayır\"]"
+
+msgid "@alula_speak Yaaaay!"
+msgstr "@alula_speak Yaşasııın!"
+
+msgid "@alula Let's go!"
+msgstr "@alula Hadi gidelim!"
+
+msgid "@niko_speak I'm sorry, but I think \\p might want to go somewhere else right now!"
+msgstr "@niko_speak Üzgünüm ama sanırım \\p şu an başka bir yere gitmek istiyor!"
+
+msgid "@calamus_smile That's fine.\\.\\. I'm sure you both have more important things to do right now."
+msgstr "@calamus_smile Önemli değil.\\.\\. Şu an ikinizin de daha önemli işleri vardır."
+
+msgid "@calamus_smile But feel free to drop by if you change your mind."
+msgstr "@calamus_smile Fikrin değişirse yine uğra, olur mu?"
+
+msgid "@alula_speak Yeah!\\.\\. We have something nice to give you, Niko!"
+msgstr "@alula_speak Evet!\\.\\. Sana vereceğimiz güzel bir şey var, Niko!"
+
+msgid "@alula We live in the ruins.\\| So don't forget!"
+msgstr "@alula Harabelerde yaşıyoruz.\\| Sakın unutma!"
+
+msgid "@calamus_speak Oh, by the way, what happened to the sun?"
+msgstr "@calamus_speak Ah, bu arada, Güneş'e ne oldu?"
+
+msgid "@niko I lent it to someone in the ruins.\\nShe said she wanted to feel the sun again, before.\\..\\.."
+msgstr "@niko Harabelerde birine ödünç verdim.\\nGüneş'i bir daha hissetmek istediğini söyledi. Çok geç... olmadan.\\..\\.."
+
+msgid "@calamus Oh, Maize.\\nI've met her before, too."
+msgstr "@calamus Ah, Maize.\\nOnunla ben de tanışmıştım."
+
+msgid "@calamus There used to be a lot more plant people around here...\\nThat's what my father told me."
+msgstr "@calamus Buralarda eskiden bitki halkından çok daha fazla kişi varmış...\\nBabam öyle anlatmıştı."
+
+msgid "@calamus I guess they've all...\\. gone."
+msgstr "@calamus Sanırım hepsi...\\. gitmiş."
+
+msgid "@niko_eyeclosed I'm glad she got to see the sun again, at least."
+msgstr "@niko_eyeclosed En azından Güneş'i bir daha görebildi. Sevindim."
+
+msgid "This is the best fishing spot I've found yet!"
+msgstr "Bu, bulduğum en iyi balık tutma yeri!"
+
+msgid "All the fish I catch here are longer than my arm!"
+msgstr "Burada tuttuğum balıklar kolumdan uzun çıkıyor!"
+

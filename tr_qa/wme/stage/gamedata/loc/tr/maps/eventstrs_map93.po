@@ -1,0 +1,69 @@
+msgid "[HELLO, PERSON.]"
+msgstr "[MERHABA, İNSAN.]"
+
+msgid "[THE ROBOT ASSEMBLY AND REPAIR SERVICES HAVE BEEN DISCONTINUED AT THE BARRENS.]"
+msgstr "[ÇORAK TOPRAKLAR'DA ROBOT MONTAJI VE ONARIMI DURDURULDU.]"
+
+msgid "[IF YOU HAVE FURTHER INQUIRY, PLEASE CONTACT THE HEAD ENGINEER.]"
+msgstr "[BAŞKA BİR SORUNUZ VARSA BAŞMÜHENDİSLE GÖRÜŞÜN.]"
+
+msgid "@niko This seems to be a page ripped out of a book."
+msgstr "@niko Kitaptan koparılmış bir sayfaya benziyor."
+
+msgid "$-cannot overstate the importance of cleaning solvents in this environment."
+msgstr "$-bu ortamda temizlik çözücülerinin önemini ne kadar vurgulasak azdır."
+
+msgid "$Here is a simple recipe using the alternative method discussed in the last chapter, utilizing the natural properties of blue phosphor."
+msgstr "$İşte mavi fosforun doğal özelliklerinden yararlanan, geçen bölümdeki alternatif yönteme göre hazırlanmış basit bir tarif."
+
+msgid "$Reagents:"
+msgstr "$Reaktifler:"
+
+msgid "$-Acidic gas"
+msgstr "$-Asidik gaz"
+
+msgid "$-Blue phosphor (rare form)"
+msgstr "$-Mavi fosfor (nadir biçim)"
+
+msgid "$Instructions:"
+msgstr "$Talimatlar:"
+
+msgid "$1) In a well-ventilated area, direct the gas into your container of choice."
+msgstr "$1) İyi havalandırılan bir yerde gazı seçtiğiniz kaba yönlendirin."
+
+msgid "$Seal immediately."
+msgstr "$Kabı hemen sızdırmaz biçimde kapatın."
+
+msgid "@niko That's the end of the page..."
+msgstr "@niko Burası sayfanın sonu..."
+
+msgid "@niko_speak You...want me to smash the boards with the pipe?"
+msgstr "@niko_speak Tahtaları boruyla kırmamı mı istiyorsun?"
+
+msgid "@niko I can't do that! We'll have to pry them off!"
+msgstr "@niko Olmaz! Tahtaları kanırtıp sökmek gerek!"
+
+msgid "@niko_eyeclosed But I don't think I can do that with a pipe..."
+msgstr "@niko_eyeclosed Ama bunu bir boru ile yapabileceğimi sanmıyorum..."
+
+msgid "@niko_speak Good thing I kept this crowbar!"
+msgstr "@niko_speak İyi ki levyeyi saklamışım!"
+
+msgid "@niko_eyeclosed What a workout..."
+msgstr "@niko_eyeclosed Amma yoruldum..."
+
+msgid "@niko The door is all boarded up..."
+msgstr "@niko Kapıyı tahtalarla kapatmışlar..."
+
+msgid "@niko_speak The boards seem loose, though! I should be able to pull them off with the right tool..."
+msgstr "@niko_speak Ama tahtalar gevşek! Doğru aletle yerinden sökebilirim..."
+
+msgid "[WELCOME TO THE OLD CHEMICAL PROCESSING PLANT.]"
+msgstr "[ESKİ KİMYASAL İŞLEME TESİSİNE HOŞ GELDİNİZ.]"
+
+msgid "[MOST OF THE EQUIPMENT HAS ALREADY BEEN RELOCATED.]"
+msgstr "[DONANIMIN ÇOĞU BAŞKA YERE TAŞINDI.]"
+
+msgid "@niko It's a pair of rubber gloves.\\nThey're a bit heavy."
+msgstr "@niko Bu bir çift lastik eldiven.\\nBiraz ağırlar."
+

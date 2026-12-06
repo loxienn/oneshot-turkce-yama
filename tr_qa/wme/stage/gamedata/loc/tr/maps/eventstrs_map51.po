@@ -1,0 +1,1728 @@
+msgid "@niko The fridge is full of bottled water and take-out boxes."
+msgstr "@niko Dolapta su şişeleriyle yemek kutuları var."
+
+msgid "@niko A small bed."
+msgstr "@niko Küçük bir yatak."
+
+msgid "@niko I guess she lives here..."
+msgstr "@niko Sanırım burada yaşıyor..."
+
+msgid "@george1_smug Thanks to my superb organizational skills..."
+msgstr "@george1_smug Üstün düzen becerim sayesinde..."
+
+msgid "@george1 I have kept a copy of every single one of The Author's books in the archival room!"
+msgstr "@george1 Yazar'ın kitaplarının her birinin bir kopyasını arşiv odasında tuttum!"
+
+msgid "@george1 Feel free to peruse the mass sea of knowledge that I helped contribute!"
+msgstr "@george1 George'un da emek verdiği bu bilgi denizini dilediğince keşfet!"
+
+msgid "@george2_grr Everything that I ever helped him publish is here."
+msgstr "@george2_grr Yayımlanmasına yardım ettiğim her şey burada."
+
+msgid "@george2_stress What? You wanna read them or something??"
+msgstr "@george2_stress Ne? Okumak mı istiyorsun yoksa??"
+
+msgid "@niko_speak"
+msgstr "@niko_speak"
+
+msgid "[\"Y-yes?\", \"N-no?\"]"
+msgstr "[\"E-evet?\", \"H-hayır?\"]"
+
+msgid "@george2_stress Well what are you waiting for!!"
+msgstr "@george2_stress Peki öyleyse ne bekliyorsun!!"
+
+msgid "@george2_grr And let all my hard work go to waste?"
+msgstr "@george2_grr Bunca emeğim boşa mı gitsin?"
+
+msgid "@george2_sigh Fiiiine."
+msgstr "@george2_sigh Peeeeki."
+
+msgid "@george3_sad I have a copy of everything I helped him publish so far."
+msgstr "@george3_sad Bugüne dek yayımlanmasına yardım ettiğim her şeyden bir kopya var bende."
+
+msgid "@george3 It's not a lot, but you can read some if you want..."
+msgstr "@george3 Çok yok ama istersen birkaçına göz at..."
+
+msgid "@george4 I keep a copy of everything that I published for him in the archival room!"
+msgstr "@george4 Onun için yayımladığım her şeyin bir kopyası arşivde duruyor!"
+
+msgid "@george4_smile You can read some of it if you want! \\>\\n\\@george4 Some of them are even illustrated!"
+msgstr "@george4_smile İstersen birkaçını oku! \\>\\n\\@george4 Hatta bazılarında resim bile var!"
+
+msgid "@george4_smile Kids like pictures, right?"
+msgstr "@george4_smile Çocuklar resimleri sever, değil mi?"
+
+msgid "@george5 I keep a copy of every single book I helped him publish!"
+msgstr "@george5 Yayımlanmasına yardım ettiğim her kitaptan birer kopya saklıyorum!"
+
+msgid "@george5_smile Feel free to read anything you'd like, dear."
+msgstr "@george5_smile İstediğini oku, tatlım."
+
+msgid "@george5 There's a couple of picture books that you might be interested in!"
+msgstr "@george5 İlgini çekebilecek birkaç resimli kitap bile var!"
+
+msgid "@niko Oh!"
+msgstr "@niko Ah!"
+
+msgid "@george6 I keep a copy of everything that I published for him in the archival room!"
+msgstr "@george6 Onun için ne yayımladıysam bir kopyasını arşive attım!"
+
+msgid "@george6_smile You can like, totally read some of it."
+msgstr "@george6_smile Gözüne bir şey takılırsa al oku."
+
+msgid "@george6_shrug If you want, I mean."
+msgstr "@george6_shrug Canın isterse yani."
+
+msgid "@niko There's a black clover symbol on the cover of this book."
+msgstr "@niko Kitabın kapağında kara yonca resmi var."
+
+msgid "@niko_speak Hey, and this other book has a clover on its spine!"
+msgstr "@niko_speak Bak, şu kitabın sırtında da yonca var!"
+
+msgid "@niko And... the rest of these books too."
+msgstr "@niko Ötekilerde de var..."
+
+msgid "@niko_speak Are they all... about clovers?"
+msgstr "@niko_speak Hepsi... yoncalarla mı ilgili?"
+
+msgid "@george1_smile A black clover is the mark of The Author!"
+msgstr "@george1_smile Kara yonca Yazar'ın işaretidir!"
+
+msgid "@niko Oh?"
+msgstr "@niko Öyle mi?"
+
+msgid "@george1_hm Since he never entrusted me or anyone else with his name, we identify his works by the mark."
+msgstr "@george1_hm Adını kimseye söylemedi, bana bile. Eserlerini bu işaretten tanıyoruz."
+
+msgid "@niko So... he wrote ALL of these books?"
+msgstr "@niko Yani bu kitapların HEPSİNİ o mu yazdı?"
+
+msgid "@george1 I told you he was a genius!"
+msgstr "@george1 Dâhi olduğunu söylemiştim!"
+
+msgid "@george1_smug ....and, by extension, me!"
+msgstr "@george1_smug ....e, onunla çalıştığıma göre ben de öyleyim!"
+
+msgid "@george2_stress WHAT? Of course not!!"
+msgstr "@george2_stress NE? Tabii ki hayır!!"
+
+msgid "@george2_grr That's just how The Author marks his work!"
+msgstr "@george2_grr Yazar yazdıklarını böyle işaretliyor!"
+
+msgid "@george2_sigh Because he has to keep up with his ~~~~MYSTERIOUS PERSONA~~~~ I GUESS!!!"
+msgstr "@george2_sigh ~~~~GİZEMLİ ADAM~~~~ havası bozulmasın diye herhâlde!!!"
+
+msgid "@george2 He's never even told me his name!"
+msgstr "@george2 Bana adını bile söylemedi!"
+
+msgid "@niko_speak Wait, so he wrote ALL of these books?"
+msgstr "@niko_speak Bir dakika, bu kitapların HEPSİNİ o mu yazdı?"
+
+msgid "@george2_sigh ....*deep breath*"
+msgstr "@george2_sigh ....*derin bir nefes alır*"
+
+msgid "@george2_grr Yes, yes he did."
+msgstr "@george2_grr Evet, evet yazdı."
+
+msgid "@george3_sad That's just what The Author uses to mark his works."
+msgstr "@george3_sad Yazar'ın eserlerine koyduğu işaret sadece."
+
+msgid "@george3_sigh I don't even know his name..."
+msgstr "@george3_sigh Adını bile bilmiyorum..."
+
+msgid "@niko_speak Oh! So he wrote ALL of these books?"
+msgstr "@niko_speak Aa! Bu kitapların HEPSİNİ o mu yazdı?"
+
+msgid "@george3_sad Yeah..."
+msgstr "@george3_sad Evet..."
+
+msgid "@george4_smile Oh no, no!"
+msgstr "@george4_smile Ah hayır, hayır!"
+
+msgid "@george4 A black clover symbol just means it's written by The Author."
+msgstr "@george4 Bir kitapta kara yonca varsa onu Yazar yazmış demektir."
+
+msgid "@george4_golly He doesn't want to tell anyone his name. So he marks all his works with this symbol instead!"
+msgstr "@george4_golly Adını kimseye söylemiyor. Yaptığı her şeye adının yerine bu işareti koyuyor!"
+
+msgid "@niko_pancakes He wrote ALL of these books?"
+msgstr "@niko_pancakes Bu kitapların HEPSİNİ o mu yazdı?"
+
+msgid "@george4_smile He sure did!"
+msgstr "@george4_smile Tabii ki!"
+
+msgid "@george5_smile Of course not, dear!"
+msgstr "@george5_smile Tabii ki hayır, tatlım!"
+
+msgid "@george5 The black clover is sort of The Author's name, you see!"
+msgstr "@george5 Kara yonca onun adı yerine geçiyor, tatlım!"
+
+msgid "@george5_hmm Actually, we don't know his name! He just uses a clover to mark his works is all."
+msgstr "@george5_hmm Kimse adını bilmiyor. Eserlerine bir yonca koyuyor, o kadar."
+
+msgid "@niko_speak So... he wrote ALL of these books?"
+msgstr "@niko_speak Yani... bu kitapların HEPSİNİ o mu yazdı?"
+
+msgid "@george5_smile He's a trooper, that!"
+msgstr "@george5_smile Maşallah, dur durak bilmiyor!"
+
+msgid "@george6_smile LOL nope."
+msgstr "@george6_smile Puhaha, yok be."
+
+msgid "@george6 That's like, just what The Author calls himself."
+msgstr "@george6 Şey, Yazar kendine öyle diyor işte."
+
+msgid "@george6_shrug He don't tell anyone his name. He just uses this symbol on his works so we know it's him."
+msgstr "@george6_shrug Adını kimseye söylemez. Ha, kitapta şu işaret varsa bil ki o yazmış."
+
+msgid "@niko_pancakes ...he wrote ALL of these books?"
+msgstr "@niko_pancakes ...bu kitapların HEPSİNİ o mu yazdı?"
+
+msgid "@george6_fingerguns I know right!!!"
+msgstr "@george6_fingerguns Değil mi ama!!!"
+
+msgid "@george1_smile I guess brilliant minds gotta stick together, eh?"
+msgstr "@george1_smile Biz dâhilerin birbirine arka çıkması gerek, değil mi?"
+
+msgid "@george2_no WORK! WORK! WORK! WORK!"
+msgstr "@george2_no ÇALIŞ! ÇALIŞ! ÇALIŞ! ÇALIŞ!"
+
+msgid "@george3_sigh I wish I worked faster..."
+msgstr "@george3_sigh Keşke daha hızlı çalışabilseydim..."
+
+msgid "@george4_smile Work work work work work~!"
+msgstr "@george4_smile Çalış çalış çalış çalış çalış~!"
+
+msgid "@george5_hmm I hope that nice gentleman is alright!"
+msgstr "@george5_hmm Umarım o nazik beyefendi iyidir!"
+
+msgid "@george5_hmm If I knew where he lived, I would've sent him some soup or a nice blanket..."
+msgstr "@george5_hmm Nerede yaşadığını bilseydim, ona biraz çorba ya da güzel bir battaniye gönderirdim..."
+
+msgid "@george6 I wish we could hang out sometime, he's a chill dude."
+msgstr "@george6 Keşke bir ara beraber takılsak... kafa dengi biri."
+
+msgid "@george1 I simply MUST finish all the manuscripts in that box by the end of the week!"
+msgstr "@george1 Hafta bitmeden o kutudaki bütün taslakları bitirmem ŞART!"
+
+msgid "@george1 There are literally people lining up to read his works, you know!"
+msgstr "@george1 Kitaplarını okumak için kapıda kuyruk oluyor, biliyor musun!"
+
+msgid "@george1_smug They all have me to thank, of course."
+msgstr "@george1_smug Tabii hepsi bunu bana borçlu."
+
+msgid "@niko Oh? \\>\\@niko_speak What does he write about?"
+msgstr "@niko Aa?\\> \\@niko_speak Neler yazıyor?"
+
+msgid "@george1 What DOESN'T he write about?"
+msgstr "@george1 Ne YAZMIYOR ki?"
+
+msgid "@george1 He cranks out those scripts at the speed of light!"
+msgstr "@george1 Metinleri ışık hızında yazıp bitiriyor!"
+
+msgid "@george1_hm Which is 299,792,458 meters per second, by the way."
+msgstr "@george1_hm Bu arada ışık saniyede 299.792.458 metre yol alır."
+
+msgid "@george2_stress DON'T TOUCH THAT I HAVE TO FINISH THIS BY THE END OF THE WEEK."
+msgstr "@george2_stress ONA DOKUNMA! HAFTA BİTMEDEN BUNU BİTİRMEM GEREK."
+
+msgid "@niko_what Oh, sorry..."
+msgstr "@niko_what Ah, affedersin..."
+
+msgid "@george2_stress PEOPLE ARE LITERALLY LINING UP TO READ HIS BOOKS!"
+msgstr "@george2_stress ADAMIN KİTAPLARINI OKUMAK İÇİN KUYRUK OLUYOR!"
+
+msgid "@george2_grr WHAT DOESN'T HE WRITE ABOUT."
+msgstr "@george2_grr NE YAZMIYOR Kİ."
+
+msgid "@george2_stress \"HEY GEORGE I JUST WROTE ABOUT THE ENTIRE UNIVERSE WHILE YOU WERE TAKING A COFFEE BREAK.\""
+msgstr "@george2_stress \"HEY GEORGE, SEN KAHVE MOLASINDAYKEN BÜTÜN EVRENİ ANLATAN BİR YAZI YAZDIM.\""
+
+msgid "@george2_stress \"IT'S SEVERAL MILLION VOLUMES.\""
+msgstr "@george2_stress \"BİRKAÇ MİLYON CİLT TUTUYOR.\""
+
+msgid "@george2_no WHERE DOES THAT GUY GET ALL THAT FREE TIME!!!"
+msgstr "@george2_no BU KADAR BOŞ ZAMANI NEREDEN BULUYOR!!!"
+
+msgid "@george3_sad Sigh....... And I haven't even finished this box yet..."
+msgstr "@george3_sad Of....... Daha bu kutuyu bile bitiremedim..."
+
+msgid "@george3_sigh ...maybe I shouldn't be his editor after all..."
+msgstr "@george3_sigh ...belki de onun editörü olmamalıyım..."
+
+msgid "@george3_sad His books are in such high demand all the time!"
+msgstr "@george3_sad Kitaplarına ilgi bir türlü azalmıyor!"
+
+msgid "@george3 People would even wait in line to loan a copy...."
+msgstr "@george3 Bir kitabını ödünç almak için bile sıraya giriyorlar...."
+
+msgid "@george3_sad What doesn't he write about..."
+msgstr "@george3_sad Ne hakkında yazmıyor ki..."
+
+msgid "@george3_sigh He's just... too good..."
+msgstr "@george3_sigh O kadar... iyi ki..."
+
+msgid "@george4 Ah! That box is for the book I'll get to publish this week!"
+msgstr "@george4 Aa! Bu hafta çıkaracağım kitabın taslağı o kutuda!"
+
+msgid "@george4_omg I'm so excitedddd~"
+msgstr "@george4_omg Çok heyecanlıyımmm~"
+
+msgid "@george4_smile His books are in high demand, y'know?"
+msgstr "@george4_smile Kitapları çok tutuluyor, biliyor musun?"
+
+msgid "@george4 We literally have people lining up to read them!"
+msgstr "@george4 Okumak için sıraya bile giriyorlar!"
+
+msgid "@george4_smile Haha, what DOESN'T he write about?"
+msgstr "@george4_smile Haha, ne YAZMIYOR ki?"
+
+msgid "@george4 It's really impressive how fast he can crank these scripts out!"
+msgstr "@george4 Bir bakmışsın yeni bir metin çıkarmış, inanılır gibi değil!"
+
+msgid "@george4_golly Like, where does that guy get all that time?"
+msgstr "@george4_golly Bu adam bunca vakti nereden buluyor?"
+
+msgid "@george5_smile This is the box I'll get to publish this week!"
+msgstr "@george5_smile Bu hafta yayımlayacaklarım bu kutuda!"
+
+msgid "@george5 Oh, oh! Did I mention this gentleman's books are quite popular?"
+msgstr "@george5 Aa, bak! Bu beyefendinin kitaplarının ne kadar sevildiğini söylemiş miydim?"
+
+msgid "@george5_smile You might be a little too young to understand them, but the older kids love them!"
+msgstr "@george5_smile Bazıları sana ağır gelebilir, büyük çocuklar bayılıyor ama!"
+
+msgid "@george5_smile Lots and lots of things!"
+msgstr "@george5_smile Bir sürü, ama bir sürü şey!"
+
+msgid "@george5 Everything from plants and animals to machines and robots!"
+msgstr "@george5 Bitkiler ve hayvanlardan makinelere ve robotlara kadar her şey!"
+
+msgid "@george5_smile Some of his books even have pictures!"
+msgstr "@george5_smile Kitaplarından bazılarının resimleri bile var!"
+
+msgid "@george6 That box's got stuff I can publish this week!"
+msgstr "@george6 Bu kutuda bu hafta yayımlayabileceğim şeyler var!"
+
+msgid "@george6_point I better up my game, dude.\\> Peeps are lining up to read his books!"
+msgstr "@george6_point Gaza basmam lazım, dostum.\\> Millet kitaplarını okumak için kuyrukta!"
+
+msgid "@george6_shrug Dude, what DOESN'T he write about!"
+msgstr "@george6_shrug Dostum, yazmadığı NE var ki!"
+
+msgid "@george6_smile Like I said, he's got passion, lots of it!"
+msgstr "@george6_smile Dedim ya, adam işine fena hâlde tutkun!"
+
+msgid "@george6_shrug It's like every time I turn around he just writes another huge anthology about the universe."
+msgstr "@george6_shrug Arkamı bir dönüyorum, evren üzerine koca bir derleme daha yazmış."
+
+msgid "@george6 Gotta respect that."
+msgstr "@george6 Hakkını vermek lazım."
+
+msgid "@niko These boxes are full of loose papers and notebooks."
+msgstr "@niko Kutularda dağınık kâğıtlar ve defterler var."
+
+msgid "@george1 Oh! I see you are curious about my job."
+msgstr "@george1 Aa! İşimi merak ettin demek."
+
+msgid "@george1_hm ...My very important job!"
+msgstr "@george1_hm ...o çok önemli işimi!"
+
+msgid "@george1_smug You see, The Author has entrusted ME with his all his ideas!"
+msgstr "@george1_smug Gördüğün gibi Yazar bütün fikirlerini BANA emanet etti!"
+
+msgid "@george1_hm That's right... the author sends his manuscripts directly to ME!"
+msgstr "@george1_hm Elbette... Yazar el yazmalarını bizzat BANA gönderir!"
+
+msgid "@george1_smug I am in charge of publishing all of his books that everyone loves!"
+msgstr "@george1_smug Herkesin sevdiği tüm kitaplarını yayımlamaktan sorumluyum!"
+
+msgid "@niko_speak Wow!"
+msgstr "@niko_speak Vay be!"
+
+msgid "@george1 Although... he hasn't been sending me anything as of late!"
+msgstr "@george1 Gerçi... son zamanlarda bana hiçbir şey göndermedi!"
+
+msgid "@george1_hm I wonder, I wonder..."
+msgstr "@george1_hm Acaba, acaba..."
+
+msgid "@george1_smile Perhaps he decided that, since I work so hard, I deserve a break?"
+msgstr "@george1_smile Bu kadar çalıştığıma göre dinlenmeyi hak ettiğimi düşünmüş olabilir mi?"
+
+msgid "@george1 As brilliant as I am, I still can't keep up with him!"
+msgstr "@george1 Bunca zekâma rağmen adama hâlâ yetişemiyorum!"
+
+msgid "@george1 Even AFTER he stopped sending me things, I still can't catch up."
+msgstr "@george1 Bana yazı yollamayı bıraktıktan SONRA bile işlere yetişemiyorum."
+
+msgid "@george1_hm Of course, I have published book after book after book, but..."
+msgstr "@george1_hm Elbette, kitap üstüne kitap yayımladım ama..."
+
+msgid "@george1 The box of manuscripts just seems to be growing on its own!"
+msgstr "@george1 Kutudaki taslaklar sanki kendi kendine çoğalıyor!"
+
+msgid "@george2_grr What? You ain't never seen manuscripts before?"
+msgstr "@george2_grr Ne? Daha önce hiç taslak görmedin mi?"
+
+msgid "@george2_sigh That's what books look like before they get published, kid."
+msgstr "@george2_sigh Kitaplar yayımlanmadan önce böyle görünür, evlat."
+
+msgid "@niko I see!"
+msgstr "@niko Anlıyorum!"
+
+msgid "@niko Do you help him publish books?"
+msgstr "@niko Kitaplarını yayımlamasına sen mi yardım ediyorsun?"
+
+msgid "@george2_stress Well, DUH!\\>\\n\\@george2_grr Why do you THINK I have literal mountains of his manuscripts, here?"
+msgstr "@george2_stress E TABİİ!\\>\\n\\@george2_grr Niye burada dağ gibi taslak yığılı SENCE?"
+
+msgid "@george2 He just WOULDN'T STOP SENDING ME THINGS!!!"
+msgstr "@george2 BANA DURMADAN YENİ ŞEYLER GÖNDERİRDİ!!!"
+
+msgid "@george2_grr Like, man oh MAN does that guy work fast.\\>\\n\\@george2_sigh I just couldn't keep up!"
+msgstr "@george2_grr Adam ÖYLE hızlı yazıyor ki inanamazsın.\\>\\n\\@george2_sigh Bir türlü yetişemedim!"
+
+msgid "@george2 But one day he just, stopped.\\>\\n\\@george2_sigh ABOUT TIME, I would say.\\>\\n\\@george2 But it's also weird since it's HIM."
+msgstr "@george2 Ama bir gün ansızın bıraktı.\\>\\n\\@george2_sigh ÇOKTAN BIRAKMALIYDI bence.\\>\\n\\@george2 Ama ondan beklemezdim işte."
+
+msgid "@george2_grr BUT! Worst part of all?"
+msgstr "@george2_grr AMA! En kötü yanı ne, biliyor musun?"
+
+msgid "@george2_stress Even after he stopped bombarding me, the piles of material I have on hand never seem to get any smaller!"
+msgstr "@george2_stress Üstüme yazı yağdırmayı bıraktı ama elimdeki yığın bir türlü azalmıyor!"
+
+msgid "@george2_no IT'S LIKE THE BOXES ARE MAGICALLY FILLING THEMSELVES BACK UP EVERY TIME I TURN AROUND!!!!"
+msgstr "@george2_no HER ARKAMI DÖNDÜĞÜMDE KUTULAR SİHİRLE YENİDEN DOLUYOR SANKİ!!!!"
+
+msgid "@george2_stress WHAT IS EVEN HAPPENING!"
+msgstr "@george2_stress NE OLUYOR!"
+
+msgid "@niko_huh Are you okay?"
+msgstr "@niko_huh Sen iyi misin?"
+
+msgid "@george2_no NO!!!!!!"
+msgstr "@george2_no HAYIR!!!!!!"
+
+msgid "@george3_sad Siiiigh..."
+msgstr "@george3_sad *derin iç çeker*..."
+
+msgid "@george3_sigh You just had to remind me..."
+msgstr "@george3_sigh Bana hatırlatmak zorundaydın, değil mi..."
+
+msgid "@niko_speak What's wrong?"
+msgstr "@niko_speak Ne oldu?"
+
+msgid "@george3_sad The author hasn't shown up lately, nor has he sent me any new manuscripts..."
+msgstr "@george3_sad Yazar bir süredir ortada yok. Yeni taslak da göndermedi..."
+
+msgid "@george3_sad I'm his editor and publisher, you know..."
+msgstr "@george3_sad Ben onun editörü ve yayıncısıyım, biliyorsun..."
+
+msgid "@george3_cry What if he doesn't want me to help him anymore?"
+msgstr "@george3_cry Ya artık ona yardım etmemi istemiyorsa?"
+
+msgid "@george3_worry He's brilliant, he works so fast...."
+msgstr "@george3_worry Çok zeki, çok da hızlı çalışıyor...."
+
+msgid "@george3_worry I'm so behind with publishing his books... what if he thinks I'm too slow..."
+msgstr "@george3_worry Kitaplarını yayımlamakta çok geride kaldım... Ya çok yavaş olduğumu düşünürse..."
+
+msgid "@george3_sigh Even after he's stopped sending me things, I still can't keep up..."
+msgstr "@george3_sigh Yeni yazı yollamayı bıraktı ama hâlâ yetişemiyorum..."
+
+msgid "@george3_sad The pile seems to just keep growing..."
+msgstr "@george3_sad Yığın büyümeye devam ediyor gibi görünüyor..."
+
+msgid "@george4_omg Oh! These are the manuscripts The Author sent me!"
+msgstr "@george4_omg Aa! Yazar'ın bana gönderdiği taslaklar bunlar!"
+
+msgid "@george4 As the head librarian, it's my job to help him with the publication process."
+msgstr "@george4 Başkütüphaneci olarak kitaplarını yayımlamasına yardım ediyorum."
+
+msgid "@george4_golly But ah... lately he hasn't been sending me anything."
+msgstr "@george4_golly Ama eh... son zamanlarda bana hiçbir şey göndermedi."
+
+msgid "@george4_golly This isn't like him..."
+msgstr "@george4_golly Hiç huyu değildir..."
+
+msgid "@george4 I mean, I guess it does give me some extra time to work through this backlog!"
+msgstr "@george4 Hiç değilse biriken işleri bitirmeye vaktim olur!"
+
+msgid "@george4_oops To be honest, I'm a little behind, haha!"
+msgstr "@george4_oops Dürüst olmak gerekirse biraz geride kaldım, hehe!"
+
+msgid "@george4_omg That guy works really fast!"
+msgstr "@george4_omg Bu adam gerçekten hızlı çalışıyor!"
+
+msgid "@niko I see..."
+msgstr "@niko Anlıyorum..."
+
+msgid "@george4 ...the weird part is,\\>\\nI've been publishing book after book AFTER he stopped sending me things, right?"
+msgstr "@george4 ...şurası tuhaf,\\>\\nBana yazı göndermeyi bıraktıktan SONRA bile kitap üstüne kitap yayımladım, değil mi?"
+
+msgid "@george4_golly But the pile of manuscripts never seems to get any smaller!"
+msgstr "@george4_golly Ama taslak yığını bir türlü azalmıyor!"
+
+msgid "@george4_golly ...at all!"
+msgstr "@george4_golly ...hiç mi hiç!"
+
+msgid "@george4_oops Golly, you think I'm going bonkers?"
+msgstr "@george4_oops Ay, kafayı yiyor olabilir miyim?"
+
+msgid "@george5_smile I see you've taken an interest to the manuscripts!"
+msgstr "@george5_smile Anlaşılan taslaklar ilgini çekti!"
+
+msgid "@niko What are they for?"
+msgstr "@niko Bunlar ne işe yarıyor?"
+
+msgid "@george5_aww Well, aren't you curious, little one!"
+msgstr "@george5_aww Ay, sen ne meraklı şeysin, ufaklık!"
+
+msgid "@george5 The Author passed these drafts to me, you see!"
+msgstr "@george5 Yazar verdi bu taslakları bana, tatlım!"
+
+msgid "@george5_smile Since I'm the head librarian, I am supposed to help him publish these!"
+msgstr "@george5_smile Başkütüphaneci olarak kitaplarını yayımlamasına yardım ediyorum!"
+
+msgid "@george5_hmm But... oh, I haven't seen that gentleman lately...."
+msgstr "@george5_hmm Ama... ah, o beyefendiyi son zamanlarda hiç görmedim...."
+
+msgid "@george5 Which is quite strange! Usually he delivers these manuscripts to me faster than I can work on them!"
+msgstr "@george5 Çok tuhaf! Normalde ben daha elimdekini bitiremeden yeni taslak gönderirdi!"
+
+msgid "@george5_heh I guess now it just means I get a little more breathing room, hohoho!"
+msgstr "@george5_heh Eh, bana da biraz nefes alacak vakit çıkar demek! Hohoho!"
+
+msgid "@niko_speak That's good!\\> \\@niko ...right?"
+msgstr "@niko_speak İyi işte!\\> \\@niko ...değil mi?"
+
+msgid "@george5_hmm I don't know! I AM quite worried about him."
+msgstr "@george5_hmm Bilmiyorum! Onun için oldukça endişeliyim."
+
+msgid "@george5_hmm I hope he hasn't fallen ill from all that stress!"
+msgstr "@george5_hmm Umarım tüm bu stresten hastalanmamıştır!"
+
+msgid "@george5_smile At least I got my hands full for the time being."
+msgstr "@george5_smile En azından şimdilik elimde iş var."
+
+msgid "@george5 Even though he's stopped sending me things, it doesn't feel like he did at all!"
+msgstr "@george5 Artık bana bir şey yollamıyor ama sanki hâlâ yolluyormuş gibi!"
+
+msgid "@george5_heh The pile of manuscripts I still need to proofread doesn't seem to get smaller, haha!"
+msgstr "@george5_heh Düzeltilmeyi bekleyen taslaklar bir türlü azalmıyor, haha!"
+
+msgid "@niko This box is full of loose papers and notebooks."
+msgstr "@niko Kutuda dağınık kâğıtlar ve defterler var."
+
+msgid "@george6_point Yo, these are the manuscripts The Author gave me."
+msgstr "@george6_point Hey, bunlar Yazar'ın bana verdiği taslaklar."
+
+msgid "@george6_smile I'm supposed to like, help him publish and stuff."
+msgstr "@george6_smile Ben de kitaplarını çıkarmasına falan yardım ediyorum işte."
+
+msgid "@george6 But he hasn't shown his face 'round these parts lately."
+msgstr "@george6 Ama son zamanlarda buralara uğramaz oldu."
+
+msgid "@george6 That's like, throwin off my groove, man."
+msgstr "@george6 O da benim bütün havamı bozuyor, dostum."
+
+msgid "@george6_shrug Like, I'm used to him sending me new stuff all the time."
+msgstr "@george6_shrug Durmadan yeni şeyler yollamasına alışmışım."
+
+msgid "@george6 I mean, of course I can't keep up with the pace that he's writin', but he don't mind."
+msgstr "@george6 Tabii onun hızına yetişemiyorum da adam bunu dert etmiyor."
+
+msgid "@george6_fingerguns Guy's just tooootally passionate 'bout his job!"
+msgstr "@george6_fingerguns Adam işine acaaayip tutkun!"
+
+msgid "@george6_smile Makes me wanna work hard too, so I do!"
+msgstr "@george6_smile Ona bakınca benim de çalışasım geliyor. Çalışıyorum ben de!"
+
+msgid "@george6 I've been playin catchup with the stuff I haven't gotten to finish yet."
+msgstr "@george6 Henüz bitiremediğim işlere yetişmeye çalışıyorum."
+
+msgid "@george6_point But you know what's weird?"
+msgstr "@george6_point Ama tuhaf olan ne biliyor musun?"
+
+msgid "@niko What?"
+msgstr "@niko Ne?"
+
+msgid "@george6_shrug The stuff I'm supposed to finish don't get finished."
+msgstr "@george6_shrug Bitirmem gereken şeyler bitmiyor."
+
+msgid "@george6 Like I've put out book after book but the work pile don't get any smaller."
+msgstr "@george6 Kitap üstüne kitap çıkarıyorum ama iş yığını bir türlü azalmıyor."
+
+msgid "@george6_shrug ...Have I really been slackin' that much?"
+msgstr "@george6_shrug ...Gerçekten bu kadar tembellik mi ettim?"
+
+msgid "@niko It's a bookshelf."
+msgstr "@niko Bu bir kitaplık."
+
+msgid "@niko_speak The computer screen says something about \"updated databases\"."
+msgstr "@niko_speak Ekranda \"güncellenmiş veri tabanları\" diye bir şey yazıyor."
+
+msgid "@george1 So!\\>\\n\\@george1_smug Someone here to see the brilliant George, eh?"
+msgstr "@george1 Ooo!\\>\\n\\@george1_smug Dâhi George'u görmeye gelen biri mi var?"
+
+msgid "@george1_smug Caught wind of my genius and couldn't help but come see for yourself, eh?"
+msgstr "@george1_smug Dehamın namını duyup kendi gözlerinle görmeye geldin, öyle mi?"
+
+msgid "@niko Um-"
+msgstr "@niko Şey-"
+
+msgid "@george1 ...don't answer!\\>\\n\\@george1_smug Of course you are."
+msgstr "@george1 ...Cevap verme!\\>\\n\\@george1_smug Tabii ki öyle."
+
+msgid "@george1_smile What else could you ~possibly~ want?"
+msgstr "@george1_smile Başka ne isteyebilirsin ~ki~?"
+
+msgid "@niko Actually... \\@niko_speak I need your help!\\>\\n\\@niko_speak Can you tell me what I need to do?"
+msgstr "@niko Aslında... \\@niko_speak Yardımına ihtiyacım var!\\>\\n\\@niko_speak Bana ne yapmam gerektiğini söyleyebilir misin?"
+
+msgid "@niko I think... I'm supposed to go in the Tower..."
+msgstr "@niko Sanırım... Kule'ye girmem gerekiyor..."
+
+msgid "@george1_smug Ah, but of course I can help!"
+msgstr "@george1_smug Ah, ama elbette yardım edebilirim!"
+
+msgid "@george1 For I... the brilliant and intelligent head librarian George, beholder of all knowledge........"
+msgstr "@george1 Çünkü ben... her şeyi bilen, parlak zekâlı başkütüphaneci George........"
+
+msgid "@george1_hm ...Believe you're supposed to go in the Tower!"
+msgstr "@george1_hm ...Kule'ye girmen gerektiğini düşünüyorum!"
+
+msgid "@niko_eyeclosed That's what I said...\\>\\n\\@niko_speak But how, exactly?"
+msgstr "@niko_eyeclosed Ben de öyle dedim...\\>\\n\\@niko_speak Ama tam olarak, nasıl?"
+
+msgid "@george1 Through the Tower entrance room!"
+msgstr "@george1 Kule'nin giriş odasından!"
+
+msgid "@george1_hm Alas, going beyond that small entrance room requires ancient, forbidden knowledge that eludes even George."
+msgstr "@george1_hm Ne yazık ki giriş odasını aşmak için George'un bile bilmediği kadim, yasak bilgiler gerek."
+
+msgid "@george1 ...but fear not!"
+msgstr "@george1 ...ama korkma!"
+
+msgid "@george1 If that knowledge happens to be recorded in some cryptic tome in a long-dead language..."
+msgstr "@george1 Bu bilgi ölü bir dilde yazılmış esrarengiz bir kitapta kayıtlıysa..."
+
+msgid "@george1_smug Then know that I, George, am fluent in several dead languages!"
+msgstr "@george1_smug Şunu bil ki ben, George, epeyce ölü dili su gibi bilirim!"
+
+msgid "@niko I... see!"
+msgstr "@niko Anlı...yorum!"
+
+msgid "@niko Excuse me..."
+msgstr "@niko Affedersiniz..."
+
+msgid "@george2_stress Hey!!!"
+msgstr "@george2_stress Heyy!!!"
+
+msgid "@george2_grr Who the heck do you think you are, barging in here like that?"
+msgstr "@george2_grr Sen kendini kim sanıyorsun da paldır küldür giriyorsun?"
+
+msgid "@george2_NO I don't care if you're the Messiah, manners are still a thing!"
+msgstr "@george2_NO Mesih olman umurumda değil, biraz görgülü ol!"
+
+msgid "@niko I'm... \\>\\@niko_speak sorry?"
+msgstr "@niko Şey...\\> \\@niko_speak özür dilerim?"
+
+msgid "@george2 Well? Are you just here to apologize?"
+msgstr "@george2 Peki? Sadece özür dilemek için mi buradasın?"
+
+msgid "@niko ...Yes? \\.\\.\\n\\@niko_speak I mean, no!"
+msgstr "@niko ...Evet? \\.\\.\\n\\@niko_speak Yani, hayır!"
+
+msgid "@niko_eyeclosed I mean, I need your help...\\>\\n\\@niko I'm not sure what I need to do next."
+msgstr "@niko_eyeclosed Yani, yardımınıza ihtiyacım var...\\>\\n\\@niko Bundan sonra ne yapmam gerektiğinden emin değilim."
+
+msgid "@niko I think I need to go in the Tower?"
+msgstr "@niko Sanırım Kule'ye girmem gerekiyor?"
+
+msgid "@george2 Seriously? You haven't figured that one out yet?"
+msgstr "@george2 Ciddi misin? Bunu hâlâ çözemedin mi?"
+
+msgid "@niko_speak I don't know how to get in!"
+msgstr "@niko_speak Nasıl gireceğimi bilmiyorum!"
+
+msgid "@george2_grr Well, I don't know either.\\n\\>\\@george2 Shouldn't \\p help you with that?"
+msgstr "@george2_grr Ee, ben de bilmiyorum.\\n\\>\\@george2 Bu konuda sana \\p yardım etmeli, öyle değil mi?"
+
+msgid "@george2_sigh All I know is that nobody from this world can get in there."
+msgstr "@george2_sigh Tek bildiğim bu dünyadan kimsenin içeri giremediği."
+
+msgid "@george2_grr Not beyond that tiny entrance room, anyway."
+msgstr "@george2_grr En azından o ufak giriş odasını aşamıyorlar."
+
+msgid "@george2 If anything, there might be a book on how the Messiah of all people can get in."
+msgstr "@george2 Belki de Mesih'in içeri nasıl gireceğini anlatan bir kitap vardır."
+
+msgid "@george2_sigh But I don't got anything like that in MY collection."
+msgstr "@george2_sigh Ama BENİM koleksiyonumda öyle bir şey yok."
+
+msgid "@george2_grr Would like to, though."
+msgstr "@george2_grr Olmasını isterdim ama."
+
+msgid "@george3_sad Si\\.i\\.i\\.\\.i\\.\\.igh."
+msgstr "@george3_sad A\\.a\\.a\\.\\.a\\.\\.aah."
+
+msgid "@niko Um... hi?"
+msgstr "@niko Şey... selam?"
+
+msgid "@george3_sigh ...\\.Hi."
+msgstr "@george3_sigh ...\\.Selam."
+
+msgid "@niko_speak Are you alright?"
+msgstr "@niko_speak İyi misin?"
+
+msgid "@george3_sad .\\..\\..\\.."
+msgstr "@george3_sad .\\..\\..\\.."
+
+msgid "@niko .\\..\\..\\.."
+msgstr "@niko .\\..\\..\\.."
+
+msgid "@george3_worry Can I... help you..."
+msgstr "@george3_worry Sana... yardımcı olabilir miyim..."
+
+msgid "@niko_speak Yeah!"
+msgstr "@niko_speak Evet!"
+
+msgid "@niko I was wondering if you can tell me what I should do next?"
+msgstr "@niko Acaba şimdi ne yapmam gerektiğini bana anlatabilir misin?"
+
+msgid "@niko I... think I'm supposed to go in the Tower."
+msgstr "@niko Sanırım... Kule'ye girmem gerekiyor."
+
+msgid "@george3_sad ...the Tower....\\>\\n\\@george3_sigh A grim obelisk... \\>\\@george3_sigh a solemn reminder of our fate."
+msgstr "@george3_sad ...Kule....\\>\\n\\@george3_sigh Kasvetli bir dikilitaş... \\>\\@george3_sigh Sonumuzu hatırlatan uğursuz bir işaret."
+
+msgid "@george3_cry We're all gonna dieeeeeee...."
+msgstr "@george3_cry HEPİMİZ ÖLECEĞİİİİZ...."
+
+msgid "@niko_what Um..."
+msgstr "@niko_what Şey..."
+
+msgid "@niko_what ...so...\\> \\@niko_eyeclosed how do I... \\>\\@niko_speak get in?"
+msgstr "@niko_what ...Peki...\\> \\@niko_eyeclosed içeri... \\>\\@niko_speak nasıl gireceğim?"
+
+msgid "@george3_cry I don't know...!!!\\>\\n\\@george3_sad I've been reading and studying all my life, and yet..."
+msgstr "@george3_cry Bilmiyorum...!!!\\>\\n\\@george3_sad Bütün ömrüm okumakla, çalışmakla geçti ama..."
+
+msgid "@george3_cry I haven't even found any books about entering the Tower!"
+msgstr "@george3_cry Kule'ye nasıl girileceğini anlatan tek kitap bile bulamadım!"
+
+msgid "@george3 Oh, I know there's a small room you can go in, but...\\>\\n\\@george3_cry Everybody knows that!"
+msgstr "@george3 Ah, içine girebileceğin küçük bir oda olduğunu biliyorum ama...\\>\\n\\@george3_cry Bunu herkes biliyor!"
+
+msgid "@george4_smile Helloooo~!\\>\\nYou must be the savior!"
+msgstr "@george4_smile Merhabaaa~!\\>\\nKurtarıcı sensin demek!"
+
+msgid "@george4_omg I'm soooo happy I actually get to meet you! <3"
+msgstr "@george4_omg Seninle tanıştığım için çoook mutluyum! <3"
+
+msgid "@niko_speak It's nice to meet you too, miss!"
+msgstr "@niko_speak Ben de tanıştığımıza sevindim, hanımefendi!"
+
+msgid "@george4 So! Are you here to check out the archives?\\>\\n\\@george4_omg I can give you a tour!"
+msgstr "@george4 Ee! Arşivi görmeye mi geldin?\\>\\n\\@george4_omg İstersen gezdireyim!"
+
+msgid "@niko Actually... \\>\\n\\@niko_speak I need your help!"
+msgstr "@niko Aslında...\\>\\n\\@niko_speak Yardımınıza ihtiyacım var!"
+
+msgid "@niko_speak Can you tell me what I need to do next?\\>\\n\\@niko I think... I'm supposed to go in the Tower..."
+msgstr "@niko_speak Şimdi ne yapmam gerek?\\>\\n\\@niko Sanırım... Kule'ye girmeliyim."
+
+msgid "@george4 Yup!"
+msgstr "@george4 Evet!"
+
+msgid "@niko Do you know how I can get in?"
+msgstr "@niko İçeri nasıl gireceğimi biliyor musunuz?"
+
+msgid "@george4 Nope!"
+msgstr "@george4 Hayır!"
+
+msgid "@george4_golly Gosh, I don't think ANYONE's supposed to get inside the Tower!"
+msgstr "@george4_golly Ay, Kule'ye KİMSENİN girmemesi gerekiyor galiba!"
+
+msgid "@george4 I mean, there's a little room that you can go into...\\>\\n\\@george4_golly But there's no stairs or elevators or anything else..."
+msgstr "@george4 Yani, girebildiğin ufak bir oda var...\\>\\n\\@george4_golly Ama ne merdiven var ne asansör, başka bir şey de yok..."
+
+msgid "@george4 If you want my guess, you'll probably need \\p's help?"
+msgstr "@george4 Bana kalırsa \\p sana yardım etmeden bu iş olmaz gibi."
+
+msgid "@george4_oops I don't know how exactly..."
+msgstr "@george4_oops Tam olarak nasıl olacağını bilmiyorum..."
+
+msgid "@george4 In my experience, that kind of knowledge is usually recorded in some sort of cryptic book."
+msgstr "@george4 Deneyimlerime göre, bu tarz bir bilgi genellikle şifreli bir kitapta bulunur."
+
+msgid "@george4_golly But I haven't read anything like that before...\\>\\n\\@george4_oops Sorry!"
+msgstr "@george4_golly Ama daha önce hiç böyle bir şey okumadım...\\>\\n\\@george4_oops Üzgünüm!"
+
+msgid "@niko Ah..."
+msgstr "@niko Aa..."
+
+msgid "@george5 Oh, hello there!"
+msgstr "@george5 Ah, merhaba!"
+
+msgid "@george5_smile You must be the savior!"
+msgstr "@george5_smile Kurtarıcı sensin demek!"
+
+msgid "@george5_aww And also, the cutest darn thing I have ever seen!"
+msgstr "@george5_aww Ay, bu yaşıma kadar böyle tatlı şey görmedim!"
+
+msgid "@niko U-um... \\>\\n\\@niko_speak Thank you!"
+msgstr "@niko Ş-şey... \\>\\n\\@niko_speak Teşekkürler!"
+
+msgid "@george5_smile Can I help you with anything, sweetie?"
+msgstr "@george5_smile Sana yardımcı olabilir miyim, tatlım?"
+
+msgid "@niko Mhm!\\>\\n\\@niko I want to know what I should do next!"
+msgstr "@niko Hı hı!\\>\\n\\@niko Bundan sonra ne yapmam gerekiyor, onu öğrenmek istiyorum!"
+
+msgid "@niko I think I'm supposed to go in the Tower?"
+msgstr "@niko Galiba Kule'ye girmem gerekiyor, öyle mi?"
+
+msgid "@george5 Oooh that's right, the Tower!"
+msgstr "@george5 Aaah evet, Kule!"
+
+msgid "@george5_smile I know there's a small room that you can go into, but..."
+msgstr "@george5_smile İçine girebileceğin küçük bir oda olduğunu biliyorum ama..."
+
+msgid "@george5_hmm ...I'm afraid nobody knows how to get in beyond that!"
+msgstr "@george5_hmm ...korkarım kimse o odadan öteye nasıl geçileceğini bilmiyor!"
+
+msgid "@george5_heh Not even silly ol' me, who spent her entire life reading books about the world..."
+msgstr "@george5_heh Bütün ömrü bu dünya üzerine kitap okumakla geçen saftirik ben bile..."
+
+msgid "@george5 I think you need some help from \\p, but I don't know any details!"
+msgstr "@george5 Sanırım \\p yardım etmeli ama ayrıntıları bilmiyorum!"
+
+msgid "@george5_hmm I've never found any books about this before...\\>\\n\\@george5_smile You'd think there would be at least ONE book on this, but I guess that's just how it is!"
+msgstr "@george5_hmm Bununla ilgili bir kitaba hiç rastlamadım...\\>\\n\\@george5_smile İnsan en azından BİR tane olur sanıyor. Yokmuş işte!"
+
+msgid "@george5_hmm Goodness, this is quite the dilemma!"
+msgstr "@george5_hmm Ah, ne çetrefil iş!"
+
+msgid "@george6 Hey, lil' fella!"
+msgstr "@george6 Selam, ufaklık!"
+
+msgid "@niko_speak Hello!"
+msgstr "@niko_speak Merhaba!"
+
+msgid "@george6_point So you're gonna like, save the world and stuff!\\>\\n\\@george6_smile Didn't think I'd run into ya. But now I did!"
+msgstr "@george6_point Yani dünyayı falan kurtaracaksın!\\>\\n\\@george6_smile Seninle karşılaşacağım aklıma gelmezdi. Bak işte, karşılaştık!"
+
+msgid "@george6_fingerguns Eyyyyyy."
+msgstr "@george6_fingerguns Heyyyyy."
+
+msgid "@niko_speak Um, thanks?"
+msgstr "@niko_speak Şey... sağ ol?"
+
+msgid "@george6 So like, what up?\\>\\n\\@george6_smile Can I getcha anything?"
+msgstr "@george6 Ee, ne var ne yok?\\>\\n\\@george6_smile Bir şey lazım mı?"
+
+msgid "@niko_speak Yeah! I heard you can help me!"
+msgstr "@niko_speak Evet! Bana yardım edebileceğini duydum!"
+
+msgid "@niko I'm not sure what I'm supposed to do now..."
+msgstr "@niko Şimdi ne yapmam gerektiğinden pek emin değilim..."
+
+msgid "@niko_speak I think I'm supposed to go in the Tower...\\>\\n\\@niko But how do I do that?"
+msgstr "@niko_speak Galiba Kule'ye girmem gerekiyor...\\>\\n\\@niko Ama nasıl gireceğim?"
+
+msgid "@george6 Ya don't.\\>\\n\\@george6_shrug At least, WE don't."
+msgstr "@george6 Giremezsin.\\>\\n\\@george6_shrug En azından BİZ giremiyoruz."
+
+msgid "@george6 The Tower's only got one teeny room in it, it ain't even got stairs!"
+msgstr "@george6 Kule'nin içinde bir ufacık oda var. Merdiven bile yok!"
+
+msgid "@george6_point I bet you need \\p's help on this one, pal...\\>\\n\\@george6_shrug Exactly how? I dunno."
+msgstr "@george6_point Bence bu işe \\p el atmalı, dostum...\\>\\n\\@george6_shrug Nasıl mı? Ne bileyim."
+
+msgid "@george6 But I bet'cha anything that sorta knowledge is in some mystery book somewhere."
+msgstr "@george6 O bilgi bir yerlerde, gizemli bir kitabın içindedir kesin."
+
+msgid "@george6_shrug Nothin' in my collection fits the description, tho."
+msgstr "@george6_shrug Ama benim koleksiyonda tarife uyan bir şey yok be."
+
+msgid "@niko A box full of notebooks."
+msgstr "@niko Defterlerle dolu bir kutu."
+
+msgid "@niko A book is poking out from the shelf."
+msgstr "@niko Raftan bir kitap dışarı taşmış."
+
+msgid "@niko_speak Ah, this looks like a sketchbook of some sort!"
+msgstr "@niko_speak Aa, çizim defteri galiba!"
+
+msgid "@george1 Oh, do you need George to tell you what to do again?"
+msgstr "@george1 Aa, George'un sana yine ne yapacağını söylemesi mi gerekiyor?"
+
+msgid "@niko_speak Yes please!"
+msgstr "@niko_speak Evet lütfen!"
+
+msgid "@george1 According to the journal, you must go to the small room at the base of the Tower while having three pieces of the previous sun in your possession."
+msgstr "@george1 Günlüğe göre eski güneşten kalan üç parçayı alıp Kule'nin dibindeki küçük odaya gitmelisin."
+
+msgid "@george1 With those three items at hand, you must stand in the room, and \\p will do something about floor patterns and windows."
+msgstr "@george1 Üçü de yanındayken odada dur. Yer desenleri ve pencerelerle \\p ilgilenecek."
+
+msgid "@niko Alright... thank you!"
+msgstr "@niko Peki... teşekkürler!"
+
+msgid "@george1_smile Good luck on your journey, small child!"
+msgstr "@george1_smile Yolculuğunda iyi şanslar, ufaklık!"
+
+msgid "@george1 George shall bid you farewell now."
+msgstr "@george1 George şimdi sana veda ediyor."
+
+msgid "@george1 I've done it!"
+msgstr "@george1 Başardım!"
+
+msgid "@george1_smile I have finished the daunting task of translating this journal!"
+msgstr "@george1_smile Bu çetin görevi de bitirdim. Günlüğü çevirdim!"
+
+msgid "@niko_speak Oh! That was fast!"
+msgstr "@niko_speak Aa! Ne çabuk!"
+
+msgid "@george1_smug But of course! I AM the speediest translator in recent history."
+msgstr "@george1_smug Elbette! Yakın tarihin en hızlı çevirmeni BENİM."
+
+msgid "@george1 Anyway, I made you a line-by-line transcript. \\>\\nIt looks like this journal might be meant for \\p."
+msgstr "@george1 Neyse, senin için satır satır yazıya geçirdim. \\>\\nGaliba bu günlük \\p için."
+
+msgid "@niko_speak Oh?"
+msgstr "@niko_speak Öyle mi?"
+
+msgid "@george1 Here, take a look yourself."
+msgstr "@george1 Al, kendin bak."
+
+msgid "@george1 There, that's the last of it."
+msgstr "@george1 İşte, sonuncusu da bu."
+
+msgid "@george1 The rest of the pages are torn out.\\>\\n\\@george1_hm You didn't do this, did you?"
+msgstr "@george1 Diğer sayfalar koparılmış.\\>\\n\\@george1_hm Sen yapmadın, değil mi?"
+
+msgid "@niko_speak No!"
+msgstr "@niko_speak Hayır!"
+
+msgid "@george1 A shame! I was wondering what \"window\" was supposed to mean.\\>\\n\\@george1 Ah well, I guess \\p will have to figure out that one."
+msgstr "@george1 Tüh! \"Pencere\"yle ne kastedildiğini ben de merak etmiştim.\\>\\n\\@george1 Neyse, orasını \\p çözecek artık."
+
+msgid "@niko Right..."
+msgstr "@niko Peki..."
+
+msgid "@niko_speak By the way, what does it mean by \"three pieces of the previous sun\"?\\>\\n\\@niko I only have this sun..."
+msgstr "@niko_speak Bu arada, \"eski Güneş'in üç parçası\" ne demek?\\>\\n\\@niko Bende bir tek bu Güneş var..."
+
+msgid "@george1_hm Aha!\\>\\nThat... \\@george1_smug is a question George can answer!"
+msgstr "@george1_hm Aha!\\>\\nİşte bu... \\@george1_smug George'un cevaplayabileceği bir soru!"
+
+msgid "@george1 It means you need items containing yellow phosphor, the rarest of the phosphors.\\>\\n\\@george1 ...said to absorb sunlight for the longest time and never fade out."
+msgstr "@george1 Fosforun en nadiri olan sarı fosforu taşıyan eşyalar lazım.\\>\\n\\@george1 ...Güneş ışığını en uzun o emer, ışığı da hiç sönmez derler."
+
+msgid "@niko_speak Oh!\\>\\n\\@niko I do have a piece of amber and a feather, they're both glowing yellow..."
+msgstr "@niko_speak Aa!\\>\\n\\@niko Bende kehribarla bir tüy var. İkisi de sarı parlıyor..."
+
+msgid "@george1_hm But alas, you are missing the third, no?"
+msgstr "@george1_hm Ama ne yazık ki üçüncüsü eksik, değil mi?"
+
+msgid "@george1 Fear not! For George, collector of rare artifacts... \\@george1_hm will assist you!\\>\\n\\@george1 Here."
+msgstr "@george1 Korkma! Nadir eser koleksiyoncusu George... \\@george1_hm yardımına koşacak!\\>\\n\\@george1 Al bakalım."
+
+msgid "@niko Oh...\\>\\n\\@niko_speak It looks... \\@niko_huh ...like you?"
+msgstr "@niko Aa...\\>\\n\\@niko_speak Sanki... \\@niko_huh ...sana benziyor?"
+
+msgid "@george1_smile Yes!"
+msgstr "@george1_smile Evet!"
+
+msgid "@george1_smile Now you'll never forget my face! \\>\\n\\@george1 The face... \\>\\@george1_hm of knowledge."
+msgstr "@george1_smile Artık yüzümü hiç unutmayacaksın! \\>\\n\\@george1 Bilgeliğin... \\>\\@george1_hm ta kendisinin yüzünü."
+
+msgid "@niko_speak Ah, thank you!"
+msgstr "@niko_speak Ah, teşekkürler!"
+
+msgid "@george1 Yes, even someone as great as I must put the proper thought and care into a task like this."
+msgstr "@george1 Benim kadar büyük biri bile böyle bir işe kafa yormalı, işini özenle yapmalı."
+
+msgid "@niko_yawn *yawn*..."
+msgstr "@niko_yawn *esner*..."
+
+msgid "@niko_eyeclosed Excuse me.... \\>\\n\\@niko ...again."
+msgstr "@niko_eyeclosed Affedersiniz.... \\>\\n\\@niko ...tekrar."
+
+msgid "@george1 Go take a nap, small child! \\>\\n\\@george1_smug Take a nap and appreciate my hospitality!"
+msgstr "@george1 Git biraz kestir, ufaklık!\\>\\n\\@george1_smug Kestir de misafirperverliğimin kıymetini bil!"
+
+msgid "@george1 Guest room's in the attic down the hall, in case you forgot."
+msgstr "@george1 Unuttuysan misafir odası koridorun sonundaki çatı katında."
+
+msgid "@niko_speak Oh!"
+msgstr "@niko_speak Ah!"
+
+msgid "@niko I do have this book, though!\\>\\n\\@niko_speak I... think it's written in some sort of... words I don't recognize?"
+msgstr "@niko Ama bende bu kitap var!\\>\\n\\@niko_speak Galiba... tanımadığım bir dille yazılmış?"
+
+msgid "@george1 Aha!\\>\\nAn ancient book!\\>\\nWritten by no less than the most ancient... wait a minute."
+msgstr "@george1 Aha!\\>\\nKadim bir kitap!\\>\\nHem de en kadim yazarın elinden çıkmış... Bir dakika."
+
+msgid "@george1_hm This isn't ancient at all!\\>\\n\\@george1 But it's written in a dead language nevertheless."
+msgstr "@george1_hm Bu kitap hiç de eski değil!\\>\\n\\@george1 Yine de ölü bir dilde yazılmış."
+
+msgid "@george1_hm It's time... for me to unleash my brilliance!"
+msgstr "@george1_hm Dehamı konuşturma vakti geldi!"
+
+msgid "@george1 For George (me),\\npossessor of at least one PhD...\\>\\n\\@george1_smug shall translate this!"
+msgstr "@george1 En az bir doktora sahibi George,\\nyani bendeniz...\\>\\n\\@george1_smug bu metni çevirecek!"
+
+msgid "@george1 ...this will take some time, however."
+msgstr "@george1 ...Yalnız biraz sürecek."
+
+msgid "@niko I see...\\>\\n\\@niko_yawn *yawn*..."
+msgstr "@niko Anlıyorum...\\>\\n\\@niko_yawn *esner*..."
+
+msgid "@niko_eyeclosed Excuse me...."
+msgstr "@niko_eyeclosed Affedersiniz...."
+
+msgid "@george1_hm Oh? What's this? \\>\\nYou are sleepy?"
+msgstr "@george1_hm Ah? Bu da ne? \\>\\nUykun mu var?"
+
+msgid "@niko_eyeclosed A little...."
+msgstr "@niko_eyeclosed Birazcık...."
+
+msgid "@george1_smile Fear not! \\>Because I have read a book on hospitality before!"
+msgstr "@george1_smile Korkma! \\>Çünkü daha önce misafirperverlik üzerine bir kitap okudum!"
+
+msgid "@george1_smug ...and thus, have prepared for this exact situation!"
+msgstr "@george1_smug ...Dolayısıyla tam da böyle bir duruma hazırım!"
+
+msgid "@george1 ...Guest room's in the attic down the hall."
+msgstr "@george1 ...Misafir odası koridorun sonunda, çatı katında."
+
+msgid "@niko So...."
+msgstr "@niko Yani...."
+
+msgid "@george1 If you have any questions regarding books, then fear not."
+msgstr "@george1 Kitaplarla ilgili merak ettiğin bir şey varsa sor."
+
+msgid "@george1_smug For I, George the head librarian, know a lot about \\c[3]books\\c[0]."
+msgstr "@george1_smug Zira başkütüphaneci George, yani ben, \\c[3]kitaplardan\\c[0] çok iyi anlarım."
+
+msgid "@george2_grr What? You need me to explain again?"
+msgstr "@george2_grr Ne? Baştan mı anlatayım?"
+
+msgid "@george2_sigh FINE."
+msgstr "@george2_sigh PEKİ."
+
+msgid "@george2 The Journal says you have to go to the small room at the base of the Tower while holding three pieces of the previous sun."
+msgstr "@george2 Günlük, önceki Güneş'in üç parçasıyla Kule'nin dibindeki küçük odaya gitmen gerektiğini söylüyor."
+
+msgid "@george2 Since you already have those, you must stand in the room and wait for \\p to do something about floor patterns and windows."
+msgstr "@george2 Onlar zaten sende. Odada bekle. Yer desenleriyle pencerelere \\p bakacak."
+
+msgid "@niko Alright... that makes sense.\\>\\n\\@niko Thank you!"
+msgstr "@niko Tamam... şimdi anladım.\\>\\n\\@niko Teşekkürler!"
+
+msgid "@george2_sigh Well, bye."
+msgstr "@george2_sigh Peki, hoşça kal."
+
+msgid "@george2_grr THERE. FINALLY.\\>\\n\\@george2_sigh ...the translation is done."
+msgstr "@george2_grr İŞTE. NİHAYET.\\>\\n\\@george2_sigh ...Çeviri bitti."
+
+msgid "@niko_speak Oh!\\>\\n\\@niko That was faster than I thought!"
+msgstr "@niko_speak Aa!\\>\\n\\@niko Beklediğimden çabuk bitti!"
+
+msgid "@george2_grr Well, YEAH!\\>\\n\\@george2_stress You've been asleep for hours!"
+msgstr "@george2_grr EH, EVET!\\>\\n\\@george2_stress Saatlerdir uyuyorsun!"
+
+msgid "@niko_eyeclosed Oh..."
+msgstr "@niko_eyeclosed Aa..."
+
+msgid "@george2_sigh Anyway...\\>\\n\\@george2_grr It looks like this journal was meant for \\p."
+msgstr "@george2_sigh Neyse...\\>\\n\\@george2_grr Galiba bu günlük \\p için yazılmış."
+
+msgid "@george2_sigh Here. Read it yourself."
+msgstr "@george2_sigh Al. Kendin oku."
+
+msgid "@george2_grr That's all there is.\\>\\n\\@george2_sigh Someone tore out the other pages."
+msgstr "@george2_grr Bu kadar.\\>\\n\\@george2_sigh Diğer sayfaları biri yırtıp atmış."
+
+msgid "@george2_grr Did YOU do this???"
+msgstr "@george2_grr Bunu SEN mi yaptın???"
+
+msgid "@niko_huh No!"
+msgstr "@niko_huh Hayır!"
+
+msgid "@george2_sigh Then you're on your own, kid. I'm not sure what \"window\" means here.\\>\\n\\@george2 Maybe \\p will have to figure out that one."
+msgstr "@george2_sigh Orasını sen bulacaksın artık, ufaklık. \"Pencere\" derken ne demek istiyor, bilemem.\\>\\n\\@george2 Belki \\p çözebilir."
+
+msgid "@george2_grr Do I have to explain EVERYTHING..."
+msgstr "@george2_grr HER ŞEYİ ben mi açıklayacağım..."
+
+msgid "@george2_sigh Sigh.\\>\\n\\@george2_grr It's just a fancy word for objects containing yellow phosphor."
+msgstr "@george2_sigh Of.\\>\\n\\@george2_grr İçinde sarı fosfor olan şeylere verdikleri havalı ad, o kadar."
+
+msgid "@george2_sigh Y'know, stuff that glows yellow."
+msgstr "@george2_sigh Bilirsin, sarı parlayan şeyler."
+
+msgid "@niko_speak Oh!\\>\\n\\@niko I do have a piece of amber and a feather!"
+msgstr "@niko_speak Aa!\\>\\n\\@niko Bende kehribarla bir tüy var!"
+
+msgid "@niko_speak They fit the description, right...?"
+msgstr "@niko_speak Bunlar uyuyor, değil mi...?"
+
+msgid "@george2_grr Yeah, but you only have TWO of them."
+msgstr "@george2_grr Evet, ama sende sadece İKİ tane var."
+
+msgid "@george2_grr And they're super rare so it's not like you're just gonna find something like that on the ground."
+msgstr "@george2_grr Öyle nadirler ki yolda yürürken karşına çıkmazlar."
+
+msgid "@niko_eyeclosed Right..."
+msgstr "@niko_eyeclosed Doğru..."
+
+msgid "@george2_sigh ...\\>\\@george2_grr ...okay."
+msgstr "@george2_sigh ...\\> \\@george2_grr ...peki."
+
+msgid "@george2 Here. You can have this."
+msgstr "@george2 İşte. Bunu alabilirsin."
+
+msgid "@niko Oh...\\>\\n\\@niko_speak It looks... \\@niko ...kinda like you?"
+msgstr "@niko Ah...\\>\\n\\@niko_speak Bu... \\@niko ...sana benziyor?"
+
+msgid "@george2_grr What? Never seen dice before?"
+msgstr "@george2_grr Ne? Daha önce hiç zar görmedin mi?"
+
+msgid "@niko_speak No!\\> I mean yes!\\>\\n\\@niko I mean, it's just..."
+msgstr "@niko_speak Hayır!\\> Yani evet!\\>\\n\\@niko Yani, sadece..."
+
+msgid "@niko_eyeclosed Nevermind."
+msgstr "@niko_eyeclosed Boş ver."
+
+msgid "@george2_grr So... yeah.\\>\\nNeed anything else?"
+msgstr "@george2_grr Evet... Neyse.\\>\\nBaşka bir isteğin var mı?"
+
+msgid "@niko_speak I'm good, thank you!"
+msgstr "@niko_speak Şu an yok, teşekkürler!"
+
+msgid "@george2_grr ...Off you go, then.\\>\\n\\@george2_sigh Don't screw this up, okay?"
+msgstr "@george2_grr ...Hadi, yoluna bak o zaman.\\>\\n\\@george2_sigh Eline yüzüne bulaştırma, tamam mı?"
+
+msgid "@george2_grr What? Couldn't find it?\\>\\n\\@george2_sigh It's down the hall and upstairs!"
+msgstr "@george2_grr Ne? Bulamadın mı?\\>\\n\\@george2_sigh Koridorun sonunda, üst katta!"
+
+msgid "@george2_grr Just go take a nap. \\>\\@george2_sigh Translating's gonna take a while anyway."
+msgstr "@george2_grr Hadi git biraz kestir. \\>\\@george2_sigh Çeviri zaten hemen bitmeyecek."
+
+msgid "@niko I have this book!\\>\\n\\@niko_speak I... think it's written in some sort of... words I don't recognize?"
+msgstr "@niko Bende bu kitap var!\\>\\n\\@niko_speak Galiba... tanımadığım bir dilde yazılmış?"
+
+msgid "@george2 Oh? \\>\\nLemme see..."
+msgstr "@george2 Hı?\\>\\nBir bakayım..."
+
+msgid "@george2_grr ...oh.\\>\\n\\@george2_stress Of course... \\>\\@george2_NO OF COURSE!!!"
+msgstr "@george2_grr ...Aa.\\>\\n\\@george2_stress Tabii... \\>\\@george2_NO ELBETTE ÖYLE!!!"
+
+msgid "@niko Um..."
+msgstr "@niko Şey..."
+
+msgid "@george2_sigh More work for George, FINE."
+msgstr "@george2_sigh George'a bir iş daha çıktı. PEKÂLÂ."
+
+msgid "@george2_grr Hey uh, \\>\\@george2 kid..."
+msgstr "@george2_grr Şey, \\>\\@george2 ufaklık..."
+
+msgid "@niko_speak Niko!"
+msgstr "@niko_speak Niko!"
+
+msgid "@george2_grr Looks like I'm gonna have to translate this for you.\\>\\n\\@george2_sigh Might take a while."
+msgstr "@george2_grr Anlaşılan bunu sana ben çevireceğim.\\>\\n\\@george2_sigh Biraz sürebilir."
+
+msgid "@niko Alright...\\>\\n\\@niko_yawn *yawn*..."
+msgstr "@niko Peki...\\>\\n\\@niko_yawn *esner*..."
+
+msgid "@george2_grr I know that feel, kid. \\>\\n\\@george2_stress I haven't had a good night's sleep in weeks!"
+msgstr "@george2_grr O hâli bilirim, ufaklık. \\>\\n\\@george2_stress Haftalardır doğru düzgün uyumadım!"
+
+msgid "@niko_yawn *yawn*...\\>\\n\\@niko_eyeclosed ...\\.that's...\\.\\. not good..."
+msgstr "@niko_yawn *esner*...\\>\\n\\@niko_eyeclosed ...\\.bu...\\.\\. iyi değil..."
+
+msgid "@george2_grr ...You know what?\\>\\n\\@george2_sigh I have a guest room in the attic down the hall."
+msgstr "@george2_grr ...Bak ne diyeceğim.\\>\\n\\@george2_sigh Koridorun sonundaki çatı katında misafir odam var."
+
+msgid "@george2 Go take a nap!\\>\\n\\@george2_stress Just looking at you getting tired is making me tired!"
+msgstr "@george2 Git biraz uyu!\\>\\n\\@george2_stress Seni böyle yorgun görünce ben de yoruluyorum!"
+
+msgid "@george2_sigh Well, since you're already here.\\>\\n\\@george2_grr It'd be rude for me to tell you to leave."
+msgstr "@george2_sigh Madem buraya kadar geldin...\\>\\n\\@george2_grr Seni kovmak da ayıp olur."
+
+msgid "@george2 Do you uh...\\. got any questions about \\c[3]books\\c[0]..."
+msgstr "@george2 Şey...\\. \\c[3]kitaplarla\\c[0] ilgili sormak istediğin bir şey var mı..."
+
+msgid "@george2_sigh Or you can read something here, I don't care. \\>\\n\\@george2_grr Just don't make a mess!"
+msgstr "@george2_sigh İstersen burada bir şeyler oku, bana ne. \\>\\n\\@george2_grr Ortalığı dağıtma yeter!"
+
+msgid "@george3_sad Ohh... are you still lost?"
+msgstr "@george3_sad Ah... hâlâ yolunu bulamadın mı?"
+
+msgid "@george3_sigh I KNEW I didn't explain it well enough..."
+msgstr "@george3_sigh Yeterince iyi anlatamadığımı BİLİYORDUM..."
+
+msgid "@george3_sad Alright... the journal says you must go to the small room at the base of the Tower while having three pieces of the previous sun in your possession."
+msgstr "@george3_sad Pekâlâ... Günlüğe göre önceki güneşin üç parçasını alıp Kule'nin dibindeki küçük odaya gitmelisin."
+
+msgid "@george3_sad And... since you have the three items... you need to stand in the room, and \\p will do something about floor patterns and windows..."
+msgstr "@george3_sad Sonra... Üç parça yanındayken odada beklemelisin. Yer desenleriyle pencereleri de \\p halledecek..."
+
+msgid "@niko That makes sense, thank you!"
+msgstr "@niko Şimdi anladım, sağ ol!"
+
+msgid "@george3_sad Yeah... \\>\\@george3_sigh see you around, I guess..."
+msgstr "@george3_sad Evet... \\>\\@george3_sigh Görüşürüz, herhâlde..."
+
+msgid "@george3_sad .\\..\\..\\..\\.."
+msgstr "@george3_sad .\\..\\..\\..\\.."
+
+msgid "@george3_sigh It's done..."
+msgstr "@george3_sigh Tamamdır..."
+
+msgid "@niko_speak That was fast! Thank you!"
+msgstr "@niko_speak Ne çabuk! Teşekkürler!"
+
+msgid "@george3_sad ...not... really."
+msgstr "@george3_sad ...O kadar çabuk bitmedi aslında."
+
+msgid "@george3_sigh You've just been sleeping...."
+msgstr "@george3_sigh Sen uyuyordun da ondan...."
+
+msgid "@niko_eyeclosed Right."
+msgstr "@niko_eyeclosed Peki."
+
+msgid "@george3_worry Anyway... \\.he...\\. this person... wrote this journal for \\p... I think..."
+msgstr "@george3_worry Her neyse... \\.O...\\. bu kişi... bu günlüğü \\p için yazmış... sanırım..."
+
+msgid "@george3 I made you a transcript... here."
+msgstr "@george3 Yazıya geçirdim... buyur."
+
+msgid "@george3_cry Th...that was the last of it."
+msgstr "@george3_cry B-bu da sonuncusuydu."
+
+msgid "@george3_worry A lot of the pages were torn out...\\>\\n\\@george3_cry Do you know what happened?"
+msgstr "@george3_worry Sayfaların çoğu koparılmış...\\>\\n\\@george3_cry Ne olduğunu biliyor musun?"
+
+msgid "@george3_sad Ah... I don't know what \"window\" is supposed to mean.\\>\\n\\@george3_worry Maybe \\p will know..."
+msgstr "@george3_sad Aa... \"Pencere\" derken ne demek istediğini anlayamadım.\\>\\n\\@george3_worry Belki \\p bilir..."
+
+msgid "@george3 Oh."
+msgstr "@george3 Ah."
+
+msgid "@george3_sigh That's just referring to things with yellow phosphor in them.\\>\\n\\@george3 They uh... they glow for a long time!"
+msgstr "@george3_sigh İçinde sarı fosfor olan şeylerden söz ediyor.\\>\\n\\@george3 Hani... uzun süre ışıldayan şeyler!"
+
+msgid "@george3_worry But they're really rare..."
+msgstr "@george3_worry Ama çok nadir bulunurlar..."
+
+msgid "@niko_speak Ooooh.\\>\\n\\@niko I have a piece of amber and a feather, they're both glowing yellow..."
+msgstr "@niko_speak Aaa.\\>\\n\\@niko Bende kehribarla bir tüy var. İkisi de sarı parlıyor..."
+
+msgid "@george3_worry But that's just two..."
+msgstr "@george3_worry Ama sende iki tane var..."
+
+msgid "@george3_sigh ...\\>\\n\\@george3 Here, you can have this."
+msgstr "@george3_sigh ...\\>\\n\\@george3 Buyur, sende kalsın."
+
+msgid "@george3_sigh I... guess? It's just a die..."
+msgstr "@george3_sigh Herhâlde...? Alt tarafı bir zar..."
+
+msgid "@george3_worry Ohhhh, but \"die\" isn't a good word!\\>\\nWhat if I jinx your mission by giving you this?"
+msgstr "@george3_worry Ah, ama \"zar\" deyince aklıma \"zarar\" geliyor!\\>\\nYa bunu verip görevine uğursuzluk getirirsem?"
+
+msgid "@george3_cry THE WORLD IS GONNA DIE AND IT'S GONNA BE MY FAULT!"
+msgstr "@george3_cry DÜNYANIN SONU GELECEK, HEPSİ BENİM SUÇUM OLACAK!"
+
+msgid "@niko_what ..."
+msgstr "@niko_what ..."
+
+msgid "@niko I... think we'll be fine, miss!"
+msgstr "@niko Sanırım... bir şey olmaz, hanımefendi!"
+
+msgid "@george3_sad Are you sure?"
+msgstr "@george3_sad Emin misin?"
+
+msgid "@niko_speak Yeah!\\> Thank you for helping us, by the way!"
+msgstr "@niko_speak Evet!\\> Bize yardım ettiğiniz için de teşekkür ederim!"
+
+msgid "@george3_sad Alright... \\>\\@george3_sigh see you around, I guess..."
+msgstr "@george3_sad Peki... \\>\\@george3_sigh Görüşürüz, herhâlde..."
+
+msgid "@george3_cry I'm working as fast as I can...!!"
+msgstr "@george3_cry Elimden geldiğince hızlı çalışıyorum...!!"
+
+msgid "@niko No worries!"
+msgstr "@niko Endişelenme!"
+
+msgid "@niko_yawn *yawn*... \\>\\n\\@niko_eyeclosed Excuse me...\\. again."
+msgstr "@niko_yawn *esner*...\\>\\n\\@niko_eyeclosed Yine...\\. kusura bakma."
+
+msgid "@george3_sad You can go take a nap if you want..."
+msgstr "@george3_sad İstersen gidip biraz uyu..."
+
+msgid "@george3_sad If you forgot, the guest room is down the hall and upstairs..."
+msgstr "@george3_sad Unuttuysan misafir odası koridorun sonunda, üst katta..."
+
+msgid "@niko_speak Excuse me!"
+msgstr "@niko_speak Affedersin!"
+
+msgid "@niko I do have this book!\\>\\n\\@niko_speak I... think it's written in some sort of... words I don't recognize?"
+msgstr "@niko Ama bende bu kitap var!\\>\\n\\@niko_speak Galiba... tanımadığım bir dilde yazılmış?"
+
+msgid "@george3 Lemme see..."
+msgstr "@george3 Bir bakayım..."
+
+msgid "@george3_sad Oh...\\>\\n\\@george3_worry Oh, dear...."
+msgstr "@george3_sad Aa...\\>\\n\\@george3_worry Aman...."
+
+msgid "@niko Hm?"
+msgstr "@niko Hı?"
+
+msgid "@george3_sad Hey uh... is it alright if I... borrow this..."
+msgstr "@george3_sad Şey... bunu ödünç alsam olur mu..."
+
+msgid "@george3_worry There's no mistake... I have to translate it."
+msgstr "@george3_worry Şüphe yok... Bunu çevirmem gerek."
+
+msgid "@niko_speak Oh, no problem!"
+msgstr "@niko_speak Ah, sorun değil!"
+
+msgid "@george3_sad I'll try my best, but... \\>\\@george3_sigh It probably won't be very fast."
+msgstr "@george3_sad Elimden geleni yaparım ama... \\>\\@george3_sigh Biraz uzun sürebilir."
+
+msgid "@niko That's okay.\\>\\n\\@niko_yawn *yawn*..."
+msgstr "@niko Sorun değil.\\>\\n\\@niko_yawn *esner*..."
+
+msgid "@george3_worry Oh dear, are you... tired?"
+msgstr "@george3_worry Eyvah, sen... yoruldun mu?"
+
+msgid "@george3_sad Ah, well...\\>\\n\\@george3 I do have a guest room upstairs...\\>\\n\\@george3_sad Ah, but it's in the attic though..."
+msgstr "@george3_sad Aa, şey...\\>\\n\\@george3 Yukarıda bir misafir odam var...\\>\\n\\@george3_sad Gerçi çatı katında..."
+
+msgid "@george3_sigh Sorry if it's not very comfortable..."
+msgstr "@george3_sigh Çok rahat değilse kusura bakma..."
+
+msgid "@george3_sigh So... do you have any questions about \\c[3]books\\c[0]..."
+msgstr "@george3_sigh Şey... \\c[3]kitaplarla\\c[0] ilgili sormak istediğin bir şey var mı..."
+
+msgid "@george3_cry It's all I'm good forrrrrrr......."
+msgstr "@george3_cry Elimden bir tek bu geliyoooor......."
+
+msgid "@george4_golly Oh, do you need me to explain again?"
+msgstr "@george4_golly Aa, bir daha anlatmamı ister misin?"
+
+msgid "@george4 Alright!"
+msgstr "@george4 Pekâlâ!"
+
+msgid "@george4_golly The journal says... you must go to the small room at the base of the Tower while having three pieces of the previous sun in your possession."
+msgstr "@george4_golly Günlük der ki... Eski Güneş'ten üç parça alıp Kule'nin dibindeki küçük odaya gitmelisin."
+
+msgid "@george4 And then, you'll stand in the room, and \\p will do something about floor patterns and windows."
+msgstr "@george4 Sonra odada duracaksın. Yer desenleri ve pencerelerle ilgili kısmı \\p halledecek."
+
+msgid "@george4_smile That's all there is to it!"
+msgstr "@george4_smile Hepsi bu kadar!"
+
+msgid "@niko Thank you!"
+msgstr "@niko Teşekkür ederim!"
+
+msgid "@george4 No problem! See you later!"
+msgstr "@george4 Sorun değil! Sonra görüşürüz!"
+
+msgid "@george4 Heya! Had a good nap?"
+msgstr "@george4 Selam! İyi dinlendin mi?"
+
+msgid "@niko Mhm!"
+msgstr "@niko Hı hı!"
+
+msgid "@george4 Goody!\\>\\n\\@george4_smile I finished translating the journal, by the way!"
+msgstr "@george4 Yaşasın!\\>\\n\\@george4_smile Bu arada günlüğü çevirdim bile!"
+
+msgid "@george4_oops Well, you were out for a while.\\>\\n\\@george4_golly Anyway, it looks like this journal might be meant for \\p!"
+msgstr "@george4_oops Epey uyudun da ondan.\\>\\n\\@george4_golly Aa, galiba bu günlük \\p için yazılmış!"
+
+msgid "@george4 Here, take a look yourself!"
+msgstr "@george4 Al, kendin bak!"
+
+msgid "@niko Is that all?"
+msgstr "@niko Hepsi bu kadar mı?"
+
+msgid "@george4_golly Yeah... the rest of the pages were torn out..."
+msgstr "@george4_golly Evet... öteki sayfaları yırtıp koparmışlar..."
+
+msgid "@george4 I... guess you don't know what happened to those?"
+msgstr "@george4 Galiba... onlara ne olduğunu bilmiyorsun?"
+
+msgid "@niko_eyeclosed Nope..."
+msgstr "@niko_eyeclosed Yok..."
+
+msgid "@george4_oops Aww... I was wondering what \"window\" was supposed to mean.\\>\\n\\@george4_golly Ah well, I guess \\p will have to figure out that one."
+msgstr "@george4_oops Aaa... Ben de \"pencere\" ne demek acaba diye düşünüyordum.\\>\\n\\@george4_golly Neyse, \\p bunu çözer herhâlde!"
+
+msgid "@george4_omg Oh! Of course!"
+msgstr "@george4_omg Aa! Tabii ki!"
+
+msgid "@george4_smile That just means you need things that contain yellow phosphor!\\>\\n\\@george4 They glow for a long time!"
+msgstr "@george4_smile İçinde sarı fosfor olan şeyler lazım, hepsi bu!\\>\\n\\@george4 Uzun süre ışıldıyorlar!"
+
+msgid "@niko_speak Ooh!\\>\\n\\@niko I do have a piece of amber and a feather, they're both glowing yellow..."
+msgstr "@niko_speak Aa!\\>\\n\\@niko Bende kehribarla bir tüy var. İkisi de sarı parlıyor..."
+
+msgid "@george4_golly Aww, just two?"
+msgstr "@george4_golly Ahh, sadece iki tane mi?"
+
+msgid "@george4 Here, you can have this then!"
+msgstr "@george4 O zaman al, bu senin!"
+
+msgid "@niko Oh...\\>\\n\\@niko_speak It looks..."
+msgstr "@niko Ah...\\>\\n\\@niko_speak Bu tıpkı..."
+
+msgid "@george4_smile Like me, right?"
+msgstr "@george4_smile Bana benziyor, değil mi?"
+
+msgid "@niko_speak Mhm!"
+msgstr "@niko_speak Hı hı!"
+
+msgid "@george4_smile Now you have a little keepsake from the library!"
+msgstr "@george4_smile Artık kütüphaneden küçük bir hatıran var!"
+
+msgid "@george4 No problem! Looks like you're all set!"
+msgstr "@george4 Sorun değil! Anlaşılan hazırsın!"
+
+msgid "@george4_smile Good luck now!"
+msgstr "@george4_smile Hadi, bol şans!"
+
+msgid "@george4_oops Haha... it won't be done for a while, sorry!"
+msgstr "@george4_oops Haha... biraz daha sürecek, kusura bakma!"
+
+msgid "@niko_eyeclosed Excuse me...\\.\\. again...."
+msgstr "@niko_eyeclosed Affedersiniz...\\.\\. tekrar...."
+
+msgid "@george4_golly Seriously, you should go take a nap before you overexert yourself!\\>\\n\\@george4 The guest room is in the attic down the hall, if you forgot!"
+msgstr "@george4_golly Hadi ama, kendini bu kadar yorma. Biraz uyu!\\>\\n\\@george4 Unuttuysan söyleyeyim, misafir odası koridorun sonunda, çatı katında!"
+
+msgid "@niko_speak Oh! I do have this!\\>\\n\\@niko_speak I... think it's written in some sort of... words I don't recognize?"
+msgstr "@niko_speak Aa! Bende bu var!\\>\\n\\@niko_speak Galiba... tanımadığım bir dilde yazılmış?"
+
+msgid "@george4_golly Oh my gosh!"
+msgstr "@george4_golly Aman Tanrım!"
+
+msgid "@george4 It's.... \\.\\.\\@george4_omg A book!"
+msgstr "@george4 Bu.... \\.\\.\\@george4_omg Bir kitap!"
+
+msgid "@george4 And not just any book! \\>\\@george4_golly Golly... where did you find this?"
+msgstr "@george4 Hem de sıradan bir kitap değil! \\>\\@george4_golly Vay canına... Nereden buldun bunu?"
+
+msgid "@niko I woke up with it."
+msgstr "@niko Uyandığımda yanımdaydı."
+
+msgid "@niko Somewhere in the barrens!\\>\\n\\@niko_speak Oh! We found it in a safe!\\> Right, \\p?"
+msgstr "@niko Çorak Topraklar'da bir yerde!\\>\\n\\@niko_speak Aa! Kasadan çıktı!\\> Değil mi, \\p?"
+
+msgid "@george4 Is that so!"
+msgstr "@george4 Öyle mi!"
+
+msgid "@george4_smile In that case, I know what I have to do now!"
+msgstr "@george4_smile O zaman ne yapacağımı biliyorum!"
+
+msgid "@george4 I need to borrow this journal for a bit, okay?\\>\\n\\@george4_omg Gotta translate it!"
+msgstr "@george4 Günlük biraz bende kalsın, olur mu?\\>\\n\\@george4_omg Çevirmem gerek!"
+
+msgid "@niko_speak Oh, cool!"
+msgstr "@niko_speak Ah, güzel!"
+
+msgid "@george4_oops It... might take a while, though..."
+msgstr "@george4_oops Ama... biraz sürebilir..."
+
+msgid "@niko_speak That's fine!\\>\\n\\@niko_yawn *yawn*..."
+msgstr "@niko_speak Sorun değil!\\>\\n\\@niko_yawn *esner*..."
+
+msgid "@george4_golly Gosh! You look really tired!"
+msgstr "@george4_golly Vah vah! Çok yorgun görünüyorsun!"
+
+msgid "@niko_eyeclosed A little, yeah...."
+msgstr "@niko_eyeclosed Birazcık, evet...."
+
+msgid "@george4_smile No worries! I have a guest room in the attic down the hall!"
+msgstr "@george4_smile Endişelenme! Koridorun sonunda, tavan arasında bir misafir odam var!"
+
+msgid "@george4 If you want, you can go take a nap!\\>\\n\\@george4_smile ...a catnap!"
+msgstr "@george4 İstersen biraz kestir!\\>\\n\\@george4_smile ...Kedi uykusu!"
+
+msgid "@niko_eyeclosed ..."
+msgstr "@niko_eyeclosed ..."
+
+msgid "@george4 Well, since you're already here, feel free to check out my archives!"
+msgstr "@george4 Gelmişken arşivimi de gezebilirsin!"
+
+msgid "@george4_omg Or better yet! If you have any questions about \\c[3]books\\c[0], I can answer them!"
+msgstr "@george4_omg Ya da daha iyisi! \\c[3]Kitaplarla\\c[0] ilgili merak ettiğin bir şey varsa anlatayım!"
+
+msgid "@george4 I love books.... books books books!"
+msgstr "@george4 Kitapları severim.... kitaplar kitaplar kitaplar!"
+
+msgid "@george5 Oh! Would you like me to explain again?"
+msgstr "@george5 Ah! Tekrar açıklamamı ister misin?"
+
+msgid "@george5 According to the journal, you must go to the small room at the base of the Tower while having three pieces of the previous sun in your possession."
+msgstr "@george5 Günlüğe göre, eski Güneş'ten kalan üç parçayı alıp Kule'nin dibindeki küçük odaya gitmelisin."
+
+msgid "@george5 ...and then, you must stand in the room, and \\p will do something about floor patterns and windows."
+msgstr "@george5 ...Sonra odada durman gerek. Yer desenleri ve pencerelerle ilgili kısmı \\p halledecek."
+
+msgid "@niko Ooo, makes sense, thank you!"
+msgstr "@niko Ooo, şimdi anladım. Sağ ol!"
+
+msgid "@george5 Best of luck, sweetie!"
+msgstr "@george5 Bol şans, tatlım!"
+
+msgid "@george5_smile Had a good nap, dear?"
+msgstr "@george5_smile İyi dinlendin mi, tatlım?"
+
+msgid "@george5_smile Wonderful!"
+msgstr "@george5_smile Mükemmel!"
+
+msgid "@george5 I have the translation ready for you now.\\>\\n\\@george5_hmm It looks like this journal might be meant for \\p."
+msgstr "@george5 Çevirin hazır, canım.\\>\\n\\@george5_hmm Görünüşe göre günlük \\p için yazılmış."
+
+msgid "@george5 Here, why don't you take a look?"
+msgstr "@george5 Buyur, şöyle bir bak."
+
+msgid "@george5_hmm That is all there is to translate...\\>\\nLooks like the other pages have been torn out."
+msgstr "@george5_hmm Çevrilebilen kısım bu kadar...\\>\\nÖteki sayfalar koparılmış gibi."
+
+msgid "@niko Oh..."
+msgstr "@niko Ah..."
+
+msgid "@george5_hmm Quite a shame! I was wondering what \"window\" was supposed to mean.\\>\\n\\@george5 Ah well, I guess \\p can figure that one out!"
+msgstr "@george5_hmm Yazık! \"Pencere\" derken ne demek istediğini merak ediyordum.\\>\\n\\@george5 Neyse, orasını \\p çözer herhâlde!"
+
+msgid "@niko_speak Oh! What does it mean by \"three pieces of the previous sun\"?\\>\\n\\@niko I only have this sun..."
+msgstr "@niko_speak Aa! \"Eski Güneş'in üç parçası\" ne demek?\\>\\n\\@niko Bende bir tek bu Güneş var..."
+
+msgid "@george5 That means the stuff containing yellow phosphor!\\>\\n\\@george5_smile They glow for a very long time, so people call them \"pieces of the sun\" sometimes!"
+msgstr "@george5 Sarı fosfor içeren şeylerden söz ediyor!\\>\\n\\@george5_smile O kadar uzun süre ışıldarlar ki onlara bazen \"Güneş'in parçaları\" denir."
+
+msgid "@george5 Very good, dear!\\>\\n\\@george5_smile And I can help you with the last one!"
+msgstr "@george5 Çok iyi, canım!\\>\\n\\@george5_smile Sonuncusunda sana yardımcı olabilirim!"
+
+msgid "@george5_heh I know! Isn't it silly?\\>\\n\\@george5 But now you'll have something to remind you of the library!"
+msgstr "@george5_heh Biliyorum! Komik, değil mi?\\>\\n\\@george5 Hem sana kütüphaneyi hatırlatır!"
+
+msgid "@george5_smile Good luck now, sweetie!\\>\\n\\@george5 I wish you safe travels!"
+msgstr "@george5_smile Bol şans, tatlım!\\>\\n\\@george5 Yolun açık olsun!"
+
+msgid "@george5_smile Don't wear yourself out now, dear!\\>\\n\\@george5 The guest room is just down the hall to the right."
+msgstr "@george5_smile Kendini fazla yorma, canım!\\>\\n\\@george5 Misafir odası koridorun ilerisinde, sağda."
+
+msgid "@niko_speak Oh! I do have this book!\\>\\n\\@niko_speak I... think it's written in some sort of... words I don't recognize?"
+msgstr "@niko_speak Aa! Bende bu kitap var!\\>\\n\\@niko_speak Galiba... tanımadığım bir dilde yazılmış?"
+
+msgid "@george5 Really now!\\>\\n\\@george5_hmm May I take a closer look, dear?"
+msgstr "@george5 İlginç!\\>\\n\\@george5_hmm Daha yakından bakabilir miyim, canım?"
+
+msgid "@niko Here!"
+msgstr "@niko İşte!"
+
+msgid "@george5 Oh!\\>\\n\\@george5_hmm Oh my! Where did you find this?"
+msgstr "@george5 Aa!\\>\\n\\@george5_hmm Aman! Nereden buldun bunu?"
+
+msgid "@george5_hmm Hmm...\\>\\n\\@george5 I think...\\.\\. I'm supposed to translate this for you!"
+msgstr "@george5_hmm Hmm...\\>\\n\\@george5 Sanırım...\\.\\. Bunu sana tercüme etmem gerekiyor!"
+
+msgid "@george5_hmm Is it alright if I hold on to the journal for now, sweetheart?\\>\\n\\@george5 It might take a little while, I'm afraid!"
+msgstr "@george5_hmm Günlük bir süre bende kalsa olur mu, tatlım?\\>\\n\\@george5 Korkarım biraz sürecek."
+
+msgid "@niko_speak Go for it!\\>\\n\\@niko_yawn *yawn*..."
+msgstr "@niko_speak Olur!\\>\\n\\@niko_yawn *esner*..."
+
+msgid "@george5_aww Aww, you poor baby!\\>\\n\\@george5 Goodness, you must've worked so hard to help us!"
+msgstr "@george5_aww Ah, canım...\\>\\n\\@george5 Bize yardım etmek için ne kadar uğraşmış olmalısın!"
+
+msgid "@george5_smile I think you deserve a nap, no?"
+msgstr "@george5_smile Biraz uykuyu hak ettin, değil mi?"
+
+msgid "@niko_yawn A nap does sounds nice..."
+msgstr "@niko_yawn Biraz uyku iyi gelir aslında..."
+
+msgid "@george5 I have a guest room upstairs! It's just down the hall to the right."
+msgstr "@george5 Yukarıda bir misafir odam var! Koridorun sonunda sağda."
+
+msgid "@george5_smile Can I help you with anything else, dear?"
+msgstr "@george5_smile Başka bir konuda yardımcı olabilir miyim, canım?"
+
+msgid "@george5 If you have any questions about \\c[3]books\\c[0], well...\\>\\n\\@george5_heh I AM a librarian!"
+msgstr "@george5 \\c[3]Kitaplarla\\c[0] ilgili soruların varsa çekinme...\\>\\n\\@george5_heh Mesleğim bu!"
+
+msgid "@george6_point You look a lil' lost still. Want some hot tips?"
+msgstr "@george6_point Hâlâ yolunu bulamamış gibisin. Birkaç sağlam ipucu ister misin?"
+
+msgid "@george6 Says here in this book that you gots'ta go to the teeny room at the base of the Tower, all while holding those three pieces of the awesome glowy stuff."
+msgstr "@george6 Kitap diyor ki o harika, ışıl ışıl şeylerden üç tane alıp Kule'nin dibindeki minicik odaya gidiyorsun."
+
+msgid "@george6 Once you got 'em (which you do), just stand in the room, and \\p will do something about floor patterns and windows."
+msgstr "@george6 Üçü de sende zaten. Odada durman yeter, yer desenlerine ve pencerelere \\p bakacak."
+
+msgid "@niko Alright...\\.\\. \\@niko_speak Thank you!"
+msgstr "@niko Peki...\\.\\. \\@niko_speak Teşekkürler!"
+
+msgid "@george6_fingerguns You're toooootally welcome!"
+msgstr "@george6_fingerguns Lafı mı oluuuur!"
+
+msgid "@niko Well, I guess we'll be on our way?"
+msgstr "@niko Galiba, şey... Yolumuza devam edeceğiz?"
+
+msgid "@george6_smile Peace out, little fella!"
+msgstr "@george6_smile Hadi eyvallah, ufaklık!"
+
+msgid "@george6 You'll do us good, I know it."
+msgstr "@george6 Bize çok faydan olacak, biliyorum."
+
+msgid "@george6_fingerguns Eyyyyy, you're up!"
+msgstr "@george6_fingerguns Eyyyyyy, uyanmışsın!"
+
+msgid "@george6 Just finished translating this book for ya!"
+msgstr "@george6 Bu kitabı senin için çevirmeyi yeni bitirdim!"
+
+msgid "@george6_fingerguns What can I say? I'm all that and a bag of chips!"
+msgstr "@george6_fingerguns Ne diyeyim? Yetenek desen var, hız desen var! Daha ne olsun?"
+
+msgid "@george6 By the by, it looks like this journal might be meant for \\p."
+msgstr "@george6 Ha, bu arada günlük galiba \\p için yazılmış."
+
+msgid "@george6_point Here, check it out."
+msgstr "@george6_point Al, şöyle bir bak."
+
+msgid "@george6 That's all, we juiced it!"
+msgstr "@george6 Hepsi bu. Suyunu çıkardık!"
+
+msgid "@niko_what ...juiced what?"
+msgstr "@niko_what ...Neyin suyunu?"
+
+msgid "@george6_fingerguns I'm just sayin' that's the end of the book!"
+msgstr "@george6_fingerguns Kitabın sonu işte, onu diyorum!"
+
+msgid "@george6_shrug Rest of the pages are torn out.\\>\\n\\@george6 Do you know what happened here?"
+msgstr "@george6_shrug Geri kalan sayfalar koparılmış.\\>\\n\\@george6 Ne olduğunu biliyor musun?"
+
+msgid "@george6_shrug Bummer! I was hoping to figure out what he meant by saying \"window\" here.\\>\\n\\@george6 Guess we'll leave that up to \\p, huh?"
+msgstr "@george6_shrug Tüh! \"Pencere\" diyerek neyi kastettiğini çözsem iyiydi.\\>\\n\\@george6 Neyse, orasını \\p çözer, ha?"
+
+msgid "@george6_point Oh! That's just stuff with yellow phosphor in 'em!\\>\\n\\@george6 The kind of stuff that glows forever, dude."
+msgstr "@george6_point Aa! İçinde sarı fosfor olan şeyler işte!\\>\\n\\@george6 Hani hiç sönmeden parlayanlar, dostum."
+
+msgid "@george6_fingerguns Eyyyy! Now that's what I'm talkin about!"
+msgstr "@george6_fingerguns Eyyyy! İşte bu be!"
+
+msgid "@george6 ...Hold up, you only have two."
+msgstr "@george6 ...Bir dakika, sende iki tane var."
+
+msgid "@george6_point But we coo'!\\>\\n\\@george6_fingerguns I gotcha covered, lil' fella!\\>\\n\\@george6 Here ya go."
+msgstr "@george6_point Ama sıkıntı yok!\\>\\n\\@george6_fingerguns Ben hallederim, ufaklık!\\>\\n\\@george6 Buyur."
+
+msgid "@george6_fingerguns The freshest face you've ever seen, ehhhhh?\\>\\n\\@george6 And it's all yours."
+msgstr "@george6_fingerguns Böyle havalı surat gördün mü hiç, haaaa?\\>\\n\\@george6 Hem de artık hepsi senin."
+
+msgid "@george6_smile Peace out, lil' fella!"
+msgstr "@george6_smile Hadi eyvallah, ufaklık!"
+
+msgid "@george6_shrug Bruh, it's gonna take some time to make this book readable, know what I'm sayin'?"
+msgstr "@george6_shrug Dostum, bu kitabı sökmek biraz sürecek, anlıyor musun?"
+
+msgid "@niko_eyeclosed Excuse me....\\>\\n\\@niko ...again."
+msgstr "@niko_eyeclosed Kusura bakma....\\>\\n\\@niko ...tekrar."
+
+msgid "@george6 Don't sweat it!\\>\\n\\@george6_fingerguns Go catch some Z's!"
+msgstr "@george6 Dert etme!\\>\\n\\@george6_fingerguns Git de bir güzel uyu!"
+
+msgid "@george6 Guest room's in the attic down the hall, FYI."
+msgstr "@george6 Aklında olsun, misafir odası koridorun sonunda, çatı katında."
+
+msgid "@niko_speak Oh! I do have this book!"
+msgstr "@niko_speak Aa! Bende bu kitap var!"
+
+msgid "@george6 ...yo."
+msgstr "@george6 ...Vay."
+
+msgid "@george6_point .....YOOOOO."
+msgstr "@george6_point .....VAAAY."
+
+msgid "@george6 Where'd you find this?"
+msgstr "@george6 Bunu nerede buldun?"
+
+msgid "@niko Somewhere in the Barrens!"
+msgstr "@niko Çorak Topraklar'da bir yerde!"
+
+msgid "@george6 Cuz that's..."
+msgstr "@george6 Bak, bunda..."
+
+msgid "@george6_point ...got that symbol and everything."
+msgstr "@george6_point ...o işaret var, gördün mü?"
+
+msgid "@george6 Here, lemme read it..."
+msgstr "@george6 Ver, bir bakayım..."
+
+msgid "@george6 ...aw seriously? He even used that language..."
+msgstr "@george6 ...yok artık! O dili bile kullanmış..."
+
+msgid "@george6 I gotta translate this, man.\\>\\nMind if I borrow this?"
+msgstr "@george6 Bunu çevirmem lazım, dostum.\\>\\nÖdünç alabilir miyim?"
+
+msgid "@niko_speak Not at all!"
+msgstr "@niko_speak Tabii, buyur!"
+
+msgid "@george6 Sweeeeet.\\>\\n\\@george6_point It's gon' take a while tho, you cool with that?"
+msgstr "@george6 Süpeeerr.\\>\\n\\@george6_point Ama biraz sürer. Olur mu?"
+
+msgid "@george6 Whoa dude, you look wiped, kiddo!"
+msgstr "@george6 Vay, ufaklık, pilin bitmiş resmen!"
+
+msgid "@niko ...Huh?"
+msgstr "@niko ...Ha?"
+
+msgid "@george6_point You look totally tapped out, dude!"
+msgstr "@george6_point Pert görünüyorsun diyorum, dostum!"
+
+msgid "@niko_speak I look... what?"
+msgstr "@niko_speak Nasıl... görünüyorum?"
+
+msgid "@george6 You look like you're ready to take five, bruh!"
+msgstr "@george6 Yani bi' es verip şalteri indirmelik olmuşsun, bro!"
+
+msgid "@niko_eyeclosed ...yeah I don't get it."
+msgstr "@niko_eyeclosed ...evet anlamadım."
+
+msgid "@george6 Don't worry I gotcha.\\>\\n\\@george6_smile I got a guest room in the attic down the hall!"
+msgstr "@george6 Tamam, bende o iş.\\>\\n\\@george6_smile Koridorun sonunda, çatı katında misafir odam var!"
+
+msgid "@george6 If you wanna crash there, go for it!"
+msgstr "@george6 İstersen orada yat, kafana göre!"
+
+msgid "@george6 So how do you like my books, bruh."
+msgstr "@george6 Ee, kitaplarımı nasıl buldun, dostum?"
+
+msgid "@niko They're... nice?"
+msgstr "@niko Güzel... galiba?"
+
+msgid "@niko Looks like a scanner."
+msgstr "@niko Bir tarayıcı gibi görünüyor."
+
+msgid "@niko_speak Hey!"
+msgstr "@niko_speak Hey!"
+
+msgid "@niko I think this book is actually about clovers..."
+msgstr "@niko Bu kitap sahiden yoncalarla ilgili galiba..."
+
+msgid "@niko Even the painting is books."
+msgstr "@niko Tabloda bile kitap var."
+
+msgid "@niko Looks like a printer."
+msgstr "@niko Bir yazıcı gibi görünüyor."
+

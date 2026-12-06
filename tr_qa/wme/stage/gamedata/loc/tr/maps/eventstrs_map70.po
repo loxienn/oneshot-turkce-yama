@@ -1,0 +1,12 @@
+msgid "$There's something weird about the robots who get sent to work near the gas fields."
+msgstr "$Gaz sahalarının yakınında çalışmaya gönderilen robotlarda bir tuhaflık var."
+
+msgid "$They appear to accumulate rust at a much slower rate than the others."
+msgstr "$Diğerlerinden çok daha yavaş bir şekilde paslanıyorlar."
+
+msgid "$The few who work directly with gas harvesting look practically new!"
+msgstr "$Gaz toplamakla görevli birkaç robot neredeyse yeni gibi!"
+
+msgid "$Is that a result of the atmosphere? Or am I just seeing things?"
+msgstr "$Bu atmosferin bir sonucu mu? Yoksa sadece hayal mi ediyorum?"
+

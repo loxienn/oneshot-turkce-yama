@@ -1,0 +1,165 @@
+msgid "@alula_pout ...Niko!"
+msgstr "@alula_pout ...Niko!"
+
+msgid "@alula_oh Niko? What's wrong?"
+msgstr "@alula_oh Niko? Neyin var?"
+
+msgid "@calamus_shock You looked like you were about to faint!"
+msgstr "@calamus_shock Bir an bayılacaksın sandım!"
+
+msgid "@niko_eyeclosed ..."
+msgstr "@niko_eyeclosed ..."
+
+msgid "@niko2 It's... not the first time it's happened."
+msgstr "@niko2 Bu... bana ilk defa olmuyor."
+
+msgid "@calamus ...oh?"
+msgstr "@calamus ...Öyle mi?"
+
+msgid "@niko_speak Earlier I was in the Barrens, and I...\\>\\n\\@niko6 saw something like this too."
+msgstr "@niko_speak Daha önce Çorak Topraklar'da da...\\>\\n\\@niko6 böyle bir şey görmüştüm."
+
+msgid "@niko2 It was like a dream, but only for a split second..."
+msgstr "@niko2 Rüya gibiydi ama göz açıp kapayana kadar bitti..."
+
+msgid "@calamus ...sounds like a vision."
+msgstr "@calamus ...Bir görü gibi sanki."
+
+msgid "@calamus_speak Like something a prophet would see!"
+msgstr "@calamus_speak Bir kâhinin göreceği türden!"
+
+msgid "@niko2 I... guess?\\n\\>\\@niko_eyeclosed The robot lady I was with earlier had a fancy word for it, though..."
+msgstr "@niko2 Bilmem...\\n\\>\\@niko_eyeclosed Yanımdaki robot hanım daha havalı bir ad vermişti ama..."
+
+msgid "@niko2 Wait..."
+msgstr "@niko2 Bir dakika..."
+
+msgid "@niko6 Lemme... check something."
+msgstr "@niko6 Bir şeye... bakmam lazım."
+
+msgid "@niko_speak Oh!\\>\\nI was right!"
+msgstr "@niko_speak Aa!\\>\\nHaklıymışım!"
+
+msgid "@calamus ...huh?"
+msgstr "@calamus ...Ne?"
+
+msgid "@niko When I had the vision back at the Barrens... the book started glowing too!"
+msgstr "@niko Çorak Topraklar'da o görüntüyü gördüğümde de kitap ışıldamıştı!"
+
+msgid "@niko2 I wanted to see if I could get it to happen again, and..."
+msgstr "@niko2 Bir daha olur mu diye denemek istedim. Sonra..."
+
+msgid "@alula_gasp Where did you get that!!!"
+msgstr "@alula_gasp Bunu nereden buldun!!!"
+
+msgid "@niko Oh, uh... \\>\\@niko_speak I had it with me when I woke up in this world!"
+msgstr "@niko Aa, şey...\\> \\@niko_speak Bu dünyada uyandığımda yanımdaydı!"
+
+msgid "@alula_speak It looks like one of our friend's books!"
+msgstr "@alula_speak Arkadaşımızın kitaplarından birine benziyor!"
+
+msgid "@alula ...Except it's glowy!"
+msgstr "@alula ...Ama bu parlıyor!"
+
+msgid "@niko2 ...that's what the lady said too..."
+msgstr "@niko2 ...Robot hanım da öyle demişti..."
+
+msgid "@niko_eyeclosed Hm..."
+msgstr "@niko_eyeclosed Hım..."
+
+msgid "@niko \\p... let's see if we can do anything with the journal in this room..."
+msgstr "@niko \\p... günlüğü burada kullanabilir miyiz, bakalım..."
+
+msgid "@alula I wonder when our friend will come back..."
+msgstr "@alula Arkadaşımızın ne zaman geleceğini merak ediyorum..."
+
+msgid "@alula_gasp Woah!"
+msgstr "@alula_gasp Vay!"
+
+msgid "@calamus_shock How did that boat get there?"
+msgstr "@calamus_shock Tekne nasıl buraya geldi?"
+
+msgid "@niko_shock ..."
+msgstr "@niko_shock ..."
+
+msgid "@niko Okay, I'm pretty sure it has to do with this journal, now..."
+msgstr "@niko Tamam, bunun günlükle ilgisi olduğuna artık neredeyse eminim..."
+
+msgid "@niko2 The exact same thing happened back at the Barrens."
+msgstr "@niko2 Aynısı Çorak Topraklar'da da olmuştu."
+
+msgid "@calamus_speak Seriously?"
+msgstr "@calamus_speak Gerçekten mi?"
+
+msgid "@niko The journal was glowing, so I wanted to take a closer look at it."
+msgstr "@niko Günlük parlıyordu, ben de bir yakından bakayım dedim."
+
+msgid "@niko2 Then, I found a page that looked like a drawing of the room we were in, and then..."
+msgstr "@niko2 Sonra bulunduğumuz odanın çizimine benzeyen bir sayfa buldum, derken..."
+
+msgid "@niko_speak A minecart showed up!"
+msgstr "@niko_speak Birden bir maden vagonu belirdi!"
+
+msgid "@calamus_shock What!"
+msgstr "@calamus_shock Ne!"
+
+msgid "@alula_gasp What!"
+msgstr "@alula_gasp Ne!"
+
+msgid "@calamus_speak That sounds freaky..."
+msgstr "@calamus_speak Çok tuhafmış..."
+
+msgid "@alula_speak No it doesn't!"
+msgstr "@alula_speak Hayır, değil!"
+
+msgid "@alula_gasp \\p must've done something!"
+msgstr "@alula_gasp \\p bir şeyler yapmış olmalı!"
+
+msgid "@calamus Still..."
+msgstr "@calamus Yine de..."
+
+msgid "@alula_gasp ...Hey! We have a boat now!"
+msgstr "@alula_gasp ...Aa! Artık teknemiz var!"
+
+msgid "@alula_speak We can go to the burial grounds and visit mom again!"
+msgstr "@alula_speak Mezarlığa gidip yine annemizi görebiliriz!"
+
+msgid "@calamus But..."
+msgstr "@calamus Ama..."
+
+msgid "@alula_speak Come on, Calamus!"
+msgstr "@alula_speak Hadi ama, Calamus!"
+
+msgid "@alula Niko and \\p are with us!"
+msgstr "@alula Yanımızda Niko ve \\p var!"
+
+msgid "@calamus Well... \\.\\.\\nif \\p made the boat appear... it should be safe..."
+msgstr "@calamus Peki... \\.\\.\\nTekneyi \\p ortaya çıkardıysa güvenli olmalı..."
+
+msgid "@niko2 What...\\.\\. do you think, \\p?"
+msgstr "@niko2 Sen...\\.\\. ne düşünüyorsun, \\p?"
+
+msgid "@alula_gasp Can we go yet?"
+msgstr "@alula_gasp Artık gidebilir miyiz?"
+
+msgid "@alula_gasp Here we go!"
+msgstr "@alula_gasp Hazır mıyız? Hadi!"
+
+msgid "@calamus This passage must be where fireflies congregate..."
+msgstr "@calamus Bu geçit ateş böceklerinin toplandığı yer olmalı..."
+
+msgid "@calamus I wonder how long this passage is..."
+msgstr "@calamus Geçit ne kadar uzundur acaba..."
+
+msgid "@calamus_speak Looks like there's some lights at the end..."
+msgstr "@calamus_speak Ucunda ışıklar var sanki..."
+
+msgid "@alula_speak Those are fireflies!"
+msgstr "@alula_speak Bunlar ateş böcekleri!"
+
+msgid "@calamus_smile We can leave whenever you're ready."
+msgstr "@calamus_smile Ne zaman hazır olursan ayrılabiliriz."
+
+msgid "@niko It's a clover."
+msgstr "@niko Bu bir yonca."
+

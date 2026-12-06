@@ -1,0 +1,39 @@
+msgid "@niko I'm scared of ladders..."
+msgstr "@niko Merdivenlerden korkuyorum..."
+
+msgid "$Hey sweetie,"
+msgstr "$Merhaba tatlım,"
+
+msgid "$Six more weeks until you can come home!"
+msgstr "$Eve gelmene sadece altı hafta kaldı!"
+
+msgid "$'bout time, huh?"
+msgstr "$Sonunda, değil mi?"
+
+msgid "$Gosh, I can't imagine living in that awful capsule wall... dorm... thing!"
+msgstr "$Ah, o korkunç kapsül duvarı... yatakhane... her neyse, orada yaşamayı hayal bile edemiyorum!"
+
+msgid "$But guess what? Soon you'll get to sleep in a real bed and eat real food again!"
+msgstr "$Ama bil bakalım ne olacak? Çok yakında gerçek bir yatakta yatıp gerçek yemekler yiyeceksin!"
+
+msgid "$Write back soon!"
+msgstr "$Çabuk cevap yaz!"
+
+msgid "$\\n"
+msgstr "$\\n"
+
+msgid "$\\n-love, mom."
+msgstr "$\\n-Sevgiler, annen."
+
+msgid "@niko Aww..."
+msgstr "@niko Ahh..."
+
+msgid "$Looks like we're supposed to pack stuff for the evacuation starting today..."
+msgstr "$Galiba bugün tahliye için eşyalarımızı toplamaya başlamamız gerekiyor..."
+
+msgid "$I wish these books weren't so heavy... it's gonna be a pain to carry them onto the ship."
+msgstr "$Keşke bu kitaplar bu kadar ağır olmasaydı... Gemiye taşımak zor olacak."
+
+msgid "$But they're by the Author! I can't just throw them away!"
+msgstr "$Ama bunları Yazar yazdı! Çöpe atamam ki!"
+

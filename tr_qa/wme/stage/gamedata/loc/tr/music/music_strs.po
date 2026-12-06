@@ -1,0 +1,153 @@
+msgid "MyBurdenIsLight=My Burden Is Light"
+msgstr "Yüküm Işık"
+
+msgid "SomeplaceIKnow=Someplace I Know"
+msgstr "Tanıdık Bir Yer"
+
+msgid "Phosphor=Phosphor"
+msgstr "Fosfor"
+
+msgid "Phosphor_dark=The Prophecy"
+msgstr "Kehanet"
+
+msgid "FactoryQuiet=Abandoned Factory"
+msgstr "Terk Edilmiş Fabrika"
+
+msgid "SilverPoint=Silverpoint"
+msgstr "Silverpoint"
+
+msgid "AGod'sMachine=A God's Machine"
+msgstr "Bir Tanrının Makinesi"
+
+msgid "Rowbot=Rowbot"
+msgstr "Rowbot"
+
+msgid "Geothermal=Geothermal"
+msgstr "Jeotermal"
+
+msgid "Distant=Distant"
+msgstr "Uzaklarda"
+
+msgid "IntoTheLight=Into The Light"
+msgstr "Işığa Doğru"
+
+msgid "SelfContainedUniverseReprise=Self Contained Universe (Reprise)"
+msgstr "Kendi İçinde Bir Evren (Tekrar)"
+
+msgid "Navigate=Navigate"
+msgstr "Yolunu Bul"
+
+msgid "ToSleep=To Sleep"
+msgstr "Uykuya"
+
+msgid "ToDream=To Dream"
+msgstr "Rüyaya"
+
+msgid "ChildrenOfTheRuins=Alula"
+msgstr "Alula"
+
+msgid "ChildrenOfTheRuins_piano=Children Of The Ruins"
+msgstr "Harabelerin Çocukları"
+
+msgid "PrettyBad=Pretty Bad"
+msgstr "Oldukça Kötü"
+
+msgid "OnLittleCatFeet=On Little Cat Feet"
+msgstr "Minik Kedi Adımlarıyla"
+
+msgid "OnLittleCatFeetPiano=Indoors"
+msgstr "İçeride"
+
+msgid "DarkStairwell=Dark Stairwell"
+msgstr "Karanlık Merdiven"
+
+msgid "Sonder=Sonder"
+msgstr "Sonder"
+
+msgid "PrettyNiceDay=Pretty nice day, huh..."
+msgstr "Güzel bir gün, değil mi..."
+
+msgid "LibraryStroll=Library Stroll"
+msgstr "Kütüphane Gezintisi"
+
+msgid "SimpleSecrets=Simple Secrets"
+msgstr "Basit Sırlar"
+
+msgid "Factory=Factory"
+msgstr "Fabrika"
+
+msgid "TheTower=The Tower"
+msgstr "Kule"
+
+msgid "NikoAndTheWorldMachine=Niko And The World Machine"
+msgstr "Niko ve Dünya Makinesi"
+
+msgid "puzzle-solved-remix=I'm here"
+msgstr "Buradayım"
+
+msgid "Pretty=Pretty"
+msgstr "Güzel"
+
+msgid "SelfContainedUniverse=Self Contained Universe"
+msgstr "Kendi İçinde Bir Evren"
+
+msgid "Home=Thanks For Everything"
+msgstr "Her Şey İçin Teşekkürler"
+
+msgid "Countdown=Countdown"
+msgstr "Geri Sayım"
+
+msgid "MinesAmbience=Deep Mines"
+msgstr "Derin Madenler"
+
+msgid "DeepMinesPiano=Vestige"
+msgstr "İz"
+
+msgid "SonderExtended=Sonder (extended)"
+msgstr "Sonder (uzun sürüm)"
+
+msgid "ambience4=Out Of Protocol"
+msgstr "Protokolün Dışında"
+
+msgid "Panic=Panic"
+msgstr "Panik"
+
+msgid "Collapse=Collapse"
+msgstr "Çöküş"
+
+msgid "NavigateExtended=Navigate (extended)"
+msgstr "Yolunu Bul (uzun sürüm)"
+
+msgid "SelfContainedUniversePiano=The First Universe"
+msgstr "İlk Evren"
+
+msgid "Aviator=Aviator"
+msgstr "Havacı"
+
+msgid "EleventhHour=Eleventh Hour"
+msgstr "Son Anda"
+
+msgid "SonderExtendedGuitar=Rue"
+msgstr "Rue"
+
+msgid "TheAuthor=The Author"
+msgstr "Yazar"
+
+msgid "computer_room=The World Machine"
+msgstr "Dünya Makinesi"
+
+msgid "Encounter=Encounter"
+msgstr "Karşılaşma"
+
+msgid "Solstice=Solstice"
+msgstr "Gün Dönümü"
+
+msgid "Sunrise=Sunrise"
+msgstr "Gün Doğumu"
+
+msgid "InMemory=In Memory"
+msgstr "Anısına"
+
+msgid "fight_crime=IT'S TIME TO FIGHT GRIME"
+msgstr "KİRLE MÜCADELE VAKTİ"
+

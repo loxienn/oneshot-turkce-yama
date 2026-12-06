@@ -1,0 +1,15 @@
+msgid "@niko The world below looks so small..."
+msgstr "@niko Yukarıdan bakınca dünya ne kadar küçük..."
+
+msgid "@niko_eyeclosed No turning back now."
+msgstr "@niko_eyeclosed Artık geri dönüş yok."
+
+msgid "@niko2 This is where the sun belongs."
+msgstr "@niko2 Güneş'in yeri burası."
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko_eyeclosed Here goes nothing, \\p."
+msgstr "@niko_eyeclosed Hadi bakalım, \\p."
+

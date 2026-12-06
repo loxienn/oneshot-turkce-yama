@@ -1,0 +1,36 @@
+msgid "@niko \\p?\\>\\n.\\..\\..What happened?\\>\\nIt's very dark in here..."
+msgstr "@niko \\p?\\>\\n.\\..\\..Ne oldu?\\>\\nBurası çok karanlık..."
+
+msgid "@niko_speak ...Oh!\\>\\nI can see a light at the end of this passage!"
+msgstr "@niko_speak ...Ah!\\>\\nTünelin sonunda bir ışık görüyorum!"
+
+msgid "@niko I think I hear a voice too..."
+msgstr "@niko Galiba bir ses de geliyor..."
+
+msgid "@niko_surprised Mama?\\>\\nI can hear her calling me!"
+msgstr "@niko_surprised Anne?\\>\\nSesini duyuyorum, beni çağırıyor!"
+
+msgid "@niko_speak All I need to do is pass through this wall...\\>\\nI'll finally be home again."
+msgstr "@niko_speak Şu duvardan bir geçsem...\\>\\nSonunda evime dönmüş olacağım."
+
+msgid "@niko_eyeclosed ..."
+msgstr "@niko_eyeclosed ..."
+
+msgid "@niko Ah, \\p,\\nI guess..."
+msgstr "@niko Ah, \\p,\\ngaliba..."
+
+msgid "@niko_eyeclosed2 I guess this is goodbye..."
+msgstr "@niko_eyeclosed2 Galiba vedalaşma vakti..."
+
+msgid "@niko2 I'm....\\.\\. glad...\\.\\. I got to meet you, \\p..."
+msgstr "@niko2 Seninle....\\.\\. tanıştığıma...\\.\\. sevindim, \\p..."
+
+msgid "@niko_sad Thank you for everything."
+msgstr "@niko_sad Her şey için teşekkürler."
+
+msgid "@credits Thanks for Playing!"
+msgstr "@credits Oynadığınız için teşekkürler!"
+
+msgid "FATAL ERROR: SAVIOR NOT FOUND. SHUTTING DOWN."
+msgstr "ÖLÜMCÜL HATA: KURTARICI BULUNAMADI. KAPATILIYOR."
+

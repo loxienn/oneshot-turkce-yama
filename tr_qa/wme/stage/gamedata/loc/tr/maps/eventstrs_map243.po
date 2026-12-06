@@ -1,0 +1,816 @@
+msgid "Nightmargin"
+msgstr "Nightmargin"
+
+msgid "Icewolf"
+msgstr "Icewolf"
+
+msgid "Bloomy"
+msgstr "Bloomy"
+
+msgid "Porting Support"
+msgstr "Platform Uyarlama Desteği"
+
+msgid "Functional Testing"
+msgstr "İşlev Testleri"
+
+msgid "Kyne"
+msgstr "Kyne"
+
+msgid "Dunc Graham"
+msgstr "Dunc Graham"
+
+msgid "Mahmoud Khabatou"
+msgstr "Mahmoud Khabatou"
+
+msgid "Marshie"
+msgstr "Marshie"
+
+msgid "OutlanderSES"
+msgstr "OutlanderSES"
+
+msgid "PR & Marketing"
+msgstr "Tanıtım ve Pazarlama"
+
+msgid "Compliance Testing"
+msgstr "Uyumluluk Testleri"
+
+msgid "Eliza Velasquez"
+msgstr "Eliza Velasquez"
+
+msgid "Konasumi"
+msgstr "Konasumi"
+
+msgid "Jay Ruas"
+msgstr "Jay Ruas"
+
+msgid "Programming:"
+msgstr "Programlama:"
+
+msgid "letty"
+msgstr "letty"
+
+msgid "plasterbrain"
+msgstr "plasterbrain"
+
+msgid "Salvador Garcia"
+msgstr "Salvador Garcia"
+
+msgid "Edgar Rangel"
+msgstr "Edgar Rangel"
+
+msgid "Writing:"
+msgstr "Senaryo:"
+
+msgid "Schmuckloaf"
+msgstr "Schmuckloaf"
+
+msgid "Guest Artists (Wallpapers):"
+msgstr "Konuk Çizerler (Duvar Kâğıtları):"
+
+msgid "Spanish Translation"
+msgstr "İspanyolca Çeviri"
+
+msgid "Michael"
+msgstr "Michael"
+
+msgid "Justin Pfeiffer"
+msgstr "Justin Pfeiffer"
+
+msgid "Bryan Carranza"
+msgstr "Bryan Carranza"
+
+msgid "RManReeves"
+msgstr "RManReeves"
+
+msgid "Brazilian Portuguese Proofreading, LQA"
+msgstr "Brezilya Portekizcesi Düzeltme ve Dil Testi"
+
+msgid "Michael Shirt"
+msgstr "Michael Shirt"
+
+msgid "psychoTR2"
+msgstr "psychoTR2"
+
+msgid "Marina \"Sylladexter\" K"
+msgstr "Marina \"Sylladexter\" K"
+
+msgid "Jair Casillas"
+msgstr "Jair Casillas"
+
+msgid "wisty"
+msgstr "wisty"
+
+msgid "Streaming Producer"
+msgstr "Yayın Yapımcısı"
+
+msgid "Graphics:"
+msgstr "Görseller:"
+
+msgid "Divinuss"
+msgstr "Divinuss"
+
+msgid "Missusruin"
+msgstr "Missusruin"
+
+msgid "Writing (Friend Profiles):"
+msgstr "Metinler (Arkadaş Kartları):"
+
+msgid "Bookkeeping"
+msgstr "Muhasebe"
+
+msgid "Francisco Uzarraga"
+msgstr "Francisco Uzarraga"
+
+msgid "Felix"
+msgstr "Felix"
+
+msgid "Roadcrosser"
+msgstr "Roadcrosser"
+
+msgid "Saren Stone"
+msgstr "Saren Stone"
+
+msgid "Karina Peixe"
+msgstr "Karina Peixe"
+
+msgid "Producer (2016 release):"
+msgstr "Yapımcı (2016 Sürümü):"
+
+msgid "Taeler Dixon"
+msgstr "Taeler Dixon"
+
+msgid "Chad Porter"
+msgstr "Chad Porter"
+
+msgid "Character Design:"
+msgstr "Karakter Tasarımı:"
+
+msgid "PurpleAlmonds"
+msgstr "PurpleAlmonds"
+
+msgid "Temmie Chang"
+msgstr "Temmie Chang"
+
+msgid "Mark Conforti"
+msgstr "Mark Conforti"
+
+msgid "Penguin Contributors:"
+msgstr "Penguen Katkıları:"
+
+msgid "Anna Riko"
+msgstr "Anna Riko"
+
+msgid "Sebastian Herrera"
+msgstr "Sebastian Herrera"
+
+msgid "FelixTheJudge"
+msgstr "FelixTheJudge"
+
+msgid "@silver2 ...Messiah?"
+msgstr "@silver2 ...Mesih?"
+
+msgid "@niko_surprised ROBOT LADY!!!!"
+msgstr "@niko_surprised ROBOT HANIM!!!!"
+
+msgid "@niko_pancakes You're.... okay?"
+msgstr "@niko_pancakes Siz.... iyi misiniz?"
+
+msgid "@silver2 [I... think so.]"
+msgstr "@silver2 [Galiba... iyiyim.]"
+
+msgid "@silver_eyeclosed [The last thing I remember was the squares closing in on me...]"
+msgstr "@silver_eyeclosed [Son hatırladığım şey karelerin üstüme üstüme gelmesi...]"
+
+msgid "@silver2 [But then, I....\\.\\. ended up here unscathed.]"
+msgstr "@silver2 [Sonra bir baktım....\\.\\. yara almadan burada bulmuşum kendimi.]"
+
+msgid "@niko3 Is that so..."
+msgstr "@niko3 Öyle mi..."
+
+msgid "@silver_lookup [...This is such a strange room.]"
+msgstr "@silver_lookup [...Bu çok garip bir oda.]"
+
+msgid "@silver2 [We can't be...\\.\\. in the Tower, can we?]"
+msgstr "@silver2 [Kule'de...\\.\\. olamayız, değil mi?]"
+
+msgid "@niko6 I'm actually not sure myself..."
+msgstr "@niko6 Onu ben de pek bilmiyorum..."
+
+msgid "@silver2 [...where did YOU come from, anyway?]"
+msgstr "@silver2 [...Peki SEN nereden çıktın?]"
+
+msgid "@niko2 The room where the World Machine was..."
+msgstr "@niko2 Dünya Makinesi'nin olduğu oda..."
+
+msgid "@silver2 [...pardon?]"
+msgstr "@silver2 [...Efendim?]"
+
+msgid "@niko5 I... think the World Machine is trying to remember, now..."
+msgstr "@niko5 Galiba... Dünya Makinesi şimdi hatırlamaya çalışıyor..."
+
+msgid "@niko4 The code that went bad...\\.\\.\\>\\n\\@niko2 I think it's restoring it all."
+msgstr "@niko4 Bozulan kodu...\\.\\.\\>\\n\\@niko2 Galiba hepsini geri getiriyor."
+
+msgid "@niko6 That must've been why the squares were going away, \\p..."
+msgstr "@niko6 Demek kareler o yüzden kayboluyordu, \\p..."
+
+msgid "@niko2 And... it's why you're here, miss!"
+msgstr "@niko2 Bir de... o yüzden buradasınız!"
+
+msgid "@niko_speak I think the World Machine was able to recover your code, too...!"
+msgstr "@niko_speak Dünya Makinesi sizin kodunuzu da geri getirebildi galiba...!"
+
+msgid "@silver2 [World... Machine, huh...]"
+msgstr "@silver2 [Dünya... Makinesi, heh...]"
+
+msgid "@niko2 Oh... I'm not sure if I should tell you this, but..."
+msgstr "@niko2 Aa... Size söylemem doğru olur mu, bilmiyorum ama..."
+
+msgid "@silver2 [...What's that in the distance?]"
+msgstr "@silver2 [...Uzaktaki de ne?]"
+
+msgid "@silver [It... looks like a few more people are showing up.]"
+msgstr "@silver [Galiba... birkaç kişi daha geliyor.]"
+
+msgid "@niko_pancakes Oh!!!"
+msgstr "@niko_pancakes Ah!!!"
+
+msgid "@silver2 [Are they... people you know?]"
+msgstr "@silver2 [Onlar... tanıdığın kişiler mi?]"
+
+msgid "@niko It's... \\.\\.a bit too far to tell."
+msgstr "@niko Biraz... \\.\\.uzak. Buradan seçemiyorum."
+
+msgid "@niko_speak Come on, \\p, let's go take a closer look!"
+msgstr "@niko_speak Hadi, \\p, daha yakından bakalım!"
+
+msgid "@rowbot [THE HEAD ENGINEER CAN HELP ME DO NOT WORRY.]"
+msgstr "@rowbot [ENDİŞE ETME. BAŞMÜHENDİS BANA YARDIM EDEBİLİR.]"
+
+msgid "@niko Alright..."
+msgstr "@niko Peki..."
+
+msgid "@rowbot [HELLO.]"
+msgstr "@rowbot [MERHABA.]"
+
+msgid "@niko Hi!"
+msgstr "@niko Selam!"
+
+msgid "@rowbot [I...\\.\\. CANNOT MOVE.]"
+msgstr "@rowbot [BEN...\\.\\. KIPIRDAYAMIYORUM.]"
+
+msgid "@niko2 Oh, yeah..."
+msgstr "@niko2 Ah, evet..."
+
+msgid "@niko_eyeclosed I guess there's no water here..."
+msgstr "@niko_eyeclosed Sanırım burada su yok..."
+
+msgid "@rowbot [IT'S FINE.]"
+msgstr "@rowbot [SORUN DEĞİL.]"
+
+msgid "@rowbot [THE HEAD ENGINEER CAN HELP ME LATER.]"
+msgstr "@rowbot [BAŞMÜHENDİS BANA SONRA YARDIM EDEBİLİR.]"
+
+msgid "@green_gatekeeper [Off you go, messiah...]"
+msgstr "@green_gatekeeper [Hadi, yoluna devam et, Mesih...]"
+
+msgid "@red_gatekeeper [Off you go, messiah...]"
+msgstr "@red_gatekeeper [Hadi, yoluna devam et, Mesih...]"
+
+msgid "@alula_pout I guess... you're leaving us now?"
+msgstr "@alula_pout Galiba... artık gidiyorsun?"
+
+msgid "@calamus_smile We're glad we met you, Niko!"
+msgstr "@calamus_smile Seninle tanıştığımıza sevindik, Niko!"
+
+msgid "@niko_speak Same!"
+msgstr "@niko_speak Ben de!"
+
+msgid "@alula_gasp Niko!!"
+msgstr "@alula_gasp Niko!!"
+
+msgid "@alula_gasp You're okay too!"
+msgstr "@alula_gasp Sen de iyisin!"
+
+msgid "@niko2 Did you guys just get here?"
+msgstr "@niko2 Daha şimdi mi geldiniz?"
+
+msgid "@calamus I... think so?"
+msgstr "@calamus Sanırım... öyle?"
+
+msgid "@calamus_sad The squares started multiplying around the island after you guys left..."
+msgstr "@calamus_sad Siz gittikten sonra adanın etrafındaki kareler çoğalmaya başladı..."
+
+msgid "@alula_oh It was so freaky!"
+msgstr "@alula_oh Çok acayipti!"
+
+msgid "@alula_oh I fell right into a bunch of em!"
+msgstr "@alula_oh Bir sürü karenin tam ortasına düştüm!"
+
+msgid "@alula_oh Calamus tried to save me, and then..."
+msgstr "@alula_oh Calamus beni kurtarmaya çalıştı, sonra da..."
+
+msgid "@calamus We... both ended up in this room."
+msgstr "@calamus Biz... ikimiz de buraya geldik."
+
+msgid "@calamus_heh Biggest scare of my life, for sure..."
+msgstr "@calamus_heh Ömrümde böyle korkmadım..."
+
+msgid "@niko2 Ooh..."
+msgstr "@niko2 Ooo..."
+
+msgid "@calamus Say, what is this place?"
+msgstr "@calamus Burası da neresi?"
+
+msgid "@alula_gasp Are we in limboooooo?"
+msgstr "@alula_gasp Araaafta mıyız?"
+
+msgid "@calamus_heh Alula! \\>We're not dead!"
+msgstr "@calamus_heh Alula! \\>Biz ölmedik!"
+
+msgid "@calamus_shame ...wait, \\.\\.are we?"
+msgstr "@calamus_shame ...Dur,\\.\\. öldük mü?"
+
+msgid "@niko_speak No no, you're fine!"
+msgstr "@niko_speak Yok yok, sorun yok!"
+
+msgid "@niko Everyone in this room is fine!"
+msgstr "@niko Bu odada herkes iyi!"
+
+msgid "@niko_speak You'll be able to go back home soon..."
+msgstr "@niko_speak Eve dönmeye az kaldı..."
+
+msgid "@alula_gasp That's even better than limbo!"
+msgstr "@alula_gasp Burası Araf'tan bile güzel!"
+
+msgid "@niko_what Good...\\.\\. \\>\\@niko_what2 question."
+msgstr "@niko_what Güzel...\\.\\.\\> \\@niko_what2 soru."
+
+msgid "@niko6 (hey \\p are they gonna be okay?)"
+msgstr "@niko6 (Şey, \\p, iyi olacaklar mı?)"
+
+msgid "[\"They're fine, Niko.\"]"
+msgstr "[\"Onlar iyi, Niko.\"]"
+
+msgid "[\"Everyone is fine.\"]"
+msgstr "[\"Herkes iyi.\"]"
+
+msgid "[\"The World Machine...\"]"
+msgstr "[\"Dünya Makinesi...\"]"
+
+msgid "[\"...will send them home soon.\"]"
+msgstr "[\"...birazdan onları eve gönderecek.\"]"
+
+msgid "@niko_speak Oh!"
+msgstr "@niko_speak Ah!"
+
+msgid "@niko_speak Well, \\p says you're not dead!"
+msgstr "@niko_speak Bak, \\p öyle olmadığını söylüyor!"
+
+msgid "@calamus_sad Phew."
+msgstr "@calamus_sad Oh be."
+
+msgid "@niko They also said you'll be able to go back to your home very soon!"
+msgstr "@niko Ayrıca çok yakında evinize geri dönebileceğinizi söyledi!"
+
+msgid "T.C."
+msgstr "T.C."
+
+msgid "Spanish Proofreader"
+msgstr "İspanyolca Düzeltmen"
+
+msgid "2016 Build Testers:"
+msgstr "2016 Sürümü Test Ekibi:"
+
+msgid "@silver [Off you go, now...]"
+msgstr "@silver [Hadi, artık yoluna devam et...]"
+
+msgid "@niko So, um... \\>\\@niko5 You..."
+msgstr "@niko Yani, ee...\\> \\@niko5 Siz..."
+
+msgid "@silver [Silver.]"
+msgstr "@silver [Silver.]"
+
+msgid "@silver_eyeclosed [I don't believe I've ever actually properly introduced myself.\\>\\nSorry for that.]"
+msgstr "@silver_eyeclosed [Galiba kendimi hiç doğru dürüst tanıtmadım.\\>\\nKusura bakma.]"
+
+msgid "@niko It's fine!"
+msgstr "@niko Sorun değil!"
+
+msgid "@niko_speak I'm Niko, by the way!"
+msgstr "@niko_speak Bu arada, ben Niko!"
+
+msgid "@niko_83c It's... \\.\\.nice to meet you?"
+msgstr "@niko_83c Tanıştığımıza...\\.\\. memnun oldum?"
+
+msgid "@silver [Nice to meet you, too.]"
+msgstr "@silver [Ben de memnun oldum.]"
+
+msgid "Matthew Martinez"
+msgstr "Matthew Martinez"
+
+msgid "OneShot Console Version Translations"
+msgstr "OneShot Konsol Sürümü Çevirileri"
+
+msgid "Maize and George's designs:"
+msgstr "Maize ve George'un tasarımları:"
+
+msgid "Albatrosssoup"
+msgstr "Albatrosssoup"
+
+msgid "Ame"
+msgstr "Ame"
+
+msgid "Luc"
+msgstr "Luc"
+
+msgid "Japanese Translation, LQA"
+msgstr "Japonca Çeviri ve Dil Testi"
+
+msgid "Jason Black"
+msgstr "Jason Black"
+
+msgid "@proto2 [...]"
+msgstr "@proto2 [...]"
+
+msgid "@proto2b [Thank you for everything, Niko.]"
+msgstr "@proto2b [Her şey için teşekkürler, Niko.]"
+
+msgid "@niko_speak So... do you like being a robot?"
+msgstr "@niko_speak Yani... robot olmayı seviyor musun?"
+
+msgid "@proto1 [Um.]"
+msgstr "@proto1 [Şey.]"
+
+msgid "@proto2 [Why this, all of a sudden?]"
+msgstr "@proto2 [Neden birdenbire sordun?]"
+
+msgid "@niko2 Well, I'm gonna leave soon, so I just wanted to ask one more question!"
+msgstr "@niko2 Birazdan gideceğim de son bir şey sorayım dedim!"
+
+msgid "@niko_eyeclosed There aren't many robots in my home world..."
+msgstr "@niko_eyeclosed Benim dünyamda çok fazla robot yok..."
+
+msgid "@proto2 [Ah.]"
+msgstr "@proto2 [Aa.]"
+
+msgid "@proto2b [It's... nice.]"
+msgstr "@proto2b [Güzel... bir şey.]"
+
+msgid "@cedric_smile I suppose it's alright!"
+msgstr "@cedric_smile Bence güzel!"
+
+msgid "@rue_smile Haha, that's a tough question, Niko!"
+msgstr "@rue_smile Haha, zor soru, Niko!"
+
+msgid "@rue_smile I mean...\\.\\. do you like being a person?"
+msgstr "@rue_smile Mesela...\\.\\. sen insan olmayı seviyor musun?"
+
+msgid "@niko_speak Of course!"
+msgstr "@niko_speak Tabii ki!"
+
+msgid "@niko2 ..."
+msgstr "@niko2 ..."
+
+msgid "@niko_what Wait.\\>\\nWhy did you two answer my robot question too?"
+msgstr "@niko_what Dur bir dakika.\\>\\nRobot olmayı sorduğumda siz ikiniz niye cevap verdiniz?"
+
+msgid "@cedric2 ..."
+msgstr "@cedric2 ..."
+
+msgid "@rue_talk ..."
+msgstr "@rue_talk ..."
+
+msgid "@rue_smile Don't worry about it!"
+msgstr "@rue_smile Boş ver!"
+
+msgid "@proto2 [...In the end, the World Machine was starting to create its own code.]"
+msgstr "@proto2 [...Sonunda Dünya Makinesi kendi kodunu yazmaya başladı.]"
+
+msgid "@proto1c [Going above and beyond its programming, not as the result of error, but as a conscious choice on the part of the machine...]"
+msgstr "@proto1c [Programının sınırlarını aşmaya başladı. Bu bir hata değildi. Makinenin kendi kararıydı...]"
+
+msgid "@proto1b [...Being able to generate its own path forward.]"
+msgstr "@proto1b [...Kendi yolunu çizebilmek.]"
+
+msgid "@proto2b [That's...\\.\\. what being tamed is all about.]"
+msgstr "@proto2b [Evcilleşmek de tam olarak...\\.\\. böyle bir şey.]"
+
+msgid "@cedric_smile I couldn't have said it better myself."
+msgstr "@cedric_smile Bundan daha iyi anlatamazdım."
+
+msgid "Alexander McCaskey"
+msgstr "Alexander McCaskey"
+
+msgid "French Translation"
+msgstr "Fransızca Çeviri"
+
+msgid "Stanhoff"
+msgstr "Stanhoff"
+
+msgid "DANGEN Entertainment"
+msgstr "DANGEN Entertainment"
+
+msgid "@maize_smile2 Off you go, now..."
+msgstr "@maize_smile2 Şimdi gitmelisin..."
+
+msgid "@maize_smile2 Hello, messiah..."
+msgstr "@maize_smile2 Merhaba, Mesih..."
+
+msgid "@niko_shock ...Plant lady? But I thought you..."
+msgstr "@niko_shock ...Bitki hanım? Ama ben sandım ki siz..."
+
+msgid "@niko_distressed2 I thought you..."
+msgstr "@niko_distressed2 Sanmıştım ki..."
+
+msgid "@niko_eyeclosed It wasn't even squares that did it..."
+msgstr "@niko_eyeclosed Bunu yapan kareler bile değildi..."
+
+msgid "@maize ....."
+msgstr "@maize ....."
+
+msgid "@maize_smile2 .....no."
+msgstr "@maize_smile2 .....Hayır."
+
+msgid "@maize_smile2 I just...\\.\\. wanted to see you both again."
+msgstr "@maize_smile2 Sadece...\\.\\. ikinizi yeniden görmek istedim."
+
+msgid "@maize_smile2 I just wanted to say... \\.\\.thank you..."
+msgstr "@maize_smile2 Sadece... \\.\\.teşekkür etmek istedim..."
+
+msgid "Korean Translation"
+msgstr "Korece Çeviri"
+
+msgid "SinNoAria"
+msgstr "SinNoAria"
+
+msgid "CEO"
+msgstr "Genel Müdür"
+
+msgid "Sakura Yamaguchi"
+msgstr "Sakura Yamaguchi"
+
+msgid "Soundtrack:"
+msgstr "Oyun Müzikleri:"
+
+msgid "Kitsiinabox"
+msgstr "Kitsiinabox"
+
+msgid "Systems Programming:"
+msgstr "Sistem Programlama:"
+
+msgid "Omer Oztas"
+msgstr "Omer Oztas"
+
+msgid "COO"
+msgstr "Operasyon Yöneticisi"
+
+msgid "Spanish LQA"
+msgstr "İspanyolca Dil Testi"
+
+msgid "DolphinsAreEvil"
+msgstr "DolphinsAreEvil"
+
+msgid "Special Thanks:"
+msgstr "Özel Teşekkürler:"
+
+msgid "So-jung Jung"
+msgstr "So-jung Jung"
+
+msgid "Max Harvey"
+msgstr "Max Harvey"
+
+msgid "Additional tracks:"
+msgstr "Ek Müzikler:"
+
+msgid "Japanese Proofreading"
+msgstr "Japonca Düzeltme"
+
+msgid "TangyOranges"
+msgstr "TangyOranges"
+
+msgid "French Proofreader"
+msgstr "Fransızca Düzeltmen"
+
+msgid "Redoplus"
+msgstr "Redoplus"
+
+msgid "Dan Stern"
+msgstr "Dan Stern"
+
+msgid "ZeroGuilt"
+msgstr "ZeroGuilt"
+
+msgid "Korean Proofreading, LQA"
+msgstr "Korece Düzeltme ve Dil Testi"
+
+msgid "Saniblues"
+msgstr "Saniblues"
+
+msgid "@cedric_talk \\p.... Niko...."
+msgstr "@cedric_talk \\p.... Niko...."
+
+msgid "@cedric_smile We are forever in your debt."
+msgstr "@cedric_smile Size sonsuza dek minnettarız."
+
+msgid "@niko_speak I'm glad we could help!"
+msgstr "@niko_speak Yardım edebildiğimize sevindim!"
+
+msgid "@cedric_smile Looks like you managed to do it!"
+msgstr "@cedric_smile Demek başardınız!"
+
+msgid "@rue_smile You managed to tame the World Machine, Niko!"
+msgstr "@rue_smile Dünya Makinesi'ni evcilleştirmeyi başardın, Niko!"
+
+msgid "@niko2 I... feel like the World Machine has been tamed this whole time."
+msgstr "@niko2 Bence... Dünya Makinesi başından beri evcilleşmişti."
+
+msgid "@niko6 ...Just by \\p and I being here."
+msgstr "@niko6 ...Sırf \\p ile ben burada olduğumuz için."
+
+msgid "@niko_eyeclosed We... did spend a lot of time here, after all."
+msgstr "@niko_eyeclosed Burada... az vakit geçirmedik sonuçta."
+
+msgid "@niko2 Both of us...\\.\\. never really stopped believing in this world."
+msgstr "@niko2 İkimiz de...\\.\\. bu dünyaya inanmaktan hiç vazgeçmedik."
+
+msgid "@niko_eyeclosed The World Machine just needed to realize that, I guess..."
+msgstr "@niko_eyeclosed Sanırım Dünya Makinesi'nin bunu fark etmesi gerekiyordu..."
+
+msgid "@rue That... \\>\\@rue_talk Sounds like a possibility..."
+msgstr "@rue Bu...\\> \\@rue_talk mümkün..."
+
+msgid "@proto2b [...or not.]"
+msgstr "@proto2b [...Ya da olmayabilir.]"
+
+msgid "@niko_eyeclosed Well, just throwing that idea out there!"
+msgstr "@niko_eyeclosed Yani, benimki bir tahmin!"
+
+msgid "Console build Testers:"
+msgstr "Konsol Sürümü Test Ekibi:"
+
+msgid "Yoshiki Kono"
+msgstr "Yoshiki Kono"
+
+msgid "Developer Relations"
+msgstr "Geliştirici İlişkileri"
+
+msgid "Mraof"
+msgstr "Mraof"
+
+msgid "Mohamed Khabatou"
+msgstr "Mohamed Khabatou"
+
+msgid "Noxid"
+msgstr "Noxid"
+
+msgid "@plight_2 Off you go, I guess...."
+msgstr "@plight_2 Artık gidebilirsin, sanırım...."
+
+msgid "@plight_shock It's you!"
+msgstr "@plight_shock Aa, sen!"
+
+msgid "@plight_sigh Glad to see you in one piece..."
+msgstr "@plight_sigh Seni sapasağlam görmek güzel..."
+
+msgid "@niko_speak Glad to see you're ok, too!\\>\\n\\@niko5 After the whole elevator thing."
+msgstr "@niko_speak Ben de iyi olmana sevindim!\\>\\n\\@niko5 Şu asansör olayından sonra yani."
+
+msgid "@plight_worry That was uh...\\>\\nThat was the most awkward elevator ride I've been through."
+msgstr "@plight_worry O iş, şey...\\>\\nHayatımın en tuhaf asansör yolculuğuydu."
+
+msgid "@plight_why ...and by \"awkward\" I mean terrible bad awful the absolute worst."
+msgstr "@plight_why ...Tuhaf derken korkunçtu, berbattı, daha kötüsü olamazdı."
+
+msgid "@plight_worry The squares like, started leaking into the room, right?"
+msgstr "@plight_worry Kareler içeri sızmaya başladı ya, hani?"
+
+msgid "@plight_worry2 And I was trapped like a rat."
+msgstr "@plight_worry2 Ben de kapana kısıldım."
+
+msgid "@plight_worry And they just kept filling in the room faster, right..."
+msgstr "@plight_worry Odayı gitgide daha hızlı dolduruyorlardı..."
+
+msgid "@plight_worry ..."
+msgstr "@plight_worry ..."
+
+msgid "@plight_wtf ...AM I DEAD!?"
+msgstr "@plight_wtf ...BEN ÖLDÜM MÜ?!"
+
+msgid "@plight_sigh Oh thank goodness gracious."
+msgstr "@plight_sigh Oh, çok şükür."
+
+msgid "@plight_worry I can't work when I'm dead!"
+msgstr "@plight_worry Ölürsem nasıl çalışırım?!"
+
+msgid "@niko6 (...\\p, IS he?)"
+msgstr "@niko6 (...\\p, GERÇEKTEN iyi mi?)"
+
+msgid "[\"He's fine, Niko\"]"
+msgstr "[\"İyi, Niko.\"]"
+
+msgid "[\"Everyone here is fine.\"]"
+msgstr "[\"Burada herkes iyi.\"]"
+
+msgid "@niko They said you'll be able to go back to your home very soon!"
+msgstr "@niko Çok yakında evine dönebilecekmişsin!"
+
+msgid "Robin \"Rezllen\" Crew"
+msgstr "Robin \"Rezllen\" Crew"
+
+msgid "Localization Manager"
+msgstr "Yerelleştirme Yöneticisi"
+
+msgid "Story (Mechanics Concept):"
+msgstr "Hikâye (Oyun Mekanikleri Fikri):"
+
+msgid "Nekkowe"
+msgstr "Nekkowe"
+
+msgid "Paul Kim"
+msgstr "Paul Kim"
+
+msgid "Gaming Quality Works"
+msgstr "Gaming Quality Works"
+
+msgid "Seo-Mi Ha"
+msgstr "Seo-Mi Ha"
+
+msgid "Sauraen"
+msgstr "Sauraen"
+
+msgid "@rue_smile Thank you for everything, Niko."
+msgstr "@rue_smile Her şey için sağ ol, Niko."
+
+msgid "@rue_sad We'll miss you."
+msgstr "@rue_sad Seni özleyeceğiz."
+
+msgid "@rue This path leads to the summit of the tower."
+msgstr "@rue Bu yol Kule'nin zirvesine çıkıyor."
+
+msgid "@rue You... \\.\\.already know what to expect, right?"
+msgstr "@rue Seni orada neyin beklediğini... \\.\\.zaten biliyorsun, değil mi?"
+
+msgid "@niko Mhm..."
+msgstr "@niko Hı hı..."
+
+msgid "@niko2 It's the glass room, right?"
+msgstr "@niko2 Cam oda, değil mi?"
+
+msgid "@rue_smile That's it!"
+msgstr "@rue_smile Aynen öyle!"
+
+msgid "@rue You can go through this portal when you are ready."
+msgstr "@rue Hazır olduğunda bu geçitten geçebilirsin."
+
+msgid "@rue Goodbye, Niko."
+msgstr "@rue Hoşça kal, Niko."
+
+msgid "Hiino"
+msgstr "Hiino"
+
+msgid "Carrick Lomas"
+msgstr "Carrick Lomas"
+
+msgid "M3ltd0wn"
+msgstr "M3ltd0wn"
+
+msgid "Thank you for playing."
+msgstr "Oynadığın için teşekkürler."
+
+msgid "QA Manager"
+msgstr "Test Yöneticisi"
+
+msgid "French LQA"
+msgstr "Fransızca Dil Testi"
+
+msgid "Kalkie"
+msgstr "Kalkie"
+
+msgid "Laurie DeNicola"
+msgstr "Laurie DeNicola"
+
+msgid "Dan Luffey"
+msgstr "Dan Luffey"
+
+msgid "Story and Worldbuilding:"
+msgstr "Hikâye ve Dünya Tasarımı:"
+
+msgid "Solstice Testers:"
+msgstr "Solstice Test Ekibi:"
+
+msgid "Cyzoran"
+msgstr "Cyzoran"
+
+msgid "Brazilian Portuguese Translation"
+msgstr "Brezilya Portekizcesi Çeviri"
+
+msgid "Testers of Original OneShot:"
+msgstr "İlk OneShot'ın Test Ekibi:"
+
+msgid "durrbill"
+msgstr "durrbill"
+
+msgid " "
+msgstr " "
+

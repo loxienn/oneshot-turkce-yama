@@ -1,0 +1,72 @@
+msgid "default=The World Machine"
+msgstr "Dünya Makinesi"
+
+msgid "barrens=Barrens Craters"
+msgstr "Çorak Topraklar'ın kraterleri"
+
+msgid "glen=Glen Shoreline"
+msgstr "Vadi kıyısı"
+
+msgid "refuge=Refuge Cityscape"
+msgstr "Sığınak manzarası"
+
+msgid "niko=Messiah"
+msgstr "Mesih"
+
+msgid "title=My Burden is Light"
+msgstr "Yüküm Işık"
+
+msgid "planet=Asteroid"
+msgstr "Asteroit"
+
+msgid "black=Blank"
+msgstr "Boş"
+
+msgid "lamp=Outpost"
+msgstr "Karakol"
+
+msgid "factory=Factory"
+msgstr "Fabrika"
+
+msgid "navigate=Navigate"
+msgstr "Yolunu Bul"
+
+msgid "courtyard=Courtyard"
+msgstr "Avlu"
+
+msgid "ruins=Calamus and Alula"
+msgstr "Calamus ve Alula"
+
+msgid "catwalks=Catwalks"
+msgstr "Dar geçitler"
+
+msgid "lamplighter=Lamplighter"
+msgstr "Fenerci"
+
+msgid "cafe=Café"
+msgstr "Kafe"
+
+msgid "library=Library Stroll"
+msgstr "Kütüphane Gezintisi"
+
+msgid "secret=Secret RAM Club"
+msgstr "Gizli RAM Kulübü"
+
+msgid "tower=Tower"
+msgstr "Kule"
+
+msgid "plant=Maize"
+msgstr "Maize"
+
+msgid "minecart=Prophets"
+msgstr "Kâhinler"
+
+msgid "siblings=Memory"
+msgstr "Anı"
+
+msgid "world_machine=Reflection"
+msgstr "Yansıma"
+
+msgid "from_niko=From Niko"
+msgstr "Niko'dan"
+

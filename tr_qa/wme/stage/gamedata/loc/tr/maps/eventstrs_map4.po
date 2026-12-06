@@ -1,0 +1,51 @@
+msgid "@ed [The wood in the fireplace looks like it was never used.]"
+msgstr "@ed [Şöminedeki odun hiç kullanılmamış gibi görünüyor.]"
+
+msgid "@ed [Perhaps it could be \\c[6]lit\\c[0].]"
+msgstr "@ed [Belki odunlar \\c[6]tutuşturulabilir\\c[0].]"
+
+msgid "@ed [The \\c[6]flames\\c[0] are dim but comforting.]"
+msgstr "@ed [Bu \\c[6]alevler\\c[0] soluk ama rahatlatıcı.]"
+
+msgid "@niko_speak Helloooo?\\>\\n\\@niko ...anyone?"
+msgstr "@niko_speak Merhabaaa?\\>\\n\\@niko ...Kimse var mı?"
+
+msgid "@ed [The sink won't turn on.]"
+msgstr "@ed [Musluktan su gelmiyor.]"
+
+msgid "@ed [Something on the ground glimmers in the firelight.]"
+msgstr "@ed [Yerdeki bir şey ateş ışığında parıldıyor.]"
+
+msgid "@ed [It appears to be a small metallic object,\\nwedged into a crack in the floor.]"
+msgstr "@ed [Döşemedeki çatlağa sıkışmış\\nküçük, metal bir şeye benziyor.]"
+
+msgid "@ed [Niko digs it out.]"
+msgstr "@ed [Niko onu çatlağın içinden çıkarıyor.]"
+
+msgid "@ed [The refrigerator is empty.]"
+msgstr "@ed [Buzdolabı boş.]"
+
+msgid "@ed [Inside the refrigerator is a \\c[2]bottle of alcohol\\c[0].]"
+msgstr "@ed [Buzdolabının içinde bir \\c[2]şişe alkol\\c[0] var.]"
+
+msgid "@ed [Niko takes it.]"
+msgstr "@ed [Niko onu alıyor.]"
+
+msgid "@ed [Niko readies the branch...]"
+msgstr "@ed [Niko dalı hazırlıyor...]"
+
+msgid "@ed [It doesn't manage to light.]"
+msgstr "@ed [Dal tutuşmuyor.]"
+
+msgid "@niko_speak Ah!"
+msgstr "@niko_speak Aa!"
+
+msgid "@ed [The TV gives off a dangerous-looking \\c[3]spark\\c[0].]"
+msgstr "@ed [Televizyondan tehlikeli bir \\c[3]kıvılcım\\c[0] sıçrıyor.]"
+
+msgid "@ed [Just a table.]"
+msgstr "@ed [Sadece bir masa.]"
+
+msgid "@ed [Just a chair.]"
+msgstr "@ed [Sadece bir sandalye.]"
+

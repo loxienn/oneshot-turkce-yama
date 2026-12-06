@@ -1,0 +1,24 @@
+msgid "@silver [Wait!]"
+msgstr "@silver [Bekle!]"
+
+msgid "@silver [I saw you heading towards this direction.]"
+msgstr "@silver [Bu tarafa gittiğini gördüm.]"
+
+msgid "@silver [The mines have been abandoned for a long time, I cannot guarantee that it's safe.]"
+msgstr "@silver [Madenler uzun zamandır terk edilmiş. Güvenli olduğunu garanti edemem.]"
+
+msgid "@silver [If you must enter it, it is my duty to accompany you at least once.]"
+msgstr "@silver [Girmek zorundaysan en az bir kez sana eşlik etmek görevim.]"
+
+msgid "@niko Oh, thanks!"
+msgstr "@niko Ah, teşekkürler!"
+
+msgid "@niko The entrance is roped off...\\>\\n\\@niko_speak And there's a sign here:"
+msgstr "@niko Girişi iple çevirmişler...\\>\\n\\@niko_speak Şurada bir tabela var:"
+
+msgid "$WARNING:\\nAuthorized personnel only!\\n\\nVisitors must see the Head Engineer for permission to enter the mines."
+msgstr "$UYARI:\\nYalnızca yetkili personel girebilir!\\n\\nZiyaretçiler madene girmeden önce başmühendisten izin almalıdır."
+
+msgid "@niko I guess we should find the Head Engineer..."
+msgstr "@niko Başmühendisi bulmamız gerekecek galiba..."
+

@@ -1,0 +1,6 @@
+msgid "@niko I can see a green glow in the distance."
+msgstr "@niko Uzaklarda yeşil bir parıltı görebiliyorum."
+
+msgid "@ed [The horizon glows a faint green.]"
+msgstr "@ed [Ufukta soluk yeşil bir ışık var.]"
+

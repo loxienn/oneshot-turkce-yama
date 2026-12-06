@@ -1,0 +1,9 @@
+msgid "@niko_huh ..."
+msgstr "@niko_huh ..."
+
+msgid "@niko_huh ...yeah let's get outta here."
+msgstr "@niko_huh ...hadi buradan çıkıp gidelim."
+
+msgid "@niko_what2 Let's never speak of this again."
+msgstr "@niko_what2 Bundan bir daha bahsetmeyelim."
+

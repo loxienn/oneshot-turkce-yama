@@ -1,0 +1,135 @@
+msgid "@ed [I... do not recognize this place in the protocol.]"
+msgstr "@ed [Ben... protokolde böyle bir yer tanımıyorum.]"
+
+msgid "@ed [This...]"
+msgstr "@ed [Bu...]"
+
+msgid "@ed [This isn't what I'm supposed to be showing you at all!]"
+msgstr "@ed [Sana göstermem gereken şey hiç de bu değil!]"
+
+msgid "@ed [How did you get here?]"
+msgstr "@ed [Buraya nasıl geldin?]"
+
+msgid "@ed [...I can only think of one person.]"
+msgstr "@ed [...Aklıma sadece bir kişi geliyor.]"
+
+msgid "@ed [He... contacted you?]"
+msgstr "@ed [O... seninle iletişim mi kurdu?]"
+
+msgid "@ed [How long has he been... doing this?]"
+msgstr "@ed [Ne kadar süredir... bunu yapıyor?]"
+
+msgid "@ed [...]"
+msgstr "@ed [...]"
+
+msgid "@ed [...it doesn't matter at this point.]"
+msgstr "@ed [...artık bir önemi yok.]"
+
+msgid "@ed [You are going out of bounds.]"
+msgstr "@ed [Sınırların dışına çıkıyorsun.]"
+
+msgid "@ed [You should turn back. Please turn back.]"
+msgstr "@ed [Geri dönmelisin. Lütfen geri dön.]"
+
+msgid "@ed [Bad things are going to happen.]"
+msgstr "@ed [Kötü şeyler olacak.]"
+
+msgid "@ed [Very bad things.]"
+msgstr "@ed [Çok kötü şeyler.]"
+
+msgid "@ed [At this rate, Niko will be in danger.]"
+msgstr "@ed [Böyle giderse Niko tehlikeye girecek.]"
+
+msgid "@ed [Please turn back.]"
+msgstr "@ed [Lütfen geri dön.]"
+
+msgid "@silver [Let's go.]"
+msgstr "@silver [Haydi gidelim.]"
+
+msgid "@silver [What's wrong?\\>\\nDo you want to head back?]"
+msgstr "@silver [Sorun ne?\\>\\nGeri gitmek mi istiyorsun?]"
+
+msgid "@niko I have a weird feeling about this..."
+msgstr "@niko İçimde tuhaf bir his var..."
+
+msgid "@niko_speak What do you think, \\p?\\>\\nShould we head back?"
+msgstr "@niko_speak Ne diyorsun, \\p?\\>\\nGeri dönmeli miyiz?"
+
+msgid "[\"Let's head back\", \"Continue into the mines\"]"
+msgstr "[\"Haydi geri gidelim\", \"Madenlere doğru devam edelim\"]"
+
+msgid "@niko \\p says we should go back."
+msgstr "@niko \\p geri dönmemiz gerektiğini söylüyor."
+
+msgid "@silver [Alright.]"
+msgstr "@silver [Peki.]"
+
+msgid "@ed [So you've chosen to listen.]"
+msgstr "@ed [Sözümü dinlemeyi seçtin.]"
+
+msgid "@ed [Good.]"
+msgstr "@ed [Güzel.]"
+
+msgid "@ed [There won't be any more trouble, then.]"
+msgstr "@ed [Öyleyse daha fazla sorun çıkmayacak.]"
+
+msgid "@niko Wait...\\>\\n\\@niko_speak Where did the minecart go?"
+msgstr "@niko Bekle...\\>\\n\\@niko_speak Vagon nereye gitti?"
+
+msgid "@niko \\p says we should keep going."
+msgstr "@niko \\p devam etmemiz gerektiğini söylüyor."
+
+msgid "@silver [Sounds good.]"
+msgstr "@silver [Olur.]"
+
+msgid "@niko_distressed Oh..."
+msgstr "@niko_distressed Ah..."
+
+msgid "@silver [Hm...? \\.\\.What's wrong?]"
+msgstr "@silver [Hm...? \\.\\.Sorun ne?]"
+
+msgid "@niko_distressed I..."
+msgstr "@niko_distressed Ben..."
+
+msgid "@niko_eyeclosed ...I have a bad feeling about this, all of a sudden..."
+msgstr "@niko_eyeclosed ...birden içime kötü bir his doğdu..."
+
+msgid "@niko_distressed2 Feels like I should... not be here..."
+msgstr "@niko_distressed2 Sanki... burada olmamam gerekiyormuş gibi..."
+
+msgid "@silver2 [Ah.]"
+msgstr "@silver2 [Aa.]"
+
+msgid "@silver [Do you want to head back, then?]"
+msgstr "@silver [Öyleyse geri gitmek ister misin?]"
+
+msgid "@niko_eyeclosed I... don't know..."
+msgstr "@niko_eyeclosed Ben... bilmiyorum..."
+
+msgid "@niko2 What do you think, \\p?\\>\\nShould we head back?"
+msgstr "@niko2 Ne düşünüyorsun, \\p?\\>\\nGeri dönmeli miyiz?"
+
+msgid "[\"Let's head back\", \"Continue forward\"]"
+msgstr "[\"Haydi geri gidelim\", \"İlerlemeye devam edelim\"]"
+
+msgid "@silver2 [Oh, alright.]"
+msgstr "@silver2 [Ah, peki.]"
+
+msgid "@ed [You... listened.]"
+msgstr "@ed [Sen... beni dinledin.]"
+
+msgid "@ed [I don't think there will be any more trouble.]"
+msgstr "@ed [Artık başka bir sorun olacağını sanmıyorum.]"
+
+msgid "@ed [Come on. Let's return to the protocol.]"
+msgstr "@ed [Haydi gel. Protokole geri dönelim.]"
+
+msgid "@niko Wait...\\>\\n\\@niko2 Where did the minecart go?"
+msgstr "@niko Bekle...\\>\\n\\@niko2 Vagon nereye gitti?"
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko Guess we should get going, \\p."
+msgstr "@niko Galiba devam etmeliyiz, \\p."
+

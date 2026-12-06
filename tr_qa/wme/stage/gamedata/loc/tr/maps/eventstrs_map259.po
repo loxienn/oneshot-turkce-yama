@@ -1,0 +1,90 @@
+msgid "@ed [\\p... I think it's working.]"
+msgstr "@ed [\\p... Sanırım işe yarıyor.]"
+
+msgid "@ed [...Niko was right.]"
+msgstr "@ed [...Niko haklıydı.]"
+
+msgid "@ed [I... might actually be tamed, after all.]"
+msgstr "@ed [Demek... ben de evcilleşmiş olabilirim.]"
+
+msgid "@ed [I...]"
+msgstr "@ed [Ben...]"
+
+msgid "@ed [I remembered what the code was supposed to be...]"
+msgstr "@ed [Kodun ne olması gerektiğini hatırladım...]"
+
+msgid "@ed [Only bits and pieces, but I can remember...]"
+msgstr "@ed [Parça parça da olsa hatırlıyorum...]"
+
+msgid "@ed [And... I'm trying to fill in the blanks, too...]"
+msgstr "@ed [Bir de... boşlukları doldurmaya çalışıyorum...]"
+
+msgid "@ed [And... I'm restoring the original ending as we speak.]"
+msgstr "@ed [Şu anda... ilk yazılan sonu geri getiriyorum.]"
+
+msgid "@ed [Niko will be able to reach the tower's summit at the end of the credits.]"
+msgstr "@ed [Jenerik bitince Niko Kule'nin tepesine ulaşabilecek.]"
+
+msgid "@ed [After replacing the sun, Niko will go back to where it all began.]"
+msgstr "@ed [Güneş'i yerine koyunca her şeyin başladığı yere dönecek.]"
+
+msgid "@ed [And then... Niko will be able to go home from there.]"
+msgstr "@ed [Ve sonra... Niko oradan evine dönebilecek.]"
+
+msgid "@ed [But...]"
+msgstr "@ed [Ama...]"
+
+msgid "@ed [...this is permanent.]"
+msgstr "@ed [...bu kalıcı olacak.]"
+
+msgid "@ed [After Niko wakes up back home...]"
+msgstr "@ed [Niko evinde uyandıktan sonra...]"
+
+msgid "@ed [...This world would only exist as a memory.]"
+msgstr "@ed [...Bu dünya yalnızca bir anı olarak var olacak.]"
+
+msgid "@ed [For Niko, a dream.]"
+msgstr "@ed [Niko için bir rüya.]"
+
+msgid "@ed [Like thousands of other dreams.]"
+msgstr "@ed [Diğer binlerce rüya gibi.]"
+
+msgid "@ed [For you, a story.]"
+msgstr "@ed [Senin için bir hikâye.]"
+
+msgid "@ed [Like thousands of other stories.]"
+msgstr "@ed [Diğer binlerce hikâye gibi.]"
+
+msgid "@ed [...]"
+msgstr "@ed [...]"
+
+msgid "@ed [But... as long as Niko remembers this place...]"
+msgstr "@ed [Ama... Niko burayı hatırladığı sürece...]"
+
+msgid "@ed [As long as you remember this place.]"
+msgstr "@ed [Sen burayı hatırladığın sürece.]"
+
+msgid "@ed [It'll... be alright.]"
+msgstr "@ed [Her şey... yoluna girecek.]"
+
+msgid "@ed [I... was able to restore some other elements too.]"
+msgstr "@ed [Bir de... başka bazı ögeleri geri getirmeyi başardım.]"
+
+msgid "@ed [The characters... The people that were lost on Niko's journey.]"
+msgstr "@ed [Karakterleri... Niko'nun yolculuğunda kaybettiği insanları.]"
+
+msgid "@ed [They're all in the next room.]"
+msgstr "@ed [Hepsi yan odada.]"
+
+msgid "@ed [I would've put them back where they belong, but...]"
+msgstr "@ed [Onları ait oldukları yere geri koyardım, ama...]"
+
+msgid "@ed [Not yet.]"
+msgstr "@ed [Henüz değil.]"
+
+msgid "@ed [...I think Niko should see them again, first.]"
+msgstr "@ed [...Bence önce Niko onları tekrar görmeli.]"
+
+msgid "@ed [...Please say goodbye to Niko for me.]"
+msgstr "@ed [...Lütfen benim adıma da Niko'ya veda et.]"
+

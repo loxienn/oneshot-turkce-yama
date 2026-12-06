@@ -1,0 +1,267 @@
+msgid "@niko Jars full of dried fish."
+msgstr "@niko Kurutulmuş balıklarla dolu kavanozlar."
+
+msgid "@niko Fireflies light up this room."
+msgstr "@niko Ateş böcekleri odayı aydınlatıyor."
+
+msgid "@niko It's a book with a clover on the cover."
+msgstr "@niko Kapağında yonca olan bir kitap."
+
+msgid "@calamus_heh I really need to finish this..."
+msgstr "@calamus_heh Bunu mutlaka bitirmem gerek..."
+
+msgid "@niko There's a clover symbol on the cover of this book."
+msgstr "@niko Kitabın kapağında yonca sembolü var."
+
+msgid "@niko_speak Hey! Just like-"
+msgstr "@niko_speak Aa! Tıpkı-"
+
+msgid "@calamus_speak Oh! My book!"
+msgstr "@calamus_speak Ah! Kitabım!"
+
+msgid "@calamus_shame Gosh, I still need to finish studying it..."
+msgstr "@calamus_shame Eyvah, buna çalışmayı bitirmem lazım..."
+
+msgid "@niko Oh?"
+msgstr "@niko Öyle mi?"
+
+msgid "@calamus My friend gave it to me for Solstice Day."
+msgstr "@calamus Arkadaşım bunu bana Gün Dönümü için vermişti."
+
+msgid "@calamus_speak He's the one who wrote it, actually!"
+msgstr "@calamus_speak Kitabı yazan da o zaten!"
+
+msgid "@calamus_smile He's also the one who taught me how to read!"
+msgstr "@calamus_smile Bana okumayı da o öğretti!"
+
+msgid "@niko_speak Oooh!"
+msgstr "@niko_speak Ooo!"
+
+msgid "@calamus_smile I have a few more of his books somewhere..."
+msgstr "@calamus_smile Bir yerlerde onun birkaç kitabı daha var..."
+
+msgid "@niko It's a jar full of worms!"
+msgstr "@niko Solucan dolu bir kavanoz!"
+
+msgid "@niko_speak It's a plush toy!"
+msgstr "@niko_speak Pelüş bir oyuncak!"
+
+msgid "@niko I have one at home too..."
+msgstr "@niko Benim de evde bir tane var..."
+
+msgid "@niko_83c But mine's an owl and not a fox!"
+msgstr "@niko_83c Ama benimkisi bir baykuş, tilki değil!"
+
+msgid "@alula My fox is named Ruby, by the way!"
+msgstr "@alula Tilkimin adı Ruby bu arada!"
+
+msgid "@alula_speak That's mine! \\>\\@alula Our friend gave it to me last year!"
+msgstr "@alula_speak Bu benim! \\>\\@alula Arkadaşımız bunu bana geçen yıl verdi!"
+
+msgid "@alula_gasp Yeah! He has a fox too!\\nAnd she can even talk!"
+msgstr "@alula_gasp Evet! Onun da tilkisi var!\\nHem konuşabiliyor!"
+
+msgid "@niko ...what?"
+msgstr "@niko ...Ne?"
+
+msgid "@alula_speak I know! I thought she was the coolest thing ever!"
+msgstr "@alula_speak Bilmez miyim! Tilkisi acayip havalı gelmişti!"
+
+msgid "@alula So he got me a fox plush for Solstice Day!"
+msgstr "@alula O yüzden bana Gün Dönümü'nde pelüş tilki aldı!"
+
+msgid "@niko_speak Oh! That's nice of him!"
+msgstr "@niko_speak Ah! Çok nazikmiş!"
+
+msgid "@alula_speak He's the best!"
+msgstr "@alula_speak Ondan iyisi yok!"
+
+msgid "@calamus_speak Oh, by the way, what happened to the sun?"
+msgstr "@calamus_speak Ah, bu arada, Güneş'e ne oldu?"
+
+msgid "@niko I lent it to someone in the ruins.\\>\\n\\@niko_eyeclosed She said she wanted to feel the sun again, before she..."
+msgstr "@niko Harabelerde birine ödünç verdim.\\>\\n\\@niko_eyeclosed Güneş'i bir daha hissetmek istediğini söyledi... gitmeden önce..."
+
+msgid "@calamus_speak Oh, you must be talking about Maize."
+msgstr "@calamus_speak Aa, Maize'den söz ediyorsun."
+
+msgid "@niko_speak Is that her name?"
+msgstr "@niko_speak Adı bu mu?"
+
+msgid "@calamus_speak She's a powerful plant spirit. She used to protect the Glen."
+msgstr "@calamus_speak Güçlü bir bitki ruhu. Eskiden Vadi'yi korurdu."
+
+msgid "@calamus_sad ...but once the sun died, her health rapidly deteriorated."
+msgstr "@calamus_sad ...Ama Güneş sönünce sağlığı hızla kötüleşti."
+
+msgid "@niko_eyeclosed Oh..."
+msgstr "@niko_eyeclosed Aa..."
+
+msgid "@calamus I'm glad you were able to find her in time."
+msgstr "@calamus Onu zamanında bulabildiğine sevindim."
+
+msgid "@niko_eyeclosed I think we might be already too late to save her..."
+msgstr "@niko_eyeclosed Onu kurtarmak için çok geç kaldık galiba..."
+
+msgid "@calamus_sad I know."
+msgstr "@calamus_sad Biliyorum."
+
+msgid "@calamus But I'm glad she got to see the sun again."
+msgstr "@calamus Ama en azından Güneş'i yeniden görebildiğine sevindim."
+
+msgid "@calamus I hope the squares don't spread too fast..."
+msgstr "@calamus Umarım kareler çok hızlı yayılmaz..."
+
+msgid "@niko Jars full of dried moss."
+msgstr "@niko Kurutulmuş yosunlarla dolu kavanozlar."
+
+msgid "@alula_speak You're here! You're here!"
+msgstr "@alula_speak Buradasın! Buradasın!"
+
+msgid "@alula I'll go get the thing!"
+msgstr "@alula Gidip şeyi alacağım!"
+
+msgid "@calamus_smile So uh... welcome to our home!\\>\\n\\@calamus_heh I know it's not much, but...\\>\\n\\@calamus_smile feel free to make yourself comfortable."
+msgstr "@calamus_smile Ee... evimize hoş geldin!\\>\\n\\@calamus_heh Ufak bir yer ama...\\>\\n\\@calamus_smile evindeymiş gibi rahat et."
+
+msgid "@alula Ah! There it is!"
+msgstr "@alula Ah! İşte burada!"
+
+msgid "@alula_speak Here, we want you to have this!"
+msgstr "@alula_speak Al, bu senin olsun istiyoruz!"
+
+msgid "@niko Oh, a feather!\\>\\n\\@niko_speak The edges are glowing yellow!"
+msgstr "@niko Ah, bir tüy!\\>\\n\\@niko_speak Kenarları sarı renkte parıldıyor!"
+
+msgid "@calamus_speak It's a sacred feather from the great Prophet."
+msgstr "@calamus_speak Büyük Kâhin'in kutsal tüylerinden biri."
+
+msgid "@niko_speak Oh?"
+msgstr "@niko_speak Öyle mi?"
+
+msgid "@alula_speak Yeah!"
+msgstr "@alula_speak Evet!"
+
+msgid "@alula She's this old lady our dad used to know!"
+msgstr "@alula Babamın tanıdığı yaşlı bir kadın!"
+
+msgid "@alula_gasp Her feathers can glow in the dark and she can see into the future!"
+msgstr "@alula_gasp Tüyleri karanlıkta parlıyor, bir de geleceği görebiliyor!"
+
+msgid "@niko_speak What!"
+msgstr "@niko_speak Ne?!"
+
+msgid "@alula Or... something like that!"
+msgstr "@alula Ya da... öyle bir şey!"
+
+msgid "@calamus_speak She gave one of her feathers to father before she died."
+msgstr "@calamus_speak Ölmeden önce tüylerinden birini babama vermiş."
+
+msgid "@calamus Father wanted to pass this down as an heirloom, although...\\>\\n\\@calamus_smile ...it feels more fitting for you to have it."
+msgstr "@calamus Babam bu yadigârı bizden sonrakilere bırakmak isterdi ama...\\>\\n\\@calamus_smile ...senin alman daha doğru geliyor."
+
+msgid "@niko A-are you sure?"
+msgstr "@niko E-emin misiniz?"
+
+msgid "@alula_speak Totally sure!"
+msgstr "@alula_speak Tamamen eminiz!"
+
+msgid "@calamus I think that's what father would have wanted."
+msgstr "@calamus Babamız da böyle isterdi."
+
+msgid "@niko_speak Thank you!"
+msgstr "@niko_speak Teşekkür ederim!"
+
+msgid "@alula That's the sun!"
+msgstr "@alula Bu Güneş!"
+
+msgid "@alula It's a book!"
+msgstr "@alula Bu bir kitap!"
+
+msgid "@alula_speak I can't read yet!"
+msgstr "@alula_speak Henüz okuma bilmiyorum!"
+
+msgid "@alula Our friend says he'll teach me when I'm older, though!"
+msgstr "@alula Ama büyüyünce arkadaşımız bana öğretecekmiş!"
+
+msgid "@alula_speak It's a pretty feather, isn't it?"
+msgstr "@alula_speak Çok güzel bir tüy, değil mi?"
+
+msgid "@alula_speak Wooow! \\>That's a pretty necklace!"
+msgstr "@alula_speak Vay be! \\>Bu harika bir kolye!"
+
+msgid "@niko The robot lady from the Barrens gave it to me!"
+msgstr "@niko Çorak Topraklar'daki robot hanım vermişti!"
+
+msgid "@alula_gasp You've been to the Barrens?"
+msgstr "@alula_gasp Çorak Topraklar'a gittin mi sen?"
+
+msgid "@niko_speak Yeah! \\p and I came from there, actually!"
+msgstr "@niko_speak Evet! Aslında \\p ile ben oradan geldik!"
+
+msgid "@alula_pout But... I thought you came from another world..."
+msgstr "@alula_pout Ama... başka bir dünyadan geldin sanmıştım..."
+
+msgid "@niko Ah, I just meant we were there first, before we got to the Glen!"
+msgstr "@niko Aa, Vadi'ye gelmeden önce oradaydık, onu demek istedim!"
+
+msgid "@alula_speak That makes more sense!"
+msgstr "@alula_speak Şimdi anladım!"
+
+msgid "@alula_speak It's good to be home again!"
+msgstr "@alula_speak Yeniden evde olmak çok iyi!"
+
+msgid "@niko Jars full of beans."
+msgstr "@niko Fasulye dolu kavanozlar."
+
+msgid "@niko Fireflies!"
+msgstr "@niko Ateş böcekleri!"
+
+msgid "@niko_eyeclosed Looks like spoiled food."
+msgstr "@niko_eyeclosed Bozulmuş yemek gibi görünüyor."
+
+msgid "@calamus_heh I'll... deal with it later."
+msgstr "@calamus_heh Onu daha sonra hallederim."
+
+msgid "@calamus_shame Oh no!"
+msgstr "@calamus_shame Olamaz!"
+
+msgid "@calamus_heh I guess that's what happens if you leave your house for three days..."
+msgstr "@calamus_heh Üç gün eve uğramayınca böyle oluyor galiba..."
+
+msgid "@niko_eyeclosed The back room is full of dust and cobwebs..."
+msgstr "@niko_eyeclosed Arka oda tozla, örümcek ağıyla dolu..."
+
+msgid "@niko It's a fishing pole."
+msgstr "@niko Bu bir balık oltası."
+
+msgid "@calamus That reminds me, I need to go fishing later..."
+msgstr "@calamus İyi hatırlattın. Sonra balığa çıkmam lazım..."
+
+msgid "@alula Do you like fish, Niko?"
+msgstr "@alula Balık sever misin, Niko?"
+
+msgid "@niko_speak Yeah!"
+msgstr "@niko_speak Evet!"
+
+msgid "@alula_speak So do we! \\|\\@alula They're good in stews."
+msgstr "@alula_speak Biz de! \\|\\@alula Güveçte güzel oluyor."
+
+msgid "@niko_speak Or soups!"
+msgstr "@niko_speak Ya da çorbada!"
+
+msgid "@niko_eyeclosed ...but I know some people back home who like to eat them raw."
+msgstr "@niko_eyeclosed ...ama köyde çiğ çiğ yiyenleri tanıyorum."
+
+msgid "@alula_speak Ewww!"
+msgstr "@alula_speak İyyy!"
+
+msgid "@niko_eyeclosed Yeup."
+msgstr "@niko_eyeclosed Evet."
+
+msgid "@niko Coals."
+msgstr "@niko Kömürler."
+
+msgid "@niko They're cold now."
+msgstr "@niko Şu an soğuklar."
+

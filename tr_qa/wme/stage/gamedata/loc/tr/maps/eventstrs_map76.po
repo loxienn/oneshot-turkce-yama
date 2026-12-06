@@ -1,0 +1,18 @@
+msgid "$Evacuation? At such short notice?"
+msgstr "$Tahliye mi? Bu kadar kısa sürede mi?"
+
+msgid "$I can't believe this..."
+msgstr "$Buna inanamıyorum..."
+
+msgid "$First the sun dies, now I'm out of a job..."
+msgstr "$Önce Güneş söndü, şimdi de işsiz kaldım..."
+
+msgid "@niko Some sort of mechanical drawing."
+msgstr "@niko Bir makine çizimine benziyor."
+
+msgid "@niko A robot. It's beyond repair..."
+msgstr "@niko Bir robot. Onarılacak hâli kalmamış..."
+
+msgid "@niko I'm scared of ladders..."
+msgstr "@niko Merdivenlerden korkuyorum..."
+

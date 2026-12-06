@@ -1,0 +1,267 @@
+Emeği geçenler
+==============
+
+Programlama
+-----------
+
+* Eliza Velasquez
+* Michael Shirt
+
+Görseller
+---------
+
+* Nightmargin (Casey Gu)
+
+Karakter tasarımı
+-----------------
+
+* Nightmargin
+* Maize ve George tasarımları: Eliza
+
+Müzikler
+--------
+
+* Nightmargin
+* Ek parçalar: Eliza ve Michael
+* Bazı müzik örneklerini sağlayan FreeSound.org kullanıcıları:
+  Jovica, Dymewiz, hanstimm ve Freed
+
+Hikâye
+------
+
+* Oynanış fikri: Eliza
+* Ana hikâye ve dünya tasarımı: Nightmargin, Eliza
+* Metinler: Nightmargin, Eliza, Michael
+* Metinler (arkadaş kartları): Taeler Dixon
+
+Penguen katkıları
+-----------------
+
+* Matthew Martinez
+* Alexander McCaskey
+* Taeler Dixon
+
+Sistem programlama
+------------------
+
+* Michael Shirt
+* Taeler Dixon
+
+Yapımcı (2016 sürümü)
+---------------------
+
+* Mark Conforti
+
+2016 sürümünü test edenler
+--------------------------
+
+* Jason Black
+* Sin Aria
+* Omer Oztas
+
+Konsol sürümünü test edenler
+----------------------------
+
+* Dunc Graham
+* durrbill
+* Hiino
+* Konasumi
+* Laurie DeNicola
+* Robin \"Rezllen\" Crew
+
+DUVAR KÂĞITLARINI HAZIRLAYANLAR
+-------------------------------
+
+Marina "Sylladexter" K
+* Maize
+* Gizli RAM Kulübü
+
+Missusruin
+* Kütüphane Gezintisi
+
+Saren Stone
+* Kâhinler
+
+Temmie Chang
+* Kafe
+
+T. C.
+* Karakol
+* Fabrika
+
+
+OneShot konsol sürümü çevirileri
+--------------------------------
+
+Fransızca çeviri
+* Mahmoud Khabatou
+
+Fransızca düzeltmen
+* Mohamed Khabatou
+
+Fransızca dil testi
+* Mahmoud Khabatou
+
+İspanyolca çeviri
+* Edgar Rangel
+
+İspanyolca düzeltmen
+* Sebastián Herrera
+
+İspanyolca dil testi
+* Jair Casillas
+
+Korece çeviri
+* So-jung Jung
+
+Korece düzeltme ve dil testi
+* Seo-Mi Ha
+
+Brezilya Portekizcesi çeviri
+* Jay Ruas
+
+Brezilya Portekizcesi düzeltme ve dil testi
+* Karina Peixe
+* Jay Ruas
+
+Japonca çeviri ve dil testi
+* Sakura Yamaguchi
+
+Japonca düzeltme
+* Yoshiki Kono
+
+İtalyanca çeviri
+* Simone Bilotta
+* Leonardo Dall’Armellina
+* Leonardo Taddei
+* Gabriel Prandini
+* Claudia Conforti
+* Giulia Ciotti
+* Vivien Hutchings
+* Marco Devisi
+* Salvatore Martorana
+* Guglielmo Cicalese
+* Paolo Borsellino
+* Vito Nicola Fortunato
+* Simone Bertucco
+* Alex Girone
+* Gabriele D’Amora
+* Roberto Colello
+
+İtalyanca düzeltme
+* Simone Bilotta
+* Leonardo Dall’Armellina
+* Leonardo Taddei
+* Gabriel Prandini
+* Giammaria Angeloni
+* Camilla Scalabrin
+* Marco Devisi
+
+İtalyanca dil testi
+* Giammaria Angeloni
+
+
+Kaynaklar
+---------
+
+* Sistemin piksel yazı tipi olarak Volter (Goldfish) kullanılmıştır.
+* Latin harfli metinlerde Terminus, Doğu Asya dillerindeki metinlerde WenQuanYi Micro Hei kullanılmıştır. Görsellerdeki ek metinlerde Jenna Sue ve RM Typerighter yazı tipleri kullanılmıştır. Ayrıntılar için \[lisanslar bölümüne\] bakın.
+* Japonca metinlerde HigashiOme-Gothic kullanılmıştır.
+* Özel karakterler için yedek yazı tipi olarak Noto Sans ve Noto Sans JP kullanılmıştır.
+* FreeSound.org ses örneklerini sağlayan kullanıcılar...
+    Black Snow              conleec
+    rivernile7              jacobalcook
+    reinsamba               kantouth
+    martinimeniscus         elliottmoo
+    Adam_N                  RHumphries
+    luffy                   samararaine
+    chrisw92                grunz
+    Autistic Lucario        fins
+    Mydo1                   kklab5050
+    D W                     Kyle1Katarn
+    LG                      soundmary
+    THE_bizniss             MAJ061785
+    mmaruska                bevangoldswair
+    Trautwein               Yoyodaman234
+    pempi                   Vosvoy
+    RutgerMuller            PatrickLieberkind
+    pakasit21               MikaF
+    nodelete                neohylanmay
+    Chocktaw                steffcaffrey
+    thearxx08               blukotek
+    are16ocean              CGEffex
+    ximian                  Werra
+    ThompsonMan             crk365
+    satanicupsman           cjosephwalker
+    Illud                   ProjectsU012
+    gerainsan               metmass
+    ludvique                plasterbrain
+    noirenex                crcavol
+    Ayliffe                 lwdickens
+    speedygonzo
+* Ek ses efektleri \[Bfxr\] (http://www.bfxr.net/) ile oluşturulmuştur.
+* Haritada ve kapıda kullanılan dokular \[wildtextures\] (http://www.wildtextures.com/) sitesinden alınmıştır. Ek kaynaklar için Textures.com kullanılmıştır.
+* Devin Elle Kurtz (doku fırçaları)
+* Dalton Maag LtD (Aller Display yazı tipi)
+
+Diğer teşekkürler
+-----------------
+
+* Saniblues: test ve geri bildirim
+* Redoplus: test ve geri bildirim
+* Almond-Goddess: test ve geri bildirim
+* FelixTheJudge: müziklere ilişkin geri bildirim
+* Albatrosssoup: müziklere ilişkin geri bildirim
+* Sauraen: müziklere ilişkin geri bildirim
+* Stanhoff: fizik danışmanı
+* Kalkie: konuk karakter
+* Kitsiinabox: konuk karakter
+* Noxid: Noxid olduğu için
+* İlk *OneShot* sürümünü test edenler:
+    * DolphinsAreEvil
+    * Kyne
+    * TangyOranges
+    * letty
+    * ZeroGuilt
+    * Michael
+    * Mraof
+    * psychoTR2
+    * Nekkowe
+    * Divinuss
+    * M3ltd0wn
+    * Felix
+* İlk sürümden bu yana bizi destekleyen herkes.
+* Sen!
+
+Lisanslar
+---------
+
+Firelight Technologies Pty Ltd. tarafından geliştirilen FMOD Studio ile yapılmıştır.
+(https://www.fmod.com/attribution)
+
+Oyunda kullanılan FreeSound.org seslerinin her biri şu lisanslardan biri kapsamındadır:
+* \[CC0 1.0 Universal\] (http://creativecommons.org/publicdomain/zero/1.0/)
+
+* \[Attribution 3.0 Unported\] (http://creativecommons.org/licenses/by/3.0/)
+
+Terminus, \[Open Font License\] kapsamında lisanslanmıştır (http://scripts.sil.org/OFL).
+
+Noto Sans ve Noto Sans JP, \[Open Font License\] kapsamında lisanslanmıştır (http://scripts.sil.org/OFL).
+
+HigashiOme Gothic, \[SIL Open Font License\] kapsamında lisanslanmıştır (https://scripts.sil.org/OFL_web).
+
+Jenna Sue lisanslıdır ve kullanım bedeli ödenmiştir. (http://www.jennasuedesign.com/)
+
+RM Typerighter, \[CC BY-ND\] kapsamında lisanslanmıştır (https://creativecommons.org/licenses/by-nd/3.0/).
+
+"30100flo" tarafından hazırlanan FontStruction "Thirteen Pixel Fonts" (http://fontstruct.com/fontstructions/show/761985), Creative Commons Attribution Share Alike lisansı (http://creativecommons.org/licenses/by-sa/3.0/) kapsamındadır.
+
+WenQuanYi Micro Hei, yazı tipi gömme istisnalarıyla birlikte \[Apache License 2.0\] (http://wenq.org/wqy2/index.cgi?Apache_License_2.0) veya \[GNU General Public License v3\] (http://www.gnu.org/copyleft/gpl.html) olmak üzere çift lisanslıdır.
+
+wildtextures kaynakları
+\[ticari kullanım için ücretsizdir\] (http://www.wildtextures.com/terms-of-use/).
+
+Textures.com kullanım koşulları \[burada\] bulunabilir (https://www.textures.com/about/terms-of-use).
+
+MIT lisansı kapsamında Steamworks.NET kullanılmıştır.
+https://steamworks.github.io/

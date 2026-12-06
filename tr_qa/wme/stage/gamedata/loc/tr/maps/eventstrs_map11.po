@@ -1,0 +1,213 @@
+msgid "[I'M ALSO GONNA FOLLOW YOU]"
+msgstr "[BEN DE SENİ TAKİP EDECEĞİM]"
+
+msgid "@niko cool"
+msgstr "@niko güzel"
+
+msgid "[BEEP]"
+msgstr "[BİP]"
+
+msgid "@niko greetings"
+msgstr "@niko selamlar"
+
+msgid "[HI I LIKE CATS.]"
+msgstr "[MERHABA BEN KEDİLERİ SEVİYORUM.]"
+
+msgid "@prophet [I Will Now Provide You With Vital Information!]"
+msgstr "@prophet [Şimdi sana hayati bilgiler vereceğim!]"
+
+msgid "$If you notice a decline in the charge cycle within the warranty period, please contact the manufacturer."
+msgstr "$Garanti süresi içinde şarj çevrimlerinde bir düşüş fark ederseniz üreticiye başvurun."
+
+msgid "@desktop You're already too late.\\nNot much of the world\\nremains."
+msgstr "@desktop Çok geç kaldın.\\nBu dünyadan geriye\\npek bir şey kalmadı."
+
+msgid "@ed [The \\c[2]Document\\c[0] has found a place it belongs outside the game.]"
+msgstr "@ed [\\c[2]Belge\\c[0], oyunun dışında kendine yer buldu.]"
+
+msgid "@credits Special Thanks\\n\\lRedoplus \\rAlmond-Goddess\\n\\lSaniblues \\rFelixTheJudge\\n"
+msgstr "@credits Özel Teşekkürler\\n\\lRedoplus \\rAlmond-Goddess\\n\\lSaniblues \\rFelixTheJudge\\n"
+
+msgid "@credits \\lNoxid \\rAlbatrosssoup\\n\\lSauraen \\rStanhoff\\n\\lKalkie \\rKitsiinabox"
+msgstr "@credits \\lNoxid \\rAlbatrosssoup\\n\\lSauraen \\rStanhoff\\n\\lKalkie \\rKitsiinabox"
+
+msgid "[CUTSCENE EXAMPLE]"
+msgstr "[ARA SAHNE ÖRNEĞİ]"
+
+msgid "[NIKO IS CURRENTLY TALKING TO AN NPC.]"
+msgstr "[NİKO ŞU ANDA BİR YAN KARAKTERLE KONUŞUYOR.]"
+
+msgid "[WILL THE ROBOTS STILL FOLLOW NIKO I WONDER]"
+msgstr "[ACABA ROBOTLAR NİKO'NUN PEŞİNDEN GELMEYE DEVAM EDER Mİ?]"
+
+msgid "[I'M TALKING A LOT!]"
+msgstr "[ÇOK FAZLA KONUŞUYORUM!]"
+
+msgid "@niko meow"
+msgstr "@niko miyav"
+
+msgid "[BEEP BOOP MORE DIALOG]"
+msgstr "[BİP BOP. DAHA FAZLA DİYALOG.]"
+
+msgid "@niko I see"
+msgstr "@niko Anlıyorum"
+
+msgid "PHOTOGENIC LOCATIONS"
+msgstr "FOTOĞRAFLIK YERLER"
+
+msgid "[\"Maize\", \"Cafe\", \"Glenbot\", \"more\"]"
+msgstr "[\"Maize\", \"Kafe\", \"Vadi Robotu\", \"devam\"]"
+
+msgid "MORE LOCATIONS"
+msgstr "DAHA FAZLA KONUM"
+
+msgid "[\"Fish\", \"Trader\", \"Dorms\"]"
+msgstr "[\"Balık\", \"Tüccar\", \"Yatakhane\"]"
+
+msgid "$Dear Silver,"
+msgstr "$Sevgili Silver,"
+
+msgid "$I heard the news about the mine."
+msgstr "$Maden hakkındaki haberleri duydum."
+
+msgid "$I can't imagine what you're feeling."
+msgstr "$İçinden neler geçtiğini düşünemiyorum bile."
+
+msgid "$It's been two weeks."
+msgstr "$İki hafta oldu."
+
+msgid "$I know it must be hard, but you must leave soon too."
+msgstr "$Zor olmalı, biliyorum ama çok geçmeden sen de gitmelisin."
+
+msgid "$It's only a matter of time before the rowbots are recalled."
+msgstr "$Kürekçi robotların geri çağrılması an meselesi."
+
+msgid "$At least let me know you got my message, okay?"
+msgstr "$Bari mesajı aldığını bana bildir, olur mu?"
+
+msgid "$ -Kip"
+msgstr "$ -Kip"
+
+msgid "@calamus This \\. is an . pause"
+msgstr "@calamus Bu \\. bir . duraklaması."
+
+msgid "@calamus This \\.\\. is 2 . pauses, stacked"
+msgstr "@calamus Bu \\.\\. art arda 2 durak."
+
+msgid "@calamus This \\.\\.\\.\\. is 4 . pauses, stacked"
+msgstr "@calamus Bu \\.\\.\\.\\. art arda 4 durak."
+
+msgid "@calamus This \\| is an | pause, it's about 4 . pauses long"
+msgstr "@calamus Bu \\| bir | duraklaması. Yaklaşık 4 . duraklaması kadar sürer."
+
+msgid "@calamus This\\nis a n line break"
+msgstr "@calamus Bu\\nbir n satır sonu."
+
+msgid "@calamus This  is a line break without n"
+msgstr "@calamus Bu da n olmadan bir satır sonu"
+
+msgid "@calamus This \\> is a > function, \\> it waits for player input"
+msgstr "@calamus Bu \\> bir > işlevi.\\> Oyuncudan girdi bekler."
+
+msgid "@calamus This \\@calamus_smile is a @ function, it changes my face!"
+msgstr "@calamus Bu \\@calamus_smile bir @ işlevi. Yüz ifademi değiştiriyor!"
+
+msgid "@calamus_smile This \\>\\@calamus is a @ function used along with >,  \\>\\@calamus_smile it changes my face mid- sentence"
+msgstr "@calamus_smile Bu \\>\\@calamus > ile kullanılan bir @ işlevi.  \\>\\@calamus_smile Cümlenin ortasında ifademi değiştiriyor."
+
+msgid "A handy guide to text colors!\\n\\c[4]blue\\c[0], \\c[2]green\\c[0], \\c[1]red\\c[0] and \\c[3]yellow\\c[0]"
+msgstr "Yazı renkleri hakkında ufak bir rehber!\\n\\c[4]mavi\\c[0], \\c[2]yeşil\\c[0], \\c[1]kırmızı\\c[0] ve \\c[3]sarı\\c[0]"
+
+msgid "[\"soup\", \"peas\"]"
+msgstr "[\"çorba\", \"bezelyeler\"]"
+
+msgid "jinglejangle text text text more text"
+msgstr "zıngır zıngır yazı yazı yazı daha fazla yazı"
+
+msgid "WOOOOO"
+msgstr "YUHUUU"
+
+msgid "English"
+msgstr "İngilizce"
+
+msgid "[\"Yes\", \"No\", \"Maybe\"]"
+msgstr "[\"Evet\", \"Hayır\", \"Belki\"]"
+
+msgid "[\"START\", \"FINISH\", \"IMAGE A\", \"IMAGE B\"]"
+msgstr "[\"BAŞLA\", \"BİTİR\", \"RESİM A\", \"RESİM B\"]"
+
+msgid "photos"
+msgstr "fotoğraflar"
+
+msgid "postgame on"
+msgstr "oyun sonrası açık"
+
+msgid "postgame off"
+msgstr "oyun sonrası kapalı"
+
+msgid "@plight oneshot minus garfield"
+msgstr "@plight OneShot eksi Garfield"
+
+msgid "[\"Start house\", \"red sky\", \"red ground\", \"more\"]"
+msgstr "[\"Başlangıç evi\", \"kırmızı gökyüzü\", \"kırmızı zemin\", \"daha fazlası\"]"
+
+msgid "[\"green\", \"blue\", \"cancel\"]"
+msgstr "[\"yeşil\", \"mavi\", \"iptal\"]"
+
+msgid "[\"SET\", \"RESET\"]"
+msgstr "[\"AYARLA\", \"SIFIRLA\"]"
+
+msgid "@plight_worry *internal screaming*"
+msgstr "@plight_worry *içinden çığlık atar*"
+
+msgid "@niko_speak *external screaming*"
+msgstr "@niko_speak *dışından çığlık atar*"
+
+msgid "[\"Yes\", \"No\", \"maybe\", \"so\"]"
+msgstr "[\"Evet\", \"Hayır\", \"belki\", \"yani\"]"
+
+msgid "The savior is gone. All hope for the world is lost."
+msgstr "Kurtarıcı gitti. Dünya için bütün umudumuz yok oldu."
+
+msgid "@niko Okay, here we go."
+msgstr "@niko Tamam, hadi bakalım."
+
+msgid "doc written"
+msgstr "belge yazıldı"
+
+msgid "Go to the finale?"
+msgstr "Finale geçilsin mi?"
+
+msgid "[\"Yes\", \"No\"]"
+msgstr "[\"Evet\", \"Hayır\"]"
+
+msgid "[\"Niko\", \"Set journal 1\", \"Set journal 2\", \"close journal\"]"
+msgstr "[\"Niko\", \"Günlük 1: aç\", \"Günlük 2: aç\", \"günlüğü kapat\"]"
+
+msgid "Hello Penguin"
+msgstr "Merhaba, Penguen"
+
+msgid "$this is a paragraph"
+msgstr "$bu bir paragraf"
+
+msgid "$here's another paragraph"
+msgstr "$bu da başka bir paragraf"
+
+msgid "$new page"
+msgstr "$yeni sayfa"
+
+msgid "[I'M GONNA FOLLOW YOU NOW.]"
+msgstr "[ŞİMDİ SENİ TAKİP EDECEĞİM.]"
+
+msgid "@niko K"
+msgstr "@niko Tm"
+
+msgid "[STILL FOLLOWING]"
+msgstr "[HÂLÂ TAKİP EDİYORUM]"
+
+msgid "[BOOP]"
+msgstr "[BOP]"
+
+msgid "@niko Hello"
+msgstr "@niko Merhaba"
+

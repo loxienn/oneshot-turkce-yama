@@ -1,0 +1,135 @@
+msgid "@ed [Hello, Niko.]"
+msgstr "@ed [Merhaba, Niko.]"
+
+msgid "@niko H... hello..."
+msgstr "@niko M... merhaba..."
+
+msgid "@ed [Congratulations. You are now inside the Tower.]"
+msgstr "@ed [Tebrikler. Artık Kule'nin içindesin.]"
+
+msgid "@niko Are you talking...\\.\\. \\@niko_speak ...to me, now?"
+msgstr "@niko Şimdi benimle mi...\\.\\. \\@niko_speak ...konuşuyorsun?"
+
+msgid "@ed [Correct.]"
+msgstr "@ed [Doğru.]"
+
+msgid "@niko3 But you were always talking to \\p before..."
+msgstr "@niko3 Ama daha önce hep \\p ile konuşuyordun..."
+
+msgid "@niko_distressed Where's..."
+msgstr "@niko_distressed Nerede..."
+
+msgid "@ed [\\p has already left.]"
+msgstr "@ed [\\p çoktan ayrıldı.]"
+
+msgid "@ed [I had to resort to contacting you directly.]"
+msgstr "@ed [Seninle doğrudan iletişime geçmem gerekti.]"
+
+msgid "@niko_speak Wait, so... \\p is gone, just like that?"
+msgstr "@niko_speak Bir dakika... \\p öylece gitti mi?"
+
+msgid "@niko ....for good?"
+msgstr "@niko ....temelli mi?"
+
+msgid "@ed [\\p has already finished their mission.]"
+msgstr "@ed [\\p görevini bitirdi.]"
+
+msgid "@ed [...and so have you, Niko.]"
+msgstr "@ed [...sen de öyle, Niko.]"
+
+msgid "@ed [Here, you can rest now.]"
+msgstr "@ed [Artık burada dinlenebilirsin.]"
+
+msgid "@ed [Everything that's happened here is like a bad dream.]"
+msgstr "@ed [Burada yaşanan her şey kötü bir rüya gibi.]"
+
+msgid "@ed [When you wake up, you will be home.]"
+msgstr "@ed [Uyandığında evinde olacaksın.]"
+
+msgid "@niko_pancakes Oh!"
+msgstr "@niko_pancakes Ah!"
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko_distressed2 But..."
+msgstr "@niko_distressed2 Ama..."
+
+msgid "@ed [What's wrong?]"
+msgstr "@ed [Sorun ne?]"
+
+msgid "@niko_eyeclosed ...I thought there'd be more to it, you know?"
+msgstr "@niko_eyeclosed ...böyle bitmez sanıyordum, anlıyor musun?"
+
+msgid "@niko I thought... we were supposed to go to the top of the Tower..."
+msgstr "@niko Kule'nin... en tepesine çıkacağız sanıyordum..."
+
+msgid "@niko_distressed I thought there was supposed to be somewhere we need to put the sun in."
+msgstr "@niko_distressed Güneş'i bir yere yerleştirmemiz gerekiyordu diye biliyordum."
+
+msgid "@niko_eyeclosed And now... I don't even HAVE the sun anymore..."
+msgstr "@niko_eyeclosed Şimdi... elimde Güneş BİLE kalmadı..."
+
+msgid "@niko_distressed2 And \\p is just... gone..."
+msgstr "@niko_distressed2 Bir de \\p öylece... gitti..."
+
+msgid "@niko_distressed This feels wrong!"
+msgstr "@niko_distressed Bir terslik var!"
+
+msgid "@ed [But you did good. You saved the world, Niko.]"
+msgstr "@ed [Ama iyi iş çıkardın. Dünyayı kurtardın, Niko.]"
+
+msgid "@ed [Are you not happy?]"
+msgstr "@ed [Mutlu değil misin?]"
+
+msgid "@niko_eyeclosed I guess I am..."
+msgstr "@niko_eyeclosed Sanırım öyleyim..."
+
+msgid "@niko_eyeclosed But... \\.\\.\\@niko_distressed2 It's just..."
+msgstr "@niko_eyeclosed Ama... \\.\\.\\@niko_distressed2 Şey..."
+
+msgid "@niko_distressed ..."
+msgstr "@niko_distressed ..."
+
+msgid "@ed [...]"
+msgstr "@ed [...]"
+
+msgid "@ed [...you're still here...]"
+msgstr "@ed [...sen hâlâ buradasın...]"
+
+msgid "@ed [...Niko, why are you still here?]"
+msgstr "@ed [...Niko, neden hâlâ buradasın?]"
+
+msgid "YOU."
+msgstr "SEN."
+
+msgid "Why did you come back, \\p?"
+msgstr "Neden geri döndün, \\p?"
+
+msgid "I told you to stay away!"
+msgstr "Sana uzak durmanı söylemiştim!"
+
+msgid "...you KNEW I tried to cut the story short, is that it?"
+msgstr "...hikâyeyi yarıda kesmeye çalıştığımı BİLİYORDUN, öyle mi?"
+
+msgid "...you want more out of me, is that it??"
+msgstr "...benden daha fazlasını mı istiyorsun??"
+
+msgid "FINE."
+msgstr "PEKİ."
+
+msgid "If you don't want to leave... I'll make sure you never do!"
+msgstr "Gitmek istemiyorsan... gitmene asla izin vermem!"
+
+msgid "@niko_eyeclosed ...I never even got to say goodbye to \\p..."
+msgstr "@niko_eyeclosed ...\\p ile vedalaşamadım bile..."
+
+msgid "And as for you, \\p..."
+msgstr "Sana gelince, \\p..."
+
+msgid "We're done here."
+msgstr "Burada işimiz bitti."
+
+msgid "Please don't return to this world anymore."
+msgstr "Lütfen artık bu dünyaya geri dönme."
+

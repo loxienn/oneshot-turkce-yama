@@ -1,0 +1,87 @@
+msgid "@niko It's a big book."
+msgstr "@niko Büyük bir kitap."
+
+msgid "@niko_speak The title says \"understanding robots\"."
+msgstr "@niko_speak Başlığında \"Robotları Anlamak\" yazıyor."
+
+msgid "@niko An empty glass jar."
+msgstr "@niko Boş bir cam kavanoz."
+
+msgid "@niko The handle on this one looks broken."
+msgstr "@niko Bunun sapı kırılmış gibi."
+
+msgid "@niko A framed photo of someone."
+msgstr "@niko Birinin çerçevelenmiş fotoğrafı."
+
+msgid "@niko A rusty metal garbage can."
+msgstr "@niko Paslı metal bir çöp tenekesi."
+
+msgid "@niko There's some broken glass in here."
+msgstr "@niko Burada biraz kırık cam var."
+
+msgid "@niko A bed."
+msgstr "@niko Bir yatak."
+
+msgid "@niko_speak The blanket has quite a few patches."
+msgstr "@niko_speak Battaniyenin epeyce yaması var."
+
+msgid "@niko An empty glass jar with a wire handle."
+msgstr "@niko Tel kulplu boş bir cam kavanoz."
+
+msgid "@niko Some empty glass jars."
+msgstr "@niko Birkaç boş cam kavanoz."
+
+msgid "@niko Empty coffee cups."
+msgstr "@niko Boş kahve fincanları."
+
+msgid "@niko A jar full of red glowing fluid."
+msgstr "@niko Kırmızı ışık saçan bir sıvıyla dolu kavanoz."
+
+msgid "@niko_speak There's an empty coffee cup on the chair."
+msgstr "@niko_speak Sandalyenin üstünde boş bir kahve fincanı var."
+
+msgid "@niko A lantern plant."
+msgstr "@niko Bir fener bitkisi."
+
+msgid "@niko There's a note attached."
+msgstr "@niko Üzerine bir not iliştirmişler."
+
+msgid "@niko_speak It says \"Thank you for working so hard, Mr. Lamplighter!\""
+msgstr "@niko_speak \"Bunca emek için teşekkürler, Bay Fenerci!\" yazıyor."
+
+msgid "@niko Big books."
+msgstr "@niko Büyük kitaplar."
+
+msgid "@niko_speak ...Ah, these are dictionaries."
+msgstr "@niko_speak ...aa, bunlar sözlük."
+
+msgid "@niko Some of the words are underlined."
+msgstr "@niko Bazı kelimelerin altı çizilmiş."
+
+msgid "@niko ....*most* of the words are underlined."
+msgstr "@niko ....kelimelerin *çoğunun* altı çizilmiş."
+
+msgid "@niko There's some big plastic disks in here."
+msgstr "@niko Burada büyük plastik diskler var."
+
+msgid "@niko_speak Looks like they're supposed to go in something?"
+msgstr "@niko_speak Bir yere takılıyorlar galiba?"
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko_what Wait, \\p, are we really gonna take these with us?"
+msgstr "@niko_what Bekle, \\p, bunları gerçekten yanımıza alacak mıyız?"
+
+msgid "@niko_what But they look so heavy..."
+msgstr "@niko_what Ama çok ağır görünüyorlar..."
+
+msgid "@niko_eyeclosed Alright..."
+msgstr "@niko_eyeclosed Peki..."
+
+msgid "@niko_speak Hey! They're actually pretty light!"
+msgstr "@niko_speak Hey! Aslında oldukça hafiflermiş!"
+
+msgid "@niko It's empty now..."
+msgstr "@niko Artık boş..."
+

@@ -1,0 +1,30 @@
+msgid "@alula_speak Hey!"
+msgstr "@alula_speak Selam!"
+
+msgid "@alula I saw you going to the courtyard!\\>\\n\\@alula_speak So I thought I'd tag along!"
+msgstr "@alula Avluya doğru gittiğini gördüm!\\>\\n\\@alula_speak Ben de eşlik edeyim dedim!"
+
+msgid "@calamus_smile Same!"
+msgstr "@calamus_smile Ben de!"
+
+msgid "@alula This is the courtyard.\\>\\n\\@alula It's got water... and... stuff..."
+msgstr "@alula Burası avlu.\\>\\n\\@alula Su var... bir de... başka şeyler..."
+
+msgid "@alula_oh Oh, are you leaving now?"
+msgstr "@alula_oh Ah, hemen ayrılıyor musun?"
+
+msgid "@alula_speak Good luck, Niko! \\>\\n\\@alula We believe in you!"
+msgstr "@alula_speak Bol şans, Niko! \\>\\n\\@alula Sana inanıyoruz!"
+
+msgid "@niko It's a ball."
+msgstr "@niko Bu bir top."
+
+msgid "@alula That's mine!\\>\\n\\@alula_pout It doesn't bounce around as much as it used to, though..."
+msgstr "@alula O benim!\\>\\n\\@alula_pout Ama eskisi kadar zıplamıyor..."
+
+msgid "@calamus There's an entrance to an underground passage here.\\>\\nIt's flooded, though."
+msgstr "@calamus Burada yer altına açılan bir geçit var.\\>\\nAma su basmış."
+
+msgid "@calamus_speak Oh, are you leaving now?\\>\\n\\@calamus_smile It was... nice, to meet you.\\>\\n\\@calamus Really. Thanks for everything."
+msgstr "@calamus_speak Ah, gidiyor musun?\\>\\n\\@calamus_smile Seninle... tanışmak güzeldi.\\>\\n\\@calamus Gerçekten. Her şey için teşekkürler."
+

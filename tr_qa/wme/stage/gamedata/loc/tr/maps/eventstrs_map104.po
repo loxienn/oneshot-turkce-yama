@@ -1,0 +1,18 @@
+msgid "What am I gonna do!!!"
+msgstr "Ne yapacağım!!!"
+
+msgid "My robot!!!"
+msgstr "Robotum!!!"
+
+msgid "@niko_speak What happened?"
+msgstr "@niko_speak Ne oldu?"
+
+msgid "I don't know! I left for a minute and..."
+msgstr "Bilmiyorum! Bir dakikalığına ayrıldım ve..."
+
+msgid "[P\\.\\.%LE\\.ASE \\.\\. D;O NOT \\.\\.\\.AP\\.PR##OACH]"
+msgstr "[L\\.\\.%ÜT\\.FEN \\.\\. Y;A K \\.\\.\\.LAŞ\\.MA##YIN]"
+
+msgid "@niko3 ..."
+msgstr "@niko3 ..."
+

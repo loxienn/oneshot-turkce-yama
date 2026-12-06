@@ -1,0 +1,54 @@
+msgid "@green_gatekeeper [Good luck.]"
+msgstr "@green_gatekeeper [İyi şanslar.]"
+
+msgid "@niko_eyeclosed \\p, I'm too tired to go on right now...\\>\\nPlease let me nap for a bit somewhere."
+msgstr "@niko_eyeclosed \\p, şu an devam edemeyecek kadar yorgunum...\\>\\nBir yerde biraz kestirmeme izin ver, lütfen."
+
+msgid "@niko_eyeclosed I remember seeing a room to the west...\\>\\nIt looked like it might be a good place to take a rest."
+msgstr "@niko_eyeclosed Batıda bir oda görmüştüm...\\>\\nDinlenmek için iyi bir yere benziyordu."
+
+msgid "@niko_speak I found a pen! \\.\\.\\@niko Sort of."
+msgstr "@niko_speak Bir kalem buldum! \\.\\.\\@niko Yani kalem gibi bir şey."
+
+msgid "@green_gatekeeper [Good.\\nPlease write your name here.]"
+msgstr "@green_gatekeeper [Güzel.\\nLütfen şuraya ismini yaz.]"
+
+msgid "@green_gatekeeper [Indeed You Do.]\\>\\n[But Are You Not Forgetting Something?]"
+msgstr "@green_gatekeeper [Evet, bulmuşsun.]\\>\\n[Ama bir şeyi unutmuyor musun?]"
+
+msgid "@niko_eyeclosed .\\..\\..\\.\\>\\n\\@niko_speak Oh, the sun!"
+msgstr "@niko_eyeclosed .\\..\\..\\.\\>\\n\\@niko_speak Ah, Güneş!"
+
+msgid "@green_gatekeeper [Have You Found Something To Write With?]"
+msgstr "@green_gatekeeper [Yazmak için bir şey bulabildin mi?]"
+
+msgid "@green_gatekeeper [The Sun...\\.\\. You're The Messiah!]"
+msgstr "@green_gatekeeper [Güneş...\\.\\. Sen Mesihsin!]"
+
+msgid "@green_gatekeeper [Are you on your way to the Tower?]"
+msgstr "@green_gatekeeper [Kule'ye doğru mu gidiyorsun?]"
+
+msgid "@green_gatekeeper [I saw you carrying the sun earlier.\\nYou're the messiah, then?\\nOn your way to the Tower?]"
+msgstr "@green_gatekeeper [Biraz önce Güneş'i taşıdığını gördüm.\\nÖyleyse Mesih sensin, değil mi?\\nKule'ye mi gidiyorsun?]"
+
+msgid "@niko Mhm."
+msgstr "@niko Hı hı."
+
+msgid "@green_gatekeeper [You can enter the Refuge through this wall.\\nYou'll need to sign your name in this scroll first.]"
+msgstr "@green_gatekeeper [Bu duvardan geçerek Sığınak'a girebilirsin.\\nÖnce bu parşömene adını yazmalısın.]"
+
+msgid "@niko Alright.\\.\\.\\n.\\..\\..Do you have a pen?"
+msgstr "@niko Peki.\\.\\.\\n.\\..\\..Kalemin var mı?"
+
+msgid "@green_gatekeeper [Umm.\\..\\..]"
+msgstr "@green_gatekeeper [Şey.\\..\\..]"
+
+msgid "@green_gatekeeper [...No.\\.\\. I've lost mine.]"
+msgstr "@green_gatekeeper [...Hayır.\\.\\. Kalemimi kaybettim.]"
+
+msgid "@green_gatekeeper [Perhaps you should look around the Glen for another.]"
+msgstr "@green_gatekeeper [Başka bir kalem için Vadi'ye göz atabilirsin.]"
+
+msgid "@niko_eyeclosed The doorway is full of vines, \\p..."
+msgstr "@niko_eyeclosed Girişi sarmaşıklar sarmış, \\p..."
+

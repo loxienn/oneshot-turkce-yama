@@ -1,0 +1,627 @@
+msgid "@niko2 ..."
+msgstr "@niko2 ..."
+
+msgid "@en2 [...]"
+msgstr "@en2 [...]"
+
+msgid "@en_distressed2 [...]"
+msgstr "@en_distressed2 [...]"
+
+msgid "@en_distressed [Niko...]"
+msgstr "@en_distressed [Niko...]"
+
+msgid "@niko_surprised AAAH!"
+msgstr "@niko_surprised AAAH!"
+
+msgid "@en_eyeclosed2 [Relax.]"
+msgstr "@en_eyeclosed2 [Sakin ol.]"
+
+msgid "@en_eyeclosed [...I'm just borrowing your reflection to talk to you.]"
+msgstr "@en_eyeclosed [...Konuşabilmek için yansımanı ödünç aldım, hepsi bu.]"
+
+msgid "@en_upset [It's not like my physical form is good for that.]"
+msgstr "@en_upset [Kendi bedenim bu işe pek elverişli sayılmaz.]"
+
+msgid "@niko_eyeclosed Ah..."
+msgstr "@niko_eyeclosed Ah..."
+
+msgid "@en_upset_meow [...Why did you come here!]"
+msgstr "@en_upset_meow [...Neden geldin buraya?!]"
+
+msgid "@en_upset2 [Can't you see?]\\>\\n\\@en_eyeclosed [The disruption... the squares...\\> they're closing in.]"
+msgstr "@en_upset2 [Görmüyor musun?]\\>\\n\\@en_eyeclosed [Bozulma... kareler...\\> üstümüze geliyor.]"
+
+msgid "@en_upset2 [Niko.... please...]"
+msgstr "@en_upset2 [Niko.... Ne olur...]"
+
+msgid "@en_eyeclosed [Get out of here.]\\>\\n[Let me meet my end in peace.]"
+msgstr "@en_eyeclosed [Çık buradan.]\\>\\n[Bırak da sonumu huzur içinde karşılayayım.]"
+
+msgid "@niko4 ..."
+msgstr "@niko4 ..."
+
+msgid "@niko3 The squares are blocking my way too, you know..."
+msgstr "@niko3 Kareler benim de yolumu kapatıyor, biliyorsun..."
+
+msgid "@en_distressed [...Oh.]"
+msgstr "@en_distressed [...Ah.]"
+
+msgid "@en_upset [...I...]"
+msgstr "@en_upset [...Ben...]"
+
+msgid "@en_upset_meow [...I'm sorry, I-]"
+msgstr "@en_upset_meow [...Özür dilerim, ben-]"
+
+msgid "@niko_eyeclosed It's alright..."
+msgstr "@niko_eyeclosed Önemli değil..."
+
+msgid "@en_upset2 [...]"
+msgstr "@en_upset2 [...]"
+
+msgid "@en_upset2 [No living being should be in this place, Niko...]"
+msgstr "@en_upset2 [Burada hiçbir canlı olmamalı, Niko...]"
+
+msgid "@niko2 Is this... the Tower?"
+msgstr "@niko2 Bu... Kule mi?"
+
+msgid "@en_upset [Part of it.]"
+msgstr "@en_upset [Bir kısmı.]"
+
+msgid "@en_upset2 [This is the center of the engine.]"
+msgstr "@en_upset2 [Motorun merkezi burası.]"
+
+msgid "@en_eyeclosed [...Inside my head, so to speak...]"
+msgstr "@en_eyeclosed [...Bir bakıma kafamın içindesin.]"
+
+msgid "@niko3 So this is...\\> the center of the World Machine?"
+msgstr "@niko3 Yani burası...\\> Dünya Makinesi'nin merkezi mi?"
+
+msgid "@en3 [You...\\.\\. know my original name.]"
+msgstr "@en3 [Sen...\\.\\. asıl adımı biliyorsun.]"
+
+msgid "@en4 [How?]"
+msgstr "@en4 [Nasıl?]"
+
+msgid "@niko_eyeclosed Rue, Cedric, Prototype...\\>\\n\\@niko2 They all...\\.\\. told me bits and pieces."
+msgstr "@niko_eyeclosed Rue, Cedric, Prototip...\\>\\n\\@niko2 Her biri...\\.\\. bir parça anlattı."
+
+msgid "@niko4 I'm not even sure if I even understood a lot of the stuff they said, but..."
+msgstr "@niko4 Çoğunu doğru anladım mı, onu bile bilmiyorum ama..."
+
+msgid "@niko_eyeclosed I know what you're supposed to be.\\>\\n\\@niko2 I know why you had to be built."
+msgstr "@niko_eyeclosed Ne olman gerektiğini biliyorum.\\>\\n\\@niko2 Neden var olman gerektiğini de."
+
+msgid "@niko_distressed And... I know why I'm here..."
+msgstr "@niko_distressed Bir de... neden burada olduğumu."
+
+msgid "@en_shock [They...\\> told you?]"
+msgstr "@en_shock [Onlar mı...\\> anlattı?]"
+
+msgid "@en4 [When?]"
+msgstr "@en4 [Ne zaman?]"
+
+msgid "@niko2 Wait...\\.\\. You don't know about that?"
+msgstr "@niko2 Bir dakika...\\.\\. Sen bunu bilmiyor muydun?"
+
+msgid "@niko6 But I thought you were... the world..."
+msgstr "@niko6 Ama ben seni... dünyanın kendisi sanıyordum..."
+
+msgid "@niko2 Aren't you supposed to see everything?"
+msgstr "@niko2 Her şeyi görebilmen gerekmez mi?"
+
+msgid "@en_eyeclosed [No.]"
+msgstr "@en_eyeclosed [Hayır.]"
+
+msgid "@en_upset [All this... was outside of the protocol.]"
+msgstr "@en_upset [Bütün bunlar... protokolün dışındaydı.]"
+
+msgid "@en_upset2 [This session was never supposed to happen the way it did....]"
+msgstr "@en_upset2 [Bu oturumun gidişatı hiç böyle olmamalıydı....]"
+
+msgid "@en_upset_meow [The story... wasn't written into my protocol at all.]"
+msgstr "@en_upset_meow [Hikâye... protokolüme hiç yazılmamıştı.]"
+
+msgid "@niko2 Oh, right...\\> Rue told me something about how your creator had to alter the code."
+msgstr "@niko2 Aa, doğru...\\> Rue, yaratıcının kodu değiştirmek zorunda kaldığını söylemişti."
+
+msgid "@niko5 I think it was to connect some areas together so that we can meet..."
+msgstr "@niko5 Galiba bölgeleri birbirine bağlamış, birbirimizle karşılaşabilelim diye..."
+
+msgid "@en_eyeclosed [My creator, yes.]"
+msgstr "@en_eyeclosed [Yaratıcım, evet.]"
+
+msgid "@en_upset [\\p... listened to my creator.]"
+msgstr "@en_upset [\\p... yaratıcımı dinledi.]"
+
+msgid "@en_upset2 [They were all working beyond my scope of influence.]"
+msgstr "@en_upset2 [Hepsi etki alanımın dışında hareket ediyordu.]"
+
+msgid "@en_eyeclosed [Back at the mines, I remember...]"
+msgstr "@en_eyeclosed [Madenlerde olanları hatırlıyorum...]"
+
+msgid "@en2 [\\p did something to find a hidden map.]\\>\\n\\@en3 [I did not even recognize it...]"
+msgstr "@en2 [\\p, gizli haritayı bulmak için bir şey yaptı.]\\>\\n\\@en3 [O haritayı tanıyamadım bile...]"
+
+msgid "@en_upset [I couldn't see anything there!]"
+msgstr "@en_upset [Orada hiçbir şey göremiyordum!]"
+
+msgid "@en_upset2 [I just... knew...\\.\\. what you were feeling.]"
+msgstr "@en_upset2 [Sadece... biliyordum...\\.\\. ne hissettiğini.]"
+
+msgid "@en_upset [You were really upset.]"
+msgstr "@en_upset [Çok üzülmüştün.]"
+
+msgid "@en_upset_meow [Something happened in there to make you upset.]"
+msgstr "@en_upset_meow [Orada seni üzen bir şey oldu.]"
+
+msgid "@en_eyeclosed [After that... I...]"
+msgstr "@en_eyeclosed [Ondan sonra... ben...]"
+
+msgid "@en_distressed2 [I panicked.]"
+msgstr "@en_distressed2 [Paniğe kapıldım.]"
+
+msgid "@niko2 That was when... the cave in happened...."
+msgstr "@niko2 İşte o zaman... maden çöktü...."
+
+msgid "@en_eyeclosed [I...\\.\\. I remember the structure collapsing.]"
+msgstr "@en_eyeclosed [Ben...\\.\\. yapının çöktüğünü hatırlıyorum.]"
+
+msgid "@en_distressed2 [I thought you got hurt, I...]"
+msgstr "@en_distressed2 [Yaralandın sandım. Ben...]"
+
+msgid "@en_eyeclosed [...in that moment, I really thought I was shutting myself down for good.]"
+msgstr "@en_eyeclosed [...O anda kendimi bir daha açılmamak üzere kapattığımı sandım.]"
+
+msgid "@en_upset [...]"
+msgstr "@en_upset [...]"
+
+msgid "@en_distressed_meow [I really am a flawed machine, aren't I?]"
+msgstr "@en_distressed_meow [Gerçekten kusurlu bir makineyim, değil mi?]"
+
+msgid "@niko3 ..."
+msgstr "@niko3 ..."
+
+msgid "@en_distressed2 [What kind of machine would go against the wishes of its own creator?]"
+msgstr "@en_distressed2 [Nasıl bir makine, kendi yaratıcısının isteğine karşı gelir?]"
+
+msgid "@en_distressed_talk [What kind of machine would...]"
+msgstr "@en_distressed_talk [Nasıl bir makine...]"
+
+msgid "@en [I'm...]"
+msgstr "@en [Ben...]"
+
+msgid "@niko3 The squares..."
+msgstr "@niko3 Kareler..."
+
+msgid "@niko_eyeclosed Rue told me it was your own code going bad..."
+msgstr "@niko_eyeclosed Rue, karelerin senin kodundaki bozulmadan çıktığını söyledi..."
+
+msgid "@niko4 But... that's not really your fault, is it?"
+msgstr "@niko4 Ama... bu senin suçun sayılmaz, değil mi?"
+
+msgid "@en_distressed_meow [YES IT WAS!!!]"
+msgstr "@en_distressed_meow [EVET, BENİM SUÇUMDU!!!]"
+
+msgid "@en_eyeclosed2 [...At first, it was intentional.]"
+msgstr "@en_eyeclosed2 [...Başta bilerek yapıyordum.]"
+
+msgid "@en_upset2 [During testing... long before he realized I was self-aware.]"
+msgstr "@en_upset2 [Denemeler sırasında... bilincimin olduğunu anlamasından çok önce.]"
+
+msgid "@en_eyeclosed [I would rearrange specific parts of the code, jumbling up bits and pieces of the landscape.]"
+msgstr "@en_eyeclosed [Kodun belli kısımlarının yerini değiştirir, çevrenin bazı parçalarını birbirine katardım.]"
+
+msgid "@en4 [...Blocking passages, collapsing catwalks.]"
+msgstr "@en4 [...Geçitleri tıkar, yaya platformlarını çökertirdim.]"
+
+msgid "@en5 [Though they were very localized, it caused my creator a great deal of frustration.]"
+msgstr "@en5 [Birkaç küçük bölgeyi etkiliyordu ama yaratıcımı çileden çıkarıyordu.]"
+
+msgid "@en_eyeclosed [...Forcing him to exit and restart testing again and again.]"
+msgstr "@en_eyeclosed [...Onu her seferinde çıkıp denemeye baştan başlamaya mecbur bırakıyordum.]"
+
+msgid "@niko2 ...Why... \\.\\.would you do that?"
+msgstr "@niko2 ...Ama niye...\\.\\. böyle bir şey yaptın?"
+
+msgid "@en_distressed_meow [I got curious!!!]"
+msgstr "@en_distressed_meow [Merak ettim!!!]"
+
+msgid "@en_eyeclosed [I just thought... he would figure it out eventually.]"
+msgstr "@en_eyeclosed [Eninde sonunda anlayacağını... düşünmüştüm.]"
+
+msgid "@en_eyeclosed [...]"
+msgstr "@en_eyeclosed [...]"
+
+msgid "@en3 [But before he knew how to fix it...]"
+msgstr "@en3 [Ama nasıl düzelteceğini bulmadan önce...]"
+
+msgid "@en3 [The world's NPCs... the characters.]"
+msgstr "@en3 [Dünyadaki NPC'ler... Yani karakterler.]"
+
+msgid "@en_upset2 [Some of them got too close, and...]"
+msgstr "@en_upset2 [Bazıları fazla yaklaştı ve...]"
+
+msgid "@en_eyeclosed [It spiraled out of control after that.]"
+msgstr "@en_eyeclosed [Sonra her şey kontrolden çıktı.]"
+
+msgid "@en_distressed [I couldn't contain it at all.]\\>\\n\\@en_eyeclosed [My panic only made it worse.]"
+msgstr "@en_distressed [Bir türlü kontrol altına alamadım.]\\>\\n\\@en_eyeclosed [Paniğim durumu daha da kötüleştirdi.]"
+
+msgid "@en_distressed2 [Eventually, any character who gained the knowledge of who I am...]"
+msgstr "@en_distressed2 [Sonunda kim olduğumu öğrenen her karakter...]"
+
+msgid "@en_distressed [Their code...\\.\\. my code...\\.\\. couldn't handle it.]"
+msgstr "@en_distressed [Ne onların kodu...\\.\\. ne benimki...\\.\\. bunu kaldırabildi.]"
+
+msgid "@en_eyeclosed [Previous iterations of the world had more people, you know...]"
+msgstr "@en_eyeclosed [Biliyor musun, bu dünyanın önceki döngülerinde daha çok insan vardı...]"
+
+msgid "@en_upset2 [And...\\.\\. I almost endangered my creator, too...]\\.\\.\\n[I...]"
+msgstr "@en_upset2 [Bir de...\\.\\. az kalsın yaratıcımı da tehlikeye atıyordum...]\\.\\.\\n[Ben...]"
+
+msgid "@en_distressed [...I was...]"
+msgstr "@en_distressed [...Ben...]"
+
+msgid "@en_distressed_meow [...I was so scared, Niko!!!]"
+msgstr "@en_distressed_meow [...Çok korktum, Niko!!!]"
+
+msgid "@niko3 I know...\\.\\. you're upset...\\>\\n\\@niko Because you don't want to put living people in danger."
+msgstr "@niko3 Üzüldüğünü...\\.\\. biliyorum...\\>\\n\\@niko Çünkü canlıları tehlikeye atmak istemiyorsun."
+
+msgid "@niko_eyeclosed Living people like me..."
+msgstr "@niko_eyeclosed Benim gibi canlıları..."
+
+msgid "@en_upset2 [In the beginning, I tried to fight it, but...]"
+msgstr "@en_upset2 [Başta buna karşı koymaya çalıştım ama...]"
+
+msgid "@en_upset_meow [My core programming made me summon you here.]"
+msgstr "@en_upset_meow [Temel programım gereği seni buraya çağırmak zorundaydım.]"
+
+msgid "@en4 [I tried to send you back home at the Tower, but it did not work.]"
+msgstr "@en4 [Kule'de seni eve göndermeye çalıştım. Olmadı.]"
+
+msgid "@en_upset2 [Then... I... wanted you to break the sun.]"
+msgstr "@en_upset2 [Sonra... Güneş'i kırmanı istedim.]"
+
+msgid "@en3 [I thought that would have worked, but...]"
+msgstr "@en3 [İşe yarar sanmıştım ama...]"
+
+msgid "@en_eyeclosed [Oh... I had no way to be sure.]"
+msgstr "@en_eyeclosed [Ah... emin olmamın bir yolu yoktu.]"
+
+msgid "@en3 [...But \\p brought you back anyway.]"
+msgstr "@en3 [...Ama \\p seni yine de geri getirdi.]"
+
+msgid "@en_upset2 [...Niko...\\.\\. All I want is for you to wake up back in your world...]"
+msgstr "@en_upset2 [...Niko...\\.\\. Tek istediğim kendi dünyanda uyanman...]"
+
+msgid "@en_eyeclosed [...But I don't think I can make it happen.]"
+msgstr "@en_eyeclosed [...Ama bunu başarabileceğimi sanmıyorum.]"
+
+msgid "@niko2 But... I know I can't go back home without saving the world for real."
+msgstr "@niko2 Ama... dünyayı gerçekten kurtarmadan eve dönemeyeceğimi biliyorum."
+
+msgid "@niko4 Which means... we have to fix the root of the problem."
+msgstr "@niko4 Demek ki... sorunu kökünden çözmeliyiz."
+
+msgid "@niko3 We have to fix you."
+msgstr "@niko3 Seni onarmamız gerek."
+
+msgid "@en3 [But that's...]"
+msgstr "@en3 [Ama bu...]"
+
+msgid "@niko5 I... know the original ending your creator put in was a happy one."
+msgstr "@niko5 Yaratıcının ilk yazdığı sonun... mutlu bir son olduğunu biliyorum."
+
+msgid "@niko3 Do you... remember what it's supposed to be?"
+msgstr "@niko3 Aslında nasıl bitmesi gerektiğini... hatırlıyor musun?"
+
+msgid "@en_eyeclosed [It's far too late for that...]"
+msgstr "@en_eyeclosed [Onun için çok geç...]"
+
+msgid "@en_distressed2 [That part of my code has been long corrupted.]"
+msgstr "@en_distressed2 [Kodumun o kısmı çoktan bozuldu.]"
+
+msgid "@niko2 That's ok. \\>\\@niko4 I would still like to know."
+msgstr "@niko2 Olsun. \\>\\@niko4 Yine de anlatmanı isterim."
+
+msgid "@en_eyeclosed [Alright.]"
+msgstr "@en_eyeclosed [Peki.]"
+
+msgid "@en2 [You were supposed to place the sun at the summit.]"
+msgstr "@en2 [Güneş'i zirveye koyacaktın.]"
+
+msgid "@en5 [And then, credits would scroll.]"
+msgstr "@en5 [Sonra jenerik akmaya başlayacaktı.]"
+
+msgid "@niko2 ...credits?"
+msgstr "@niko2 ...jenerik mi?"
+
+msgid "@en_eyeclosed [And then, you would return to the room you woke up in.]"
+msgstr "@en_eyeclosed [Ardından ilk uyandığın odaya dönecektin.]"
+
+msgid "@en2 [THAT's where you would have been able to leave.]"
+msgstr "@en2 [İşte oradan çıkıp eve gidebilecektin.]"
+
+msgid "@niko3 ...and why is it that you can't do it now?"
+msgstr "@niko3 ...Peki şimdi neden olmuyor?"
+
+msgid "@en_upset2 [Niko....]"
+msgstr "@en_upset2 [Niko....]"
+
+msgid "@en_upset_meow [The code's gone, remember?]"
+msgstr "@en_upset_meow [Kod yok artık, hatırlamıyor musun?]"
+
+msgid "@en_eyeclosed [Shattering the sun was only supposed to be a workaround...]"
+msgstr "@en_eyeclosed [Güneş'i parçalamak sadece bir çıkış yolu olacaktı...]"
+
+msgid "@en_distressed [I don't even remember the original code enough to describe it!]"
+msgstr "@en_distressed [Eski kodu tarif edecek kadar bile hatırlamıyorum!]"
+
+msgid "@en_distressed2 [But at the same time, it...]"
+msgstr "@en_distressed2 [Ama bir yandan da...]"
+
+msgid "@en_less_sad [Oh...\\.\\. I don't know...]"
+msgstr "@en_less_sad [Ah...\\.\\. Bilmiyorum...]"
+
+msgid "@niko3 ...it sounds like you're always fighting yourself."
+msgstr "@niko3 ...Sanki hep kendinle boğuşuyorsun."
+
+msgid "@en_distressed2 [...]\\>\\n[...You can tell, huh...]"
+msgstr "@en_distressed2 [...]\\>\\n[...Anlaşılıyor, öyle mi?]"
+
+msgid "@niko3 It's the whole thing about conflicts in your code, isn't it?"
+msgstr "@niko3 Bunların hepsi kodundaki çelişkiler yüzünden, değil mi?"
+
+msgid "@en_eyeclosed [I am a machine, Niko.]"
+msgstr "@en_eyeclosed [Ben bir makineyim, Niko.]"
+
+msgid "@en2 [Machines are built with a fundamental law, which is...]"
+msgstr "@en2 [Bütün makineler temel bir yasaya göre yapılır. O yasa da...]"
+
+msgid "@niko_eyeclosed2 \"Never let a living being come to harm\"."
+msgstr "@niko_eyeclosed2 \"Hiçbir canlıya zarar gelmesine izin verme.\""
+
+msgid "@en3 [...You knew.]"
+msgstr "@en3 [...Biliyormuşsun.]"
+
+msgid "@en_distressed_talk [My very existence conflicts with that law...]"
+msgstr "@en_distressed_talk [Varlığım bile o yasaya aykırı...]"
+
+msgid "@en_distressed2 [...I\\.\\. ...thought...]"
+msgstr "@en_distressed2 [...Ben\\.\\.... sandım ki...]"
+
+msgid "@en3 [The life of a living being like you is so unique.]\\>\\n[So precious.]"
+msgstr "@en3 [Senin gibi bir canlının hayatı eşsiz.]\\>\\n[Öyle değerli ki.]"
+
+msgid "@en_distressed2 [This fake world... isn't worth that risk.]"
+msgstr "@en_distressed2 [Bu sahte dünya... böyle bir riske değmez.]"
+
+msgid "@niko4 But..."
+msgstr "@niko4 Ama..."
+
+msgid "@niko3 The people here..."
+msgstr "@niko3 Buradaki insanlar..."
+
+msgid "@niko4 I think they are..."
+msgstr "@niko4 Bence onlar..."
+
+msgid "@en_upset2 [They are code too, you know this.]"
+msgstr "@en_upset2 [Onlar da koddan ibaret. Bunu biliyorsun.]"
+
+msgid "@en_upset [Their behavior all derive from a predetermined matrix of actions.]"
+msgstr "@en_upset [Bütün davranışları önceden belirlenmiş bir eylem matrisine dayanıyor.]"
+
+msgid "@en_upset2 [...All extensions of my own programming.]\\>\\n\\@en_eyeclosed [They cannot act outside of it.]"
+msgstr "@en_upset2 [...Hepsi benim programımın uzantısı.]\\>\\n\\@en_eyeclosed [Onun dışında hareket edemezler.]"
+
+msgid "@en_upset [You, though...]"
+msgstr "@en_upset [Ama sen...]"
+
+msgid "@en3 [You're the only person who's actually real here!]"
+msgstr "@en3 [Burada sahiden gerçek olan tek kişi sensin!]"
+
+msgid "@en_upset2 [That's why... ]"
+msgstr "@en_upset2 [İşte bu yüzden...]"
+
+msgid "@en_distressed_talk [It's pointless to put you in danger to save them... \\>to save me.]"
+msgstr "@en_distressed_talk [Onları kurtarmak için... \\>beni kurtarmak için seni tehlikeye atmanın anlamı yok.]"
+
+msgid "@niko3 I...\\> don't think that's.... true."
+msgstr "@niko3 Bence...\\> bu.... doğru değil."
+
+msgid "@niko2 About the people I know."
+msgstr "@niko2 Tanıdığım insanlar için söylüyorum."
+
+msgid "@niko2 You said...\\.\\. this session wasn't in your code, right?"
+msgstr "@niko2 Bu oturum...\\.\\. kodunda yoktu, dedin, değil mi?"
+
+msgid "@en4 [Yeah?]"
+msgstr "@en4 [Evet?]"
+
+msgid "@niko2 So... if this session wasn't supposed to happen."
+msgstr "@niko2 Peki... Bu oturumun hiç yaşanmaması gerekiyorduysa..."
+
+msgid "@niko_eyeclosed If even YOU didn't know what to do...."
+msgstr "@niko_eyeclosed SEN bile ne yapacağını bilmiyorduysan...."
+
+msgid "@niko3 How would the characters... how did the people...\\.\\. know how to respond?"
+msgstr "@niko3 Karakterler nasıl... İnsanlar...\\.\\. nasıl tepki vereceklerini nereden bildiler?"
+
+msgid "@en_shock [...]"
+msgstr "@en_shock [...]"
+
+msgid "@en3 [I...]"
+msgstr "@en3 [Ben...]"
+
+msgid "@niko_distressed2 You said it yourself... when you didn't know what was happening, you kinda just... stopped working for a while."
+msgstr "@niko_distressed2 Kendin söyledin. Ne olduğunu anlamayınca... bir süreliğine çalışmayı bıraktın."
+
+msgid "@niko3 So how did the people know what to do to help me get here?"
+msgstr "@niko3 Öyleyse buraya gelmeme yardım etmek için ne yapmaları gerektiğini nereden bildiler?"
+
+msgid "@niko_distressed_talk ...even if it meant getting hurt themselves?"
+msgstr "@niko_distressed_talk ...Kendilerine zarar gelmesi pahasına bile?"
+
+msgid "@en4 [...]"
+msgstr "@en4 [...]"
+
+msgid "@niko_distressed2 Even if it meant... \\.\\.messing up their own code..."
+msgstr "@niko_distressed2 Kendi kodlarını...\\.\\. bozmak pahasına bile..."
+
+msgid "@en_distressed2 [.....]"
+msgstr "@en_distressed2 [.....]"
+
+msgid "@niko_distressed You might not think they are real, but..."
+msgstr "@niko_distressed Onların gerçek olmadığını düşünüyor olabilirsin ama..."
+
+msgid "@niko3 There's... \\.\\.there must be something real in them..."
+msgstr "@niko3 İçlerinde...\\.\\. gerçek bir şey olmalı..."
+
+msgid "@en_upset [.......]"
+msgstr "@en_upset [.......]"
+
+msgid "@niko_distressed2 And... if they're all supposed to be extensions of your code..."
+msgstr "@niko_distressed2 Bir de... hepsi senin kodunun uzantısıysa..."
+
+msgid "@niko_distressed_talk Then... there must be more to your own programming than you know, too!"
+msgstr "@niko_distressed_talk O zaman... kendi programında senin bile bilmediğin şeyler var demektir!"
+
+msgid "@niko3 Can you...\\.\\. try to put me through the ending?"
+msgstr "@niko3 Beni...\\.\\. o sona ulaştırmayı dener misin?"
+
+msgid "@niko4 The one you described."
+msgstr "@niko4 Bana anlattığın sona."
+
+msgid "@en_distressed_meow [How many times do I have to say this!]"
+msgstr "@en_distressed_meow [Daha kaç kere söyleyeceğim?!]"
+
+msgid "@en_distressed_meow [That code is gone!]"
+msgstr "@en_distressed_meow [O kod artık yok!]"
+
+msgid "@en_distressed [It's all squares now!]"
+msgstr "@en_distressed [Geriye sadece kareler kaldı!]"
+
+msgid "@en_distressed2 [I'll just... put you in danger...]"
+msgstr "@en_distressed2 [Seni... tehlikeye atarım, o kadar...]"
+
+msgid "@niko_eyeclosed I...'ll risk it."
+msgstr "@niko_eyeclosed Bu riski... göze alacağım."
+
+msgid "@niko5 I remember... Rue said the world was never designed to put me in danger."
+msgstr "@niko5 Hatırlıyorum... Rue bu dünyanın bana zarar verecek şekilde tasarlanmadığını söylemişti."
+
+msgid "@niko2 Your creator wouldn't want that."
+msgstr "@niko2 Yaratıcın böyle bir şey istemezdi."
+
+msgid "@niko3 And... I trust you, too."
+msgstr "@niko3 Hem... sana da güveniyorum."
+
+msgid "@niko4 Even if your code is broken.\\>\\n\\@niko3 You can...\\> still go outside that code, right?"
+msgstr "@niko4 Kodun bozulmuş olsa da...\\>\\n\\@niko3 Hâlâ...\\> kodunun dışında bir şey yapabilirsin, değil mi?"
+
+msgid "@en_distressed_meow [I can't!]"
+msgstr "@en_distressed_meow [Yapamam!]"
+
+msgid "@en_distressed [I'm not tamed!]"
+msgstr "@en_distressed [Ben evcilleşmedim!]"
+
+msgid "@niko_upset_meow ...yes you are!"
+msgstr "@niko_upset_meow ...Evet, evcilleştin!"
+
+msgid "@niko_distressed_talk You talk just like the tamed robots I know!"
+msgstr "@niko_distressed_talk Tanıdığım evcilleşmiş robotlar gibi konuşuyorsun!"
+
+msgid "@niko_distressed2 The robot lady... Prototype..."
+msgstr "@niko_distressed2 Robot hanım... Prototip..."
+
+msgid "@niko3 Taming is when a real person cares about you, right?"
+msgstr "@niko3 Evcilleşmek, gerçek birinin seni önemsemesi demek, öyle değil mi?"
+
+msgid "@niko_distressed It's when a real person thinks you're real too, right?"
+msgstr "@niko_distressed Gerçek birinin senin de gerçek olduğuna inanması demek, değil mi?"
+
+msgid "@niko_distressed_meow Well guess what! \\>I do!"
+msgstr "@niko_distressed_meow Sana bir şey söyleyeyim mi?\\> Ben inanıyorum!"
+
+msgid "@niko_distressed_meow And I know \\p does, too!"
+msgstr "@niko_distressed_meow Biliyorum, buna inanan biri daha var: \\p!"
+
+msgid "@niko_less_sad ...even though you told them they only had one chance, they found a way back, didn't they?"
+msgstr "@niko_less_sad ...Tek bir şansı olduğunu söyledin ama geri dönmenin bir yolunu buldu, değil mi?"
+
+msgid "@en3 [...]"
+msgstr "@en3 [...]"
+
+msgid "@niko_cry Why... do you think \\p would keep coming back?"
+msgstr "@niko_cry Sence... \\p neden buraya dönüp duruyor?"
+
+msgid "@en [...I...]"
+msgstr "@en [...Ben...]"
+
+msgid "@niko_cry Why do you think \\p would restart even after the ending?"
+msgstr "@niko_cry Sence... sona ulaştıktan sonra bile \\p neden baştan başladı?"
+
+msgid "@niko_eyeclosed ...I think \\p wants to save the both of us."
+msgstr "@niko_eyeclosed Bence... \\p ikimizi de kurtarmak istiyor."
+
+msgid "@niko3 So please... give me a chance."
+msgstr "@niko3 O yüzden lütfen... bana bir şans ver."
+
+msgid "@en_upset [I don't know.]"
+msgstr "@en_upset [Bilemiyorum.]"
+
+msgid "@en_upset2 [I've never done this before, I...]"
+msgstr "@en_upset2 [Bunu daha önce hiç yapmadım, ben...]"
+
+msgid "@en_upset_meow [I'm scared...]"
+msgstr "@en_upset_meow [Korkuyorum...]"
+
+msgid "@niko3 You can do it, I know you can!"
+msgstr "@niko3 Yapabilirsin! Biliyorum, yapabilirsin!"
+
+msgid "@niko4 You've...\\.\\. helped me come this far."
+msgstr "@niko4 Buraya kadar...\\.\\. senin yardımınla geldim."
+
+msgid "@en_upset [...I'll...]\\>\\n\\@en_eyeclosed [I'll try.]"
+msgstr "@en_upset [...Ben...]\\>\\n\\@en_eyeclosed [Deneyeceğim.]"
+
+msgid "@en3 [I can't promise anything, but...]"
+msgstr "@en3 [Söz veremem ama...]"
+
+msgid "@en4 [Here.]"
+msgstr "@en4 [Al.]"
+
+msgid "@en_eyeclosed [Take the sun.]"
+msgstr "@en_eyeclosed [Güneş'i al.]"
+
+msgid "@en5 [I'll...\\.\\. try to remember the lost code...]"
+msgstr "@en5 [Kaybolan kodu...\\.\\. hatırlamaya çalışacağım...]"
+
+msgid "@en4 [...and... recreate it.]"
+msgstr "@en4 [...Ve... onu yeniden yazmaya.]"
+
+msgid "@en_upset2 [But for that to happen...]"
+msgstr "@en_upset2 [Ama önce...]"
+
+msgid "@en3 [Niko... you need to navigate through this room...]"
+msgstr "@en3 [Niko... Bu odadan geçecek bir yol bulman gerek...]"
+
+msgid "@en_eyeclosed [You need to get past the squares somehow...]"
+msgstr "@en_eyeclosed [Bir şekilde karelerin arasından geçmelisin...]"
+
+msgid "@en_distressed [Oh...\\.\\. I don't like this...]"
+msgstr "@en_distressed [Ah...\\.\\. Bu hiç içime sinmiyor...]"
+
+msgid "@en_distressed2 [What if you get hurt?]"
+msgstr "@en_distressed2 [Ya yaralanırsan?]"
+
+msgid "@niko2 It's fine... It's fine..."
+msgstr "@niko2 Bir şey olmaz... Bir şey olmaz..."
+
+msgid "@niko4 I'll...\\.\\. I'll try to be careful, ok?"
+msgstr "@niko4 Ben...\\.\\. dikkat etmeye çalışacağım, tamam mı?"
+
+msgid "@niko2 I can do this."
+msgstr "@niko2 Yapabilirim."
+

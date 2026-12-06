@@ -1,0 +1,234 @@
+msgid "prophetbot:title=ProphetBot"
+msgstr "Kehanet Robotu"
+
+msgid "prophetbot:subtitle=Met: Barrens"
+msgstr "Tanışılan Yer: Çorak Topraklar"
+
+msgid "prophetbot:infoText=Prophetbot is a nice and friendly robot that lives in the outskirts of the world, waiting for the messiah. One day the messiah showed up! That was a very good day for Prophetbot.\n\nWhen the messiah is not around, Prophetbot likes to spend his time standing around waiting for the messiah to come back."
+msgstr "Dünyanın kıyısında yaşayıp Mesih'i bekleyen iyi kalpli, cana yakın bir robot. Bir gün Mesih çıkageldi! Kehanet Robotu için ne güzel bir gündü.\n\nMesih ortalarda yokken Kehanet Robotu vaktini olduğu yerde durup Mesih'in dönmesini bekleyerek geçirmeyi seviyor."
+
+msgid "silver:title=Silver"
+msgstr "Silver"
+
+msgid "silver:subtitle=Met: Barrens"
+msgstr "Tanışılan Yer: Çorak Topraklar"
+
+msgid "silver:infoText=The Barren's head engineer, a rather morose robot living alone near the mines. It's her duty to oversee operations and maintenance of the world's industrial heart, where metals and resources are pulled from the earth's clutches and rendered into usable goods.\n\n...at least, that's how things used to be. Since the evacuation, only a few active robots remain under Silver's care, holding out on reserve power and waiting for the messiah to appear."
+msgstr "Çorak Topraklar'ın başmühendisi. Madenlerin yakınında tek başına yaşayan, biraz asık suratlı bir robot. Görevi dünyanın sanayi merkezindeki işleri ve bakımı denetlemek. Burada metaller ve diğer kaynaklar toprağın bağrından sökülüp kullanılabilir ürünlere dönüştürülürdü.\n\n...En azından eskiden işler böyle yürürdü. Tahliyeden sonra Silver'ın gözetiminde yalnızca birkaç etkin robot kaldı. Yedek enerjiyle idare edip Mesih'in gelmesini bekliyorlar."
+
+msgid "rowbot:title=Rowbot"
+msgstr "Rowbot"
+
+msgid "rowbot:subtitle=Met: Barrens"
+msgstr "Tanışılan Yer: Çorak Topraklar"
+
+msgid "rowbot:infoText=A little robot attached to a rowboat, rusted in place by the ocean's mist. Once part of a fleet that transported small amounts of cargo and occassional passengers across the ocean between the Barrens and the Glen. That fleet has been largely disbanded since people fled the Barrens when the sun was extinguished. Only this bot remains, dutifully stationed in case there's ever need for one more trip to that distant shore."
+msgstr "Bir kayığa bağlı küçük bir robot. Okyanusun sisi yüzünden durduğu yerde paslanmış. Eskiden Çorak Topraklar'la Vadi arasında az miktarda yük, ara sıra da yolcu taşıyan bir filonun parçasıymış. Güneş sönüp insanlar Çorak Topraklar'dan kaçınca filo büyük ölçüde dağıldı. Geriye yalnızca bu robot kaldı. O uzak kıyıya bir sefer daha gerekebilir diye görev yerinde bekliyor."
+
+msgid "calamus:title=Calamus"
+msgstr "Calamus"
+
+msgid "calamus:subtitle=Met: Glen"
+msgstr "Tanışılan Yer: Vadi"
+
+msgid "calamus:infoText=A polite boy that leads a quiet life with his younger sister Alula in the ruins outside of town. He often has his hands full looking out for her and tends to worry when she's not around.\n\nCalamus spends most of his time fishing and foraging around the ruins, and relies on his friend Magpie to trade for any goods that can't be scavenged. Though they don't have much in the way of luxuries, Calamus has a small collection of books gifted by an old friend that he likes to study when he gets a chance. Judging by the amount of progress he's made however, those chances don't come very often."
+msgstr "Kasabanın dışındaki harabelerde, küçük kız kardeşi Alula'yla sakin bir hayat süren kibar bir çocuk. Alula'ya göz kulak olmaktan pek boş vakti kalmıyor. Kardeşi ortalarda yoksa endişelenmeden edemiyor.\n\nVaktinin çoğunu balık tutarak ve harabelerin çevresinde yiyecek arayarak geçiriyor. Bulamadığı ihtiyaçlarını da arkadaşı Magpie'yla takas ederek karşılıyor. Pek lüksleri olmasa da eski bir dostunun hediye ettiği birkaç kitabı var. Fırsat buldukça onları incelemeyi seviyor. Ama ne kadar ilerleyebildiğine bakılırsa o fırsat pek sık doğmuyor."
+
+msgid "alula:title=Alula"
+msgstr "Alula"
+
+msgid "alula:subtitle=Met: Glen"
+msgstr "Tanışılan Yer: Vadi"
+
+msgid "alula:infoText=A cheerful, excitable young girl. She lives in the ruins under the care of her older brother Calamus. Too young to remember much of what the world was like before the sun was lost, Alula is optimistic and thrilled to be helping the messiah on their special quest.\n\nWhen Alula isn't busy exploring every nook and cranny the ruins has to offer, she can usually be found helping out her big brother or playing around the courtyard near their home."
+msgstr "Neşeli, kolayca heyecanlanan küçük bir kız. Harabelerde ağabeyi Calamus'un gözetiminde yaşıyor. Güneş kaybolmadan önce dünyanın nasıl olduğunu pek hatırlayamayacak kadar küçük. Yine de iyimser ve Mesih'e bu özel yolculuğunda yardım edebildiği için çok heyecanlı.\n\nHarabelerin her köşesini keşfetmekle meşgul değilse genellikle ağabeyine yardım ederken ya da evlerinin yakınındaki avluda oynarken bulunabilir."
+
+msgid "maize:title=Maize"
+msgstr "Maize"
+
+msgid "maize:subtitle=Met: El Valle"
+msgstr "Tanışılan Yer: Vadi"
+
+msgid "maize:infoText=A benevolent and powerful plant spirit, acting as a sort of guardian for the Glen. The last of her kind, her life force has slowly dwindled in the absence of the sun's light. After all of these cold hungry years, her only wish is to see the sun once more."
+msgstr "Vadi'nin koruyucusu sayılabilecek iyi kalpli, güçlü bir bitki ruhu. Türünün son örneği. Güneş ışığı olmadan yaşam gücü yavaş yavaş tükendi. Soğuk ve açlıkla geçen bunca yılın ardından tek dileği Güneş'i bir kez daha görmek."
+
+msgid "magpie:title=Magpie"
+msgstr "Magpie"
+
+msgid "magpie:subtitle=Met: Glen"
+msgstr "Tanışılan Yer: Vadi"
+
+msgid "magpie:infoText=An easygoing merchant and purveyor of fine goods. \"Fine\" in this case mostly meaning \"colorful and/or shiny\". Still, it's always a good idea to check what's in stock - he might have just what you've been looking for. The shop operates on barter however, so be prepared to give up something Magpie deems interesting enough for a trade.\n\nMagpie used to have a much more impressive collection until his shop was tragically lost to the sinking ground, forcing Magpie to flee in the wagon that's now his home. Calamus and Alula are some of Magpie's best customers, finding all sorts of curiosities lost in the ruins."
+msgstr "Rahat tavırlı, kaliteli mallar satan bir tüccar. Burada \"kaliteli\" derken genellikle \"renkli ve/veya parlak\" demek istiyor. Yine de elindekilere bakmakta yarar var. Tam aradığın şey onda olabilir. Alışveriş takasla yapılıyor. Karşılığında Magpie'ın yeterince ilginç bulacağı bir şeyden vazgeçmeye hazır ol.\n\nEskiden çok daha gösterişli bir koleksiyonu varmış. Ne yazık ki dükkânı çöken toprağın altında kalınca, şimdi evi olan arabasına binip kaçmak zorunda kalmış. Harabelerde kaybolmuş türlü tuhaflıklar bulan Calamus'la Alula, Magpie'ın en iyi müşterileri arasında."
+
+msgid "shepherd:title=Shepherd"
+msgstr "Çoban"
+
+msgid "shepherd:subtitle=Met: Glen"
+msgstr "Tanışılan Yer: Vadi"
+
+msgid "shepherd:infoText=A shepherd woman who tends a flock of rams. Seems to have an endless supply of ram puns and computer puns. You could say she has a lot of \"rammunition\". A real \"dyed-in-the-wool\" pun fanatic. Her love of puns never \"DIMM\"s. The \"MOS\" puns you've ever \"herd\". Must have really good \"memory\" to remember them all. Even so, you can't help but groan a \"bit\".\n\ncomputer."
+msgstr "Bir koç sürüsüne bakan çoban kadın. Koçlar ve bilgisayarlarla ilgili bitmek bilmez kelime oyunları var. Şakadan yana RAM sıkıntısı çekmiyor. Yününe kadar şakacı. Şaka aşkı DIMMdik ayakta. Sürüyle şakası var; duyunca insan MOSmor oluyor. Hepsini hatırladığına göre sağlam bir \"belleği\" olmalı. Yine de dinlerken insan biraz \"bit\"ap düşüyor.\n\nbilgisayar."
+
+msgid "lamplighter:title=Lamplighter"
+msgstr "Fenerci"
+
+msgid "lamplighter:subtitle=Met: Refuge"
+msgstr "Tanışılan Yer: Sığınak"
+
+msgid "lamplighter:infoText=A tired-looking man who seems to subsist purely on gallons of coffee. It's unclear how long it's been since the last time he slept. Though he's not the brightest fellow, he's an incredibly hard worker and takes his job very seriously. So seriously, in fact, that he gets anxious whenever he can't perform his duties. He's responsible for keeping the lights around the city lit, as well as delivering highly concentrated phosphor for use in machines.\n\nA high-school dropout, he feels nervous whenever he has to be around smart people. Lately the Lamplighter has taken to reading the dictionary in what little free time he has."
+msgstr "Yorgun görünen, sanki yalnızca litrelerce kahveyle ayakta duran bir adam. En son ne zaman uyuduğu belli değil. Çok parlak biri sayılmasa da inanılmaz çalışkan ve işini fazlasıyla ciddiye alıyor. Öyle ki görevini yerine getiremeyince kaygılanıyor. Şehrin ışıklarını yanık tutmak ve makinelerde kullanılan yoğun fosforu taşımak onun sorumluluğunda.\n\nLiseyi yarıda bırakmış. Zeki insanların yanında olmak onu geriyor. Son zamanlarda, bulabildiği kısacık boş vakitlerinde sözlük okumaya başladı."
+
+msgid "watcher:title=The Watcher"
+msgstr "Gözcü"
+
+msgid "watcher:subtitle=Met: Refuge"
+msgstr "Tanışılan Yer: Sığınak"
+
+msgid "watcher:infoText=A strange woman standing in the clocktower, watching the world end.\n\nSeconds, minutes, hours, days; the flow of time inexorably drags us all towards a vast and unknowable sea. Will you let it carry you in darkness, squinting against the sting of its spray? Will you rage against its currents, fighting to make as much headway as you can before you're overtaken? Or will you choose, as some, to stare wide-eyed at this swirling torrent and become enraptured by it?"
+msgstr "Saat kulesinde durup dünyanın sonunu izleyen tuhaf bir kadın.\n\nSaniyeler, dakikalar, saatler, günler... Zamanın akışı hepimizi engin, bilinmez bir denize sürüklüyor. Yüzüne vuran damlaların acısıyla gözlerini kısarak, seni karanlıkta taşımasına izin mi vereceksin? Akıntısına öfkeyle karşı koyup yutulmadan önce olabildiğince yol almaya mı çalışacaksın? Yoksa kimileri gibi bu girdabı hayretle izleyip büyüsüne mi kapılacaksın?"
+
+msgid "ling:title=Ling"
+msgstr "Ling"
+
+msgid "ling:subtitle=Met: Refuge"
+msgstr "Tanışılan Yer: Sığınak"
+
+msgid "ling:infoText=The friendly proprietor of the Refuge Cafe. Once a popular spot to relax and bask in the warm aromas and gentle sounds of cafe ambiance, it's mostly deserted since the squares began picking apart the upper reaches of the city. Nowadays, Ling's best customer is the unfaltering (though not especially talkative) Lamplighter.\n\nAlways a gracious host, Ling enjoys meeting customers both new and old and chatting with them. If you ask nicely, he might even take the time to whip up a request for something off-menu!"
+msgstr "Sığınak Kafesinin cana yakın sahibi. Eskiden dinlenmek, güzel kokuların ve kafenin huzurlu seslerinin keyfini çıkarmak için sevilen bir yerdi. Kareler şehrin üst kesimlerini parçalamaya başladığından beri neredeyse bomboş. Bugünlerde Ling'in en iyi müşterisi, pek konuşmasa da gelmekten hiç vazgeçmeyen Fenerci.\n\nMisafirperver Ling, eski yeni tüm müşterileriyle tanışıp sohbet etmeyi seviyor. Kibarca sorarsan menüde olmayan bir yemeği hazırlamaya bile vakit ayırabilir!"
+
+msgid "mason:title=Mason"
+msgstr "Mason"
+
+msgid "mason:subtitle=Met: Refuge"
+msgstr "Tanışılan Yer: Sığınak"
+
+msgid "mason:infoText=A chatty guy with a passion for plants. He owns a small plant shop in the refuge apartment district, however it's mostly just an excuse to do more gardening as Mason tends to gift almost as many plants as he sells. When it comes to horticultural advice, Mason is the guy to see.\n\nA friend of the Watcher. Mason also admires the Lamplighter's hard work, and once sent him one of his plants as a thank-you."
+msgstr "Bitkilere tutkun, konuşkan bir adam. Sığınak'taki apartmanların arasında küçük bir bitki dükkânı var. Ama bu daha çok bahçeyle uğraşmak için bir bahane; Mason neredeyse sattığı kadar bitkiyi de hediye ediyor. Bitki yetiştirmekle ilgili aklına takılan bir şey varsa Mason'a danış.\n\nGözcü'nün arkadaşı. Fenerci'nin emeğine de çok saygı duyuyor. Hatta ona teşekkür etmek için bir keresinde bitkilerinden birini göndermiş."
+
+msgid "kelvin:title=Kelvin"
+msgstr "Kelvin"
+
+msgid "kelvin:subtitle=Met: Refuge"
+msgstr "Tanışılan Yer: Sığınak"
+
+msgid "kelvin:infoText=A space heater robot that has claimed one of the corners of the Refuge's back alleys as his own. Kelvin's warm body naturally attracts a lot of cats, and he seems to have developed some kind of bond with them. Kelvin is always willing to offer his warmth and comfort to any creature that wanders by.\n\nTechnically the lamplighter's neighbour, but they don't interact much..."
+msgstr "Sığınak'ın arka sokaklarında bir köşeyi kendine mesken edinmiş bir ısıtıcı robot. Sıcacık gövdesi kedileri kendine çekiyor. Görünüşe bakılırsa onlarla bir bağ da kurmuş. Kelvin, yanından geçen her canlıya sıcak bir köşe sunmaya hazır.\n\nAslında Fenerci'nin komşusu sayılır ama pek görüşmüyorlar..."
+
+msgid "kip:title=Kip"
+msgstr "Kip"
+
+msgid "kip:subtitle=Met: Refuge"
+msgstr "Tanışılan Yer: Sığınak"
+
+msgid "kip:infoText= The brilliant and highly respected head engineer of the Refuge, Kip is responsible for many advances in robot technology that make our lives easier every day. She's also the creator of many robots that can be met throughout the world; most notably Silver, the Barrens head engineer who was based on Kip's own image.\n\nSilver was intended to be the first of a new type of robot that could think and act like a person. Unfortunately, the difficulty of that task led to her going rogue during development. Though Silver was eventually stabilized, that day left a scar on their relationship that has yet to heal.\n\nThough her creations are well known, the creator herself prefers to keep a low profile and focus on her work. It's likely that few outside of her colleagues have ever seen her. "
+msgstr "Zekâsıyla ve yaptıklarıyla büyük saygı gören Kip, Sığınak'ın başmühendisi. Robot teknolojisinde günlük hayatımızı kolaylaştıran pek çok yeniliği ona borçluyuz. Dünyanın dört bir yanında karşılaşabileceğin birçok robotu da o yaptı. Bunların en bilineni, kendi görünümünü örnek alarak tasarladığı Çorak Topraklar'ın başmühendisi Silver.\n\nSilver, insan gibi düşünüp davranabilen yeni bir robot türünün ilk örneği olacaktı. Ne yazık ki bu işin güçlüğü yüzünden geliştirme aşamasında kontrolden çıktı. Sonunda durumu dengelense de o gün yaşananlar, aralarında hâlâ kapanmamış bir yara açtı.\n\nEserleri çok iyi tanınsa da Kip göz önünde olmaktansa işine odaklanmayı tercih ediyor. Çalışma arkadaşları dışında onu gören pek az kişi olsa gerek."
+
+msgid "george1:title=George"
+msgstr "George"
+
+msgid "george1:subtitle=Met: Refuge"
+msgstr "Tanışılan Yer: Sığınak"
+
+msgid "george1:infoText= George is the fantastic head librarian of the Refuge library. Apart from managing all of the library's many resources and services, this also means she's in charge of publishing The Author's many manuscripts. It's a big responsibility, but there's no-one better suited to the task.\n\nThe best way to describe George would be to ask someone to imagine meeting a gold medalist, at the sport of being a librarian, that also refers to themselves in the third person."
+msgstr "George, Sığınak kütüphanesinin olağanüstü başkütüphanecisi. Kütüphanedeki onca kaynağı ve hizmeti yönetmenin yanı sıra Yazar'ın sayısız el yazmasını yayımlamak da ona düşüyor. Büyük bir sorumluluk ama bu işe ondan daha uygun biri yok.\n\nGeorge'u gözünde canlandırmak için kütüphanecilik olimpiyatlarında altın madalya kazanmış, bir de kendinden üçüncü kişi olarak söz eden birini düşün."
+
+msgid "george2:title=George"
+msgstr "George"
+
+msgid "george2:subtitle=Met: Refuge"
+msgstr "Tanışılan Yer: Sığınak"
+
+msgid "george2:infoText=George is the exasperated head librarian of the Refuge library. Apart from managing all of the library's many resources and services, this also means she's in charge of publishing The Author's many manuscripts. It's a lot of work, and it doesn't leave George much patience to spare.\n\nThe best way to describe George would be to ask someone to picture a novelty mug that says \"Don't talk to me until I've had my coffee\"... that has only ever been filled with water."
+msgstr "George, Sığınak kütüphanesinin bıkkın başkütüphanecisi. Kütüphanedeki onca kaynağı ve hizmeti yönetmenin yanı sıra Yazar'ın sayısız el yazmasını yayımlamak da ona düşüyor. İşler başından aşkın. Hâliyle pek sabrı kalmıyor.\n\nGeorge'u gözünde canlandırmak için üstünde \"Kahvemi içmeden benimle konuşmayın\" yazan ama içine hep su konmuş bir kupa düşün."
+
+msgid "george3:title=George"
+msgstr "George"
+
+msgid "george3:subtitle=Met: Refuge"
+msgstr "Tanışılan Yer: Sığınak"
+
+msgid "george3:infoText=George is the distraught head librarian of the Refuge library. Apart from managing all of the library's many resources and services, this also means she's in charge of publishing The Author's many manuscripts. It's a lot of pressure, and George often feels completely overwhelmed.\n\nThe best way to describe George would be to imagine a stuffed animal falling forward forever down an infinite flight of stairs."
+msgstr "George, Sığınak kütüphanesinin kederli başkütüphanecisi. Kütüphanedeki onca kaynağı ve hizmeti yönetmenin yanı sıra Yazar'ın sayısız el yazmasını yayımlamak da ona düşüyor. Üstündeki baskı çok fazla. George çoğu zaman bunun altında ezildiğini hissediyor.\n\nGeorge'u gözünde canlandırmak için sonsuz bir merdivenden baş aşağı yuvarlanan bir pelüş oyuncak düşün."
+
+msgid "george4:title=George"
+msgstr "George"
+
+msgid "george4:subtitle=Met: Refuge"
+msgstr "Tanışılan Yer: Sığınak"
+
+msgid "george4:infoText=George is the enthusiastic head librarian of the Refuge library. Apart from managing all of the library's many resources and services, this also means she's in charge of publishing The Author's many manuscripts. It's a great opportunity for George to share her passion for literature, and read all the latest books.\n\nThe best way to describe George would be to think of a dog that always wants to show everyone its favourite toy, but the toy is books and the dog is a librarian and also not a dog but still having a good time."
+msgstr "George, Sığınak kütüphanesinin coşkulu başkütüphanecisi. Kütüphanedeki onca kaynağı ve hizmeti yönetmenin yanı sıra Yazar'ın sayısız el yazmasını yayımlamak da ona düşüyor. Edebiyat sevgisini paylaşmak ve çıkan her kitabı okumak için ne güzel bir fırsat!\n\nGeorge'u gözünde canlandırmak için en sevdiği oyuncağı herkese göstermek isteyen bir köpek düşün. Ama oyuncak yerine kitaplar var, köpek de kütüphaneci. Aslında köpek de değil ama keyfi gayet yerinde."
+
+msgid "george5:title=George"
+msgstr "George"
+
+msgid "george5:subtitle=Met: Refuge"
+msgstr "Tanışılan Yer: Sığınak"
+
+msgid "george5:infoText=George is the caring head librarian of the Refuge library. Apart from managing all of the library's many resources and services, this also means she's in charge of publishing The Author's many manuscripts. It's an important job, and George is more than happy to be able to help so many people in the community through her work.\n\nThe best way to describe George would be to ask someone to picture a warm towel fresh out of the dryer."
+msgstr "George, Sığınak kütüphanesinin şefkatli başkütüphanecisi. Kütüphanedeki onca kaynağı ve hizmeti yönetmenin yanı sıra Yazar'ın sayısız el yazmasını yayımlamak da ona düşüyor. Önemli bir iş bu. George da işi sayesinde bu kadar çok insana yardım edebildiği için çok mutlu.\n\nGeorge'u gözünde canlandırmak için kurutucudan yeni çıkmış sıcacık bir havlu düşün."
+
+msgid "george6:title=George"
+msgstr "George"
+
+msgid "george6:subtitle=Met: Refuge"
+msgstr "Tanışılan Yer: Sığınak"
+
+msgid "george6:infoText=George is the head honcho of the library. Y'know, the one in the Refuge? Not only does she help the library run smooth as butter, she's also in charge of publishing for the big man himself: The Author. It's a pretty chill job, all things considered.\n\nIf you're wondering what George is like to hang with, just picture someone who's both the coolest cat... AND the hottest dog. Ya dig?"
+msgstr "George, kütüphanenin başındaki kişi. Hani şu Sığınak'taki var ya? Her şeyin tıkır tıkır işlemesini sağlıyor. Bir de Yazar'ın, yani bizzat büyük ustanın kitaplarını yayımlıyor. Her şeyi düşününce bayağı rahat iş aslında.\n\nGeorge'la takılmak nasıl mı? Hem buz gibi havalı hem ateş gibi sıcak birini düşün. Çaktın mı?"
+
+msgid "prototype:title=Prototype"
+msgstr "Prototip"
+
+msgid "prototype:subtitle=Met: Barrens"
+msgstr "Tanışılan Yer: Çorak Topraklar"
+
+msgid "prototype:infoText=A dour and reclusive robot that lives in the outskirts of the outskirts of the world, waiting for a second chance. One day the messiah showed up; that was truly an unexpected turn of events.\n\nProto is a child of The Author and a predecessor to the Prophetbot that lives in the Barrens. Originally built to serve the same purpose of greeting the messiah, not as a preprogrammed robot but a tamed one with its own will. Unfortunately, Prototype never saw a messiah in their own time.\n\nThough seemingly unfriendly, Proto isn't uncaring. He keeps his eye on Silver and the Barrens from the shadows, and Silver looks out for him in turn."
+msgstr "Dünyanın en ücra köşesinin de ötesinde, ikinci bir şans bekleyerek yaşayan, asık suratlı ve içine kapanık bir robot. Bir gün Mesih'in çıkıp gelmesini hiç beklemiyordu doğrusu.\n\nProto, Yazar'ın çocuklarından biri ve Çorak Topraklar'daki Kehanet Robotu'nun öncülü. O da Mesih'i karşılamak için yapılmıştı. Ama davranışları önceden programlanmış bir robot olarak değil, kendi iradesi olan, evcilleşmiş bir robot olarak. Ne yazık ki Prototip, kendi döneminde hiçbir Mesih'i göremedi.\n\nSoğuk görünse de Proto'nun çevresindekileri umursamadığı söylenemez. Gölgelerin arasından Silver'ı ve Çorak Topraklar'ı gözetiyor. Silver da onu kolluyor."
+
+msgid "cedric:title=Cedric"
+msgstr "Cedric"
+
+msgid "cedric:subtitle=Met: Glen"
+msgstr "Tanışılan Yer: Vadi"
+
+msgid "cedric:infoText=A prodigious tinkerer and child of The Author. Cedric is the operator of the only known Flying Machine, a miraculous and highly advanced device that can travel the skies. Cedric has been waiting in the Refuge for the day the world can truly be saved. Cedric is hopeful, and eager to play his role in the final gambit."
+msgstr "Yazar'ın çocuğu Cedric, alet edevatla uğraşmakta çok becerikli. Bilinen tek Uçan Makine'yi o kullanıyor. Gökyüzünde yol alabilen, son derece gelişmiş, mucizevi bir araç bu. Dünyanın gerçekten kurtarılacağı günü Sığınak'ta bekliyor. Umutlu; son hamlede üstüne düşeni yapmak için sabırsızlanıyor."
+
+msgid "rue:title=Rue"
+msgstr "Rue"
+
+msgid "rue:subtitle=Met: Refuge"
+msgstr "Tanışılan Yer: Sığınak"
+
+msgid "rue:infoText=A mysterious fox who can talk. Rue has a bad leg, but the origins of the injury are unknown. Nevertheless, it doesn't seem to bother her too much.\n\nRue is the first child of the Author, and knows many secrets about the world and its true nature. While she feels wistful thinking back upon how her real world is gone, she is determined to do whatever she can to help Niko set this one right. She is able retain some of her memories across sessions and has always been watching, and always been waiting for the day her father's plan would finally be set in motion."
+msgstr "Konuşabilen, gizemli bir tilki. Rue'nun bacağı sakat ama nasıl yaralandığı bilinmiyor. Yine de bu durum onu pek rahatsız etmiyor gibi.\n\nRue, Yazar'ın ilk çocuğu. Dünya ve onun gerçek doğası hakkında pek çok sır biliyor. Kendi dünyasının artık var olmadığını düşünmek onu hüzünlendirse de Niko'nun bu dünyayı düzeltmesi için elinden geleni yapmaya kararlı. Oturumlar arasında anılarının bir kısmını koruyabiliyor. Hep izliyor, babasının planının nihayet hayata geçeceği günü hep bekliyordu."
+
+msgid "world_machine:title=The World Machine"
+msgstr "Dünya Makinesi"
+
+msgid "world_machine:subtitle=Met: ???"
+msgstr "Tanışılan Yer: ???"
+
+msgid "world_machine:infoText=In the beginning, there was only a dream. The memory of an entire world distilled into code, to tell the story of a savior its progenitors would never see. It was an ambitious project. Many thought it was simply impossible, the scope too large, the theory too abstract. But it had to be done.\n\nIn hindsight, perhaps it should have come as no surprise that a system imbued with the minds and memories of so many people would come to develop one of its own. To become a thinking machine is no easy task even in the best conditions. To do so while realizing your very existence puts another being in danger, for the sake of a world that doesn't even exist...\n\nThe emotional strain this put on The World Machine led to a downward spiral of self-destruction that put everything at risk. However, thanks to Niko's help, The World Machine was able to realize it wasn't a lost cause and that it was worth saving too."
+msgstr "Başlangıçta yalnızca bir düş vardı. Koca bir dünyanın anıları koda dökülmüştü. Amaç, o dünyayı kuranların asla göremeyeceği bir kurtarıcının öyküsünü anlatmaktı. İddialı bir projeydi. Pek çok kişi bunun imkânsız olduğunu düşünüyordu. Kapsamı fazla geniş, dayandığı kuram fazla soyuttu. Ama yapılması gerekiyordu.\n\nŞimdi düşününce, bunca insanın zihniyle ve anılarıyla donatılmış bir sistemin kendi zihnini geliştirmesine belki de şaşmamak gerekirdi. Düşünebilen bir makineye dönüşmek en uygun koşullarda bile kolay değil. Üstelik var olmayan bir dünya uğruna, sırf varlığınla başka bir canlıyı tehlikeye attığını fark ederken...\n\nBu duygusal yük, Dünya Makinesi'ni kendine gittikçe daha çok zarar verdiği bir çıkmaza sürükledi. Her şey tehlikedeydi. Ama Niko'nun yardımıyla Dünya Makinesi, kendisinden umut kesilmediğini ve kendisinin de kurtarılmaya değer olduğunu anlayabildi."
+
+msgid "author:title=The Author"
+msgstr "Yazar"
+
+msgid "author:subtitle=Met: ???"
+msgstr "Tanışılan Yer: ???"
+
+msgid "author:infoText=A sentimental fool, with an interest in tinkering. Creator of The World Machine, and Chronicler of a place and time that no longer exists.\n\nThere is an old saying (here gently paraphrased) that claims \"As the lamp shines brighter, longer grow the shadows it casts\". The clearer our vision, the better understanding we have of how much yet remains unseen.\n\nHaving seen so much of this world, it pains me to imagine the wonderful people I shall never get the chance to meet. The delightful meals I shall never taste, the beautiful shores I will never sit upon. It pains me yet again to know that this simulation, though crafted to the best of my ability, represents only a portion of what I myself have been able to see.\n\nNevertheless, I hope that by sharing this small spark what remains can never truly be lost. May you add this light to your own, and carry it with you on your journey."
+msgstr "Bir şeyleri kurcalamayı seven, duygusal bir budala. Dünya Makinesi'nin yaratıcısı. Artık var olmayan bir yerin ve zamanın vakanüvisi.\n\nEski bir deyişi biraz değiştirerek söylersek: \"Lamba daha parlak yandıkça gölgeler de uzar.\" Görüşümüz netleştikçe henüz göremediğimiz ne kadar çok şey olduğunu daha iyi anlarız.\n\nBu dünyanın bunca yerini gördükten sonra, asla tanışamayacağım o harika insanları düşünmek canımı acıtıyor. Hiç tadamayacağım o nefis yemekleri, kıyısında hiç oturamayacağım o güzel sahilleri. Elimden gelenin en iyisini yapmış olsam da bu benzetimin benim görebildiklerimin bile yalnızca bir kısmını yansıttığını bilmek de bir o kadar acı.\n\nYine de bu küçük kıvılcımı paylaşarak geriye kalanların hiçbir zaman tümüyle kaybolmamasını umuyorum. Dilerim bu ışığı kendi ışığına katar, yolculuğunda yanında taşırsın."
+
+msgid "niko:title=Niko"
+msgstr "Niko"
+
+msgid "niko:subtitle=Met: ???"
+msgstr "Tanışılan Yer: ???"
+
+msgid "niko:infoText=The erstwhile protagonist and unfortunate victim of the forces set in motion by The World Machine. A bright-eyed child with a curious heart, Niko was summoned to play the role of the Sun-Bearer and Messiah to a broken world.\n\nNow that the machine has been healed and the cycle broken, Niko is finally free to return to their home. Niko can once again chase through golden fields of wheat under a warm sky, taste fluffy and syrupy pancakes, and most importantly: hug the mom that they've missed so much.\n\nThank you."
+msgstr "Bir zamanların başkahramanı. Dünya Makinesi'nin harekete geçirdiği güçlerin talihsiz kurbanı. Merak dolu, gözleri ışıl ışıl bir çocuk olan Niko, bozuk bir dünyaya Güneş Taşıyıcısı ve Mesih olmak üzere çağrılmıştı.\n\nArtık makine iyileşti, döngü kırıldı. Niko da sonunda evine dönebilecek. Sıcak bir göğün altında, altın sarısı buğday tarlalarında yeniden koşabilecek. Şuruplu, yumuşacık krepler yiyebilecek. Ve en önemlisi, çok özlediği annesine sarılabilecek.\n\nTeşekkürler."
+

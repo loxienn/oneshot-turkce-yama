@@ -1,0 +1,30 @@
+msgid "@niko It's not safe to use this minecart anymore, \\p."
+msgstr "@niko Bu vagonu kullanmak artık güvenli değil, \\p."
+
+msgid "@niko Some sort of small machine."
+msgstr "@niko Bir çeşit küçük makine."
+
+msgid "@niko I wonder what it does?"
+msgstr "@niko Acaba ne işe yarıyor?"
+
+msgid "@niko_speak I can feel my hair standing up a little..."
+msgstr "@niko_speak Saçlarım biraz diken diken oluyor sanki..."
+
+msgid "@niko It's a power cell...\\nI think."
+msgstr "@niko Bir güç hücresi...\\nGaliba."
+
+msgid "@niko_speak Oh!"
+msgstr "@niko_speak Ah!"
+
+msgid "@niko_speak The word \"Prophetbot\" is written on the side."
+msgstr "@niko_speak Yan tarafında \"Kehanet Robotu\" yazıyor."
+
+msgid "@niko Didn't notice that earlier."
+msgstr "@niko Bunu daha önce fark etmemiştim."
+
+msgid "@silver [Let's go.]"
+msgstr "@silver [Haydi gidelim.]"
+
+msgid "@niko There are a lot of small, glowing shrimp swimming in the jar."
+msgstr "@niko Kavanozda bir sürü küçük, parlayan karides yüzüyor."
+

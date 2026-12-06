@@ -1,0 +1,81 @@
+msgid "@ed [There's a \\c[7]TV remote\\c[0] here.]"
+msgstr "@ed [Burada bir \\c[7]televizyon kumandası\\c[0] var.]"
+
+msgid "@ed [Niko picks it up.]"
+msgstr "@ed [Niko kumandayı alıyor.]"
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko_speak H-hello?"
+msgstr "@niko_speak M-merhaba?"
+
+msgid "@niko ....."
+msgstr "@niko ....."
+
+msgid "@ed [Dusty books.]"
+msgstr "@ed [Tozlu kitaplar.]"
+
+msgid "@ed [It's too dark to read in here.]"
+msgstr "@ed [Burası kitap okumak için fazla karanlık.]"
+
+msgid "@niko It won't turn on."
+msgstr "@niko Açılmıyor."
+
+msgid "Input Password:"
+msgstr "Parolayı gir:"
+
+msgid "\\c[4]\\v[57] \\c[2]\\v[58] \\c[1]\\v[59] \\c[3]\\v[60] \\c[0]\\..\\..\\.."
+msgstr "\\c[4]\\v[57] \\c[2]\\v[58] \\c[1]\\v[59] \\c[3]\\v[60] \\c[0]\\..\\..\\.."
+
+msgid "\\c[2]Access Granted."
+msgstr "\\c[2]Erişim onaylandı."
+
+msgid "@desktop ..."
+msgstr "@desktop ..."
+
+msgid "@desktop You found me."
+msgstr "@desktop Beni buldun."
+
+msgid "@desktop ....Why?"
+msgstr "@desktop ....Neden?"
+
+msgid "@desktop You're already too late.\\nNot much of the world\\nremains."
+msgstr "@desktop Çok geç kaldın.\\nBu dünyadan geriye\\npek bir şey kalmadı."
+
+msgid "@desktop This will be apparent\\nonce you go outside."
+msgstr "@desktop Dışarı çıkınca\\ngörürsün."
+
+msgid "@desktop This place was never\\nworth saving."
+msgstr "@desktop Burası hiçbir zaman\\nkurtarılmaya değmezdi."
+
+msgid "@desktop ...Do you still want to try?"
+msgstr "@desktop ...Yine de deneyecek misin?"
+
+msgid "@desktop Then, remember this:"
+msgstr "@desktop Öyleyse şunu unutma:"
+
+msgid "@desktop Your actions here\\nwill affect Niko."
+msgstr "@desktop Burada yaptıkların\\nNiko'yu etkileyecek."
+
+msgid "@desktop Your \"mission\" is\\nto help Niko leave."
+msgstr "@desktop \"Görevin\", Niko'yu\\nburadan çıkarmak."
+
+msgid "@desktop And most importantly..."
+msgstr "@desktop En önemlisi de..."
+
+msgid "You only have one shot, \\p."
+msgstr "Tek bir şansın var, \\p."
+
+msgid "@ed [Niko hears the sound of a door unlocking.]"
+msgstr "@ed [Niko kapının kilidinin açıldığını duyuyor.]"
+
+msgid "\\c[1]Access Denied."
+msgstr "\\c[1]Erişim reddedildi."
+
+msgid "@ed [Niko just woke up here.]"
+msgstr "@ed [Niko az önce burada uyandı.]"
+
+msgid "@ed [The door is locked.]"
+msgstr "@ed [Kapı kilitli.]"
+

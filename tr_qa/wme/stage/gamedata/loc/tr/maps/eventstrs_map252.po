@@ -1,0 +1,69 @@
+msgid "@niko The elevator's button panel."
+msgstr "@niko Asansörün düğme paneli."
+
+msgid "@plight_worry Hey, where are you going?"
+msgstr "@plight_worry Hey, nereye gidiyorsun?"
+
+msgid "@plight_unknown Come ooonnnnnnn!"
+msgstr "@plight_unknown Hadiiiiiiii!"
+
+msgid "@plight_unknown Come ooonnnnnnnnnnnnnnnnnnnnnnnnnnnn!!!!!"
+msgstr "@plight_unknown Hadiiiiiiiiiiiiiiiiiiiiiiiiiiii!!!!!"
+
+msgid "@plight_unknown Work already!!!"
+msgstr "@plight_unknown Çalış artık!!!"
+
+msgid "@niko_speak Huh?"
+msgstr "@niko_speak Ha?"
+
+msgid "@niko Oh right... \\@niko_eyeclosed The elevator guy."
+msgstr "@niko Aa, doğru... \\@niko_eyeclosed Asansörle uğraşan adam."
+
+msgid "@plight_unknown WHY. ISN'T. THIS. WORKING??!?"
+msgstr "@plight_unknown BU. ŞEY. NEDEN. ÇALIŞMIYOR??!?"
+
+msgid "@niko_speak I think we should go talk to the guy first, \\p..."
+msgstr "@niko_speak Bence önce adamla konuşmalıyız, \\p..."
+
+msgid "PATH CLOSED"
+msgstr "YOL KAPALI"
+
+msgid "TO: OFFICE"
+msgstr "OFİSE"
+
+msgid "TO: CAFE"
+msgstr "KAFEYE"
+
+msgid "[NO TRESPASSING!]"
+msgstr "[İZİNSİZ GİRMEYİN!]"
+
+msgid "@niko Oh...excuse me!"
+msgstr "@niko Ah... affedersin!"
+
+msgid "TO: APARTMENTS"
+msgstr "APARTMANLARA"
+
+msgid "TO:\\nOFFICE BUILDING AND\\nCAFE"
+msgstr "GİDİŞ:\\nOFİS BİNASI VE\\nKAFE"
+
+msgid "@niko It's an elevator."
+msgstr "@niko Bu bir asansör."
+
+msgid "@niko_speak Let's find another way down!"
+msgstr "@niko_speak Hadi aşağı inmenin başka bir yolunu bulalım!"
+
+msgid "[HELLO.]"
+msgstr "[MERHABA.]"
+
+msgid "[THIS AREA IS UNAUTHORIZED FOR DEMO.]"
+msgstr "[BU ALAN DENEME SÜRÜMÜNDE KAPALI.]"
+
+msgid "[SORRY ABOUT THE INCONVENIENCE.]"
+msgstr "[RAHATSIZLIK İÇİN ÖZÜR DİLERİM.]"
+
+msgid "@niko ...Demo?"
+msgstr "@niko ...Deneme sürümü?"
+
+msgid "[I CANNOT LET YOU THROUGH.]"
+msgstr "[SİZE İZİN VEREMEM.]"
+

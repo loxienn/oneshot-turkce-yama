@@ -1,0 +1,63 @@
+msgid "@niko It's out of film..."
+msgstr "@niko Film tükendi..."
+
+msgid "@niko ...\\>\\nI guess that wasn't the right combination, \\p."
+msgstr "@niko ...\\>\\nSanırım bu doğru kombinasyon değildi, \\p."
+
+msgid "@niko ...\\>\\nIt didn't do anything."
+msgstr "@niko ...\\>\\nHiçbir şey yapmadı."
+
+msgid "@niko_speak Uh... cheese?"
+msgstr "@niko_speak Şey... peynir mi?"
+
+msgid "@niko_wtf Ouch, m-my eyes..."
+msgstr "@niko_wtf Ah, g-gözlerim..."
+
+msgid "@niko_speak It's a photo of me!"
+msgstr "@niko_speak Bu benim fotoğrafım!"
+
+msgid "@niko ...are my eyes always this big?"
+msgstr "@niko ...gözlerim hep bu kadar büyük mü?"
+
+msgid "@niko_speak It's another photo of me!"
+msgstr "@niko_speak Yine benim fotoğrafım!"
+
+msgid "@niko Good thinking, \\p. It's a good idea to have a backup."
+msgstr "@niko İyi fikir, \\p. Bir yedeği olsun."
+
+msgid "@niko It's another photo of me..."
+msgstr "@niko Yine benim fotoğrafım..."
+
+msgid "@niko_speak Three is enough, right?"
+msgstr "@niko_speak Üç tane yeter, değil mi?"
+
+msgid "@niko_83c This is kind of fun!"
+msgstr "@niko_83c Bu çok eğlenceli!"
+
+msgid "@niko It's a photo of me."
+msgstr "@niko Bu benim fotoğrafım."
+
+msgid "@niko_speak This one turned out pretty good!"
+msgstr "@niko_speak Bu oldukça iyi çıktı!"
+
+msgid "@niko_speak Oh no!\\>\\n\\@niko_eyeclosed I blinked in this one..."
+msgstr "@niko_speak Eyvah!\\>\\n\\@niko_eyeclosed Bu karede gözümü kırpmışım..."
+
+msgid "@niko Nice."
+msgstr "@niko Güzelmiş."
+
+msgid "@niko_speak All of these are turning out pretty good!"
+msgstr "@niko_speak Bunların hepsi oldukça güzel çıkmış!"
+
+msgid "@niko_speak How many of these do we need, \\p?"
+msgstr "@niko_speak Bunlardan kaç tane lazım, \\p?"
+
+msgid "@niko It's a photo of me..."
+msgstr "@niko Bu benim fotoğrafım..."
+
+msgid "@niko_eyeclosed And the camera is out of film now..."
+msgstr "@niko_eyeclosed Makinede film de kalmadı..."
+
+msgid "@niko There's a slot here.\\>\\nLooks like paper or something might come out from it."
+msgstr "@niko Burada bir yuva var.\\>\\nİçinden kâğıt gibi bir şey çıkacak sanki."
+

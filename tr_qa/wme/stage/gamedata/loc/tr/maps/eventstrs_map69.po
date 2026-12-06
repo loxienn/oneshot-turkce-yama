@@ -1,0 +1,36 @@
+msgid "@niko A robot sitting on the conveyor belt."
+msgstr "@niko Taşıma bandında oturan bir robot."
+
+msgid "@niko_eyeclosed Doesn't seem to have power."
+msgstr "@niko_eyeclosed Elektrik gelmiyor galiba."
+
+msgid "[OH. HELLO.]"
+msgstr "[AA. MERHABA.]"
+
+msgid "@niko_speak Hi!"
+msgstr "@niko_speak Selam!"
+
+msgid "[I HAVE POWER AGAIN.]"
+msgstr "[TEKRAR ELEKTRİK ALIYORUM.]"
+
+msgid "@niko Yup!"
+msgstr "@niko Evet!"
+
+msgid "@niko A robot."
+msgstr "@niko Bir robot."
+
+msgid "@niko It seems to be ok! Just doesn't have power."
+msgstr "@niko Sağlam görünüyor! Bir tek elektriği yok."
+
+msgid "[HELLO. ORGANIC LIFE FORM.]"
+msgstr "[MERHABA. ORGANİK YAŞAM FORMU.]"
+
+msgid "@niko Hello!"
+msgstr "@niko Merhaba!"
+
+msgid "@niko A big machine..."
+msgstr "@niko Büyük bir makine..."
+
+msgid "@niko Looks like a press used to crush metal."
+msgstr "@niko Metali ezmek için kullanılan bir prese benziyor."
+

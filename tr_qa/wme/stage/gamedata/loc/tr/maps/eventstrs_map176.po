@@ -1,0 +1,27 @@
+msgid "@niko We should get going now, \\p."
+msgstr "@niko Artık gitsek iyi olur, \\p."
+
+msgid "@niko_eyeclosed I don't think this is a good time for a nap, \\p..."
+msgstr "@niko_eyeclosed Şimdi kestirmenin pek sırası değil bence, \\p..."
+
+msgid "@niko_eyeclosed I'm a little tired from walking."
+msgstr "@niko_eyeclosed Yürümekten biraz yoruldum."
+
+msgid "@niko_speak Is it alright if I take a nap?"
+msgstr "@niko_speak Biraz kestirsem olur mu?"
+
+msgid "[\"Yes\", \"No\"]"
+msgstr "[\"Evet\", \"Hayır\"]"
+
+msgid "@niko_eyeclosed Ah, well... \\>\\n\\@niko I suppose there's more work to do."
+msgstr "@niko_eyeclosed Eh, neyse... \\>\\n\\@niko Galiba daha yapacak iş var."
+
+msgid "@niko It's a stack of blank papers."
+msgstr "@niko Bir yığın boş kâğıt."
+
+msgid "@niko Boxes full of manuscripts."
+msgstr "@niko El yazmalarıyla dolu kutular."
+
+msgid "@niko A book on the ground."
+msgstr "@niko Yerde bir kitap."
+

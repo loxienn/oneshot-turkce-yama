@@ -1,0 +1,6 @@
+msgid "@red_gatekeeper [P l`e\\>a#se do n ot ap`/p `r oa\\>c%%h.]"
+msgstr "@red_gatekeeper [L ü t\\>f#en ya k la şm*/a *y ı\\>n%%.]"
+
+msgid "@niko3 ..."
+msgstr "@niko3 ..."
+

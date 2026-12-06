@@ -1,0 +1,45 @@
+msgid "@niko_speak Time to put the seed in the planter."
+msgstr "@niko_speak Tohumu saksıya koyma zamanı."
+
+msgid "@niko ...\\>\\nThere's no dirt in this pot.\\>\\nWill the seed really grow like this?"
+msgstr "@niko ...\\>\\nSaksıda toprak yok.\\>\\nTohum böyle büyür mü ki?"
+
+msgid "@niko \\p, I need to put in the seed first before I put in the dirt."
+msgstr "@niko \\p, topraktan önce tohumu saksıya koymam gerek."
+
+msgid "@niko This is where I'm supposed to put the seed... \\>\\nBut there's no dirt in this pot."
+msgstr "@niko Tohumun yeri burası... \\>\\nAma saksıda hiç toprak yok."
+
+msgid "@niko_speak I hope this helps you grow, little seed."
+msgstr "@niko_speak Umarım bu büyümene yardım eder, küçük tohum."
+
+msgid "@niko The seed's in the soil, but it looks a bit dry."
+msgstr "@niko Tohum toprakta ama toprak biraz kuru."
+
+msgid "@niko I can't just pour the water on the seed.\\>\\nIt needs dirt before we can water it."
+msgstr "@niko Suyu doğrudan tohumun üstüne dökemem.\\>\\nSulamadan önce toprak koymamız gerek."
+
+msgid "@niko_speak Good thinking, \\p!\\>\\n\\@niko Water should help this seed grow."
+msgstr "@niko_speak İyi düşündün, \\p!\\>\\n\\@niko Su, tohumun büyümesine yardım eder."
+
+msgid "@niko Hmm... the dirt's nice and moist now, but..."
+msgstr "@niko Hım... Toprak iyice nemlendi ama..."
+
+msgid "@niko_speak What if it dries out?\\.\\. \\@niko_eyeclosed There's only so much water from this little tube..."
+msgstr "@niko_speak Ya kurursa?\\.\\. \\@niko_eyeclosed Bu küçücük tüpte de çok az su var..."
+
+msgid "@niko ...I'll hold on to the tube for now, just in case..."
+msgstr "@niko ...ne olur ne olmaz, tüp şimdilik bende kalsın..."
+
+msgid "@niko_speak Good thinking, \\p!\\>\\n\\@niko This water should really help this seed grow."
+msgstr "@niko_speak İyi düşündün, \\p!\\>\\n\\@niko Bu su tohumun büyümesine çok iyi gelir."
+
+msgid "@niko_speak It sprouted a tiny leaf!"
+msgstr "@niko_speak Minicik bir yaprak çıktı!"
+
+msgid "@niko We've given it dirt and water.\\>\\nBut will that be enough?"
+msgstr "@niko Toprakla suyu verdik.\\>\\nAma yeter mi acaba?"
+
+msgid "@niko_speak Good luck, little plant!"
+msgstr "@niko_speak Bol şans, küçük bitki!"
+

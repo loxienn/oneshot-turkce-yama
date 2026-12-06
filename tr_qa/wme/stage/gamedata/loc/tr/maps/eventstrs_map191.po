@@ -1,0 +1,75 @@
+msgid "[PHOSPHOR TREES ARE NOW BEING PROTECTED UNDER THE NEW LAWS.]"
+msgstr "[FOSFOR AĞAÇLARI ARTIK YENİ YASALARLA KORUMA ALTINDA.]"
+
+msgid "[PLEASE DO NOT HARVEST THEM.]"
+msgstr "[LÜTFEN BU AĞAÇLARDAN FOSFOR TOPLAMAYIN.]"
+
+msgid "@niko I'm... not?"
+msgstr "@niko Ben... toplamıyorum ki?"
+
+msgid "[HAVE A NICE DAY.]"
+msgstr "[İYİ GÜNLER.]"
+
+msgid "@niko_speak You too!"
+msgstr "@niko_speak Sana da!"
+
+msgid "[HELLO, PERSON.]"
+msgstr "[MERHABA, İNSAN.]"
+
+msgid "[WELCOME TO THE RESEARCH STATION.]"
+msgstr "[ARAŞTIRMA İSTASYONUNA HOŞ GELDİNİZ.]"
+
+msgid "@niko Hello!"
+msgstr "@niko Merhaba!"
+
+msgid "[ARE YOU SENT HERE BY DR. SILVERPOINT?]"
+msgstr "[SİZİ BURAYA DR. SILVERPOINT Mİ GÖNDERDİ?]"
+
+msgid "@niko_speak ...no?"
+msgstr "@niko_speak ...hayır?"
+
+msgid "[OH, CARRY ON, THEN.]"
+msgstr "[ÖYLEYSE DEVAM EDİN.]"
+
+msgid "[MONITORING ANOMALY...]"
+msgstr "[ANORMALLİK İZLENİYOR...]"
+
+msgid "@niko_speak What IS that thing?"
+msgstr "@niko_speak O ŞEY tam olarak ne?"
+
+msgid "[AN ANOMALY.]"
+msgstr "[BİR ANORMALLİK.]"
+
+msgid "@niko_eyeclosed Well, yeah, but..."
+msgstr "@niko_eyeclosed Şey, evet ama..."
+
+msgid "[I WILL RETURN TO MY STATION IN THE CITY SOON.]"
+msgstr "[YAKINDA ŞEHİRDEKİ İSTASYONUMA DÖNECEĞİM.]"
+
+msgid "@niko_speak How come you're red instead of green?"
+msgstr "@niko_speak Neden yeşil yerine kırmızısın?"
+
+msgid "@niko Well... more of a purple than red...\\>\\n\\@niko_speak But your eyes and stuff are red!"
+msgstr "@niko Şey... kırmızıdan çok mor sanki...\\>\\n\\@niko_speak Ama gözlerin kırmızı mesela!"
+
+msgid "[I AM ONLY HERE TO PICK UP THIS WEEK'S MOSS SAMPLES.]"
+msgstr "[SADECE BU HAFTANIN YOSUN ÖRNEKLERİNİ ALMAK İÇİN BURADAYIM.]"
+
+msgid "@niko_speak I see!"
+msgstr "@niko_speak Anlıyorum!"
+
+msgid "[I AM IN CHARGE OF COLLECTING THE MOSS SAMPLES.]"
+msgstr "[YOSUN ÖRNEKLERİNİ TOPLAMAKLA GÖREVLİYİM.]"
+
+msgid "@niko_speak Cool!"
+msgstr "@niko_speak Harika!"
+
+msgid "[DID DR. SILVERPOINT SEND YOU?]"
+msgstr "[SİZİ DR. SILVERPOINT Mİ GÖNDERDİ?]"
+
+msgid "@niko_speak No? I'm with \\p..."
+msgstr "@niko_speak Hayır... \\p ile geldim."
+
+msgid "[PHOSPHOR TREE GROWTH RATE HAS BEEN REDUCED AS OF LATE...]"
+msgstr "[FOSFOR AĞAÇLARI SON ZAMANLARDA DAHA YAVAŞ BÜYÜYOR...]"
+

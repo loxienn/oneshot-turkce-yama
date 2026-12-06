@@ -1,0 +1,56 @@
+kategori	İngilizce	Türkçe	karar	kanıt
+Karakter	Niko	Niko	çevrilmez	tr.po:1269
+Karakter	Alula	Alula	çevrilmez	tr.po:13875
+Karakter	Calamus	Calamus	çevrilmez	tr.po:13875
+Karakter	Rue	Rue	çevrilmez	tr.po:1704
+Karakter	Cedric	Cedric	çevrilmez	tr.po:1848
+Karakter	George	George	çevrilmez	tr.po:3906
+Karakter	Kip Silverpoint	Kip Silverpoint	çevrilmez	tr.po:306
+Karakter	Maize	Maize	çevrilmez	tr.po:198
+Karakter	Magpie	Magpie	çevrilmez	tr.po:20325
+Karakter	Silver	Silver	çevrilmez	tr.po:2682
+Karakter	Prototype	Prototip	çevrilir	tr.po:7509
+Karakter	Proto	Proto	çevrilmez	ja.po, Actors:8
+Karakter	Prophetbot	Kehanet Robotu	çevrilir	tr.po:3906,3918,3945
+Karakter	The World Machine	Dünya Makinesi	çevrilir	tr.po:8346
+Karakter	The Author	Yazar	çevrilir	tr.po:6270
+Karakter	Messiah	Mesih	çevrilir	tr.po:1443,8388
+Karakter	Lamplighter	Fenerci	çevrilir	tr.po:19902
+Eşya	lightbulb	ampul	çevrilir	tr.po:36
+Eşya	dry branch	kuru dal	çevrilir	tr.po:54
+Eşya	wet branch	ıslak dal	çevrilir	tr.po:60
+Eşya	empty battery	boş pil	çevrilir	tr.po:105
+Eşya	charged battery	dolu pil	çevrilir	tr.po:111
+Eşya	lens	mercek	çevrilir	tr.po:20202
+Eşya	strange journal	tuhaf günlük	çevrilir	tr.po:171
+Eşya	glowing journal	ışıldayan günlük	çevrilir	tr.po:426
+Eşya	clover	yonca	çevrilir	tr.po:372
+Eşya	memory disk	bellek diski	çevrilir	tr.po:432
+Eşya	yellow phosphor	sarı fosfor	çevrilir	tr.po:2820,12033
+Eşya	amber	kehribar	çevrilir	tr.po:165,9513,14130
+Yer	The Barrens	Çorak Topraklar	çevrilir	tr.po:579
+Yer	The Glen	Vadi	çevrilir	tr.po:552
+Yer	The Refuge	Sığınak	çevrilir	tr.po:528
+Yer	The Refuge (Surface)	Sığınak (Yüzey)	çevrilir	tr.po:510
+Yer	Tower	Kule	çevrilir	tr.po:925,18618
+Yer	sacred grounds	kutsal topraklar	çevrilir	tr.po:13875,20121
+Arayüz	BGM Volume	Müzik sesi	çevrilir	tr.po:456
+Arayüz	SFX Volume	Efekt sesi	çevrilir	tr.po:459
+Arayüz	Language	Dil	çevrilir	tr.po:477
+Arayüz	Settings	Ayarlar	çevrilir	tr.po:483
+Arayüz	Skip Text (R)	Metni atla (R)	çevrilir	tr.po:474
+Arayüz	Input Password:	Parolayı gir:	çevrilir	tr.po:3633
+Arayüz	Travel	Yolculuk	çevrilir	tr.po:20232
+Arayüz	Notes	Notlar	çevrilir	tr.po:20235
+Yer	portal	geçit	çevrilir	tr.po:14970,14982,15123
+WME	Music Volume	Müzik sesi	çevrilir	stage/gamedata/loc/tr
+WME	Sound Volume	Efekt sesi	çevrilir	stage/gamedata/loc/tr
+WME	Taming	evcilleşme	çevrilir	stage/gamedata/loc/tr
+WME	pancakes	krep	çevrilir	stage/gamedata/loc/tr
+WME	Customize	Özelleştir	çevrilir	stage/gamedata/loc/tr
+WME	Friends	Arkadaşlar	çevrilir	stage/gamedata/loc/tr
+WME	Badges	Rozetler	çevrilir	stage/gamedata/loc/tr
+WME	Gallery	Galeri	çevrilir	stage/gamedata/loc/tr
+WME	Music Box	Müzik kutusu	çevrilir	stage/gamedata/loc/tr
+WME	Artifacts	Yadigârlar	çevrilir	stage/gamedata/loc/tr
+WME	Portals	Geçitler	çevrilir	stage/gamedata/loc/tr

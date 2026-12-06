@@ -1,0 +1,459 @@
+msgid "1:name=lightbulb"
+msgstr "ampul"
+
+msgid "1:description=A large lightbulb. It's the sun."
+msgstr "Büyük bir ampul. Güneş bu."
+
+msgid "2:name=television remote"
+msgstr "televizyon kumandası"
+
+msgid "2:description=It's too hard to read in the dark light."
+msgstr "Bu karanlıkta tuşları okumak çok zor."
+
+msgid "3:name=bottle of alcohol"
+msgstr "alkol şişesi"
+
+msgid "3:description=The smell of the liquid is repugnant."
+msgstr "İçindeki sıvı berbat kokuyor."
+
+msgid "4:name=dry branch"
+msgstr "kuru dal"
+
+msgid "4:description=A flaky, dry branch from the bathroom plant."
+msgstr "Banyodaki bitkiden kopmuş, ufalanan kuru bir dal."
+
+msgid "5:name=wet branch"
+msgstr "ıslak dal"
+
+msgid "5:description=The tip of the branch is soaked with alcohol."
+msgstr "Dalın ucu alkolle ıslanmış."
+
+msgid "6:name=torch"
+msgstr "meşale"
+
+msgid "6:description=Doesn't give off much light."
+msgstr "Pek ışık vermiyor."
+
+msgid "7:name=basement key"
+msgstr "bodrum anahtarı"
+
+msgid "7:description=This thing looks old."
+msgstr "Eski görünüyor."
+
+msgid "8:name=camera"
+msgstr "fotoğraf makinesi"
+
+msgid "8:description=A broken camera with a large screwed-in lens."
+msgstr "Büyük, vidalı merceği olan bozuk bir fotoğraf makinesi."
+
+msgid "9:name=screwdriver"
+msgstr "tornavida"
+
+msgid "9:description=Phillips-head."
+msgstr "Yıldız uçlu."
+
+msgid "10:name=lens"
+msgstr "mercek"
+
+msgid "10:description=A large glass lens."
+msgstr "Büyük bir cam mercek."
+
+msgid "11:name=empty bottle"
+msgstr "boş şişe"
+
+msgid "11:description=The smell of alcohol lingers."
+msgstr "Alkol kokusu hâlâ çıkmamış."
+
+msgid "12:name=broken battery"
+msgstr "kırık pil"
+
+msgid "12:description=Apparently a battery.  It has some broken glass in it."
+msgstr "Görünüşe göre bir pil. İçinde cam kırıkları var."
+
+msgid "13:name=empty battery"
+msgstr "boş pil"
+
+msgid "13:description=An intact, rechargable battery. Currently empty."
+msgstr "Sağlam, şarj edilebilir bir pil. Şimdilik boş."
+
+msgid "14:name=charged battery"
+msgstr "dolu pil"
+
+msgid "14:description=A working, rechargable battery. Maximum power."
+msgstr "Çalışır durumda, şarj edilebilir bir pil. Tam dolu."
+
+msgid "15:name=bottle of smoke"
+msgstr "duman şişesi"
+
+msgid "15:description=It's full of noxious fumes."
+msgstr "İçi zehirli gazla dolu."
+
+msgid "16:name=bottle of acid"
+msgstr "asit şişesi"
+
+msgid "16:description=It's full of a thick liquid acid."
+msgstr "İçi koyu kıvamlı bir asitle dolu."
+
+msgid "17:name=wet sponge"
+msgstr "ıslak sünger"
+
+msgid "17:description=Sponge soaked with acidic cleaning solution."
+msgstr "Asitli temizleme sıvısına batırılmış bir sünger."
+
+msgid "18:name=crowbar"
+msgstr "levye"
+
+msgid "18:description=Makeshift crowbar made from a pipe."
+msgstr "Borudan bozma bir levye."
+
+msgid "19:name=metal rod"
+msgstr "metal çubuk"
+
+msgid "19:description=It weighs surprisingly little."
+msgstr "Şaşırtıcı derecede hafif."
+
+msgid "20:name=sponge"
+msgstr "sünger"
+
+msgid "20:description=A flat sponge with a rough surface."
+msgstr "Yüzeyi pürüzlü, yassı bir sünger."
+
+msgid "21:name=empty syringe"
+msgstr "boş şırınga"
+
+msgid "21:description=The needle is particularly long."
+msgstr "İğnesi epey uzun."
+
+msgid "22:name=filled syringe"
+msgstr "dolu şırınga"
+
+msgid "22:description=It's full of the strange liquid from the pond."
+msgstr "İçinde göletten alınmış tuhaf sıvı var."
+
+msgid "23:name=amber"
+msgstr "kehribar"
+
+msgid "23:description=A piece of glowing amber with a black clover inside."
+msgstr "İçinde kara yonca olan, ışıldayan bir kehribar parçası."
+
+msgid "24:name=strange journal"
+msgstr "tuhaf günlük"
+
+msgid "24:description=Found in the Barrens. It's written in an unknown language."
+msgstr "Çorak Topraklar'da bulunmuş. Dili bilinmiyor."
+
+msgid "25:name=feather"
+msgstr "tüy"
+
+msgid "25:description=A long and slender feather with glowing edges."
+msgstr "Kenarları ışıldayan, ince uzun bir tüy."
+
+msgid "26:name=bottle of dye"
+msgstr "boya şişesi"
+
+msgid "26:description=A small vial filled with dark blue liquid used for dying wool."
+msgstr "Yünü laciverte boyayan sıvıyla dolu küçük bir şişe."
+
+msgid "27:name=tube of water"
+msgstr "su tüpü"
+
+msgid "27:description=The label says \"water sample\"."
+msgstr "Etiketinde \"su örneği\" yazıyor."
+
+msgid "28:name=seed"
+msgstr "tohum"
+
+msgid "28:description=It's a seed apparently left behind by Maize."
+msgstr "Anlaşılan bu tohumu Maize bırakmış."
+
+msgid "29:name=wool"
+msgstr "yün"
+
+msgid "29:description=It's... kind of useless."
+msgstr "Pek... işe yaradığı söylenemez."
+
+msgid "30:name=feather pen"
+msgstr "tüy kalem"
+
+msgid "30:description=A pen made from dipping a feather into ink."
+msgstr "Ucu mürekkebe batırılmış bir tüyden yapılma kalem."
+
+msgid "31:name=die"
+msgstr "zar"
+
+msgid "31:description=A die with glowing dots."
+msgstr "Noktaları ışıldayan bir zar."
+
+msgid "32:name=button (?)"
+msgstr "düğme (?)"
+
+msgid "32:description=A simple button made from a coffee tin."
+msgstr "Kahve tenekesinden yapılmış basit bir düğme."
+
+msgid "33:name=magnetized (?) button"
+msgstr "mıknatıslı düğme (?)"
+
+msgid "33:description=A button with magnets loosely attached."
+msgstr "Mıknatısları gevşek duran bir düğme."
+
+msgid "34:name=taped button"
+msgstr "bantlı düğme"
+
+msgid "34:description=The magnets are secured with tape."
+msgstr "Mıknatıslar bantla sabitlenmiş."
+
+msgid "35:name=you tried"
+msgstr "denedin ya"
+
+msgid "35:description=It's the thought that counts."
+msgstr "Önemli olan düşünmüş olman."
+
+msgid "36:name=magnets"
+msgstr "mıknatıslar"
+
+msgid "36:description=An assortment of colorful magnets."
+msgstr "Çeşit çeşit renkli mıknatıs."
+
+msgid "37:name=metal can"
+msgstr "metal kutu"
+
+msgid "37:description=Made of aluminum. Says \"COFFEE GROUNDS\"."
+msgstr "Alüminyumdan yapılmış. Üzerinde \"ZEMİN KAHVE\" yazıyor."
+
+msgid "38:name=scissors"
+msgstr "makas"
+
+msgid "38:description=A pair of scissors found amidst hair."
+msgstr "Saçların arasında bulunmuş bir makas."
+
+msgid "39:name=weird film"
+msgstr "tuhaf film"
+
+msgid "39:description=A transparent sheet filled with numbers."
+msgstr "Üzerinde sayılar olan saydam bir film."
+
+msgid "40:name=concave lens"
+msgstr "içbükey mercek"
+
+msgid "40:description=A large lens, curved inward."
+msgstr "İçe doğru kavisli büyük bir mercek."
+
+msgid "41:name=convex lens"
+msgstr "dışbükey mercek"
+
+msgid "41:description=A large lens, curved outward"
+msgstr "Dışa doğru kavisli büyük bir mercek."
+
+msgid "42:name=thin lens"
+msgstr "ince mercek"
+
+msgid "42:description=A delicately thin lens."
+msgstr "İncecik, hassas bir mercek."
+
+msgid "43:name=thick lens"
+msgstr "kalın mercek"
+
+msgid "43:description=A large, thick lens."
+msgstr "Büyük ve kalın bir mercek."
+
+msgid "44:name=glitter glue"
+msgstr "simli yapıştırıcı"
+
+msgid "44:description=A small tube of pink glitter glue."
+msgstr "Küçük bir tüp pembe simli yapıştırıcı."
+
+msgid "45:name=photo of Niko"
+msgstr "Niko'nun fotoğrafı"
+
+msgid "45:description=Not a cat!"
+msgstr "Kedi değil!"
+
+msgid "46:name=Kip's library card"
+msgstr "Kip'in kütüphane kartı"
+
+msgid "46:description=The name says \"Kip Silverpoint Ph.D.\""
+msgstr "Üzerinde \"Dr. Kip Silverpoint\" yazıyor."
+
+msgid "47:name=gas mask"
+msgstr "gaz maskesi"
+
+msgid "47:description=A mask used to filter air for breathing."
+msgstr "Nefes alırken havayı süzen bir maske."
+
+msgid "48:name=rubber gloves"
+msgstr "lastik eldiven"
+
+msgid "48:description=Gloves designed to prevent chemical damage."
+msgstr "Elleri kimyasallardan koruyan eldivenler."
+
+msgid "49:name=boots"
+msgstr "bot"
+
+msgid "49:description=These boots will make it possible to move quickly."
+msgstr "Bu botlarla daha çabuk yol alabilirsin."
+
+msgid "50:name=novelty T-shirt"
+msgstr "hatıra tişörtü"
+
+msgid "50:description=\"I herded rams and all I got was this lousy T-shirt!\""
+msgstr "\"Koç güttüm de elime bu dandik tişört kaldı!\""
+
+msgid "51:name=\"Kip\" 's library card"
+msgstr "\"Kip\"in kütüphane kartı"
+
+msgid "51:description=Library card from Kip. Niko's own photo is glued on."
+msgstr "Kip'in kartına Niko'nun fotoğrafı yapıştırılmış."
+
+msgid "52:name=Library card (sticky)"
+msgstr "yapışkan kütüphane kartı"
+
+msgid "52:description=There's glitter glue all over her photo now..."
+msgstr "Kip'in fotoğrafı artık simli yapıştırıcıyla kaplı..."
+
+msgid "53:name=photo of Niko (sticky)"
+msgstr "Niko'nun fotoğrafı (yapışkan)"
+
+msgid "53:description=The back of the photo is covered in glitter glue."
+msgstr "Fotoğrafın arkası simli yapıştırıcıyla kaplı."
+
+msgid "54:name=DEBUG SAVE"
+msgstr "HATA AYIKLAMA KAYDI"
+
+msgid "54:description=USE THIS TO SAVE"
+msgstr "KAYDETMEK İÇİN KULLAN"
+
+msgid "55:name=dirt"
+msgstr "toprak"
+
+msgid "55:description=A bag of dirt, for growing plants"
+msgstr "Bitki yetiştirmek için bir torba toprak."
+
+msgid "56:name=water pill"
+msgstr "su hapı"
+
+msgid "56:description=Goes in water, supposedly."
+msgstr "Galiba suya atılıyor."
+
+msgid "57:name=medicated water"
+msgstr "ilaçlı su"
+
+msgid "57:description=The water pill is dissolved in it."
+msgstr "İçinde su hapı çözünmüş."
+
+msgid "58:name=clover"
+msgstr "yonca"
+
+msgid "58:description=A black clover."
+msgstr "Kara yonca."
+
+msgid "59:name=empty tube"
+msgstr "boş tüp"
+
+msgid "59:description=An empty tube.  Used to hold water."
+msgstr "Boş bir tüp. Önceden içinde su vardı."
+
+msgid "60:name=bottle of pond water"
+msgstr "gölet suyu şişesi"
+
+msgid "60:description=It has the consistency of glue."
+msgstr "Tutkal kıvamında."
+
+msgid "61:name=photo of Niko"
+msgstr "Niko'nun fotoğrafı"
+
+msgid "61:description=Not a cat!"
+msgstr "Kedi değil!"
+
+msgid "62:name=photo of Niko"
+msgstr "Niko'nun fotoğrafı"
+
+msgid "62:description=A backup!"
+msgstr "Bir yedek!"
+
+msgid "63:name=photo of Niko"
+msgstr "Niko'nun fotoğrafı"
+
+msgid "63:description=3rd time's the charm?"
+msgstr "3. denemede tutar mı dersin?"
+
+msgid "64:name=photo of Niko"
+msgstr "Niko'nun fotoğrafı"
+
+msgid "64:description=This is kind of fun."
+msgstr "Bu iş eğlenceliymiş."
+
+msgid "65:name=photo of Niko"
+msgstr "Niko'nun fotoğrafı"
+
+msgid "65:description=Lookin' Good."
+msgstr "Güzel çıkmış."
+
+msgid "66:name=photo of Niko"
+msgstr "Niko'nun fotoğrafı"
+
+msgid "66:description=Niko blinked in this one."
+msgstr "Bu karede Niko gözünü kırpmış."
+
+msgid "67:name=photo of Niko"
+msgstr "Niko'nun fotoğrafı"
+
+msgid "67:description=Nice."
+msgstr "İyiymiş."
+
+msgid "68:name=photo of Niko"
+msgstr "Niko'nun fotoğrafı"
+
+msgid "68:description=Very photogenic."
+msgstr "Çok fotojenik."
+
+msgid "69:name=photo of Niko"
+msgstr "Niko'nun fotoğrafı"
+
+msgid "69:description=Can't have too much of a good thing!"
+msgstr "Böyle güzel bir şeyin fazlası olmaz!"
+
+msgid "70:name=photo of Niko"
+msgstr "Niko'nun fotoğrafı"
+
+msgid "70:description=The ultimate photo."
+msgstr "İşte fotoğraf dediğin!"
+
+msgid "71:name=Key 1"
+msgstr "Anahtar 1"
+
+msgid "72:name=Key 2"
+msgstr "Anahtar 2"
+
+msgid "73:name=Key 3"
+msgstr "Anahtar 3"
+
+msgid "74:name=glowing journal"
+msgstr "ışıldayan günlük"
+
+msgid "74:description=It's glowing now...?"
+msgstr "Şimdi de ışıldıyor...?"
+
+msgid "75:name=memory disk"
+msgstr "bellek diski"
+
+msgid "75:description=A floppy disk."
+msgstr "Bir disket."
+
+msgid "76:name=memory disk (backup)"
+msgstr "bellek diski (yedek)"
+
+msgid "76:description=A floppy disk containing a backup."
+msgstr "İçinde bir yedek kopya bulunan disket."
+
+msgid "77:name=charged battery"
+msgstr "dolu pil"
+
+msgid "77:description=A working, rechargable battery."
+msgstr "Çalışır durumda, şarj edilebilir bir pil."
+
+msgid "78:name=music box"
+msgstr "müzik kutusu"
+
+msgid "78:description=A wind-up music box."
+msgstr "Kurmalı bir müzik kutusu."
+

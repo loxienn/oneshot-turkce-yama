@@ -1,0 +1,36 @@
+msgid "@niko The world below looks so small..."
+msgstr "@niko Yukarıdan bakınca dünya ne kadar küçük..."
+
+msgid "@niko_eyeclosed No turning back now..."
+msgstr "@niko_eyeclosed Artık geri dönüş yok..."
+
+msgid "@niko_speak So this is where the sun belongs..."
+msgstr "@niko_speak Demek Güneş'in yeri burası..."
+
+msgid "@niko2 If I put the sun in here, we'll be able to save the world, right?"
+msgstr "@niko2 Güneş'i buraya koyarsam dünyayı kurtarabiliriz, değil mi?"
+
+msgid "@niko ...but if I want to go home...\\> \\@niko_distressed I'll have to...\\> \\@niko_distressed_meow break it?"
+msgstr "@niko ...ama eve gitmek istersem...\\> \\@niko_distressed Bunu...\\> \\@niko_distressed_meow kırmam mı gerekecek?"
+
+msgid "@niko_sad Oh...."
+msgstr "@niko_sad Ah...."
+
+msgid "@niko_distressed2 ....\\p? \\>\\n\\@niko_distressed2 What should I... do?"
+msgstr "@niko_distressed2 ....\\p?\\>\\n\\@niko_distressed2 Ne... yapmalıyım?"
+
+msgid "What's the right thing to do?"
+msgstr "Doğru olan ne?"
+
+msgid "@niko_eyeclosed Y-You're right...\\>\\nI can't just leave everyone here to die."
+msgstr "@niko_eyeclosed H-haklısın...\\>\\nBuradaki herkesi ölüme terk edemem."
+
+msgid "@niko Thank you for your help, \\p.\\>\\nI promise I'll be okay."
+msgstr "@niko Yardımların için teşekkürler, \\p.\\>\\nİyi olacağıma söz veriyorum."
+
+msgid "@credits Thanks for Playing!"
+msgstr "@credits Oynadığınız için teşekkürler!"
+
+msgid "I...\\> trust your judgement, \\p."
+msgstr "Ben...\\> kararına güveniyorum, \\p."
+

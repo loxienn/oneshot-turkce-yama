@@ -1,0 +1,39 @@
+msgid "@watcher Good morning."
+msgstr "@watcher Günaydın."
+
+msgid "@watcher Good afternoon."
+msgstr "@watcher İyi günler."
+
+msgid "@watcher Good evening."
+msgstr "@watcher İyi akşamlar."
+
+msgid "@watcher ...It's very late."
+msgstr "@watcher ...Çok geç oldu."
+
+msgid "@watcher Please leave me be."
+msgstr "@watcher Lütfen beni kendi hâlime bırak."
+
+msgid "@watcher We are running out of time."
+msgstr "@watcher Zamanımız tükeniyor."
+
+msgid "@watcher Here we are, at the eleventh hour."
+msgstr "@watcher İşte, son anlara geldik."
+
+msgid "@niko3 ..."
+msgstr "@niko3 ..."
+
+msgid "@niko2 Shouldn't you be...\\.\\. with the other evacuees?"
+msgstr "@niko2 Senin de...\\.\\. tahliye edilenlerin yanında olman gerekmiyor mu?"
+
+msgid "@watcher Maybe."
+msgstr "@watcher Belki de."
+
+msgid "@niko2 ..."
+msgstr "@niko2 ..."
+
+msgid "@watcher I wonder if the big clock has reached zero yet..."
+msgstr "@watcher Büyük saat sıfırı gösterdi mi acaba..."
+
+msgid "@watcher I want to be right here when everything ends."
+msgstr "@watcher Her şey bittiğinde burada olmak istiyorum."
+

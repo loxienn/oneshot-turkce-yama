@@ -1,0 +1,36 @@
+msgid "[ALL OF THESE TERMINALS DO NOT BOOT.]"
+msgstr "[BU TERMİNALLERİN HİÇBİRİ AÇILMIYOR.]"
+
+msgid "[I AM NOT SURE WHAT TO DO NOW.]"
+msgstr "[ŞİMDİ NE YAPACAĞIMI BİLMİYORUM.]"
+
+msgid "@niko Some of the ink on this page is faded."
+msgstr "@niko Sayfanın bazı yerlerinde mürekkep solmuş."
+
+msgid "$-likely due some sort of electrical or magnetic interference."
+msgstr "$-muhtemelen elektriksel ya da manyetik bir parazit yüzünden."
+
+msgid "$I'm afraid this operation can no longer be sustained, if the servers continue to fail so much that maintenance cannot keep up the pace."
+msgstr "$Sunucular bu hızla arızalanmaya devam ederse bakım ekibi yetişemeyecek. Korkarım bu durumda çalışmayı sürdüremeyiz."
+
+msgid "$Fortunately, it does not seem to be happening to the robots."
+msgstr "$Neyse ki robotlarda aynı sorun görülmüyor."
+
+msgid "$At least, not at a significant rate."
+msgstr "$En azından kayda değer bir hızda olmuyor."
+
+msgid "$Time will tell."
+msgstr "$Zaman gösterecek."
+
+msgid "@niko I'm pretty sure these are computers, now..."
+msgstr "@niko Artık bunların bilgisayar olduğundan epey eminim..."
+
+msgid "[CHECKING... CHECKING...]"
+msgstr "[KONTROL EDİLİYOR... KONTROL EDİLİYOR...]"
+
+msgid "[TERMINAL DOES NOT RESPOND.]"
+msgstr "[TERMİNAL YANIT VERMİYOR.]"
+
+msgid "[THIS IS A PROBLEM.]"
+msgstr "[BU BİR SORUN.]"
+

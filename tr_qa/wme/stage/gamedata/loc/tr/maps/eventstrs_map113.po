@@ -1,0 +1,378 @@
+msgid "@niko Something is poking out from this shelf."
+msgstr "@niko Raftan bir şey sarkıyor."
+
+msgid "@niko_speak It's a tube of glitter glue."
+msgstr "@niko_speak Bir tüp simli yapıştırıcı."
+
+msgid "@kip You can have that if you want!"
+msgstr "@kip İstersen al!"
+
+msgid "@kip_wink Never know when you need to glitter things up, right?"
+msgstr "@kip_wink Neyi ne zaman simle süslemek gerekeceği belli olmaz, değil mi?"
+
+msgid "@niko Oh! Are you sure?"
+msgstr "@niko Ah! Emin misin?"
+
+msgid "@kip_wink Yeah! I have tons of those!"
+msgstr "@kip_wink Tabii! Bir yığın var bende!"
+
+msgid "@niko Thank you!"
+msgstr "@niko Teşekkür ederim!"
+
+msgid "@kip You should hold on to that amber, okay?"
+msgstr "@kip Bu kehribarı yanında tut, olur mu?"
+
+msgid "@niko_speak I will!"
+msgstr "@niko_speak Peki!"
+
+msgid "@kip_huh ....oh?"
+msgstr "@kip_huh ....Aa?"
+
+msgid "@kip_pout T...\\. that's....."
+msgstr "@kip_pout B-\\.bu..."
+
+msgid "@kip2 How...\\. did you get this?"
+msgstr "@kip2 Bunu...\\. nereden buldun?"
+
+msgid "@niko This robot lady in the Barrens gave it to me!"
+msgstr "@niko Çorak Topraklar'daki robot hanım verdi!"
+
+msgid "@niko_speak She looked... kinda like you?"
+msgstr "@niko_speak Biraz... sana benziyordu sanki?"
+
+msgid "@kip_sigh I see..."
+msgstr "@kip_sigh Anladım..."
+
+msgid "@kip_sad ..."
+msgstr "@kip_sad ..."
+
+msgid "@kip_sigh Sigh. \\>\\nIt was supposed to be such a breakthrough, y'know?"
+msgstr "@kip_sigh Of...\\>\\nBu, büyük bir atılım olacaktı, biliyor musun?"
+
+msgid "@kip_pout I even based her on myself so I'll KNOW it works!"
+msgstr "@kip_pout Hatta işe yarayacağından EMİN olmak için onu kendimi örnek alarak tasarladım!"
+
+msgid "@niko_speak Break... through?"
+msgstr "@niko_speak Büyük bir... atılım mı?"
+
+msgid "@kip2 We wanted to build a robot that acts like a person, thinks like a person..."
+msgstr "@kip2 İnsan gibi davranan, insan gibi düşünen bir robot yapmak istedik..."
+
+msgid "@kip_pout ...a robot that isn't bound by its own code."
+msgstr "@kip_pout ...Kendi kodunun sınırlarına bağlı kalmayan bir robot."
+
+msgid "@niko_speak Oh!"
+msgstr "@niko_speak Ah!"
+
+msgid "@kip_sigh But turns out, you can't really BUILD something like that."
+msgstr "@kip_sigh Ama görünüşe göre böyle bir şeyi öylece ÜRETEMİYORMUŞSUN."
+
+msgid "@kip_pout Too many contradictions in the code... made her unstable."
+msgstr "@kip_pout Kodda çok fazla çelişki vardı... Bu yüzden dengesizleşti."
+
+msgid "@kip_sad ...that was the only time I've ever seen a robot go rogue."
+msgstr "@kip_sad ...Bir robotun kontrolden çıktığını sadece o zaman gördüm."
+
+msgid "@kip_sigh Scariest day of my life, tell you what!"
+msgstr "@kip_sigh Hayatımın en korkunç günüydü, inan bana!"
+
+msgid "@niko_speak ...rogue?"
+msgstr "@niko_speak ...Kontrolden mi çıktı?"
+
+msgid "@niko But...\\| \\@niko2 she seemed so nice when we talked!"
+msgstr "@niko Ama...\\| \\@niko2 Konuşurken çok iyi birine benziyordu!"
+
+msgid "@niko_eyeclosed ...even if she talked a little weird..."
+msgstr "@niko_eyeclosed ...Biraz tuhaf konuşsa da..."
+
+msgid "@kip2 Ah, she's been repaired for some time now."
+msgstr "@kip2 Aa, onu onaralı epey oldu."
+
+msgid "@kip_pout My friend was able to stabilize her volatile state through his own means."
+msgstr "@kip_pout Arkadaşım kendi yöntemleriyle onun dengesiz durumunu düzene sokabildi."
+
+msgid "@kip2 A real miracle worker, that..."
+msgstr "@kip2 Mucizeler yaratıyor o adam..."
+
+msgid "@kip_pout After he was through, she ended up turning out just like how I wanted."
+msgstr "@kip_pout İşini bitirdiğinde tam istediğim gibi olmuştu."
+
+msgid "@kip_sad ...but the damage was already done."
+msgstr "@kip_sad ...Ama olan olmuştu."
+
+msgid "@kip_sigh ...\\|I gave up on her back then... we all did."
+msgstr "@kip_sigh ...\\|O zaman ondan vazgeçtim... Hepimiz vazgeçtik."
+
+msgid "@kip_pout I'm sure she realized that...\\n\\>\\@kip_sigh and now she won't ever come back."
+msgstr "@kip_pout Bunu fark ettiğinden eminim...\\n\\>\\@kip_sigh Artık bir daha gelmeyecek."
+
+msgid "@kip_sad She won't even answer my letters..."
+msgstr "@kip_sad Mektuplarıma bile cevap vermiyor..."
+
+msgid "@niko_eyeclosed I'm sorry..."
+msgstr "@niko_eyeclosed Üzgünüm..."
+
+msgid "@kip_pout Ah, sorry for rambling."
+msgstr "@kip_pout Aa, kusura bakma. Lafı uzattım."
+
+msgid "@kip Oh! I see you put your own photo on there!\\>\\n\\@kip_wink Does that mean your name is Kip now?"
+msgstr "@kip Aa! Oraya kendi resmini koymuşsun!\\>\\n\\@kip_wink Yani artık adın Kip mi?"
+
+msgid "@kip ...that was a joke."
+msgstr "@kip ...Şaka yaptım."
+
+msgid "@kip Is there anything else you need?"
+msgstr "@kip Başka bir isteğin var mı?"
+
+msgid "@niko Nope!"
+msgstr "@niko Yok!"
+
+msgid "@kip_wink Well, feel free to stick around if you want!"
+msgstr "@kip_wink İstersen buralarda takılabilirsin!"
+
+msgid "@kip Oh hey, you're back!"
+msgstr "@kip Aa, dönmüşsün!"
+
+msgid "@kip Can I help you with anything else?"
+msgstr "@kip Yardımcı olabileceğim başka bir şey var mı?"
+
+msgid "@niko Yeah..."
+msgstr "@niko Evet..."
+
+msgid "@niko Do you know how I can get a library card?"
+msgstr "@niko Kütüphane kartını nasıl alabilirim, biliyor musun?"
+
+msgid "@kip_huh A library card?"
+msgstr "@kip_huh Kütüphane kartı mı?"
+
+msgid "@kip You'll have to ask the library for that!"
+msgstr "@kip Bunu kütüphanedekilere sorman gerekecek!"
+
+msgid "@niko_eyeclosed I tried..."
+msgstr "@niko_eyeclosed Denedim zaten..."
+
+msgid "@niko I need it to see the head librarian, but I can't get to see her without a library card."
+msgstr "@niko Başkütüphaneciyi görmem gerek ama kütüphane kartım olmadan yanına gidemiyorum."
+
+msgid "@niko_eyeclosed ...but at the same time, she's the one who gives out library cards..."
+msgstr "@niko_eyeclosed ...Ama bir yandan da kütüphane kartlarını o veriyormuş..."
+
+msgid "@kip_huh Really..."
+msgstr "@kip_huh Gerçekten mi..."
+
+msgid "@kip_heh Heh... that sounds like George alright!"
+msgstr "@kip_heh Heh... tam George'luk iş!"
+
+msgid "@kip_huh I'm sorry you caught her on a bad day!"
+msgstr "@kip_huh Onu kötü bir gününde yakalamışsın!"
+
+msgid "@niko Aw..."
+msgstr "@niko Ah..."
+
+msgid "@kip2 ...wait, I know!"
+msgstr "@kip2 ...Dur, aklıma bir şey geldi!"
+
+msgid "@kip_wink I can just give you my library card!"
+msgstr "@kip_wink Sana kendi kütüphane kartımı verebilirim!"
+
+msgid "@kip It won't be hard for me to get another one."
+msgstr "@kip Bir tane daha almam kolay."
+
+msgid "@niko_speak Wow, thanks!"
+msgstr "@niko_speak Vay be, teşekkürler!"
+
+msgid "@kip There! You're all set, I think..."
+msgstr "@kip Buyur! Tamamdır galiba..."
+
+msgid "@kip_huh Wait."
+msgstr "@kip_huh Bekle."
+
+msgid "@kip_huh Shoot!"
+msgstr "@kip_huh Olamaz!"
+
+msgid "@kip_heh I forgot... the front desk library bots have facial recognition"
+msgstr "@kip_heh Unutmuşum... Kütüphane danışmasındaki robotlarda yüz tanıma var"
+
+msgid "@kip_heh And my photo on the card won't match you..."
+msgstr "@kip_heh Kartta benim fotoğrafım var. Sen ona benzemezsin..."
+
+msgid "@kip_wink ...unless I tape a photo of my face to your face!"
+msgstr "@kip_wink ...Ben kendi fotoğrafımı senin yüzüne bantlamazsam tabii!"
+
+msgid "@niko Um-"
+msgstr "@niko Şey-"
+
+msgid "@kip That was a joke."
+msgstr "@kip Şaka yaptım."
+
+msgid "@kip2 Who knows, maybe you'll get lucky and the robot will take it anyway!"
+msgstr "@kip2 Kim bilir, belki şansına robot kartı kabul eder!"
+
+msgid "@kip Worse comes to worse, you can always find somewhere to take a photo."
+msgstr "@kip En kötü ihtimalle fotoğraf çektirecek bir yer bulursun."
+
+msgid "@kip_wink Don't overwork yourself, okay?"
+msgstr "@kip_wink Kendini çok yorma, olur mu?"
+
+msgid "@kip Your journey is just as important as your end goal."
+msgstr "@kip Yolculuğun da hedefin kadar önemli."
+
+msgid "@kip_wink Cliche, but true!"
+msgstr "@kip_wink Klişe ama doğru!"
+
+msgid "@kip So..."
+msgstr "@kip Yani..."
+
+msgid "@kip_wink You've been walking all over the world, huh?"
+msgstr "@kip_wink Dünyanın büyük bölümünü yürüyerek geçtin ha?"
+
+msgid "@niko M-hm!"
+msgstr "@niko H-hı!"
+
+msgid "@kip Geez... I can't imagine..."
+msgstr "@kip Vay be... Gözümde canlandıramıyorum bile..."
+
+msgid "@kip_huh Do you get really tired sometimes?"
+msgstr "@kip_huh Bazen gerçekten de çok yorulduğun oluyor mu?"
+
+msgid "@niko_eyeclosed Kinda..."
+msgstr "@niko_eyeclosed Biraz..."
+
+msgid "@niko_speak But I don't mind!\\n\\@niko_pancakes It's actually really pretty!"
+msgstr "@niko_speak Ama dert etmiyorum!\\n\\@niko_pancakes Buralar çok güzel aslında!"
+
+msgid "@kip_wink Haha, I'm glad you think so!"
+msgstr "@kip_wink Haha, böyle düşünmene sevindim!"
+
+msgid "@kip Even with the sun gone, the world is still a beautiful place."
+msgstr "@kip Güneş olmasa da dünyamız hâlâ güzel bir yer."
+
+msgid "@niko_speak What did the world look like with the sun?"
+msgstr "@niko_speak Güneş varken dünya nasıl görünüyordu?"
+
+msgid "@kip_huh Oh, \\>\\@kip2 uh..."
+msgstr "@kip_huh Aa...\\> \\@kip2 Şey..."
+
+msgid "@kip_sigh ...y'know, it's kind of embarassing to admit how little of it I have actually seen."
+msgstr "@kip_sigh ...Doğrusu, dünyayı ne kadar az gördüğümü söylemeye utanıyorum."
+
+msgid "@niko_speak ...oh?"
+msgstr "@niko_speak ...Öyle mi?"
+
+msgid "@kip_heh Ironic, isn't it?"
+msgstr "@kip_heh İronik, değil mi?"
+
+msgid "@kip2 Even though I'm the world's leading researcher...\\>\\n\\@kip_sigh ...All I do is stay here and build robots."
+msgstr "@kip2 Dünyanın en önde gelen araştırmacısı olsam da...\\>\\n\\@kip_sigh ...tek yaptığım burada oturup robot üretmek."
+
+msgid "@kip_sigh They're the ones exploring the world, I just write down the data, crunch numbers, generate graphs..."
+msgstr "@kip_sigh Dünyayı araştıran onlar. Ben verileri kaydederim, hesap yaparım, grafik çizerim..."
+
+msgid "@niko Right... \\.\\.\\@niko_speak I've been seeing robots everywhere!"
+msgstr "@niko Doğru... \\.\\.\\@niko_speak Her yerde robotlar görüyorum!"
+
+msgid "@niko I just thought it was cuz the world was too dangerous for most people to explore..."
+msgstr "@niko Çoğu kişi için dünyayı dolaşmak çok tehlikeli diye böyle sanmıştım..."
+
+msgid "@kip2 That's not far from the truth, actually."
+msgstr "@kip2 Aslında pek yanılmıyorsun."
+
+msgid "@kip But I know someone who still does his research firsthand!"
+msgstr "@kip Ama hâlâ sahaya bizzat çıkan bir araştırmacı tanıyorum!"
+
+msgid "@niko_speak Oh?"
+msgstr "@niko_speak Öyle mi?"
+
+msgid "@kip2 ...even after segments of land started collapsing and access to the more remote areas became difficult."
+msgstr "@kip2 ...Toprak yer yer çöküp uzak bölgelere ulaşmak zorlaştıktan sonra bile."
+
+msgid "@kip_huh I mean, he outright built a machine that could fly! \\>\\n\\@kip_huh Something we all thought was not physically possible!"
+msgstr "@kip_huh Yani, düpedüz uçabilen bir makine yaptı! \\>\\n\\@kip_huh Hepimiz bunun fiziksel olarak mümkün olmadığını düşünüyorduk!"
+
+msgid "@niko_speak Oh! That's..."
+msgstr "@niko_speak Ah! Bu..."
+
+msgid "@kip I asked him about working with us, so he provides us with all sorts of insights from time to time."
+msgstr "@kip Bizimle çalışmasını istedim. O da zaman zaman bildiklerini bizimle paylaşıyor."
+
+msgid "@kip_heh ...but for some reason, he REALLY didn't want to build robots."
+msgstr "@kip_heh ...Ama nedense robot yapmaya HİÇ yanaşmadı."
+
+msgid "@kip_sigh Or, more specifically, coding them."
+msgstr "@kip_sigh Daha doğrusu, onları kodlamaya yanaşmadı."
+
+msgid "@niko_speak How come?"
+msgstr "@niko_speak Neden ki?"
+
+msgid "@kip2 Beats me!\\> \\@kip_huh I mean, he's happy to work with robots!"
+msgstr "@kip2 Bilmem!\\> \\@kip_huh Robotlarla çalışmayı seviyor oysa!"
+
+msgid "@kip In fact, he even- \\.\\@kip2 ..."
+msgstr "@kip Hatta bir keresinde- \\.\\@kip2 ..."
+
+msgid "@kip_heh ...ah. It's been a while since we last talked.\\@kip \\>\\nHe must be busy with his books now, yeah."
+msgstr "@kip_heh ...Aa, en son konuşmamızdan bu yana epey oldu.\\@kip \\>\\nKitaplarıyla meşguldür şimdi."
+
+msgid "@niko ...Hello?"
+msgstr "@niko ...Merhaba?"
+
+msgid "@kip_huh Oh, shoot!"
+msgstr "@kip_huh Eyvah!"
+
+msgid "@kip_huh If I had known you would be here so soon, I would've turned off the darned lock!"
+msgstr "@kip_huh Bu kadar çabuk geleceğini bilsem şu lanet kilidi devre dışı bırakırdım!"
+
+msgid "@kip Hello there!"
+msgstr "@kip Merhaba!"
+
+msgid "@kip_heh Sorry about the weird... security measures."
+msgstr "@kip_heh Garip... güvenlik önlemleri için kusura bakma."
+
+msgid "@niko It's okay!"
+msgstr "@niko Sorun değil!"
+
+msgid "@niko \\p helped me solve it!"
+msgstr "@niko \\p çözmeme yardım etti!"
+
+msgid "@kip Did they now!"
+msgstr "@kip Öyle mi!"
+
+msgid "@kip So... can I help you with anything?"
+msgstr "@kip Peki... sana nasıl yardımcı olabilirim?"
+
+msgid "@kip_wink Heh... that sounds like George alright!"
+msgstr "@kip_wink Heh... tam George'luk iş!"
+
+msgid "@kip ...wait, I know!"
+msgstr "@kip ...Dur, aklıma geldi!"
+
+msgid "@kip_heh I forgot... the front desk library bots have facial recognition."
+msgstr "@kip_heh Unutmuşum... Kütüphane danışmasındaki robotlarda yüz tanıma var."
+
+msgid "@kip_huh If I had known you would be here so soon, I would've turned off the system!"
+msgstr "@kip_huh Bu kadar kısa zamanda burada olacağını bilseydim, sistemi kapatırdım!"
+
+msgid "@niko Yeah, where's the library?"
+msgstr "@niko Evet, kütüphane nerede?"
+
+msgid "@kip_huh The library? That's all the way on the other side of town!"
+msgstr "@kip_huh Kütüphane mi? Şehrin ta öbür ucunda!"
+
+msgid "@kip2 The fastest route is where you take the shortcut through the backalley, but..."
+msgstr "@kip2 En hızlı yol arka sokaktaki kestirme, ama..."
+
+msgid "@niko I think that's how we got here, actually!"
+msgstr "@niko Biz de oradan geldik galiba!"
+
+msgid "@kip Oh good!"
+msgstr "@kip Aa, iyi!"
+
+msgid "@kip2 You should head back to that direction and walk to the east a bit."
+msgstr "@kip2 Geldiğin yöne dön, sonra biraz doğuya yürü."
+
+msgid "@kip You'll find it eventually!"
+msgstr "@kip Karşına çıkar!"
+
+msgid "@niko_speak Thank you!"
+msgstr "@niko_speak Teşekkür ederim!"
+

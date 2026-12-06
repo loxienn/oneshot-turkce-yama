@@ -1,0 +1,33 @@
+msgid "@niko Strange black plants. They look like clovers."
+msgstr "@niko Tuhaf, kara bitkiler. Yoncaya benziyorlar."
+
+msgid "@niko A robot."
+msgstr "@niko Bir robot."
+
+msgid "@niko_eyeclosed No power, just like the rest..."
+msgstr "@niko_eyeclosed Bunun da elektriği yok..."
+
+msgid "[I AM WATCHING OVER THE PLANTS.]"
+msgstr "[BİTKİLERİ GÖZETİYORUM.]"
+
+msgid "[HELLO, SMALL PERSON.]"
+msgstr "[MERHABA, UFAK KİŞİ.]"
+
+msgid "@niko_eyeclosed You're not much bigger than I am..."
+msgstr "@niko_eyeclosed Sen de benden pek iri sayılmazsın..."
+
+msgid "[WELCOME TO THE LOOKOUT POINT.]"
+msgstr "[GÖZETLEME NOKTASINA HOŞ GELDİNİZ.]"
+
+msgid "[BELOW US IS THE OLD QUARRY.]"
+msgstr "[ESKİ TAŞ OCAĞI AŞAĞIDA.]"
+
+msgid "[THE HEAD ENGINEER LIVES A LITTLE MORE TO THE EAST.]"
+msgstr "[BAŞMÜHENDİS BİRAZ DAHA DOĞUDA YAŞIYOR.]"
+
+msgid "[THE ENTRANCE TO THE OLD MINES IS FURTHER TO THE EAST.]"
+msgstr "[ESKİ MADENLERE GİRİŞ İSE DAHA DA DOĞUDA.]"
+
+msgid "@niko I see!"
+msgstr "@niko Anlıyorum!"
+

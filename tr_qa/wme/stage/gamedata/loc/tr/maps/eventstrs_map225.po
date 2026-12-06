@@ -1,0 +1,330 @@
+msgid "@rue_sigh You know... \\.\\.This is the tallest building in the refuge."
+msgstr "@rue_sigh Biliyor musun... \\.\\.Sığınak'ın en yüksek binası burası."
+
+msgid "@rue It's...\\.\\. my favorite place in this world."
+msgstr "@rue Burası...\\.\\. bu dünyada en çok sevdiğim yer."
+
+msgid "@rue I liked to look at the far-off buildings and imagine...\\.\\. what kind of lives that might be behind each of the windows."
+msgstr "@rue Uzak binalara bakıp hayal kurmayı severdim...\\.\\. Her pencerenin ardında kim bilir nasıl bir hayat vardı?"
+
+msgid "@niko_upset ..."
+msgstr "@niko_upset ..."
+
+msgid "@rue_talk ...Can you...\\.\\. lift me onto the banister?"
+msgstr "@rue_talk Beni...\\.\\. korkuluğun üstüne kaldırabilir misin?"
+
+msgid "@rue I want to get a better look."
+msgstr "@rue Daha iyi görmek istiyorum."
+
+msgid "@rue_sad It was depressing for me at first too, you know..."
+msgstr "@rue_sad İlk başta benim için de iç karartıcıydı..."
+
+msgid "@rue Knowing that all of this is...\\.\\. well..."
+msgstr "@rue Bütün bunların...\\.\\. şey... olduğunu bilmek..."
+
+msgid "@niko_upset2 ...fake?"
+msgstr "@niko_upset2 ...sahte mi?"
+
+msgid "@rue_sigh Simulated."
+msgstr "@rue_sigh Simüle edilmiş."
+
+msgid "@niko_eyeclosed ..."
+msgstr "@niko_eyeclosed ..."
+
+msgid "@niko3 ...Cedric... told me about what happened to your old world."
+msgstr "@niko3 ...Cedric... bana eski dünyanıza ne olduğunu anlattı."
+
+msgid "@rue_talk Did he?"
+msgstr "@rue_talk Öyle mi?"
+
+msgid "@niko_eyeclosed I'm... really sorry about that...\\> \\@niko_upset I can't imagine...\\.\\. how you must feel..."
+msgstr "@niko_eyeclosed Çok üzüldüm...\\> \\@niko_upset Nasıl hissettiğini...\\.\\. hayal bile edemiyorum..."
+
+msgid "@rue_sad The feeling of never being able to go home again...?"
+msgstr "@rue_sad Asla eve gidemeyeceğini bilmek mi...?"
+
+msgid "@rue That's... \\.\\.probably not all that different from your plight, is it?"
+msgstr "@rue Bu... \\.\\.herhâlde senin yaşadığından pek farklı değildir, öyle değil mi?"
+
+msgid "@rue_sad ..."
+msgstr "@rue_sad ..."
+
+msgid "@rue_sad ...it really IS ironic."
+msgstr "@rue_sad ...gerçekten de ironik."
+
+msgid "@rue You are prevented from going home by the same...\\.\\. individual...\\.\\. who never wanted to bring you here."
+msgstr "@rue Seni buraya getirmeyi en başından beri istemeyen...\\.\\. o kişi...\\.\\. eve dönmene engel oluyor."
+
+msgid "@niko3 ...Huh?\\> Who would that be?"
+msgstr "@niko3 ...Ha?\\> O da kim?"
+
+msgid "@rue The World Machine."
+msgstr "@rue Dünya Makinesi."
+
+msgid "@rue_talk You... might know it as the Entity."
+msgstr "@rue_talk Sen... onu Varlık olarak da biliyor olabilirsin."
+
+msgid "@niko2 Oh..."
+msgstr "@niko2 Ah..."
+
+msgid "@niko_eyeclosed \"The Entity\"... DOES sound familiar."
+msgstr "@niko_eyeclosed \"Varlık\"... Evet, tanıdık geliyor."
+
+msgid "@niko2 I think I heard it from the dice lady, from another time."
+msgstr "@niko2 Galiba başka bir seferinde zar yüzlü hanımdan duymuştum."
+
+msgid "@niko3 Was it... the spirit of the world?"
+msgstr "@niko3 O... dünyanın ruhu muydu?"
+
+msgid "@rue_smile Yes!"
+msgstr "@rue_smile Evet!"
+
+msgid "@rue ...."
+msgstr "@rue ...."
+
+msgid "@rue ...But... thing is...\\>\\n\\@rue_sigh The World Machine was only built to run on the mental abilities of someone else."
+msgstr "@rue ...Ama şöyle bir şey var...\\>\\n\\@rue_sigh Dünya Makinesi ancak başka birinin zihinsel gücüyle çalışacak biçimde yapıldı."
+
+msgid "@rue_talk It was never meant to develop a mind of its own."
+msgstr "@rue_talk Kendi başına bir zihin geliştirmesi öngörülmemişti."
+
+msgid "@niko4 ..."
+msgstr "@niko4 ..."
+
+msgid "@rue_sigh It was an oversight."
+msgstr "@rue_sigh Gözden kaçan bir şeydi."
+
+msgid "@rue_sad My creator specialized in artificial intelligence for so long... \\>\\nIt was simply ingrained in his work."
+msgstr "@rue_sad Yaratıcım yıllarca yapay zekâyla uğraşmıştı... \\>\\nÇalışmalarına ister istemez yansıyordu."
+
+msgid "@rue_sigh ...sigh."
+msgstr "@rue_sigh ...Of."
+
+msgid "@rue And... all machines are built with a fundamental law. \"Never let a living being come to harm\"."
+msgstr "@rue Bir de... bütün makineler temel bir yasaya göre yapılır. \"Hiçbir canlıya zarar gelmesine izin verme.\""
+
+msgid "@rue From the World Machine's perspective, it has to violate its deepest, most foundational instinct."
+msgstr "@rue Dünya Makinesi'nin gözünde bu, en derindeki, en temel içgüdüsüne karşı gelmek demek."
+
+msgid "@rue_sigh It has to put a living person in danger."
+msgstr "@rue_sigh Yaşayan birini tehlikeye atmak zorunda."
+
+msgid "@rue_sigh It has to bring a real person into a dying world that isn't even real."
+msgstr "@rue_sigh Gerçek birini, kendisi bile gerçek olmayan ve ölüp giden bir dünyaya getirmek zorunda."
+
+msgid "@niko3 ..."
+msgstr "@niko3 ..."
+
+msgid "@rue ...Of course, the simulation never contained any real danger."
+msgstr "@rue ...Tabii simülasyonda gerçekte hiçbir tehlike yoktu."
+
+msgid "@rue_talk The eventual, intended ending was meant to be a happy one."
+msgstr "@rue_talk Hikâyeyi en başından mutlu bitsin diye yazmıştı."
+
+msgid "@rue ...but the World Machine doesn't know that."
+msgstr "@rue ...Ama Dünya Makinesi bunu bilmiyor."
+
+msgid "@niko3 ...really?"
+msgstr "@niko3 ...Gerçekten mi?"
+
+msgid "@rue_sad Unfortunately..."
+msgstr "@rue_sad Maalesef..."
+
+msgid "@rue Sentient machines tend to handle conflicts in their code very badly."
+msgstr "@rue Bilinç kazanmış makineler, kodlarındaki çelişkilerle baş etmekte çok zorlanır."
+
+msgid "@rue_sad This central conflict triggered a self-destructive downward spiral."
+msgstr "@rue_sad Bu temel çelişki, makineyi adım adım kendini yok etmeye sürükledi."
+
+msgid "@rue_sigh You can see physical manifestations of that everywhere, now..."
+msgstr "@rue_sigh Artık bunun somut izlerini her yerde görebilirsin..."
+
+msgid "@niko4 The squares..."
+msgstr "@niko4 Kareler..."
+
+msgid "@rue That's the World Machine corrupting its own code."
+msgstr "@rue Onlar, Dünya Makinesi'nin kendi kodunu bozmasının sonucu."
+
+msgid "@rue_talk ...My creator says it's largely an involuntary process, induced by stress and the desire to self-terminate."
+msgstr "@rue_talk ...Yaratıcım, kaygı ve kendini kapatma isteği yüzünden çoğunlukla elinde olmadan yaptığını söylüyor."
+
+msgid "@niko3 Your creator knows?"
+msgstr "@niko3 Yaratıcın bunu biliyor mu?"
+
+msgid "@niko4 Sounds like this has been going on since the beginning, then..."
+msgstr "@niko4 Demek başından beri oluyormuş..."
+
+msgid "@rue_sigh Yeah."
+msgstr "@rue_sigh Evet."
+
+msgid "@rue_talk The disruption was an issue during test runs, even."
+msgstr "@rue_talk Bozulma deneme çalıştırmalarında bile başımıza bela oluyordu."
+
+msgid "@rue At first, my creator thought the instability was due to the sheer scope of the project."
+msgstr "@rue Yaratıcım önce bu dengesizliğin projenin büyüklüğünden kaynaklandığını sandı."
+
+msgid "@rue He spent most of his remaining time testing it over and over again, scaling down the story, reiterating the narrative..."
+msgstr "@rue Kalan vaktinin çoğunu tekrar tekrar denemeye, hikâyeyi daraltmaya, anlatıyı yeniden yazmaya ayırdı..."
+
+msgid "@rue_sad ...by the time he realized the actual root of the problem, our home world's remaining lifespan was measured in mere days."
+msgstr "@rue_sad ...asıl sebebi bulduğunda kendi dünyamızın birkaç günlük ömrü kalmıştı."
+
+msgid "@niko4 ...Oh."
+msgstr "@niko4 ...Aa."
+
+msgid "@niko3 ...is there....\\.\\. any way for us to..."
+msgstr "@niko3 ...Peki....\\.\\. bir yolu yok mu..."
+
+msgid "@rue_talk ...fix the World Machine? \\>\\n\\@rue_sad We tried."
+msgstr "@rue_talk ...Dünya Makinesi'ni onarmayı mı diyorsun? \\>\\n\\@rue_sad Denedik."
+
+msgid "@rue_sad The World Machine doesn't believe any of the world's residents are real."
+msgstr "@rue_sad Dünya Makinesi burada yaşayanların gerçek olduğuna inanmıyor."
+
+msgid "@rue ...myself included."
+msgstr "@rue ...Benim de."
+
+msgid "@rue_sad The odds are against us... we have no chance of taming it."
+msgstr "@rue_sad Her şey aleyhimize... Onu evcilleştirme şansımız yok."
+
+msgid "@niko2 Taming?"
+msgstr "@niko2 Evcilleştirmek mi?"
+
+msgid "@niko_eyeclosed I have heard that word SO many times!"
+msgstr "@niko_eyeclosed O sözü O KADAR çok duydum ki!"
+
+msgid "@niko5 I only know it's complicated \\.\\.\\n\\@niko6 ...and that it has to do with robots, but..."
+msgstr "@niko5 Karmaşık bir şey olduğunu biliyorum, o kadar. \\.\\.\\n\\@niko6 ...Bir de robotlarla ilgisi var, ama..."
+
+msgid "@niko2 ...for once, I want to know what it really means."
+msgstr "@niko2 ...Bu sefer ne demek olduğunu gerçekten öğrenmek istiyorum."
+
+msgid "@rue_smile ...that's what I'm here for."
+msgstr "@rue_smile ...Ben de bunun için buradayım."
+
+msgid "@rue Do you...\\.\\. know what a robot is?"
+msgstr "@rue Robot nedir...\\.\\. biliyor musun?"
+
+msgid "@niko Yeah?"
+msgstr "@niko Evet?"
+
+msgid "@rue No, I mean. \\>\\nDo you KNOW what a robot is?"
+msgstr "@rue Şunu soruyorum. \\>\\nRobotun NE olduğunu biliyor musun?"
+
+msgid "@niko2 ...um."
+msgstr "@niko2 ...Şey."
+
+msgid "@rue A robot is not a real person, is it?"
+msgstr "@rue Robot gerçek bir insan değil, öyle değil mi?"
+
+msgid "@niko2 ...right."
+msgstr "@niko2 ...Değil."
+
+msgid "@rue It's a being whose entire existence is code."
+msgstr "@rue Varlığı baştan sona koddan oluşur."
+
+msgid "@rue_talk Inflexible programming, with thoughts dictated by someone else's design."
+msgstr "@rue_talk Düşüncelerini, başkasının yazdığı değişmez bir program belirler."
+
+msgid "@rue They can be copied, they can be mass produced, then can be assigned all sorts of jobs."
+msgstr "@rue Kopyalanabilir, seri üretilebilir, her türlü işte görevlendirilebilirler."
+
+msgid "@rue ...And most importantly... they will never confuse themselves with the living."
+msgstr "@rue ...En önemlisi de kendilerini hiçbir zaman canlı sanmazlar."
+
+msgid "@rue They will always be bound by their code, the knowledge that they are a robot."
+msgstr "@rue Hep kodlarına bağlı kalır, robot olduklarını bilirler."
+
+msgid "@rue ...but this was more of a limitation than anything else."
+msgstr "@rue ...Ama bu, her şeyden önce bir sınırdı."
+
+msgid "@niko_eyeclosed Ah, that makes sense."
+msgstr "@niko_eyeclosed Aa, şimdi anladım."
+
+msgid "@niko2 You can't... really build a robot to not follow its own code, can you?"
+msgstr "@niko2 Kendi koduna uymayacak bir robot... yapamazsın, değil mi?"
+
+msgid "@rue_sigh People have tried, but it's a recipe for disaster."
+msgstr "@rue_sigh Deneyenler oldu. Sonu felaket."
+
+msgid "@rue In a way, that's what happened to The World Machine."
+msgstr "@rue Bir bakıma Dünya Makinesi'nin başına gelen de bu."
+
+msgid "@niko The... code conflicts thing?"
+msgstr "@niko Yani... şu koddaki çelişkiler mi?"
+
+msgid "@rue But, while you can't BUILD a robot to not follow its code..."
+msgstr "@rue Robotu kendi koduna uymayacak biçimde YAPAMAZSIN ama..."
+
+msgid "@rue_talk You can establish a special bond with it."
+msgstr "@rue_talk Onunla özel bir bağ kurabilirsin."
+
+msgid "@rue If the strength of that bond is strong enough..."
+msgstr "@rue Bu bağ yeterince güçlü olursa..."
+
+msgid "@rue ...the robot's mental capacity will start to develop outside of its programming."
+msgstr "@rue ...robotun zihni programının çizdiği sınırların ötesinde gelişmeye başlar."
+
+msgid "@rue_smile In a way, it's starting to believe itself as a \"real\", valid individual."
+msgstr "@rue_smile Bir bakıma kendini \"gerçek\", başlı başına bir kişi olarak görmeye başlar."
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@rue It's a complete suspension of disbelief on your end, though."
+msgstr "@rue Ama bunun için senin de kuşkularını bir kenara bırakman gerekir."
+
+msgid "@rue_talk You have to fully embrace the robot as a genuine, living person, even knowing they are not..."
+msgstr "@rue_talk Robotun gerçekten canlı olmadığını bile bile onu yaşayan biri olarak bütünüyle benimsemelisin..."
+
+msgid "@rue You need to spend a lot time with it... treat it like a good friend..."
+msgstr "@rue Onunla çok vakit geçirmeli... ona iyi bir dost gibi davranmalısın..."
+
+msgid "@rue Devoting your heart to the robot until it is able to return your feelings."
+msgstr "@rue Duygularına karşılık verebilene dek ona gönlünü açmalısın."
+
+msgid "@rue_smile ...haha... I make it sound so easy, don't I?"
+msgstr "@rue_smile ...haha... Anlatınca ne kolay geliyor, değil mi?"
+
+msgid "@rue But you and \\p know better than anyone that it's not."
+msgstr "@rue Ama sen ve \\p bunun öyle olmadığını herkesten iyi biliyorsunuz."
+
+msgid "@rue_sad Right now, the World Machine is probably really, really scared."
+msgstr "@rue_sad Dünya Makinesi şu anda herhâlde çok, çok korkuyor."
+
+msgid "@rue_sad This content update... involved some pretty deep codework."
+msgstr "@rue_sad Bu içerik güncellemesinde... kodun epey derinine inmek gerekti."
+
+msgid "@rue_talk My creator was able to access some of the source code, you know..."
+msgstr "@rue_talk Yaratıcım kaynak kodun bir kısmına erişebildi..."
+
+msgid "@rue He did what he could and established new connections between maps."
+msgstr "@rue Elinden geleni yapıp haritalar arasında yeni yollar açtı."
+
+msgid "@rue_smile Those links enabled you to meet the other two."
+msgstr "@rue_smile Böylece diğer ikisiyle karşılaşabildin."
+
+msgid "@rue_sad But as it turns out, the new code confused the World Machine to such an extent that it's breaking down altogether."
+msgstr "@rue_sad Ama yeni kod Dünya Makinesi'nin kafasını öyle karıştırmış ki artık bütünüyle çöküyor."
+
+msgid "@rue Even though the World Machine always had self-destructive tendencies, it usually restrains itself when you are in the world."
+msgstr "@rue Dünya Makinesi her zaman kendine zarar vermeye yatkındı ama sen bu dünyadayken genellikle kendini tutar."
+
+msgid "@rue_sad It doesn't want to take you along with it."
+msgstr "@rue_sad Kendi sonu senin de sonun olsun istemiyor."
+
+msgid "@rue_sad ...All my creator wanted was to write a happy ending."
+msgstr "@rue_sad ...Yaratıcımın tek istediği mutlu bir son yazmaktı."
+
+msgid "@rue Right now, the only hope of saving you is to take you through that ending."
+msgstr "@rue Şimdi seni kurtarmak için tek umudumuz, o sona ulaşmanı sağlamak."
+
+msgid "@rue_sad But now the other two are gone....\\>\\nI don't even know HOW we're gonna get you there."
+msgstr "@rue_sad Ama diğer ikisi artık yok....\\>\\nSeni oraya NASIL götüreceğimizi bile bilmiyorum."
+
+msgid "@rue ...we should go."
+msgstr "@rue ...Gidelim."
+
+msgid "@rue_sad Even this place is no longer safe."
+msgstr "@rue_sad Artık burada bile güvende değiliz."
+

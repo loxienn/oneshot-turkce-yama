@@ -1,0 +1,132 @@
+msgid "67=Burial Grounds"
+msgstr "Mezarlık"
+
+msgid "70=Old Factory"
+msgstr "Eski Fabrika"
+
+msgid "37=Ruins"
+msgstr "Harabeler"
+
+msgid "71=Dormitories"
+msgstr "Yatakhaneler"
+
+msgid "205=Courtyard"
+msgstr "Avlu"
+
+msgid "240=Forest"
+msgstr "Orman"
+
+msgid "73=Swamp"
+msgstr "Bataklık"
+
+msgid "43=Forest"
+msgstr "Orman"
+
+msgid "44=The Gate"
+msgstr "Kapı"
+
+msgid "12=Entrance"
+msgstr "Giriş"
+
+msgid "213=Landing"
+msgstr "İniş Alanı"
+
+msgid "214=City Gate"
+msgstr "Şehir Kapısı"
+
+msgid "47=City Gate"
+msgstr "Şehir Kapısı"
+
+msgid "14=Outpost"
+msgstr "Karakol"
+
+msgid "215=Elevator Deck"
+msgstr "Asansör Platformu"
+
+msgid "48=Elevator Deck"
+msgstr "Asansör Platformu"
+
+msgid "216=Office"
+msgstr "Ofis"
+
+msgid "49=Apartments"
+msgstr "Apartmanlar"
+
+msgid "116=Office"
+msgstr "Ofis"
+
+msgid "17=Mineshaft entrance"
+msgstr "Maden Ocağı Girişi"
+
+msgid "84=Elevator Street"
+msgstr "Asansör Sokağı"
+
+msgid "219=Cafe"
+msgstr "Kafe"
+
+msgid "85=Vendor Street"
+msgstr "Satıcılar Sokağı"
+
+msgid "18=Cliffs"
+msgstr "Uçurumlar"
+
+msgid "52=Cafe"
+msgstr "Kafe"
+
+msgid "19=Docks"
+msgstr "Rıhtımlar"
+
+msgid "120=Observation Deck"
+msgstr "Gözlem Terası"
+
+msgid "87=Library"
+msgstr "Kütüphane"
+
+msgid "54=Garden"
+msgstr "Bahçe"
+
+msgid "90=Factory"
+msgstr "Fabrika"
+
+msgid "23=Lookout point"
+msgstr "Gözetleme Noktası"
+
+msgid "191=Research Station"
+msgstr "Araştırma İstasyonu"
+
+msgid "91=Back Alley"
+msgstr "Arka Sokak"
+
+msgid "225=Observation Deck"
+msgstr "Gözlem Terası"
+
+msgid "127=Research Station"
+msgstr "Araştırma İstasyonu"
+
+msgid "27=Dock"
+msgstr "Rıhtım"
+
+msgid "128=Courtyard"
+msgstr "Avlu"
+
+msgid "29=Village"
+msgstr "Köy"
+
+msgid "230=Vendor Street"
+msgstr "Satıcılar Sokağı"
+
+msgid "231=Elevator Street"
+msgstr "Asansör Sokağı"
+
+msgid "232=Back Alley"
+msgstr "Arka Sokak"
+
+msgid "199=Gate"
+msgstr "Kapı"
+
+msgid "233=Library"
+msgstr "Kütüphane"
+
+msgid "200=Dock"
+msgstr "Rıhtım"
+

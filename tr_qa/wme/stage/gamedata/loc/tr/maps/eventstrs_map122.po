@@ -1,0 +1,15 @@
+msgid "@niko A small potted plant."
+msgstr "@niko Küçük bir saksı bitkisi."
+
+msgid "@niko There's a pair of scissors on the ground...."
+msgstr "@niko Yerde bir makas var...."
+
+msgid "@niko ...on... a pile of hair?"
+msgstr "@niko ...bir... saç yığınının üstünde mi?"
+
+msgid "@niko I don't think anyone's using it anymore, so..."
+msgstr "@niko Artık kullanan yoktur herhâlde. O zaman..."
+
+msgid "@niko Soap dispenser."
+msgstr "@niko Bir sabunluk."
+

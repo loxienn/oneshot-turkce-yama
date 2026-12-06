@@ -1,0 +1,36 @@
+msgid "@niko It's full of little glass tubes of water."
+msgstr "@niko Suyla dolu küçük cam tüpler var."
+
+msgid "[WATER SAMPLES!]"
+msgstr "[SU ÖRNEKLERİ!]"
+
+msgid "[TAKE CARE NOW, PERSON!]"
+msgstr "[KENDİNİZE İYİ BAKIN, İNSAN!]"
+
+msgid "[HELLO, LIVING PERSON.]"
+msgstr "[MERHABA, CANLI BİREY.]"
+
+msgid "@niko Hello."
+msgstr "@niko Merhaba."
+
+msgid "[I HAVE COLLECTED A DUPLICATE WATER SAMPLE.]"
+msgstr "[BİR SU ÖRNEĞİ DAHA TOPLADIM.]"
+
+msgid "[WOULD YOU LIKE IT?]"
+msgstr "[İSTER MİSİNİZ?]"
+
+msgid "@niko Um..."
+msgstr "@niko Şey..."
+
+msgid "[MY PROGRAMMING SAYS THAT ORGANIC BEINGS NEED WATER TO SURVIVE.]"
+msgstr "[PROGRAMIMA GÖRE CANLILARIN YAŞAMAK İÇİN SUYA İHTİYACI VAR.]"
+
+msgid "[SO I SHALL OFFER IT TO YOU.]"
+msgstr "[BU YÜZDEN ÖRNEĞİ SİZE VERMEK İSTİYORUM.]"
+
+msgid "@niko Oh, uh,\\. \\@niko_speak Sure! We'll take it."
+msgstr "@niko Aa, şey,\\. \\@niko_speak Olur! Alalım."
+
+msgid "[BEEP BOOP. WATER COLLECTION PROJECT RESUMING...]"
+msgstr "[BİP BOP. SU TOPLAMA PROJESİNE DEVAM EDİLİYOR...]"
+

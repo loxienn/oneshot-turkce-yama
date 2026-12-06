@@ -1,0 +1,54 @@
+msgid "A quick death promises the least pain, don't you agree?"
+msgstr "Çabuk ölürsen daha az acı çekersin, öyle değil mi?"
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "When the world ends, would it be better if it was gone in an instant, or slowly fading away?"
+msgstr "Dünya sona erecekse bir anda mı yok olması daha iyi, ağır ağır sönmesi mi?"
+
+msgid "To be honest, I'd rather the former."
+msgstr "Dürüst olmak gerekirse ben ilkini tercih ederim."
+
+msgid "[HELLO, PERSON.]"
+msgstr "[MERHABA, İNSAN.]"
+
+msgid "[THE LIBRARY IS UP AHEAD.]"
+msgstr "[KÜTÜPHANE İLERİDE.]"
+
+msgid "@niko_speak Thanks!"
+msgstr "@niko_speak Teşekkürler!"
+
+msgid "@niko Hey, \\p?"
+msgstr "@niko Şey, \\p?"
+
+msgid "@niko_speak Do you remember where the cafe is?"
+msgstr "@niko_speak Kafenin nerede olduğunu hatırlıyor musun?"
+
+msgid "[\"Yes\", \"No\"]"
+msgstr "[\"Evet\", \"Hayır\"]"
+
+msgid "@niko Oh, good!"
+msgstr "@niko Aa, iyi!"
+
+msgid "@niko_eyeclosed Oh..."
+msgstr "@niko_eyeclosed Aa..."
+
+msgid "@niko_speak Wait! I think I remember!\\>\\n\\@niko It's up the elevator, and then we take a right and go down some stairs!"
+msgstr "@niko_speak Dur! Galiba hatırladım!\\>\\n\\@niko Asansörle yukarı çıkıp sağa dönüyoruz, sonra merdivenlerden iniyoruz!"
+
+msgid "@niko I'm asking because... well..."
+msgstr "@niko Şunun için sordum da... Şey..."
+
+msgid "@niko_eyeclosed I'm... a little hungry...."
+msgstr "@niko_eyeclosed Benim... biraz karnım acıktı...."
+
+msgid "@niko_speak Actually I'm REALLY hungry!\\>\\n\\@niko I haven't eaten anything since I got here..."
+msgstr "@niko_speak Aslında ÇOK acıktım!\\>\\n\\@niko Buraya geldiğimden beri hiç yemek yemedim..."
+
+msgid "@niko So... is it ok if we go get some food before we enter the Tower?"
+msgstr "@niko Kule'ye girmeden bir şeyler yesek olur mu?"
+
+msgid "@niko_pancakes I hope they have pancakes..."
+msgstr "@niko_pancakes Umarım krep vardır..."
+

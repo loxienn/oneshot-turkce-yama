@@ -1,0 +1,297 @@
+msgid "@niko_speak A streetlamp!\\>\\n\\@niko This one seems taller than the others..."
+msgstr "@niko_speak Bir sokak lambası!\\>\\n\\@niko Diğerlerinden daha uzun görünüyor..."
+
+msgid "@niko \\p and I fixed the camera!"
+msgstr "@niko \\p ile fotoğraf makinesini onardık!"
+
+msgid "Aw, sweet!"
+msgstr "Aa, harika!"
+
+msgid "Are you here for your photos?"
+msgstr "Fotoğrafların için mi buradasın?"
+
+msgid "@niko_speak Actually, yeah!"
+msgstr "@niko_speak Aslında, evet!"
+
+msgid "@niko I need to take a picture for....\\. reasons."
+msgstr "@niko Bir fotoğraf çektirmem gerek....\\. şey, lazım işte."
+
+msgid "Well, I got good news and bad news."
+msgstr "Şey, bir iyi bir de kötü haberim var."
+
+msgid "The good news is that the photo center is right behind me."
+msgstr "İyi haber, fotoğraf kabini hemen arkamda."
+
+msgid "@niko The bad news is that.... it doesn't work, right?"
+msgstr "@niko Kötü haber de.... çalışmıyor, değil mi?"
+
+msgid "Heh, you're catching on quick."
+msgstr "Heh, çabuk anlıyorsun."
+
+msgid "After operations ended in the Barrens, this place got shut down."
+msgstr "Çorak Topraklar'daki çalışmalar sona erince burası da kapandı."
+
+msgid "All of the engineers lost their jobs and became street vendors."
+msgstr "Bütün mühendisler işsiz kalıp sokakta tezgâh açtı."
+
+msgid "@niko_speak Maybe \\p and I can figure it out from them!"
+msgstr "@niko_speak Belki \\p ve ben onlara danışıp bir yolunu bulabiliriz!"
+
+msgid "That's good!"
+msgstr "Güzel!"
+
+msgid "It would certainly help out people with expired IDs."
+msgstr "Kimliğinin süresi dolanların çok işine yarar."
+
+msgid "...Like me."
+msgstr "...Benim gibi."
+
+msgid "@niko No?"
+msgstr "@niko Hayır?"
+
+msgid "Alrighty then."
+msgstr "Pekâlâ."
+
+msgid "I'll just... uh..."
+msgstr "O zaman ben... şey..."
+
+msgid "...stand here."
+msgstr "...burada dururum."
+
+msgid "@niko This stand smells a bit like burnt sugar..."
+msgstr "@niko Tezgâhtan hafif yanık şeker kokusu geliyor..."
+
+msgid "Yup... still gettin' the hang of making these fried candy skewers..."
+msgstr "Evet... Şişte şeker kızartmayı daha yeni öğreniyorum..."
+
+msgid "They don't taste too bad, though! Do you want one?"
+msgstr "Tatları çok da kötü değil! Bir tane almak ister misin?"
+
+msgid "@niko It's okay, thank you!"
+msgstr "@niko Sağ olun, almayayım!"
+
+msgid "@niko_speak You used to be one of the camera engineers, right?"
+msgstr "@niko_speak Fotoğraf makinesi için çalışan mühendislerden biriydiniz, değil mi?"
+
+msgid "The camera? Oh, joyous memories. We went through thick and thin together."
+msgstr "Fotoğraf makinesi mi? Ah, ne güzel günlerdi. Kalınıyla incesiyle hep ortada buluştuk."
+
+msgid "And by that I mean the concave lens did."
+msgstr "Yani kalınla incenin ortasında duran içbükey mercekti."
+
+msgid "@niko_speak This smells kinda nice!"
+msgstr "@niko_speak Aslında güzel kokuyor!"
+
+msgid "@niko What is it?"
+msgstr "@niko Bu ne?"
+
+msgid "Breaded fish!"
+msgstr "Ekmek kaplı balık!"
+
+msgid "I toasted the bread myself!"
+msgstr "Ekmeği kendim kızarttım!"
+
+msgid "@niko_what ...I... see..."
+msgstr "@niko_what ...Anladım..."
+
+msgid "@niko_speak Is there anything you remember about how to work the camera?"
+msgstr "@niko_speak Fotoğraf makinesinin nasıl çalıştığıyla ilgili bir şey hatırlıyor musunuz?"
+
+msgid "Let me see... When arranging the lenses, make sure that the thin lens is positioned between the two curved ones."
+msgstr "Bir düşüneyim... Mercekleri dizerken ince merceği iki kavisli merceğin arasına tak."
+
+msgid "Hey kid!"
+msgstr "Hey çocuk!"
+
+msgid "Want some soup dumplings? They're guaranteed to contain only a minimal amount of industrial byproducts!"
+msgstr "Çorbalı mantı ister misin? İçinde çok az endüstriyel atık var, garantili!"
+
+msgid "@niko I'll... pass..."
+msgstr "@niko Ben... almayayım..."
+
+msgid "@niko Can you tell me how to get the camera working again?"
+msgstr "@niko Fotoğraf makinesini yeniden nasıl çalıştıracağımı söyler misiniz?"
+
+msgid "Yes, yes, certainly. The thick lens should be positioned to the left of both of the curved lenses."
+msgstr "Evet, tabii. Kalın merceği iki kavisli merceğin de soluna tak."
+
+msgid "@niko Actually... I do want to hear about it!"
+msgstr "@niko Aslında... anlatırsan dinlerim!"
+
+msgid "Curiosity killed the cat, eh?"
+msgstr "Fazla merak kedinin başına iş açar, ha?"
+
+msgid "@niko_eyeclosed I'm not a cat..."
+msgstr "@niko_eyeclosed Ben kedi değilim..."
+
+msgid "Ok so!"
+msgstr "Pekâlâ!"
+
+msgid "I've invented a medicine to prepare everyone for the upcoming water shortage!"
+msgstr "Yaklaşan su kıtlığına hazırlık olsun diye bir ilaç geliştirdim!"
+
+msgid "All you gotta do is dissolve one of these pills in water."
+msgstr "Şu haplardan birini suda erit."
+
+msgid "And then you drink the water."
+msgstr "Sonra da suyunu iç."
+
+msgid "And then you never need to drink water again!"
+msgstr "Bir daha su içmene gerek kalmayacak!"
+
+msgid "@niko_speak What!"
+msgstr "@niko_speak Ne?!"
+
+msgid "It also makes plants grow faster!"
+msgstr "Ayrıca bitkilerin daha hızlı büyümesini sağlıyor!"
+
+msgid "@niko How... does it work?"
+msgstr "@niko Nasıl... çalışıyor?"
+
+msgid "Here, why don't you take a free sample?"
+msgstr "Al, bir tane dene. Ücretsiz!"
+
+msgid "@niko_speak Oh!"
+msgstr "@niko_speak Ah!"
+
+msgid "@niko Thanks?"
+msgstr "@niko Sağ ol?"
+
+msgid "Don't thank me! Go spread the word!"
+msgstr "Teşekkürü bırak, herkese haber ver!"
+
+msgid "Hey hey!"
+msgstr "Selam, selam!"
+
+msgid "Ready for me to blow your mind?"
+msgstr "Aklını başından almama hazır mısın?"
+
+msgid "[\"Yes\", \"No\"]"
+msgstr "[\"Evet\", \"Hayır\"]"
+
+msgid "Aww, but..."
+msgstr "Ahh, ama..."
+
+msgid "@niko_speak Can you tell me how to fix the camera?"
+msgstr "@niko_speak Fotoğraf makinesini nasıl onaracağımı anlatır mısın?"
+
+msgid "Hmm... It's been a while."
+msgstr "Hmm... Uzun zaman oldu."
+
+msgid "I'm pretty sure that the bulgy lens goes on one of the ends, but I forget which."
+msgstr "Bombeli mercek uçlardan birine takılıyor diye biliyorum ama hangi uca, unuttum."
+
+msgid "This is going to help so many people..."
+msgstr "Bu çok fazla insana yardım edecek..."
+
+msgid "...and also make me rich and famous and cool."
+msgstr "...beni de zengin, ünlü ve havalı yapacak."
+
+msgid "Actually... I exaggerated."
+msgstr "Aslında... biraz abarttım."
+
+msgid "The effects of the pill wears off in like a week."
+msgstr "Hapın etkileri yaklaşık bir hafta sonra geçiyor."
+
+msgid "But all you have to do is just take another pill!"
+msgstr "Ama tek yapman gereken bir hap daha almak!"
+
+msgid "@plight_2 Well, good luck..."
+msgstr "@plight_2 Bol şans..."
+
+msgid "@niko_speak You too! \\>\\@niko With the lamp."
+msgstr "@niko_speak Sana da!\\> \\@niko Lambayla kolay gelsin."
+
+msgid "@plight Hey, you lookin for something?"
+msgstr "@plight Selam, bir şey mi arıyorsun?"
+
+msgid "@niko_eyeclosed Yeah... I need to go find a library card now...\\>\\n\\@niko Any idea where I can get one?"
+msgstr "@niko_eyeclosed Evet... Bir kütüphane kartı bulmam lazım...\\>\\n\\@niko Nereden bulabilirim, biliyor musun?"
+
+msgid "@plight From...\\> the...\\> library?"
+msgstr "@plight Kü...\\> tüp...\\> haneden?"
+
+msgid "@niko_eyeclosed I tried that already!\\>\\n\\@niko The person in charge wasn't here."
+msgstr "@niko_eyeclosed Oraya baktım zaten!\\>\\n\\@niko Yetkili yoktu."
+
+msgid "@plight Oh, uh..."
+msgstr "@plight Aa, şey..."
+
+msgid "@plight_2 Maybe check out the factory? You just take the stairs at the end of this street and make a turn."
+msgstr "@plight_2 Fabrikaya bir bak istersen. Bu sokağın sonundaki merdivenleri kullanıp köşeyi dön."
+
+msgid "@plight There's a lot of scientists there.\\>\\n\\@plight_worry Scientists... read books, right?"
+msgstr "@plight Orada bir sürü bilim insanı var.\\>\\n\\@plight_worry Bilim insanları... kitap okur, değil mi?"
+
+msgid "@plight They might help you..."
+msgstr "@plight Sana yardımcı olabilirler..."
+
+msgid "@niko He looks busy..."
+msgstr "@niko Meşgul görünüyor..."
+
+msgid "@plight_why You can tell, huh..."
+msgstr "@plight_why Belli oluyor, değil mi..."
+
+msgid "@plight Oh, hey there."
+msgstr "@plight Ah, selam."
+
+msgid "@plight_2 You, uh... \\.\\.doing okay?"
+msgstr "@plight_2 Sen, şey... \\.\\.iyi misin?"
+
+msgid "@niko Yup!\\>\\n\\@niko_speak What are you doing?"
+msgstr "@niko Evet!\\>\\n\\@niko_speak Sen ne yapıyorsun?"
+
+msgid "@plight Just filling this lamp here..."
+msgstr "@plight Bu lambayı dolduruyorum..."
+
+msgid "@plight_2 It's...\\.\\.\\. taking a while..."
+msgstr "@plight_2 Biraz...\\.\\.\\. zaman alıyor..."
+
+msgid "@plight_worry I...\\.\\. think it might be leaking..."
+msgstr "@plight_worry Galiba...\\.\\. bu şey sızdırıyor..."
+
+msgid "@plight Well, good luck..."
+msgstr "@plight Şey, iyi şanslar..."
+
+msgid "@plight Thanks for taking them off my hands, I guess?\\>\\nThe lenses, that is."
+msgstr "@plight O yükü üstümden aldığın için sağ ol... galiba?\\>\\nMercekleri diyorum."
+
+msgid "@plight_2b The scientists wanted me to use them to fix the camera in the photo booth, but..."
+msgstr "@plight_2b Bilim insanları bu merceklerle kabindeki fotoğraf makinesini onarmamı istedi ama..."
+
+msgid "@plight_why ...you can imagine how that went."
+msgstr "@plight_why ...gerisini tahmin edersin."
+
+msgid "@plight_worry I'm just glad I didn't break anything..."
+msgstr "@plight_worry İyi ki bir şey kırmadım..."
+
+msgid "@plight_shock Hey! Isn't that..."
+msgstr "@plight_shock Hey! Bu şey değil mi..."
+
+msgid "@plight_wtf ..."
+msgstr "@plight_wtf ..."
+
+msgid "@plight_worry (oH GOODNESS GRACIOUS DID THE MESSIAH AND LITERALLY GOD THEMSELF JUST BREAK INTO MY HOUSE.)"
+msgstr "@plight_worry (AMAN AMAN, MESİH'LE TANRI'NIN TA KENDİSİ AZ ÖNCE EVİME İZİNSİZ Mİ GİRDİ.)"
+
+msgid "@niko_speak Oh! Was that... your..."
+msgstr "@niko_speak Ah! Bu senin..."
+
+msgid "@plight_wtf You heard me??"
+msgstr "@plight_wtf Beni duydun mu??"
+
+msgid "@plight_worry (IT KEEPS HAPPENING.)"
+msgstr "@plight_worry (BU HEP OLUYOR.)"
+
+msgid "@niko_eyeclosed ...sorry about breaking into your house.\\>\\n\\@niko We didn't actually break anything, but..."
+msgstr "@niko_eyeclosed ...evine izinsiz girdiğimiz için kusura bakma.\\>\\n\\@niko Gerçi bir şeyi zorlayıp kırmadık ama..."
+
+msgid "@niko_speak \\p said I should take these plastic disks, for some reason?\\>\\n\\@niko Should we put them back?"
+msgstr "@niko_speak \\p nedense şu plastik diskleri almamı söyledi.\\>\\n\\@niko Yerlerine koyalım mı?"
+
+msgid "@plight_2 It's okay, keep 'em."
+msgstr "@plight_2 Sorun yok, sende kalsınlar."
+
+msgid "@plight_worry I wouldn't have been able to fix that machine anyway..."
+msgstr "@plight_worry Zaten o makineyi onaramazdım..."
+

@@ -1,0 +1,81 @@
+msgid "@proto1 [Hi.]"
+msgstr "@proto1 [Selam.]"
+
+msgid "@niko_shock AAAAAAA!!!!!"
+msgstr "@niko_shock AAAAAAA!!!!"
+
+msgid "@proto_gasp2 [...No!!]"
+msgstr "@proto_gasp2 [...Hayır!!]"
+
+msgid "@niko_shock What do we do!!!"
+msgstr "@niko_shock Ne yapacağız!!!"
+
+msgid "@proto_gasp2 [...]"
+msgstr "@proto_gasp2 [...]"
+
+msgid "@proto_disk [...]"
+msgstr "@proto_disk [...]"
+
+msgid "@proto2 [You have to take this.]"
+msgstr "@proto2 [Bunu almalısın.]"
+
+msgid "@niko3 Wh-\\.\\.what?"
+msgstr "@niko3 N-\\.\\.ne?"
+
+msgid "@niko3 The memory disk? But-"
+msgstr "@niko3 Bellek diski mi? Ama-"
+
+msgid "@niko_surprised Eek!"
+msgstr "@niko_surprised Aaa!"
+
+msgid "@proto2b [This is where we part ways.]"
+msgstr "@proto2b [Yollarımız burada ayrılıyor.]"
+
+msgid "@proto2b [Niko, the path ahead will lead you to the Glen, right by the city gate.]"
+msgstr "@proto2b [Niko, ilerideki yol Vadi'ye, şehir kapısının hemen yanına çıkar.]"
+
+msgid "@proto1C [When you're in the city, go find someone named Cedric. Give him the disk.]"
+msgstr "@proto1C [Şehre vardığında Cedric adında birini bul. Diski ona ver.]"
+
+msgid "@niko3 But... what happens if I..."
+msgstr "@niko3 Ama... eğer ben..."
+
+msgid "@niko_distressed What if the squares..."
+msgstr "@niko_distressed Ya kareler..."
+
+msgid "@proto_gasp2 [Hurry!]"
+msgstr "@proto_gasp2 [Acele et!]"
+
+msgid "@niko_distressed2 ..."
+msgstr "@niko_distressed2 ..."
+
+msgid "@proto2b [...]"
+msgstr "@proto2b [...]"
+
+msgid "@niko And that robot was saying something."
+msgstr "@niko Ve o robot bir şey söylüyordu."
+
+msgid "@niko That you keep bringing me back."
+msgstr "@niko Beni geri getirmeye devam ettiğini."
+
+msgid "@niko We've been through all this before, haven't we."
+msgstr "@niko Tüm bunları daha önce yaşadık, değil mi?"
+
+msgid "@niko How many times?"
+msgstr "@niko Kaç kere?"
+
+msgid "[\"1\", \"So Many\"]"
+msgstr "[\"1\", \"Çok fazla\"]"
+
+msgid "@niko I see."
+msgstr "@niko Anlıyorum."
+
+msgid "@niko_speak That's a lot of times!"
+msgstr "@niko_speak Çokmuş!"
+
+msgid "@niko That robot told me to try and remember, so I will."
+msgstr "@niko O robot hatırlamaya çalışmamı söyledi. Deneyeceğim."
+
+msgid "@niko_eyeclosed Sleepy time."
+msgstr "@niko_eyeclosed Uyku vakti."
+

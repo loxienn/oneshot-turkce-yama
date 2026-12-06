@@ -1,0 +1,66 @@
+msgid "[\\v[31] LIGHTS CORRECT.]"
+msgstr "[\\v[31] IŞIK DOĞRU.]"
+
+msgid "\\c[2][ACCESS GRANTED!]\\c[0]"
+msgstr "\\c[2][ERİŞİM İZNİ VERİLDİ!]\\c[0]"
+
+msgid "\\c[1][ACCESS DENIED. \\v[37] TRIES LEFT.]\\c[0]"
+msgstr "\\c[1][ERİŞİM REDDEDİLDİ. \\v[37] DENEME KALDI.]\\c[0]"
+
+msgid "\\c[1][INTRUDER DETECTED. RESETTING LOCK MECHANISM.]\\c[0]"
+msgstr "\\c[1][İZİNSİZ GİRİŞ ALGILANDI. KİLİT MEKANİZMASI SIFIRLANIYOR.]\\c[0]"
+
+msgid "@niko_eyeclosed Sigh... Time to start over..."
+msgstr "@niko_eyeclosed *iç çeker*... Baştan başlama zamanı..."
+
+msgid "[HALT!]"
+msgstr "[DURUN!]"
+
+msgid "[PLEASE AWAIT FURTHER INSTRUCTION ON THE SECURITY TEST.]"
+msgstr "[GÜVENLİK TESTİYLE İLGİLİ TALİMATLARI BEKLEYİN.]"
+
+msgid "[PLEASE SPEAK TO THE DOOR ROBOT.]"
+msgstr "[LÜTFEN KAPI ROBOTUYLA KONUŞUN.]"
+
+msgid "@niko We opened the lock!"
+msgstr "@niko Kilidi açtık!"
+
+msgid "[THE SECURITY SYSTEM HAS BEEN TEMPORARILY DEACTIVATED.]"
+msgstr "[GÜVENLİK SİSTEMİ GEÇİCİ OLARAK DEVRE DIŞI BIRAKILMIŞTIR.]"
+
+msgid "[WOULD YOU LIKE TO RESET IT?]"
+msgstr "[SIFIRLAMAK İSTER MİSİNİZ?]"
+
+msgid "@niko_eyeclosed ...I don't think I want to go through THAT again..."
+msgstr "@niko_eyeclosed ...BUNU tekrar yapmak istediğimi sanmıyorum..."
+
+msgid "@niko_what um..."
+msgstr "@niko_what Şey..."
+
+msgid "@niko How do I... solve this..."
+msgstr "@niko Bunu nasıl... çözeceğim..."
+
+msgid "[THAT IS PART OF THE TEST.]"
+msgstr "[BU, TESTİN BİR PARÇASI.]"
+
+msgid "@niko_eyeclosed Bummer."
+msgstr "@niko_eyeclosed Tüh."
+
+msgid "[IN ORDER TO GAIN FURTHER ACCESS TO THE LABS.]"
+msgstr "[LABORATUVARLARDA DAHA FAZLA YERE ERİŞMEK İÇİN.]"
+
+msgid "[YOU MUST PASS THE SECURITY SYSTEM TEST.]"
+msgstr "[GÜVENLİK TESTİNİ GEÇMELİSİNİZ.]"
+
+msgid "@niko The... huh?"
+msgstr "@niko ... ha?"
+
+msgid "[YOU MUST CHANGE THE COLOR OF THE LIGHTS INTO A SPECIFIC CONFIGURATION.]"
+msgstr "[IŞIKLARIN RENKLERİNİ BELİRLİ BİR DÜZENE GETİRMENİZ GEREKİYOR.]"
+
+msgid "[ALLOW ME.]"
+msgstr "[İZNİNİZLE.]"
+
+msgid "@niko_eyeclosed Locked."
+msgstr "@niko_eyeclosed Kilitli."
+

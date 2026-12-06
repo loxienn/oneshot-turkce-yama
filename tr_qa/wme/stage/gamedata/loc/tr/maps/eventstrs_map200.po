@@ -1,0 +1,171 @@
+msgid "My mommy is making food for everyone!"
+msgstr "Annem herkes için yemek yapıyor!"
+
+msgid "I want to help her catch fish, but I'm not a grownup yet!"
+msgstr "Balık yakalamasına yardım etmek istiyorum ama daha büyümedim!"
+
+msgid "@niko The horizon is glowing blue."
+msgstr "@niko Ufuk mavi mavi parlıyor."
+
+msgid "Hm..."
+msgstr "Hım..."
+
+msgid "Nothing's biting..."
+msgstr "Oltaya gelen yok..."
+
+msgid "Hi I'm an inaccessible npc."
+msgstr "Selam, ben ulaşılamayan bir NPC'yim."
+
+msgid "*sniff*"
+msgstr "*burnunu çeker*"
+
+msgid "@niko Are you okay?"
+msgstr "@niko İyi misin?"
+
+msgid "I WANNA GO BACK HOME!!!"
+msgstr "EVE DÖNMEK İSTİYORUM!!!"
+
+msgid "@niko A few small fish are in the bottom of this jar."
+msgstr "@niko Kavanozun dibinde birkaç küçük balık var."
+
+msgid "This island has more moss covering than our village did."
+msgstr "Bu ada bizim köyden daha çok yosun tutmuş."
+
+msgid "Would've been nice to build a settlement here."
+msgstr "Burada bir yerleşim yeri inşa etmek güzel olurdu."
+
+msgid "...too late now, I guess."
+msgstr "...artık çok geç, sanırım."
+
+msgid "@niko These are filled with small, dried fish."
+msgstr "@niko İçlerinde küçük, kurutulmuş balıklar var."
+
+msgid "The land fragmentation is happening faster and faster now..."
+msgstr "Toprak gittikçe daha hızlı parçalanıyor..."
+
+msgid "But...\\.\\. looks like the vines are slowing it down..."
+msgstr "Ama...\\.\\. sarmaşıklar bunu yavaşlatıyor galiba..."
+
+msgid "@niko_speak It's full of fish heads!"
+msgstr "@niko_speak Balık kafalarıyla dolu!"
+
+msgid "Our village was ransacked by the squares not long ago..."
+msgstr "Daha geçenlerde kareler köyümüzü yerle bir etti..."
+
+msgid "Most of us made it out alive, but we can't really go back anymore."
+msgstr "Çoğumuz sağ çıktık ama artık dönmemiz mümkün değil."
+
+msgid "@niko3 Oh..."
+msgstr "@niko3 Ah..."
+
+msgid "Squares are bad news, man."
+msgstr "Kareler başa bela, dostum."
+
+msgid "@niko Filled with small, dried fish."
+msgstr "@niko Küçük, kurutulmuş balıklarla dolu."
+
+msgid "Sigh..."
+msgstr "Of..."
+
+msgid "We won't last long now, will we?"
+msgstr "Daha fazla dayanamayız, değil mi?"
+
+msgid "The sun can't fix the squares..."
+msgstr "Güneş kareleri düzeltemez..."
+
+msgid "The sun can't restore the land..."
+msgstr "Güneş dağılan toprağı geri getiremez..."
+
+msgid "@niko_speak These look like crab shells."
+msgstr "@niko_speak Yengeç kabukları gibi görünüyorlar."
+
+msgid "@magpie By the way... if you ever see a big guy with goggles and a cool helmet.."
+msgstr "@magpie Bu arada... gözlüklü, havalı miğferli iri birini görürsen.."
+
+msgid "@magpie_smile Tell him the trader in the Glen said hi!"
+msgstr "@magpie_smile Vadi'deki tüccardan selam söyle!"
+
+msgid "@magpie Also ask him if he has any more music boxes for trading."
+msgstr "@magpie Bir de takas edecek başka müzik kutusu var mı, sor."
+
+msgid "@niko Will do!"
+msgstr "@niko Olur!"
+
+msgid "@niko_speak Oh! You're the trader guy!"
+msgstr "@niko_speak Aa, tüccar sensin!"
+
+msgid "@magpie_smile Sure am!\\>\\n\\@magpie You here to trade?"
+msgstr "@magpie_smile Elbette!\\>\\n\\@magpie Takas için mi buradasın?"
+
+msgid "@magpie_hm 'Cause if you are, then I got bad news for ya."
+msgstr "@magpie_hm Öyleyse sana kötü haberim var."
+
+msgid "@magpie_hm A lot of my stuff is back at my cart, which was sadly abandoned when I was running for my life."
+msgstr "@magpie_hm Can havliyle kaçarken arabamı bıraktım. Malların çoğu orada kaldı."
+
+msgid "@magpie So my collection is...\\.\\. very limited right now."
+msgstr "@magpie Yani şimdi koleksiyonum...\\.\\. çok sınırlı."
+
+msgid "@magpie_smile Managed to grab some of my favorite things before I left, though!"
+msgstr "@magpie_smile İyi ki kaçmadan önce en sevdiğim şeylerden birkaçını kapmışım!"
+
+msgid "@niko_speak Oh! Uh..."
+msgstr "@niko_speak Ah! Eh..."
+
+msgid "@niko Do you have anything like...\\.\\. gears?"
+msgstr "@niko Sende... \\.\\.dişli falan var mı?"
+
+msgid "@magpie_oh Gears?\\.\\. Like... the metal spinny things? \\>\\@magpie I don't think I have anything like that..."
+msgstr "@magpie_oh Dişli mi?\\.\\. Şu dönen metal şeyler mi? \\>\\@magpie Öyle bir şeyim yok galiba..."
+
+msgid "@magpie_oh Wait."
+msgstr "@magpie_oh Bekle."
+
+msgid "@magpie I do have this box thing that you can wind up and play a song."
+msgstr "@magpie Bir kutum var gerçi. Kurunca müzik çalıyor."
+
+msgid "@niko_speak That's a music box!"
+msgstr "@niko_speak Bu bir müzik kutusu!"
+
+msgid "@magpie_smile Yeah!\\n\\>\\@magpie I bet there's lots of little metal bits in there!"
+msgstr "@magpie_smile Evet!\\n\\>\\@magpie İçinde kesin bir sürü metal parça vardır!"
+
+msgid "@niko_speak Oh! That might work!"
+msgstr "@niko_speak Aa! Bu işe yarayabilir!"
+
+msgid "@magpie_hm But I'm not sure if I want to trade it away...\\>\\nIt's one of my favorite things!"
+msgstr "@magpie_hm Ama onu vermeye gönlüm elvermiyor...\\>\\nEn sevdiğim şeylerden biri!"
+
+msgid "@niko_eyeclosed Aw..."
+msgstr "@niko_eyeclosed Ah..."
+
+msgid "@magpie_hm ..."
+msgstr "@magpie_hm ..."
+
+msgid "@magpie_oh Oh, what am I saying!\\>\\n\\@magpie_smile You're the savior!"
+msgstr "@magpie_oh Aa, neler diyorum ben!\\>\\n\\@magpie_smile Sen kurtarıcısın!"
+
+msgid "@magpie_hm Things have been getting bad around here lately."
+msgstr "@magpie_hm Son zamanlarda buralarda işler kötüye gidiyor."
+
+msgid "@magpie_smile If I don't help you, I might not even be around much longer..."
+msgstr "@magpie_smile Sana yardım etmezsem yakında ben bile hayatta olmayabilirim..."
+
+msgid "@magpie You need this to save the world, right?\\>\\nTake it."
+msgstr "@magpie Dünyayı kurtarmak için buna ihtiyacın var, değil mi?\\>\\nAl."
+
+msgid "@niko_speak Ah! Thank you!"
+msgstr "@niko_speak Aa! Teşekkür ederim!"
+
+msgid "The vines are everywhere!"
+msgstr "Sarmaşıklar her yerde!"
+
+msgid "The plant lady must be protecting us!"
+msgstr "Bitki hanım bizi koruyor olmalı!"
+
+msgid "@niko_upset ...yeah..."
+msgstr "@niko_upset ...evet..."
+
+msgid "@shepherd What a day..."
+msgstr "@shepherd Ne gün ama..."
+

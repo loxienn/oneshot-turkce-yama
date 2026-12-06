@@ -1,0 +1,120 @@
+msgid "@niko A pile of large books."
+msgstr "@niko Üst üste yığılmış büyük kitaplar."
+
+msgid "@niko One of them is a robot instruction manual..."
+msgstr "@niko Bunlardan biri robot kullanım kılavuzu..."
+
+msgid "@niko A painting of 4 robots playing cards."
+msgstr "@niko İskambil oynayan 4 robotun resmi."
+
+msgid "@niko A picture of many 1's and 0's."
+msgstr "@niko Resimde bir sürü 1 ve 0 var."
+
+msgid "[Hello. Would You Like To Play A Game?]"
+msgstr "[Merhaba. Oyun oynamak ister misiniz?]"
+
+msgid "@niko_speak Oh!"
+msgstr "@niko_speak Ah!"
+
+msgid "@niko Sure!"
+msgstr "@niko Tabii ki!"
+
+msgid "[What Game Would You Like To Play?]"
+msgstr "[Ne oynamak istiyorsunuz?]"
+
+msgid "@niko Hmm...."
+msgstr "@niko Hımm...."
+
+msgid "@niko_speak Do you know rock paper scissors?"
+msgstr "@niko_speak Taş kâğıt makas oynamayı biliyor musun?"
+
+msgid "[Desired Difficulty Level?]"
+msgstr "[Zorluk derecesi ne olsun?]"
+
+msgid "@niko Huh?"
+msgstr "@niko Ha?"
+
+msgid "[Desired Duration Of Turns?]"
+msgstr "[Tur ne kadar sürsün?]"
+
+msgid "@niko_speak Uh..."
+msgstr "@niko_speak Şey..."
+
+msgid "[Please Set Your Timer.]"
+msgstr "[Lütfen zamanlayıcıyı ayarlayın.]"
+
+msgid "@niko_eyeclosed ...Nevermind..."
+msgstr "@niko_eyeclosed ...Unut gitsin..."
+
+msgid "@niko How about... hide and seek?"
+msgstr "@niko Saklambaca... ne dersin?"
+
+msgid "@niko_speak Well... maybe not too easy?"
+msgstr "@niko_speak Şey... çok kolay olmasa olur mu?"
+
+msgid "[Initiating. Ruthless Mode.]"
+msgstr "[Başlatılıyor. Acımasız mod.]"
+
+msgid "[TARGET: LOCKED.\\| YOU HAVE EXACTLY 14 SECONDS.\\nSTART.\\| RUNNING.]"
+msgstr "[HEDEF KİLİTLENDİ.\\| TAM 14 SANİYEN VAR.\\nKOŞMAYA.\\| BAŞLA.]"
+
+msgid "@niko_wtf ..."
+msgstr "@niko_wtf ..."
+
+msgid "@niko_wtf2 ...I'm not sure if I want to play anymore."
+msgstr "@niko_wtf2 ...Artık oynamak istediğimden emin değilim."
+
+msgid "[OH.\\| Session. Abort.]"
+msgstr "[AA.\\| Oturum. İptal edildi.]"
+
+msgid "[Are You. Feeling Unwell?]"
+msgstr "[Kendinizi. Kötü mü hissediyorsunuz?]"
+
+msgid "@niko No, it's not that..."
+msgstr "@niko Hayır, ondan değil..."
+
+msgid "@niko I'll... pass."
+msgstr "@niko Ben... oynamayayım."
+
+msgid "My parents are like, literally never home."
+msgstr "Annemle babam neredeyse hiç evde olmuyor."
+
+msgid "But I don't mind! I'm used to it!"
+msgstr "Ama benim için sorun değil! Alıştım zaten!"
+
+msgid "Besides, I've got model C-WT 2nd gen unit 4E here to keep me company now!"
+msgstr "Hem artık yanımda 2. nesil C-WT modeli 4E birimi var, bana arkadaşlık ediyor!"
+
+msgid "She still talks a little weird sometimes, but that's okay! She's learning!"
+msgstr "Bazen hâlâ tuhaf konuşuyor, ama olsun! Öğreniyor!"
+
+msgid "If I work real hard, she might even be tamed someday!"
+msgstr "Çok uğraşırsam belki bir gün o da evcilleşir!"
+
+msgid "@niko I keep hearing that word..."
+msgstr "@niko Bu sözü duyup duruyorum..."
+
+msgid "What, tame?"
+msgstr "Ne? Evcilleşmek mi?"
+
+msgid "@niko Mhm!"
+msgstr "@niko Hı hı!"
+
+msgid "@niko Nobody's told me what it means yet..."
+msgstr "@niko Henüz kimse bana ne anlama geldiğini söylemedi..."
+
+msgid "That's just a robot thing!\\n\\....I can't really explain it, either..."
+msgstr "Robotlara özgü bir şey bu!\\n\\....Ben de pek açıklayamıyorum..."
+
+msgid "@niko Ah..."
+msgstr "@niko Aa..."
+
+msgid "What? Don't you like to play \"Run Away From The Killer Robot\"?"
+msgstr "Ne? \"Katil Robottan Kaç\" oynamayı sevmiyor musun?"
+
+msgid "..."
+msgstr "..."
+
+msgid "Well, at least *I* have fun with it."
+msgstr "En azından *ben* eğleniyorum."
+

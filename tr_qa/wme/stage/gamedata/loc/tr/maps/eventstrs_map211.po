@@ -1,0 +1,36 @@
+msgid "[I HAVE LOST COMMUNICATION WITH THE GUARDIAN OUTSIDE THE CITY GATE.]"
+msgstr "[ŞEHİR KAPISININ DIŞINDAKİ KORUYUCUYLA BAĞLANTIM KESİLDİ.]"
+
+msgid "@niko2 The... big robot, right?"
+msgstr "@niko2 Şu... büyük robot, değil mi?"
+
+msgid "[PLEASE HELP ME CHECK ON THEM.]"
+msgstr "[LÜTFEN GİDİP İYİ Mİ DİYE BAK.]"
+
+msgid "[I CANNOT LEAVE MY STATION.]"
+msgstr "[İSTASYONUMDAN AYRILAMIYORUM.]"
+
+msgid "@niko Alright..."
+msgstr "@niko Peki..."
+
+msgid "[THE DEEPER RUINS ARE AHEAD.]"
+msgstr "[HARABELERİN DERİNLİKLERİNE AÇILAN YOL İLERİDE.]"
+
+msgid "[DO NOTE THAT THEY ARE PARTIALLY FLOODED.]"
+msgstr "[DİKKAT. HARABELERİN BİR KISMI SU ALTINDA.]"
+
+msgid "@niko3 There's squares all over the big robot..."
+msgstr "@niko3 Büyük robotun her yerinde kareler var..."
+
+msgid "[AH.]"
+msgstr "[AA.]"
+
+msgid "[THAT IS OUTSIDE MY CAPACITY FOR HELP.]"
+msgstr "[BU KONUDA YARDIM EDEMEM.]"
+
+msgid "[YOU MAY PROCEED TO THE DEEPER RUINS.]"
+msgstr "[HARABELERİN DERİNLİKLERİNE GEÇEBİLİRSİN.]"
+
+msgid "@niko4 Alright..."
+msgstr "@niko4 Peki..."
+

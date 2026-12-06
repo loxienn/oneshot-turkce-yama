@@ -1,0 +1,15 @@
+msgid "@niko3 The bridge is out..."
+msgstr "@niko3 Köprü yıkılmış..."
+
+msgid "@niko2 ...\\>\\nHe has no power..."
+msgstr "@niko2 ...\\>\\nElektriği yok..."
+
+msgid "@green_gatekeeper [Please do not approach.\\>\\nThis area is dangerous.]"
+msgstr "@green_gatekeeper [Lütfen yaklaşma.\\>\\nBu bölge tehlikeli.]"
+
+msgid "@niko2 ..."
+msgstr "@niko2 ..."
+
+msgid "@niko_eyeclosed The doorway is full of vines, \\p..."
+msgstr "@niko_eyeclosed Girişi sarmaşıklar sarmış, \\p..."
+

@@ -1,0 +1,210 @@
+msgid "This plane doesn't have a runway because night said so that's why. -GIR"
+msgstr "Bu uçağın pisti yok. Night öyle dedi de ondan. -GIR"
+
+msgid "@cedric_sigh ...phew."
+msgstr "@cedric_sigh ...Oh be."
+
+msgid "@cedric_smile Made it!"
+msgstr "@cedric_smile Vardık!"
+
+msgid "@niko_pancakes ..."
+msgstr "@niko_pancakes ..."
+
+msgid "@cedric3 You...\\.\\. okay, there?"
+msgstr "@cedric3 Sen...\\.\\. iyi misin?"
+
+msgid "@niko_pancakes ...\\>That was the coolest thing I have ever done in my entire life."
+msgstr "@niko_pancakes ...\\>Hayatımda yaptığım en havalı şeydi."
+
+msgid "@cedric_smile Heheh...\\.\\. reactions from first-timers are always delightful to watch."
+msgstr "@cedric_smile Heheh...\\.\\. İlk kez uçanların tepkisini izlemek hep hoşuma gider."
+
+msgid "@niko5 ..."
+msgstr "@niko5 ..."
+
+msgid "@niko6 Hey, \\p?"
+msgstr "@niko6 Şey, \\p?"
+
+msgid "@niko2 That... was really fun."
+msgstr "@niko2 Bu... gerçekten çok eğlenceliydi."
+
+msgid "@niko_speak Did you... have fun too?"
+msgstr "@niko_speak Sen de... eğlendin mi?"
+
+msgid "@niko_eyeclosed I mean... you weren't on the plane with me, but..."
+msgstr "@niko_eyeclosed Yani... uçakta benimle değildin ama..."
+
+msgid "@niko_speak You got to watch it at least, right?"
+msgstr "@niko_speak En azından izledin, değil mi?"
+
+msgid "@niko And... \\.\\.Cedric...?"
+msgstr "@niko Bir de...\\.\\. Cedric...?"
+
+msgid "@cedric3 Yeah?"
+msgstr "@cedric3 Evet?"
+
+msgid "@niko_eyeclosed Thanks..."
+msgstr "@niko_eyeclosed Teşekkürler..."
+
+msgid "@cedric3 ....\\.\\.What for?"
+msgstr "@cedric3 ....\\.\\.Niçin?"
+
+msgid "@niko_speak Flying!"
+msgstr "@niko_speak Beni uçurduğun için!"
+
+msgid "@cedric Oh, um..."
+msgstr "@cedric Aa, şey..."
+
+msgid "@cedric_smile You're... \\.\\.welcome?"
+msgstr "@cedric_smile Rica... \\.\\.ederim?"
+
+msgid "@niko_eyeclosed And... for answering my questions back there, too..."
+msgstr "@niko_eyeclosed Bir de... orada sorularımı yanıtladığın için sağ ol..."
+
+msgid "@niko5 And... \\.\\.for telling me more about the World Machine."
+msgstr "@niko5 Bir de...\\.\\. Dünya Makinesi hakkında daha çok şey anlattığın için."
+
+msgid "@niko_upset I'm just.... \\.\\.really sorry about what happened to your old world, though..."
+msgstr "@niko_upset Yalnız.... \\.\\.eski dünyanızın başına gelenlere gerçekten çok üzüldüm..."
+
+msgid "@niko2 So...\\.\\. I'll help you the best that I can."
+msgstr "@niko2 O yüzden...\\.\\. Elimden geldiğince yardım edeceğim."
+
+msgid "@cedric ..."
+msgstr "@cedric ..."
+
+msgid "@niko4 And...\\.\\. even if it's all just a machine, this world is still...\\.\\. \\@niko2 nice..."
+msgstr "@niko4 Ve...\\.\\. sadece bir makineden ibaret olsa bile, dünya hâlâ...\\.\\. \\@niko2 çok güzel..."
+
+msgid "@niko_eyeclosed I mean, I got to fly... \\.\\.I got to see the ocean..."
+msgstr "@niko_eyeclosed Yani, uçtum... \\.\\.Okyanusu da gördüm..."
+
+msgid "@niko And...\\.\\. I got to meet a lot of nice people!\\n\\>\\@niko_speak People like you!"
+msgstr "@niko Bir de...\\.\\. bir sürü iyi insanla tanıştım!\\n\\>\\@niko_speak Senin gibi!"
+
+msgid "@niko_eyeclosed ...and Prototype, even if he's broken right now."
+msgstr "@niko_eyeclosed ...Bir de Prototip'le, şimdi bozuk olsa da."
+
+msgid "@cedric ...\\>\\@cedric_smile I'm glad you are taking it so well, Niko."
+msgstr "@cedric ...\\> \\@cedric_smile Bunu iyi karşıladığına sevindim, Niko."
+
+msgid "@cedric2 And... I'm glad that we have met as well."
+msgstr "@cedric2 Ben de... tanıştığımıza sevindim."
+
+msgid "@cedric_sigh ...Despite the...\\.\\. circumstances."
+msgstr "@cedric_sigh ...Koşullara...\\.\\. rağmen."
+
+msgid "@cedric_talk Ah, speaking of Proto... \\@cedric_hmm I should probably head off now."
+msgstr "@cedric_talk Ah, Proto demişken... \\@cedric_hmm Galiba artık gitmeliyim."
+
+msgid "@cedric I need to go pick up the siblings too..."
+msgstr "@cedric Ayrıca gidip kardeşleri de almam lazım..."
+
+msgid "@niko2 That's true...\\.\\. those two have been waiting for a while now..."
+msgstr "@niko2 Haklısın...\\.\\. O ikisi bir süredir bizi bekliyor."
+
+msgid "@cedric_hmm In the meantime..."
+msgstr "@cedric_hmm Bu arada..."
+
+msgid "@cedric_smile Do you remember what to do to get to the surface?"
+msgstr "@cedric_smile Yüzeye inmek için ne yapacağını hatırlıyor musun?"
+
+msgid "@niko_speak I remember having to fix an elevator button!"
+msgstr "@niko_speak Asansör düğmesini onarmam gerektiğini hatırlıyorum!"
+
+msgid "@cedric_hmm Alright, you should attend to that, then."
+msgstr "@cedric_hmm Güzel, o zaman sen bunu hallet."
+
+msgid "@cedric_talk Let's meet up here in an hour, okay?"
+msgstr "@cedric_talk Bir saat sonra burada buluşalım, tamam mı?"
+
+msgid "@niko Got it!"
+msgstr "@niko Tamamdır!"
+
+msgid "@cedric Alright, now lemme just-"
+msgstr "@cedric Peki, artık yola-"
+
+msgid "@cedric_eek ..."
+msgstr "@cedric_eek ..."
+
+msgid "@niko_shock No!"
+msgstr "@niko_shock Hayır!"
+
+msgid "@niko_shock ...\\.\\.they're...\\.\\. trapped on the island..."
+msgstr "@niko_shock ...\\.\\.onlar...\\.\\. adada mahsur kaldılar..."
+
+msgid "@niko_distressed ..."
+msgstr "@niko_distressed ..."
+
+msgid "@niko_distressed2 ......Calamus....\\> Alula...."
+msgstr "@niko_distressed2 ......Calamus....\\> Alula...."
+
+msgid "@niko_distressed2 ...they're..."
+msgstr "@niko_distressed2 ...onlar..."
+
+msgid "@cedric_eek ....we\\.\\. ...don't have much time left."
+msgstr "@cedric_eek ....Fazla\\.\\.... vaktimiz kalmadı."
+
+msgid "@cedric_sigh2 Niko... change of plans."
+msgstr "@cedric_sigh2 Niko... Plan değişti."
+
+msgid "@cedric_sigh Please give me the memory disk."
+msgstr "@cedric_sigh Bellek diskini ver lütfen."
+
+msgid "@niko2 ...alright..."
+msgstr "@niko2 ...Tamam..."
+
+msgid "@cedric2 Listen carefully."
+msgstr "@cedric2 Beni iyi dinle."
+
+msgid "@cedric_sigh2 It's likely I'll be targeted again, so we should split up to keep you safe."
+msgstr "@cedric_sigh2 Yine hedef olmam muhtemel. Güvenliğin için ayrılalım."
+
+msgid "@cedric I want you to find a door under a large clock."
+msgstr "@cedric Büyük bir saatin altındaki kapıyı bulmanı istiyorum."
+
+msgid "@cedric_sigh The room behind it houses a pair of ground access elevators."
+msgstr "@cedric_sigh Arkasındaki odada zemin kata inen iki asansör var."
+
+msgid "@cedric Once you get to the ground, immediately find Rue and bring her back to the room."
+msgstr "@cedric Zemin kata inince hemen Rue'yu bulup odaya geri getir."
+
+msgid "@cedric She will know what to do in the meantime."
+msgstr "@cedric O arada ne yapılacağını Rue bilir."
+
+msgid "@niko2 Alright...\\.\\. \\@niko3 What about you, though?"
+msgstr "@niko2 Peki...\\.\\. \\@niko3 Sen ne yapacaksın?"
+
+msgid "@cedric3 I'm going to bring Prototype back."
+msgstr "@cedric3 Prototip'i geri getireceğim."
+
+msgid "@niko_surprised WH-"
+msgstr "@niko_surprised NE-"
+
+msgid "@niko_surprised Are you okay???"
+msgstr "@niko_surprised İyi misin???"
+
+msgid "@cedric_talk WHAAAAAT????"
+msgstr "@cedric_talk NEEEEEEE????"
+
+msgid "@niko_speak ARE YOU OKAAAAAY???"
+msgstr "@niko_speak İYİ MİSİİİN???"
+
+msgid "@cedric_talk DON'T WORRYYY I'M FINEEEE"
+msgstr "@cedric_talk MERAK ETMEEE, İYİYİİİİM"
+
+msgid "@niko_eyeclosed ...don't scare me like that..."
+msgstr "@niko_eyeclosed ...Böyle korkutma beni..."
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko_upset2 ...."
+msgstr "@niko_upset2 ...."
+
+msgid "@niko2 Hey, \\p...?"
+msgstr "@niko2 Şey, \\p...?"
+
+msgid "@niko_eyeclosed Let's... do our best."
+msgstr "@niko_eyeclosed Elimizden geleni... yapalım."
+

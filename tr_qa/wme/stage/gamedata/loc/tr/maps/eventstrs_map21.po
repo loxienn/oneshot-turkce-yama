@@ -1,0 +1,48 @@
+msgid "@niko It's a metal pipe."
+msgstr "@niko Metal bir boru."
+
+msgid "@niko Must've broken off from one of these terminals..."
+msgstr "@niko Bu terminallerden birinden kopmuş olmalı..."
+
+msgid "@ed [It's a broken-off section of railing.]"
+msgstr "@ed [Korkuluktan kopmuş bir parça.]"
+
+msgid "@ed [Niko takes it.]"
+msgstr "@ed [Niko onu alıyor.]"
+
+msgid "@niko I'm not sleepy anymore."
+msgstr "@niko Artık uykum yok."
+
+msgid "@ed [This bed probably looks familiar to you, \\p.]"
+msgstr "@ed [Bu yatak sana tanıdık geliyordur, \\p.]"
+
+msgid "@ed [Niko first woke up in this world here.]"
+msgstr "@ed [Niko bu dünyada ilk burada uyandı.]"
+
+msgid "@ed [It's important that you allow Niko to sleep once in a while.]"
+msgstr "@ed [Arada bir Niko'nun uyumasına izin vermen önemli.]"
+
+msgid "@ed [The game will exit automatically and can be continued later. Don't be alarmed.]"
+msgstr "@ed [Oyun otomatik olarak kapanacak ve açtığında devam edebileceksin. Endişelenme.]"
+
+msgid "@ed [But now is no time for rest.]"
+msgstr "@ed [Ama şimdi dinlenme sırası değil.]"
+
+msgid "@niko_eyeclosed I'm a little tired from walking."
+msgstr "@niko_eyeclosed Yürümekten biraz yoruldum."
+
+msgid "@niko_speak Is it alright if I take a nap?"
+msgstr "@niko_speak Biraz kestirsem olur mu?"
+
+msgid "[\"Yes\", \"No\"]"
+msgstr "[\"Evet\", \"Hayır\"]"
+
+msgid "@niko_eyeclosed Ah, well... \\>\\n\\@niko I suppose there's more work to do."
+msgstr "@niko_eyeclosed Eh, neyse... \\>\\n\\@niko Galiba daha yapacak iş var."
+
+msgid "@niko These machines look like computers."
+msgstr "@niko Bu makineler bilgisayar gibi görünüyor."
+
+msgid "@ed [What's left of a computer terminal.]"
+msgstr "@ed [Bir bilgisayar terminalinden geriye kalanlar.]"
+

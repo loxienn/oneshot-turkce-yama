@@ -1,0 +1,20 @@
+TWMBIOS(C)X021 TWM ENTERPRISE, INC.
+
+XIDON 2290-B ACPI BIOS Sürümü 1043
+CPU: YTEC(R) Y-4430M CPU @ 1.650GHz
+
+LPRAM denetleniyor@WAIT 0.1 .@WAIT 0.1 .@WAIT 0.1 .@WAIT 0.1 
+
+2048KB OK
+
+SCSI aygıtları algılanıyor@WAIT 0.1 .@WAIT 0.1 .@WAIT 0.1 .@WAIT 0.1 .@WAIT 0.1 .@WAIT 0.1 
+SCSI1: Yön giriş aygıtı #140F604
+SCSI2: Ağ bağlantı noktası #1B01C20
+SCSI4: Uzaktan varlık #200A490
+
+Yığın depolama otomatik algılanıyor@WAIT 0.1 .@WAIT 0.1 .@WAIT 0.1 .@WAIT 0.1 
+512MB MTD500100593-3B1
+@SCANSOUNDS 
+Sesler taranıyor@WAIT 0.1 .@WAIT 0.1 .@WAIT 0.1 .@WAIT 0.1 .@WAIT 0.1 .@WAIT 0.1 
+Tarama tamamlandı.  @SOUNDS  ses bulundu.
+Sesler yükleniyor:

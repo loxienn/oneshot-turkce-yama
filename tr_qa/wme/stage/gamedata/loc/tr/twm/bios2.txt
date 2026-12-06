@@ -1,0 +1,4 @@
+
+Tüm sesler yüklendi. @WAIT 0.2 
+
+Sistem dokuları yükleniyor:

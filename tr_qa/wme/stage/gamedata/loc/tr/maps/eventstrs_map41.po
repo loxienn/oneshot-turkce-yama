@@ -1,0 +1,51 @@
+msgid "@ed [By the way, the effect is temporary.]"
+msgstr "@ed [Bu arada, etki geçicidir.]"
+
+msgid "@ed [It will be gone once you no longer need it.]"
+msgstr "@ed [Artık gerekmeyince kaybolacak.]"
+
+msgid "@ed [Still haven't figured it out?]"
+msgstr "@ed [Hâlâ çözemedin mi?]"
+
+msgid "@ed [...you remember the document, correct?]"
+msgstr "@ed [...Belgeyi hatırlıyorsun, değil mi?]"
+
+msgid "@ed [This time it's even more obvious.]"
+msgstr "@ed [Bu sefer daha da açık.]"
+
+msgid "@ed [What's the most \\c[2]easily accessible\\c[0] place on your machine?]"
+msgstr "@ed [Sisteminde en \\c[2]kolay erişebildiğin\\c[0] yer neresi?]"
+
+msgid "@ed [Hello again, \\p.]"
+msgstr "@ed [Tekrar merhaba, \\p.]"
+
+msgid "@ed [It seems I need to help you again.]"
+msgstr "@ed [Anlaşılan sana tekrar yardım etmem gerekiyor.]"
+
+msgid "@ed [Niko will not be able to progress otherwise.]"
+msgstr "@ed [Yoksa Niko ilerleyemez.]"
+
+msgid "@ed [This time, the information you need has fallen to the most easily accessible place on your machine.]"
+msgstr "@ed [Bu defa gereken bilgi, sisteminde en kolay erişebileceğin yere düştü.]"
+
+msgid "Do you see it?"
+msgstr "Gördün mü?"
+
+msgid "@ed [You'll know what to do with it, then.]"
+msgstr "@ed [O zaman onunla ne yapacağını bilirsin.]"
+
+msgid "@ed [I know you're not exactly that bright for a god, \\p, but this shouldn't be difficult.]"
+msgstr "@ed [Bir tanrıya göre pek zeki olmadığını biliyorum, \\p. Ama bu o kadar zor olmamalı.]"
+
+msgid "@ed [Just poke around a bit. It really isn't hard to miss.]"
+msgstr "@ed [Biraz kurcala. Gözünden kaçması zor.]"
+
+msgid "@ed [...This...]"
+msgstr "@ed [...Bu...]"
+
+msgid "@ed [How did you already know the answer?]"
+msgstr "@ed [Cevabı önceden nasıl biliyordun?]"
+
+msgid "@ed [...]"
+msgstr "@ed [...]"
+

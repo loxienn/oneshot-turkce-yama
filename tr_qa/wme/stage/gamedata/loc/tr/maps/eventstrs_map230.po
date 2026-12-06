@@ -1,0 +1,39 @@
+msgid "@kip_pout He...."
+msgstr "@kip_pout O...."
+
+msgid "@kip_sad I...\\.\\. couldn't stop him..."
+msgstr "@kip_sad Ben...\\.\\. onu durduramadım..."
+
+msgid "@kip_sigh *Sigh*"
+msgstr "@kip_sigh *İç çeker*"
+
+msgid "@niko ...\\.\\.Miss?"
+msgstr "@niko ...\\.\\.Hanımefendi?"
+
+msgid "@kip_huh Messiah!"
+msgstr "@kip_huh Mesih!"
+
+msgid "@kip_sigh Oh... you came at an awful time."
+msgstr "@kip_sigh Ah... berbat bir zamanda geldin."
+
+msgid "@kip_pout Come on, we have to get out of here."
+msgstr "@kip_pout Haydi gel, buradan gitmemiz lazım."
+
+msgid "@niko2 Where...\\.\\. to?"
+msgstr "@niko2 Nereye...\\.\\. gidiyoruz?"
+
+msgid "@kip_sigh Where everyone else is right now."
+msgstr "@kip_sigh Şu an herkesin olduğu yere."
+
+msgid "@kip_worry Please! \\.\\.You musn't!!!"
+msgstr "@kip_worry Lütfen! \\.\\.Yapmamalısın!!!"
+
+msgid "@kip_worry The labs could collapse any moment now!!!"
+msgstr "@kip_worry Laboratuvarlar her an çökebilir!!!"
+
+msgid "@cedric_upset Let go of me!!!"
+msgstr "@cedric_upset Bırak gideyim!!!"
+
+msgid "@niko2 ...\\.\\.Cedric?"
+msgstr "@niko2 ...\\.\\.Cedric?"
+

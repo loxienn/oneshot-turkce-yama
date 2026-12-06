@@ -1,0 +1,24 @@
+msgid "@niko_speak ...hey, \\p?"
+msgstr "@niko_speak ...Şey, \\p?"
+
+msgid "@niko When I was signing the scroll, there was already another name on it.\\>\\n\\@niko It was a little blurry, but..."
+msgstr "@niko Parşömeni imzalarken üstünde başka bir ad daha vardı.\\>\\n\\@niko Biraz bulanıktı ama..."
+
+msgid "@niko_speak I think that name was also \"Niko\"?"
+msgstr "@niko_speak Sanırım o ad da \"Niko\"ydu?"
+
+msgid "@niko When I was signing the scroll, there was already another two names on it.\\>\\n\\@niko They were a little blurry, but..."
+msgstr "@niko Parşömeni imzalarken üstünde iki ad daha vardı.\\>\\n\\@niko Biraz bulanıktı ama..."
+
+msgid "@niko_speak I think they were BOTH \"Niko\"."
+msgstr "@niko_speak Sanırım İKİSİNDE DE \"Niko\" yazıyordu."
+
+msgid "@niko When I was signing the scroll, there was already a few other names on it.\\>\\n\\@niko They were a little blurry, but..."
+msgstr "@niko Parşömeni imzalarken üstünde birkaç ad daha vardı.\\>\\n\\@niko Biraz bulanıktı ama..."
+
+msgid "@niko_speak I think they all said \"Niko\"!"
+msgstr "@niko_speak Galiba hepsinde \"Niko\" yazıyordu!"
+
+msgid "@niko_eyeclosed Weird..."
+msgstr "@niko_eyeclosed Garip..."
+

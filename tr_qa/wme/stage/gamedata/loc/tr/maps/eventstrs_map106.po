@@ -1,0 +1,21 @@
+msgid "$It may help you to go one color at a time!  -Management"
+msgstr "$Renkleri teker teker denemek işinize yarayabilir!  -Yönetim"
+
+msgid "$It can also help to write down previous attempts. -Management"
+msgstr "$Önceki denemelerinizi not etmek de işe yarayabilir. -Yönetim"
+
+msgid "[BEEP BOOP]"
+msgstr "[BİP BOP]"
+
+msgid "[THIS IS THE PRINTER ROOM, WHERE MACHINE PARTS ARE MADE.]"
+msgstr "[YAZICI ODASI. MAKİNE PARÇALARI BURADA ÜRETİLİR.]"
+
+msgid "[ALSO, ROBOTS.]"
+msgstr "[AYRICA ROBOTLAR DA.]"
+
+msgid "$If all else fails, wait for the puzzle to reset."
+msgstr "$Hiçbiri işe yaramazsa bulmacanın sıfırlanmasını bekleyin."
+
+msgid "$Maybe you'll get an easier one next time..."
+msgstr "$Belki gelecek sefer daha kolayı denk gelir..."
+

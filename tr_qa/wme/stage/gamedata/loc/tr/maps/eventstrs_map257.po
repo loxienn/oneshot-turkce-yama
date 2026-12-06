@@ -1,0 +1,24 @@
+msgid "@kip I couldn't stop him..."
+msgstr "@kip Onu durduramadım..."
+
+msgid "@kip Sigh"
+msgstr "@kip *iç çeker*"
+
+msgid "@niko Hey"
+msgstr "@niko Selam."
+
+msgid "@kip Messiah?"
+msgstr "@kip Mesih?"
+
+msgid "@kip Oh... you came at an awful time"
+msgstr "@kip Ah... berbat bir zamanda geldin."
+
+msgid "@kip come on, we have to get outta here."
+msgstr "@kip Hadi, buradan çıkmalıyız."
+
+msgid "@niko Where?"
+msgstr "@niko Nereye?"
+
+msgid "@kip Where everyone else is"
+msgstr "@kip Herkes neredeyse oraya."
+

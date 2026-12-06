@@ -1,0 +1,210 @@
+msgid "@niko Milk and sugar."
+msgstr "@niko Süt ve şeker."
+
+msgid "@niko_speak I like both!"
+msgstr "@niko_speak İkisini de severim!"
+
+msgid "@niko_eyeclosed ...but not in coffee."
+msgstr "@niko_eyeclosed ...ama kahvenin içinde değil."
+
+msgid "@Niko A coffee machine."
+msgstr "@Niko Bir kahve makinesi."
+
+msgid "@niko_speak It's nearly full!"
+msgstr "@niko_speak Neredeyse dolu!"
+
+msgid "@ling_smile Hang in there.\\>\\nYou can do it."
+msgstr "@ling_smile Dayan biraz daha.\\>\\nBaşarabilirsin."
+
+msgid "@niko_eyeclosed Thanks..."
+msgstr "@niko_eyeclosed Teşekkürler..."
+
+msgid "@ling_shock Oh hey, you're back!\\>\\n\\@ling Did you manage to fix the elevator?"
+msgstr "@ling_shock Aa, geri döndün!\\>\\n\\@ling Asansörü onarabildin mi?"
+
+msgid "@niko Mhm!\\>\\n\\@niko_speak \\p and I went to the surface already!\\>\\n\\@niko And..."
+msgstr "@niko Hı hı!\\>\\n\\@niko_speak \\p ve ben çoktan yüzeye indik!\\>\\n\\@niko Bir de..."
+
+msgid "@niko_eyeclosed ...\\>\\n\\@niko_speak Well, I remembered there being a cafe here!\\>\\n\\@niko Do you have pancakes?"
+msgstr "@niko_eyeclosed ...\\>\\n\\@niko_speak Şey, burada bir kafe olduğunu hatırladım!\\>\\n\\@niko Krep yapıyor musun?"
+
+msgid "@ling We sure do!"
+msgstr "@ling Elbette yapıyoruz!"
+
+msgid "@niko_speak Wait! I don't have any money...\\>\\n\\@niko Maybe I can help you wash dishes... or... something?"
+msgstr "@niko_speak Bir dakika! Param yok ki...\\>\\n\\@niko Bulaşık yıkasam olur mu... ya da başka bir şey yapsam?"
+
+msgid "@ling_smile No, no! It's on the house!\\>\\n\\@ling The least I can do for the savior, right?"
+msgstr "@ling_smile Yok, yok! Bizden!\\>\\n\\@ling Kurtarıcı için bu kadarcık şey yapalım, değil mi?"
+
+msgid "@ling Here, why don't you take a seat?\\>\\nI'll go fry some up for you."
+msgstr "@ling Geç otur şöyle.\\>\\nHemen sana krep yapayım."
+
+msgid "@niko_pancakes Pancakes..."
+msgstr "@niko_pancakes Krepler..."
+
+msgid "@niko These pancakes are so good...\\>\\n\\@niko_speak Thank you so much!"
+msgstr "@niko Bu krepler çok güzel...\\>\\n\\@niko_speak Çok teşekkür ederim!"
+
+msgid "@ling No problem!\\>\\nYou looked really hungry."
+msgstr "@ling Rica ederim!\\>\\nÇok aç görünüyordun."
+
+msgid "@niko Yeah... I thought this would be my last chance to eat something before I go in the Tower."
+msgstr "@niko Evet... Kule'ye girmeden önce bir şeyler yemek için son fırsatım bu diye düşündüm."
+
+msgid "@ling_hm2 Ah, gotcha."
+msgstr "@ling_hm2 Ah, anladım."
+
+msgid "@ling So... I guess pancakes are your favorite food?"
+msgstr "@ling Peki... Galiba en sevdiğin yemek krep, ha?"
+
+msgid "@niko Mhm!\\>\\n\\@niko_speak ...well, almost!"
+msgstr "@niko Hı hı!\\>\\n\\@niko_speak ...sayılır!"
+
+msgid "@niko_pancakes My favorite food in the world are the special pancakes that my mama makes!"
+msgstr "@niko_pancakes En sevdiğim yemek annemin yaptığı özel krepler!"
+
+msgid "@niko She likes to pick hazelnuts and grind them up into the batter."
+msgstr "@niko Fındık toplayıp öğütür, krep hamuruna katar."
+
+msgid "@ling_smile Oh, wow, that sounds amazing!"
+msgstr "@ling_smile Vay canına, insanın ağzı sulanıyor!"
+
+msgid "@niko_pancakes They TASTE amazing!\\>\\n\\@niko She always made them when I was feeling sad.\\>\\n\\@niko Or lonely... or..."
+msgstr "@niko_pancakes Tadı da harika!\\>\\n\\@niko Ne zaman üzülsem annem bana krep yapardı.\\>\\n\\@niko Ya da kendimi yalnız hissetsem... ya da..."
+
+msgid "@niko_sad ..."
+msgstr "@niko_sad ..."
+
+msgid "@niko_sad Mama...\\>\\n\\@niko_sad I really miss her..."
+msgstr "@niko_sad Annem...\\>\\n\\@niko_sad Onu gerçekten çok özledim..."
+
+msgid "@niko_less_sad ...I just...\\>\\n\\@niko_sad ...I just have a bad feeling all of a sudden!"
+msgstr "@niko_less_sad ...birden...\\>\\n\\@niko_sad ...birden içime kötü bir his doğdu!"
+
+msgid "@niko_distressed_meow Am I... even here to save the world?\\>\\nPeople have been saying how the sun won't fix anything!"
+msgstr "@niko_distressed_meow Ben... dünyayı kurtarmaya mı geldim gerçekten?\\>\\nHerkes Güneş gelince de hiçbir şey düzelmez deyip duruyor!"
+
+msgid "@niko_sad I don't even know why I'm here...\\>\\n\\@niko_less_sad I just wanna see my mama again..."
+msgstr "@niko_sad Neden burada olduğumu bile bilmiyorum...\\>\\n\\@niko_less_sad Sadece annemi bir daha görmek istiyorum..."
+
+msgid "@ling2 Oh, uh...\\>\\n\\@ling_oh There, there...\\>\\n\\@ling_smile It's gonna be okay!"
+msgstr "@ling2 Ah, şey...\\>\\n\\@ling_oh Tamam, geçti...\\>\\n\\@ling_smile Her şey düzelecek!"
+
+msgid "@ling_hm And... \\@ling I'm sure you'll be able to save the world! \\>\\n\\@ling_smile You're a tough kid, you managed to get this far already, right?"
+msgstr "@ling_hm Hem... \\@ling Dünyayı kurtaracağından eminim! \\>\\n\\@ling_smile Güçlü bir çocuksun. Şimdiden buralara kadar geldin, değil mi?"
+
+msgid "@niko_distressed_meow Yeah... \\.\\.but..."
+msgstr "@niko_distressed_meow Evet...\\.\\. ama..."
+
+msgid "@ling And you'll get to go home afterwards, right?"
+msgstr "@ling Sonra da eve gidersin, değil mi?"
+
+msgid "@niko_less_sad Right..."
+msgstr "@niko_less_sad Doğru..."
+
+msgid "@ling_smile ...Hey, want some more pancakes?"
+msgstr "@ling_smile ...Biraz daha krep ister misin?"
+
+msgid "@niko_cry It's ok...\\>\\n\\@niko_eyeclosed ...I'll be fine."
+msgstr "@niko_cry Yok, sağ ol...\\>\\n\\@niko_eyeclosed ...iyiyim ben."
+
+msgid "@ling_smile So... yeah!\\>\\nThanks for coming by!"
+msgstr "@ling_smile Ee...\\>\\nUğradığın için sağ ol!"
+
+msgid "@niko Mhm! Thanks for listening... \\>\\n\\@niko_speak ...AND for the pancakes!"
+msgstr "@niko Hı hı! Dinlediğin için sağ ol... \\>\\n\\@niko_speak ...Bir de KREPLER için!"
+
+msgid "@ling No problem. Good luck!"
+msgstr "@ling Rica ederim. İyi şanslar!"
+
+msgid "@ling_shock Oh, sorry about the trash on the floor..."
+msgstr "@ling_shock Ah, yerdeki çöpler için kusura bakma..."
+
+msgid "@ling3 I was gonna throw it out earlier, but...\\>\\n\\@ling_oh ...then my coworkers caught on fire and I had to drop everything to help them."
+msgstr "@ling3 Az önce atacaktım ama...\\>\\n\\@ling_oh ...iş arkadaşlarım alev alınca her şeyi bırakıp yardıma koştum."
+
+msgid "@ling_sigh They're fine now though...\\>\\n\\@ling It's a good thing fire doesn't hurt robots, huh?"
+msgstr "@ling_sigh İyiler artık...\\>\\n\\@ling Neyse ki ateş robotlara zarar vermiyor, değil mi?"
+
+msgid "@ling Oh, hi there!"
+msgstr "@ling Ah, selam!"
+
+msgid "@niko_speak Hello!"
+msgstr "@niko_speak Merhaba!"
+
+msgid "@niko How come... there aren't any people here?"
+msgstr "@niko Neden... burada kimse yok?"
+
+msgid "@niko_speak Normally cafes have tons of people!"
+msgstr "@niko_speak Normalde kafelerde bir sürü kişi olur!"
+
+msgid "@ling_hm Yeah, it's a really slow day..."
+msgstr "@ling_hm Evet, bugün pek iş yok..."
+
+msgid "@niko_speak Do you think it's because the ground access elevator is broken?"
+msgstr "@niko_speak Sence zemin asansörü bozuk diye mi böyle?"
+
+msgid "@ling_sigh So I've been told."
+msgstr "@ling_sigh Bana da öyle dediler."
+
+msgid "@ling2 The city's infrastructure has been suffering a lot lately."
+msgstr "@ling2 Son zamanlarda şehrin altyapısı oldukça kötü bir durumda."
+
+msgid "@ling_oh Skywalks and stairs breaking off left and right..."
+msgstr "@ling_oh Geçitler, merdivenler bir bir kopuyor..."
+
+msgid "@ling3 Now the only reliable way of transport are those elevators..."
+msgstr "@ling3 Artık ulaşım için tek güvenilir yol şu asansörler..."
+
+msgid "@ling_sigh ...Until now, anyway..."
+msgstr "@ling_sigh ...En azından şimdiye kadar öyleydi..."
+
+msgid "@ling_hm You know, the tall guy came in here earlier saying the same thing.\\>\\nHe asked me if I've seen a button that says \"ground\" on it."
+msgstr "@ling_hm Az önce uzun boylu biri geldi, o da aynı şeyi söylüyordu.\\>\\nÜstünde \"ZEMİN\" yazan bir düğme gördün mü diye sordu."
+
+msgid "@ling He looked pretty stressed, so I wanted to cheer him up...\\>\\n\\@ling_smile I told him the only \"ground\" I've seen today is coffee grounds!"
+msgstr "@ling Gergin görünüyordu, ben de güldüreyim dedim...\\>\\n\\@ling_smile \"Zemin mi? Ben bugün bir tek Zemin Kahve gördüm!\" dedim."
+
+msgid "@ling3 He, um..."
+msgstr "@ling3 O da şey..."
+
+msgid "@ling_hm He didn't get it..."
+msgstr "@ling_hm Espriyi anlamadı..."
+
+msgid "@ling3 I see him around a lot, but he never seems to have time to eat a proper meal..."
+msgstr "@ling3 Onu buralarda hep görüyorum ama hiçbir zaman doğru dürüst bir yemek yemek için vakti olmuyor..."
+
+msgid "@ling_hm He kinda just, rushes in here, drinks a whole pot of coffee, and then rushes back out?"
+msgstr "@ling_hm Apar topar geliyor, bir demlik kahveyi devirip aynı hızla çıkıyor."
+
+msgid "@ling_hm2 He uh, he really... takes his job to the extreme."
+msgstr "@ling_hm2 Adam işini... biraz fazla ciddiye alıyor."
+
+msgid "@ling_oh ...I mean, it's an important job, but nothing is worth that amount of stress, I think..."
+msgstr "@ling_oh ...yaptığı iş önemli elbette ama hiçbir iş bu kadar strese değmez bence..."
+
+msgid "@niko_speak What does he do?"
+msgstr "@niko_speak O ne yapıyor ki?"
+
+msgid "@ling_hm2 Maintenance, I believe.\\>\\n\\@ling_hm Something to do with the lights, but I don't know the details."
+msgstr "@ling_hm2 Bakım, sanırım.\\>\\n\\@ling_hm Işıklarla ilgili bir iş. Ayrıntısını bilmiyorum."
+
+msgid "@ling Maybe you can ask him later?"
+msgstr "@ling Belki de sonradan ona kendin sorarsın?"
+
+msgid "@ling2 Oh! You're still here...\\>\\n\\@ling_smile Would you, um, like anything?"
+msgstr "@ling2 Aa, hâlâ buradasın...\\>\\n\\@ling_smile Şey, istediğin bir şey var mı?"
+
+msgid "@ling I can cook something for you, if you want..."
+msgstr "@ling İstersen sana bir şeyler pişirebilirim..."
+
+msgid "@niko_speak It's alright, thank you!"
+msgstr "@niko_speak Yok, teşekkürler!"
+
+msgid "@ling_smile Well, don't be afraid to ask if you do get hungry!\\>\\nI'll be happy to make something for you!"
+msgstr "@ling_smile Acıkırsan çekinme, söyle!\\>\\nSeve seve bir şeyler hazırlarım!"
+
+msgid "@niko It's an empty coffee tin."
+msgstr "@niko Boş bir kahve kutusu."
+

@@ -1,0 +1,84 @@
+msgid "@niko There are a lot of small, glowing shrimp swimming in the jar."
+msgstr "@niko Kavanozda bir sürü küçük, parlayan karides yüzüyor."
+
+msgid "@niko A page with faded ink."
+msgstr "@niko Yazısı solmuş bir sayfa."
+
+msgid "$-able to provide power to all robots and machinery in the area via a large electromagnetic field."
+msgstr "$-bölgedeki tüm robotlara ve makinelere büyük bir elektromanyetik alan ile güç sağlayabiliyor."
+
+msgid "$Maintenance efforts are quite high, as expected."
+msgstr "$Beklediğimiz gibi, bakım çok emek gerektiriyor."
+
+msgid "$We have provided customized backup cells for the few most important robots."
+msgstr "$En önemli birkaç robot için özel yedek hücreler hazırladık."
+
+msgid "$Their electromagnetic fields are much weaker, and the signals are highly specific."
+msgstr "$Elektromanyetik alanları çok daha zayıf, sinyalleri de belli robotlara özel."
+
+msgid "$In other words, these small cells can only charge one single-"
+msgstr "$Yani bu küçük hücrelerin şarj edebildiği tek şey bir-"
+
+msgid "@niko The rest of the page is unreadable."
+msgstr "@niko Sayfanın geri kalanı okunamaz durumda."
+
+msgid "@niko_speak I don't wanna get shocked again, \\p!"
+msgstr "@niko_speak Yine elektrik çarpsın istemiyorum, \\p!"
+
+msgid "@niko_what Ow!"
+msgstr "@niko_what Ay!"
+
+msgid "@niko_eyeclosed I just got shocked..."
+msgstr "@niko_eyeclosed Az önce elektrik çarptı..."
+
+msgid "@niko Dusty shelves."
+msgstr "@niko Tozlu raflar."
+
+msgid "@niko_speak The battery fits the slot perfectly!"
+msgstr "@niko_speak Pil yuvaya tam oturdu!"
+
+msgid "@niko Looks like we're on the right track."
+msgstr "@niko Doğru yoldayız galiba."
+
+msgid "@niko ...but ...nothing happened."
+msgstr "@niko ...Ama... hiçbir şey olmadı."
+
+msgid "@niko_speak Let's hope the charged battery does something!"
+msgstr "@niko_speak Umarım dolu pil işe yarar!"
+
+msgid "@niko_pancakes Whoa!"
+msgstr "@niko_pancakes Vay!"
+
+msgid "@niko_speak That's a big machine!"
+msgstr "@niko_speak Kocaman bir makine!"
+
+msgid "@niko It doesn't seem to be doing anything, though..."
+msgstr "@niko Yine de bir şey yapıyor gibi görünmüyor..."
+
+msgid "@niko There's a rectangle-shaped hole in the middle."
+msgstr "@niko Ortasında dikdörtgen bir delik var."
+
+msgid "@niko_speak Looks like something used to fit in here..."
+msgstr "@niko_speak Eskiden buraya bir şey takılıymış gibi..."
+
+msgid "@niko Some sort of small machine."
+msgstr "@niko Bir çeşit küçük makine."
+
+msgid "@niko I wonder what it does?"
+msgstr "@niko Acaba ne işe yarıyor?"
+
+msgid "@niko_speak I can feel my hair standing up a little..."
+msgstr "@niko_speak Saçlarım biraz diken diken oluyor sanki..."
+
+msgid "@niko It's a power cell...\\nI think."
+msgstr "@niko Bir güç hücresi...\\nGaliba."
+
+msgid "@niko_speak Oh!"
+msgstr "@niko_speak Ah!"
+
+msgid "@niko_speak The word \"Prophetbot\" is written on the side."
+msgstr "@niko_speak Yan tarafında \"Kehanet Robotu\" yazıyor."
+
+msgid "@niko Didn't notice that earlier."
+msgstr "@niko Bunu daha önce fark etmemiştim."
+

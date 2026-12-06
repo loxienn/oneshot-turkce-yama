@@ -1,0 +1,60 @@
+msgid "@niko The fireflies light up this room."
+msgstr "@niko Ateş böcekleri bu odayı aydınlatıyor."
+
+msgid "@niko Looks like moss..."
+msgstr "@niko Yosun gibi görünüyor..."
+
+msgid "@niko_speak I guess people eat those!"
+msgstr "@niko_speak Galiba insanlar bunları yiyor!"
+
+msgid "If nothing else, I'm sure everyone would like to see the sun again!"
+msgstr "Hiç değilse herkes Güneş'i bir daha görmek ister, eminim!"
+
+msgid "@alula_speak Yeah!"
+msgstr "@alula_speak Evet!"
+
+msgid "It's slowly being chipped away already.\\nBut it's still trying to stay alive, I think."
+msgstr "Şimdiden parça parça dağılıyor.\\nYine de hayatta kalmaya çalışıyor galiba."
+
+msgid "Doesn't matter... one day the world will finally give up this fight."
+msgstr "Fark etmez... Bir gün dünya bu mücadeleyi bırakacak."
+
+msgid "I just hope I'm not alive to see it."
+msgstr "Umarım o günü görecek kadar yaşamam."
+
+msgid "@alula But the savior is here!"
+msgstr "@alula Ama kurtarıcı burada!"
+
+msgid "That won't fix the root of the problem."
+msgstr "Bu, sorunu kökten çözmez."
+
+msgid "@niko Just like the other lady said..."
+msgstr "@niko Öteki hanımın dediği gibi..."
+
+msgid "@alula_oh Other... lady?"
+msgstr "@alula_oh Öteki... hanım mı?"
+
+msgid "@niko_speak Yeah! She's this robot and she seemed kinda sad..."
+msgstr "@niko_speak Evet! Bir robottu, biraz üzgün gibiydi..."
+
+msgid "@alula_pout Ah..."
+msgstr "@alula_pout Aa..."
+
+msgid "Oh! But don't lose heart!\\nWithout the sun, the world will die much faster."
+msgstr "Aa! Umudunuzu yitirmeyin ama!\\nGüneş olmazsa dünya çok daha çabuk ölür."
+
+msgid "At the very least...\\nI'm sure everyone would like to see the sun again."
+msgstr "Hiç değilse...\\nHerkes Güneş'i yeniden görmek ister, eminim."
+
+msgid "Right, little one?"
+msgstr "Öyle değil mi, ufaklık?"
+
+msgid "@alula_speak Yup!"
+msgstr "@alula_speak Aynen!"
+
+msgid "@niko_speak I'm bringing back the sun, though..."
+msgstr "@niko_speak Güneş'i geri getirmeye çalışıyorum..."
+
+msgid "But don't lose heart!\\nWithout the sun, the world will die much faster."
+msgstr "Ama umudunu yitirme!\\nGüneş olmazsa dünya çok daha çabuk ölür."
+

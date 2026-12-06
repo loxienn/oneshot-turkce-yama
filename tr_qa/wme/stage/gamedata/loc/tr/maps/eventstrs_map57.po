@@ -1,0 +1,18 @@
+msgid "[HELLO, PERSON!]"
+msgstr "[MERHABA, ZİYARETÇİ!]"
+
+msgid "[PLEASE DO NOTE THAT THE RUINS BELOW ARE PARTIALLY FLOODED.]"
+msgstr "[AŞAĞIDAKİ HARABELERİN BİR KISMI SU ALTINDADIR.]"
+
+msgid "@niko_speak Oh!"
+msgstr "@niko_speak Ah!"
+
+msgid "@niko Should we... not be here?"
+msgstr "@niko Bizim... burada olmamamız mı gerekiyor?"
+
+msgid "[THERE IS NO IMMEDIATE DANGER.]"
+msgstr "[ŞU ANDA BİR TEHLİKE YOK.]"
+
+msgid "[USING THIS AREA AS A DWELLING IS NOT RECOMMENDED, HOWEVER.]"
+msgstr "[YİNE DE BURADA YAŞAMANIZ ÖNERİLMEZ.]"
+

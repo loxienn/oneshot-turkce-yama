@@ -1,0 +1,21 @@
+msgid "@niko It's a faded flyer."
+msgstr "@niko Rengi solmuş bir ilan."
+
+msgid "@niko_speak It's a big crack in the wall!"
+msgstr "@niko_speak Duvarda büyük bir çatlak var!"
+
+msgid "@niko I see bunch of mice, huddled together."
+msgstr "@niko Bir araya toplanmış bir grup fare görüyorum."
+
+msgid "@niko2 ...oh, but they scurried off..."
+msgstr "@niko2 ...aa, kaçıştılar..."
+
+msgid "@niko_eyeclosed I hope they didn't think I was gonna eat them..."
+msgstr "@niko_eyeclosed Umarım onları yiyeceğimi düşünmemişlerdir..."
+
+msgid "[P\\.\\.#L.%%E\\|AS;E D\\.O NO//T AP\\.\\.PR#OACH]"
+msgstr "[L\\.\\.#Ü.%%T\\|FE;N Y\\.A//KLAŞ\\.\\.MAY#IN]"
+
+msgid "@niko3 ..."
+msgstr "@niko3 ..."
+

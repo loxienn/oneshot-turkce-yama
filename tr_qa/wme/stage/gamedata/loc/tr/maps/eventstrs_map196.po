@@ -1,0 +1,60 @@
+msgid "@niko So this is the way out?"
+msgstr "@niko Çıkış burası mı yani?"
+
+msgid "@silver [There wasn't any data on this path in the server room...]"
+msgstr "@silver [Sunucu odasında bu yolla ilgili hiç veri yoktu...]"
+
+msgid "@proto2 [It's new.]"
+msgstr "@proto2 [Bu tünel yeni.]"
+
+msgid "@proto1 [Niko, get in the minecart.]"
+msgstr "@proto1 [Niko, maden vagonuna bin.]"
+
+msgid "@niko O-Okay."
+msgstr "@niko T-tamam."
+
+msgid "@ed [I tried.]"
+msgstr "@ed [Denedim.]"
+
+msgid "@ed [I really did!]"
+msgstr "@ed [Gerçekten denedim!]"
+
+msgid "@ed [But I...]"
+msgstr "@ed [Ama ben...]"
+
+msgid "@ed [...dE St ablIzi Nng]"
+msgstr "@ed [...dA ğI lI yO rU m]"
+
+msgid "@ed [I'm sorry, Niko.]"
+msgstr "@ed [Özür dilerim, Niko.]"
+
+msgid "@ed [I    tR IE d tO PrOTE cT yOU.]"
+msgstr "@ed [sE ni kO rU mA yA çA lI şT ıM.]"
+
+msgid "@ed [...bu t c An't hold it o f f foRevER.]"
+msgstr "@ed [...a mA oNu sON su Za dEk dU rDU raM aM.]"
+
+msgid "@niko3 What was that?"
+msgstr "@niko3 Bu da neydi?"
+
+msgid "@proto_gasp2 [...HERE TOO?]"
+msgstr "@proto_gasp2 [...BURADA DA MI?]"
+
+msgid "@silver3 [Watch out!]"
+msgstr "@silver3 [Dikkat!]"
+
+msgid "@proto1 [Please keep moving forward.]"
+msgstr "@proto1 [Lütfen ilerlemeye devam et.]"
+
+msgid "@proto2b [...I would appreciate it if you do not linger here.]"
+msgstr "@proto2b [...Burada oyalanmazsan sevinirim.]"
+
+msgid "@proto1 [Hi.]"
+msgstr "@proto1 [Selam.]"
+
+msgid "@silver2 [I don't even know where this tunnel leads...]"
+msgstr "@silver2 [Bu tünelin nereye çıktığını bile bilmiyorum...]"
+
+msgid "@silver [Let's go.]"
+msgstr "@silver [Haydi gidelim.]"
+

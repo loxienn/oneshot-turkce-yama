@@ -1,0 +1,12 @@
+msgid "Blue=The Barrens"
+msgstr "Çorak Topraklar"
+
+msgid "Green=The Glen"
+msgstr "Vadi"
+
+msgid "Red=The Refuge"
+msgstr "Sığınak"
+
+msgid "RedGround=The Refuge (Surface)"
+msgstr "Sığınak (Yüzey)"
+

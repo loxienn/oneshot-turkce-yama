@@ -1,0 +1,4 @@
+
+Tüm sistem dokuları yüklendi. @WAIT 0.2 
+
+Açılış işlemleri tamamlanıyor.@WAIT 0.1 .@WAIT 0.1 .@WAIT 0.1 .@WAIT 0.1 .@WAIT 0.1 .@WAIT 0.1 .@WAIT 0.4 

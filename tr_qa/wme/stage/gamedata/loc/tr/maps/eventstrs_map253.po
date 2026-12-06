@@ -1,0 +1,21 @@
+msgid "@niko I'm not sleepy anymore."
+msgstr "@niko Artık uykum yok."
+
+msgid "@niko_speak I can't sleep now, \\p!\\>\\n\\@niko I need to get Calamus and Alula to the sacred grounds."
+msgstr "@niko_speak Şimdi uyuyamam, \\p!\\>\\n\\@niko Calamus'la Alula'yı kutsal topraklara götürmem gerek."
+
+msgid "@niko_speak I can't sleep now, \\p!\\>\\n\\@niko I need to get Alula to her brother first."
+msgstr "@niko_speak Şimdi uyuyamam, \\p!\\>\\n\\@niko Önce Alula'yı abisine götürmem gerek."
+
+msgid "@niko_eyeclosed I'm a little tired from walking."
+msgstr "@niko_eyeclosed Yürümekten biraz yoruldum."
+
+msgid "@niko_speak Is it alright if I take a nap?"
+msgstr "@niko_speak Biraz kestirsem olur mu?"
+
+msgid "[\"Yes\", \"No\"]"
+msgstr "[\"Evet\", \"Hayır\"]"
+
+msgid "@niko_eyeclosed Ah, well... \\>\\n\\@niko I suppose there's more work to do."
+msgstr "@niko_eyeclosed Eh, neyse... \\>\\n\\@niko Galiba daha yapacak iş var."
+

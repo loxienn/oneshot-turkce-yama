@@ -1,0 +1,156 @@
+msgid "@niko The pathway is blocked...."
+msgstr "@niko Yol bloke olmuş...."
+
+msgid "@niko_speak ...by blocks!"
+msgstr "@niko_speak ...Bloklarla!"
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko_what2 Waaaait a minute.\\>\\n\\@niko_eyeclosed I remember something about this..."
+msgstr "@niko_what2 Beeekle bir dakika.\\>\\n\\@niko_eyeclosed Bununla ilgili bir şey hatırlıyorum..."
+
+msgid "@niko_83c Never knew it'd be so easy!"
+msgstr "@niko_83c Bu kadar kolay olacağını düşünmezdim!"
+
+msgid "@niko_what ...\\>(ow my foot ow)"
+msgstr "@niko_what ...\\>(Ah, ayağım, ah!)"
+
+msgid "@niko3 The squares are blocking the doorway..."
+msgstr "@niko3 Kareler girişi kapatıyor..."
+
+msgid "@alula_pout Oh...\\>\\nThe door..."
+msgstr "@alula_pout Ah...\\>\\nKapı..."
+
+msgid "@calamus_sad I knew we'd lose our home eventually, but...\\>\\nI wasn't expecting it to happen so soon..."
+msgstr "@calamus_sad Er ya da geç evimizi kaybedeceğimizi biliyordum ama...\\>\\nBu kadar çabuk olacağını düşünmemiştim..."
+
+msgid "@niko_shock Oh jeez! \\>\\n\\@niko3 Are you guys okay?"
+msgstr "@niko_shock Eyvah!\\>\\n\\@niko3 İyi misiniz?"
+
+msgid "@calamus_shame Oh my stars!\\>\\nYou're... the savior!"
+msgstr "@calamus_shame Yıldızlar aşkına!\\>\\nSen... kurtarıcısın!"
+
+msgid "@alula_gasp !!!"
+msgstr "@alula_gasp !!!"
+
+msgid "@calamus Um....\\.\\. uh...."
+msgstr "@calamus Şey....\\.\\. ııı...."
+
+msgid "@calamus_shame It's an honor to meet you!"
+msgstr "@calamus_shame Seninle tanışmak benim için onur!"
+
+msgid "@alula_gasp Yes!"
+msgstr "@alula_gasp Evet!"
+
+msgid "@calamus_heh I'd invite you inside, but as you can see, our home is..."
+msgstr "@calamus_heh Seni içeri buyur ederdim ama görüyorsun, evimiz..."
+
+msgid "@alula_gasp It's got squares in it!"
+msgstr "@alula_gasp Kareler bastı!"
+
+msgid "@calamus_sad Yes, Alula, thank you."
+msgstr "@calamus_sad Evet, Alula. Teşekkürler."
+
+msgid "@niko3 It's... \\.\\.getting everywhere now... isn't it?"
+msgstr "@niko3 Artık... \\.\\.her yere yayılıyor, değil mi?"
+
+msgid "@calamus Hm?"
+msgstr "@calamus Heh?"
+
+msgid "@niko3 The squares... there are way more than before!"
+msgstr "@niko3 Kareler... Eskisinden çok daha fazla var!"
+
+msgid "@niko_speak Even the gate to the Refuge is destroyed now. \\>\\n\\@niko3 That didn't happen last time!"
+msgstr "@niko_speak Sığınak'a giden kapı bile yıkıldı.\\>\\n\\@niko3 Geçen sefer öyle olmamıştı!"
+
+msgid "@calamus_speak ...last time?"
+msgstr "@calamus_speak ...Geçen sefer?"
+
+msgid "@niko ....."
+msgstr "@niko ....."
+
+msgid "@calamus ....."
+msgstr "@calamus ....."
+
+msgid "@niko5 Uhh...\\> \\@niko6 nothing!"
+msgstr "@niko5 Şey...\\> \\@niko6 Hiç!"
+
+msgid "@niko_what2 (almost let that slip, \\p...)"
+msgstr "@niko_what2 (Az kalsın ağzımdan kaçırıyordum, \\p...)"
+
+msgid "@niko Guess I should introduce myself again...\\>\\n\\@niko_speak My name is Niko!"
+msgstr "@niko Sanırım kendimi yeniden tanıtmalıyım...\\>\\n\\@niko_speak Adım Niko!"
+
+msgid "@calamus_speak Ni...\\.\\.ko..."
+msgstr "@calamus_speak Ni...\\.\\.ko..."
+
+msgid "@calamus_shame Oh gosh! Would it not be rude to call you by name?"
+msgstr "@calamus_shame Ay! Sana adınla seslenmek kabalık olmaz mı?"
+
+msgid "@niko_speak No worries, Calamus!"
+msgstr "@niko_speak Endişelenme, Calamus!"
+
+msgid "@calamus_shame HOW DID YOU KNOW MY NAME!?"
+msgstr "@calamus_shame ADIMI NEREDEN BİLİYORSUN!?"
+
+msgid "@niko2 I... \\.\\.um... \\.\\.\\@niko_what uh..."
+msgstr "@niko2 Ben...\\.\\. şey...\\.\\. \\@niko_what Ee..."
+
+msgid "@niko_what2 (not again!)"
+msgstr "@niko_what2 (Eyvah, yine!)"
+
+msgid "@alula_speak The messiah just knows these things, Calamus!"
+msgstr "@alula_speak Mesih böyle şeyleri bilir, Calamus!"
+
+msgid "@alula Riiiight?"
+msgstr "@alula Değiiil mi?"
+
+msgid "@niko_speak Y-yes! Of course!"
+msgstr "@niko_speak E-evet! Tabii ki!"
+
+msgid "@niko_eyeclosed (phew)"
+msgstr "@niko_eyeclosed (Oh be.)"
+
+msgid "@calamus Ah... you were saying... about the gate?"
+msgstr "@calamus Aa... Kapıyla ilgili bir şey diyordun...?"
+
+msgid "@niko_speak Oh, right!"
+msgstr "@niko_speak Aa, doğru!"
+
+msgid "@niko_eyeclosed Looks like I can't get in the city through the old gate anymore..."
+msgstr "@niko_eyeclosed Görünüşe göre artık şehre eski girişten giremeyeceğim..."
+
+msgid "@niko_speak Do... either of you know another way to get in?"
+msgstr "@niko_speak Şey... başka bir giriş biliyor musunuz?"
+
+msgid "@niko I remember... \\.\\.\\@niko_speak I mean, I HEARD that there's some sort of hidden passage around here somewhere!"
+msgstr "@niko Hatırlıyorum... \\.\\.\\@niko_speak Yani, burada gizli bir geçit var diye DUYDUM!"
+
+msgid "@calamus_speak Oh!\\>\\nThe passage to the burial grounds?"
+msgstr "@calamus_speak Aa!\\>\\nMezarlığa giden geçit mi?"
+
+msgid "@niko_speak That's the one!"
+msgstr "@niko_speak Aynen o!"
+
+msgid "@calamus Oh... but I'm not sure if that'll be of any use here..."
+msgstr "@calamus Aa... ama bunun burada işe yarayacağından emin değilim..."
+
+msgid "@calamus_sad It's been flooded for a long time, and there's no boat..."
+msgstr "@calamus_sad Uzun zamandır sular altında. Teknemiz de yok..."
+
+msgid "@calamus Not to mention, the burial grounds itself is pretty far from the city!"
+msgstr "@calamus Ayrıca mezarlık şehirden epey uzak!"
+
+msgid "@niko_speak That's ok! I would still like to see it!"
+msgstr "@niko_speak Sorun değil, yine de görmek isterim!"
+
+msgid "@niko_eyeclosed It's the only lead we have..."
+msgstr "@niko_eyeclosed Elimizdeki tek ipucu bu..."
+
+msgid "@calamus Alright, in that case..."
+msgstr "@calamus Tamam, o zaman..."
+
+msgid "@calamus_smile ...please follow us."
+msgstr "@calamus_smile ...Lütfen bizi takip et."
+

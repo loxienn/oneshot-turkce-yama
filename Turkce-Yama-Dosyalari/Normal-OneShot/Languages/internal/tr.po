@@ -1,0 +1,208 @@
+# Turkish localization for OneShot
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: tr\n"
+
+msgctxt "TRSTR_JOURNAL_TITLE"
+msgid "The Journal"
+msgstr "Günlük"
+
+msgctxt "TRSTR_KEYBIND_A"
+msgid "A Button"
+msgstr "A düğmesi"
+
+msgctxt "TRSTR_KEYBIND_B"
+msgid "B Button"
+msgstr "B düğmesi"
+
+msgctxt "TRSTR_KEYBIND_X"
+msgid "X Button"
+msgstr "X düğmesi"
+
+msgctxt "TRSTR_KEYBIND_Y"
+msgid "Y Button"
+msgstr "Y düğmesi"
+
+msgctxt "TRSTR_KEYBIND_BACK"
+msgid "Back Button"
+msgstr "Geri düğmesi"
+
+msgctxt "TRSTR_KEYBIND_GUIDE"
+msgid "Guide Button"
+msgstr "Kumanda kılavuz düğmesi"
+
+msgctxt "TRSTR_KEYBIND_START"
+msgid "Start Button"
+msgstr "Başlat düğmesi"
+
+msgctxt "TRSTR_KEYBIND_LSTICK"
+msgid "Left Stick"
+msgstr "Sol analog çubuk"
+
+msgctxt "TRSTR_KEYBIND_RSTICK"
+msgid "Right Stick"
+msgstr "Sağ analog çubuk"
+
+msgctxt "TRSTR_KEYBIND_LSHOULDER"
+msgid "Left Shoulder"
+msgstr "Sol omuz düğmesi"
+
+msgctxt "TRSTR_KEYBIND_RSHOULDER"
+msgid "Right Shoulder"
+msgstr "Sağ omuz düğmesi"
+
+msgctxt "TRSTR_KEYBIND_PADU"
+msgid "D-Pad (Up)"
+msgstr "Yön tuşu (yukarı)"
+
+msgctxt "TRSTR_KEYBIND_PADD"
+msgid "D-Pad (Down)"
+msgstr "Yön tuşu (aşağı)"
+
+msgctxt "TRSTR_KEYBIND_PADL"
+msgid "D-Pad (Left)"
+msgstr "Yön tuşu (sol)"
+
+msgctxt "TRSTR_KEYBIND_PADR"
+msgid "D-Pad (Right)"
+msgstr "Yön tuşu (sağ)"
+
+msgctxt "TRSTR_KEYBIND_SHIFT"
+msgid "Shift"
+msgstr "Shift"
+
+msgctxt "TRSTR_KEYBIND_UNK"
+msgid "Unknown key"
+msgstr "Bilinmeyen tuş"
+
+msgctxt "TRSTR_KEYBIND_KEYFMT"
+msgid "%s Key"
+msgstr "%s tuşu"
+
+msgctxt "TRSTR_KEYBIND_LSTICKL"
+msgid "Left Stick (Left)"
+msgstr "Sol analog çubuk (sol)"
+
+msgctxt "TRSTR_KEYBIND_LSTICKR"
+msgid "Left Stick (Right)"
+msgstr "Sol analog çubuk (sağ)"
+
+msgctxt "TRSTR_KEYBIND_LSTICKU"
+msgid "Left Stick (Up)"
+msgstr "Sol analog çubuk (yukarı)"
+
+msgctxt "TRSTR_KEYBIND_LSTICKD"
+msgid "Left Stick (Down)"
+msgstr "Sol analog çubuk (aşağı)"
+
+msgctxt "TRSTR_KEYBIND_RSTICKL"
+msgid "Right Stick (Left)"
+msgstr "Sağ analog çubuk (sol)"
+
+msgctxt "TRSTR_KEYBIND_RSTICKR"
+msgid "Right Stick (Right)"
+msgstr "Sağ analog çubuk (sağ)"
+
+msgctxt "TRSTR_KEYBIND_RSTICKU"
+msgid "Right Stick (Up)"
+msgstr "Sağ analog çubuk (yukarı)"
+
+msgctxt "TRSTR_KEYBIND_RSTICKD"
+msgid "Right Stick (Down)"
+msgstr "Sağ analog çubuk (aşağı)"
+
+msgctxt "TRSTR_KEYBIND_LTRIGGER"
+msgid "Left Trigger"
+msgstr "Sol tetik"
+
+msgctxt "TRSTR_KEYBIND_RTRIGGER"
+msgid "Right Trigger"
+msgstr "Sağ tetik"
+
+msgctxt "TRSTR_KEYBIND_JOYBTTNFMT"
+msgid "Joy Button %d"
+msgstr "Kumanda düğmesi %d"
+
+msgctxt "TRSTR_KEYBIND_JOYHATFMT"
+msgid "Joy Hat %d:%c"
+msgstr "Kumanda yönü %d:%c"
+
+msgctxt "TRSTR_KEYBIND_JOYAXISFMT"
+msgid "Joy Axis %d%c"
+msgstr "Kumanda ekseni %d%c"
+
+msgctxt "TRSTR_KEYBIND_KEYPROMPT"
+msgid "Press key or joystick button for \"%s\""
+msgstr "\"%s\" için bir klavye ya da kumanda tuşuna bas."
+
+msgctxt "TRSTR_KEYBIND_TITLE"
+msgid "Key bindings"
+msgstr "Tuş atamaları"
+
+msgctxt "TRSTR_KEYBIND_RESET"
+msgid "Reset defaults"
+msgstr "Varsayılanlara dön"
+
+msgctxt "TRSTR_CANCEL"
+msgid "Cancel"
+msgstr "İptal"
+
+msgctxt "TRSTR_ACCEPT"
+msgid "Accept"
+msgstr "Onayla"
+
+msgctxt "TRSTR_KEYBIND_INSTRUCT"
+msgid "Use left click to bind a slot, right click to clear its binding"
+msgstr "Tuş atamak için sol tıkla. Atamayı silmek için sağ tıkla."
+
+msgctxt "TRSTR_KEYBIND_CONFLICT"
+msgid "Warning: Same physical action bound to multiple slots"
+msgstr "Uyarı: Aynı fiziksel girdi birden fazla yuvaya atanmış."
+
+msgctxt "TRSTR_KEYBIND_UP"
+msgid "Up"
+msgstr "Yukarı"
+
+msgctxt "TRSTR_KEYBIND_LEFT"
+msgid "Left"
+msgstr "Sol"
+
+msgctxt "TRSTR_KEYBIND_ACTION"
+msgid "Action"
+msgstr "Eylem"
+
+msgctxt "TRSTR_KEYBIND_MENU"
+msgid "Menu"
+msgstr "Menü"
+
+msgctxt "TRSTR_KEYBIND_CANCEL"
+msgid "CANCEL"
+msgstr "İPTAL"
+
+msgctxt "TRSTR_KEYBIND_L"
+msgid "L"
+msgstr "L"
+
+msgctxt "TRSTR_KEYBIND_DOWN"
+msgid "Down"
+msgstr "Aşağı"
+
+msgctxt "TRSTR_KEYBIND_RIGHT"
+msgid "Right"
+msgstr "Sağ"
+
+msgctxt "TRSTR_KEYBIND_RUN"
+msgid "Run"
+msgstr "Koş"
+
+msgctxt "TRSTR_KEYBIND_DEACTIVATE"
+msgid "Deactivate"
+msgstr "Devre dışı bırak"
+
+msgctxt "TRSTR_KEYBIND_ITEMS"
+msgid "Items"
+msgstr "Eşyalar"
+
+msgctxt "TRSTR_KEYBIND_R"
+msgid "R"
+msgstr "R"
+

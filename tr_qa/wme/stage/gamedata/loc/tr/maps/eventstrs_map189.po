@@ -1,0 +1,9 @@
+msgid "@ed [How do you still have the remote??]"
+msgstr "@ed [Uzaktan kumanda nasıl hâlâ sende??]"
+
+msgid "@ed [A soft glowing light trickles through the window.]"
+msgstr "@ed [Pencereden yumuşak bir ışık süzülüyor.]"
+
+msgid "@niko It won't turn on."
+msgstr "@niko Açılmıyor."
+

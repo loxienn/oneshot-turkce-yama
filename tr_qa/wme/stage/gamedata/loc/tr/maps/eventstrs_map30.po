@@ -1,0 +1,33 @@
+msgid "@niko The fireflies light up this room."
+msgstr "@niko Ateş böcekleri bu odayı aydınlatıyor."
+
+msgid "@niko A couple of fireflies are buzzing about in this jar."
+msgstr "@niko Kavanozun içinde birkaç ateş böceği vızıldıyor."
+
+msgid "Don't be afraid to ask if you guys want some stew!"
+msgstr "Güveç isterseniz söyleyin, çekinmeyin!"
+
+msgid "@alula_speak Thank you!"
+msgstr "@alula_speak Teşekkürler!"
+
+msgid "Don't be afraid to ask if you want some stew!"
+msgstr "Güveç istersen söyle, çekinme!"
+
+msgid "It's not ready yet, but...\\nWould you kids like some stew?"
+msgstr "Henüz hazır değil, ama...\\nBiraz güveç ister misiniz?"
+
+msgid "@niko_speak I'm not hungry...\\nBut thank you!"
+msgstr "@niko_speak Aç değilim...\\nAma teşekkür ederim!"
+
+msgid "@alula Same!"
+msgstr "@alula Ben de!"
+
+msgid "Well, don't be afraid to ask when you do get hungry!"
+msgstr "O zaman acıktığınızda istemekten çekinmeyin!"
+
+msgid "It's not ready yet, but...\\nWould you like some stew?"
+msgstr "Henüz hazır değil, ama...\\nBiraz güveç ister misin?"
+
+msgid "It's the least I can offer the savior!"
+msgstr "Kurtarıcıya en azından bir güveç ikram edeyim!"
+

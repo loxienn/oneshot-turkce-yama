@@ -1,0 +1,51 @@
+msgid "@niko_speak It's a fish stew!"
+msgstr "@niko_speak Balık güveci bu!"
+
+msgid "@niko A fishing pole."
+msgstr "@niko Bir olta."
+
+msgid "@alula_gasp My brother knows how to fish too!"
+msgstr "@alula_gasp Abim de balık tutmayı biliyor!"
+
+msgid "@alula But I don't!"
+msgstr "@alula Ama ben bilmiyorum!"
+
+msgid "@niko Same!"
+msgstr "@niko Ben de bilmiyorum!"
+
+msgid "@niko An empty jar."
+msgstr "@niko Boş bir kavanoz."
+
+msgid "@niko A jar of worms."
+msgstr "@niko İçi solucan dolu bir kavanoz."
+
+msgid "@niko_eyeclosed Gross!"
+msgstr "@niko_eyeclosed İğrenç!"
+
+msgid "Oh, hello, messiah."
+msgstr "Aa, merhaba, Mesih."
+
+msgid "Would you like some stew?"
+msgstr "Biraz güveç ister misin?"
+
+msgid "I made enough to feed a whole village!"
+msgstr "Bütün köye yetecek kadar yaptım!"
+
+msgid "...literally!"
+msgstr "...Cidden, bütün köye!"
+
+msgid "@niko_speak It's ok, thanks!"
+msgstr "@niko_speak Almayayım, teşekkürler!"
+
+msgid "Looks like the Glen is deteriorating faster than ever, now..."
+msgstr "Vadi şimdi her zamankinden daha hızlı çöküyor gibi..."
+
+msgid "@niko These are filled with small, dried fish."
+msgstr "@niko İçlerinde küçük, kurutulmuş balıklar var."
+
+msgid "@niko6 At least... I think it's fish!"
+msgstr "@niko6 En azından... balık galiba!"
+
+msgid "@niko_eyeclosed They look kinda like snakes..."
+msgstr "@niko_eyeclosed Biraz yılana benziyorlar..."
+

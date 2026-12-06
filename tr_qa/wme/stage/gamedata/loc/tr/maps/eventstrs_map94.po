@@ -1,0 +1,39 @@
+msgid "@niko This robot looks kind of rusty..."
+msgstr "@niko Bu robot biraz paslı görünüyor..."
+
+msgid "@niko A bunch of robots without power."
+msgstr "@niko Elektriği olmayan bir sürü robot."
+
+msgid "@niko_eyeclosed I guess the generator can only do so much..."
+msgstr "@niko_eyeclosed Jeneratörün de bir sınırı var galiba..."
+
+msgid "@niko A cleaning sponge with a rough surface."
+msgstr "@niko Yüzeyi pürüzlü bir temizlik süngeri."
+
+msgid "@niko This seems to be a page ripped out of a book."
+msgstr "@niko Kitaptan koparılmış bir sayfaya benziyor."
+
+msgid "$2) Without breaking the seal, inject the liquid phosphor into the container."
+msgstr "$2) Kabı açmadan sıvı fosforu içine enjekte edin."
+
+msgid "$3) Shake vigorously to initiate the reaction."
+msgstr "$3) Tepkimeyi başlatmak için kuvvetle çalkalayın."
+
+msgid "$4) Use as soon as possible."
+msgstr "$4) Mümkün olduğu kadar çabuk kullanın."
+
+msgid "$Note: If elements begin to separate, further shaking is required."
+msgstr "$Not: Malzemeler birbirinden ayrılmaya başlarsa tekrar çalkalayın."
+
+msgid "$Also note: Hand protection is critical after this step."
+msgstr "$Ek not: Bu adımdan sonra ellerinizi mutlaka koruyun."
+
+msgid "$The resulting acid is moderately stronger than common household cleaners."
+msgstr "$Elde edilen asit, sıradan ev temizleyicilerinden biraz daha güçlüdür."
+
+msgid "@niko_eyeclosed I... don't know what half of these words mean..."
+msgstr "@niko_eyeclosed Bu kelimelerin yarısı ne demek... Hiç bilmiyorum..."
+
+msgid "@niko_speak It's a good thing you're here, \\p!"
+msgstr "@niko_speak İyi ki buradasın, \\p!"
+

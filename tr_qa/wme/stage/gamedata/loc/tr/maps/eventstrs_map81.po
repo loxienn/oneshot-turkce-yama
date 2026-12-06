@@ -1,0 +1,15 @@
+msgid "@niko I'm scared of ladders..."
+msgstr "@niko Merdivenlerden korkuyorum..."
+
+msgid "$I remember being taught in school about how the waters surrounding the forest stretched until the boundries of space."
+msgstr "$Okulda ormanı çevreleyen suların uzayın sınırına kadar uzandığını öğretmişlerdi."
+
+msgid "$But at some point, the prehistoric oceans receded, forming what is now the Barrens."
+msgstr "$Sonra tarih öncesi okyanuslar çekildi ve bugün Çorak Topraklar dediğimiz bölge açığa çıktı."
+
+msgid "$I wonder where all that water went..."
+msgstr "$Acaba o kadar su nereye gitti..."
+
+msgid "@niko Tiny shrimp are swimming in this jar."
+msgstr "@niko Kavanozda minik karidesler yüzüyor."
+

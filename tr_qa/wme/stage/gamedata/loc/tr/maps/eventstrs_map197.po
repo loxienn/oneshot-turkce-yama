@@ -1,0 +1,126 @@
+msgid "@silver_rip [...ughh]"
+msgstr "@silver_rip [...uhh]"
+
+msgid "@niko_surprised ARE YOU OKAY?!"
+msgstr "@niko_surprised İYİ MİSİN?!"
+
+msgid "@silver_rip0 [I'm fine, I'm fine-]"
+msgstr "@silver_rip0 [İyiyim, iyiyim-]"
+
+msgid "@silver_rip [I can still hold it up, but you two need to-]"
+msgstr "@silver_rip [Hâlâ tutabiliyorum ama siz ikiniz-]"
+
+msgid "@silver_rip2 [AUGH!]"
+msgstr "@silver_rip2 [AHH!]"
+
+msgid "@proto_gasp2 [...]"
+msgstr "@proto_gasp2 [...]"
+
+msgid "@silver_rip0 [YOU! Robot!]"
+msgstr "@silver_rip0 [SEN! Robot!]"
+
+msgid "@silver_rip0 [What are you waiting for!!!]"
+msgstr "@silver_rip0 [Ne bekliyorsun!!!]"
+
+msgid "@silver_getout [Take the child and get out!]"
+msgstr "@silver_getout [Çocuğu al ve buradan çık!]"
+
+msgid "@proto2b [Come on.]"
+msgstr "@proto2b [Hadi.]"
+
+msgid "@niko3 But what about her?"
+msgstr "@niko3 Peki ya o?"
+
+msgid "@niko_shock AAH!!"
+msgstr "@niko_shock AAAA!"
+
+msgid "@silver_square1 [`G\\.\\.\\.%ET\\|\\@silver_square2  `/O \\.\\.U . T`%\\.\\.!!\\.!]"
+msgstr "@silver_square1 [`ÇI\\.\\.\\.%K\\|\\@silver_square2  `/B \\.\\.U R A . DA N`%\\.\\.!!\\.!]"
+
+msgid "@proto_eyeclosed [Come on.]"
+msgstr "@proto_eyeclosed [Hadi.]"
+
+msgid "@niko_upset \\p..."
+msgstr "@niko_upset \\p..."
+
+msgid "@niko_upset2 I don't... understand..."
+msgstr "@niko_upset2 Ben... anlamıyorum..."
+
+msgid "@niko3 The world...."
+msgstr "@niko3 Dünya...."
+
+msgid "@niko_upset2 The Prophetbot... what he was saying..."
+msgstr "@niko_upset2 Kehanet Robotu... söyledikleri..."
+
+msgid "@niko3 Is this world really just....\\> just......"
+msgstr "@niko3 Bu dünya gerçekten....\\> sadece......"
+
+msgid "@niko_upset2 ..."
+msgstr "@niko_upset2 ..."
+
+msgid "@niko_distressed Is it?"
+msgstr "@niko_distressed Öyle mi?"
+
+msgid "[\"Yes.\", \"No.\"]"
+msgstr "[\"Evet.\", \"Hayır.\"]"
+
+msgid "@niko_upset ..."
+msgstr "@niko_upset ..."
+
+msgid "@niko_upset2 ...you're just saying that..."
+msgstr "@niko_upset2 ...laf olsun diye söylüyorsun..."
+
+msgid "@niko_eyeclosed Normally I wouldn't believe it, but..."
+msgstr "@niko_eyeclosed Normalde inanmazdım, ama..."
+
+msgid "@niko_distressed2 It just... adds up."
+msgstr "@niko_distressed2 Hepsi... birbirini tutuyor."
+
+msgid "@niko_distressed Everything...\\.\\. adds up."
+msgstr "@niko_distressed Şimdi...\\.\\. her şey yerli yerine oturdu."
+
+msgid "@niko_distressed We can't go back..."
+msgstr "@niko_distressed Geri dönemeyiz..."
+
+msgid "@niko_upset ...he said... you can bring me back..."
+msgstr "@niko_upset ...beni geri getirebileceğini söyledi..."
+
+msgid "@niko_upset2 ...and... he needs my help to fix things?"
+msgstr "@niko_upset2 ...dünyayı düzeltmek için yardımıma mı ihtiyacı var?"
+
+msgid "@niko_distressed_talk ...I don't...\\.\\. get it!!!"
+msgstr "@niko_distressed_talk ...Ben...\\.\\. anlamıyorum!!!"
+
+msgid "@niko_distressed_meow Why didn't you tell me anything???"
+msgstr "@niko_distressed_meow Bana neden hiçbir şey söylemedin???"
+
+msgid "@niko4 ..."
+msgstr "@niko4 ..."
+
+msgid "@niko_distressed2 They're....."
+msgstr "@niko_distressed2 Onlar....."
+
+msgid "@niko_distressed They're both....."
+msgstr "@niko_distressed İkisi de....."
+
+msgid "@niko_eyeclosed ....."
+msgstr "@niko_eyeclosed ....."
+
+msgid "@niko_distressed_talk I... don't know what I'm supposed to do!"
+msgstr "@niko_distressed_talk Ben... ne yapmam gerektiğini bilmiyorum!"
+
+msgid "@niko_upset If I can't fix the world... I can't go back home..."
+msgstr "@niko_upset Dünyayı onaramazsam... eve dönemem..."
+
+msgid "@niko_upset But the world is...\\.\\. already so messed up..."
+msgstr "@niko_upset Ama dünya zaten...\\.\\. paramparça..."
+
+msgid "@niko_distressed2 ...if the squares don't get fixed...\\.\\. what will happen to the world?"
+msgstr "@niko_distressed2 ...karelere çare bulamazsak...\\.\\. dünyaya ne olacak?"
+
+msgid "@niko_upset2 Where would I even go???"
+msgstr "@niko_upset2 Nereye gideceğim???"
+
+msgid "@niko_distressed2 ..........."
+msgstr "@niko_distressed2 ..........."
+

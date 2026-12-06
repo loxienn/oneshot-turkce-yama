@@ -1,0 +1,249 @@
+msgid "@niko A watering can. It's half full."
+msgstr "@niko Sulama kabı. Yarısı dolu."
+
+msgid "@niko Filled with plant clippings."
+msgstr "@niko Bitki kırpıntılarıyla dolu."
+
+msgid "@niko It's a pink flower."
+msgstr "@niko Pembe bir çiçek."
+
+msgid "@mason Good luck with that seed, now!"
+msgstr "@mason Umarım tohumun tutar!"
+
+msgid "@mason Most of the plants in our world tend to grow in The Glen."
+msgstr "@mason Dünyamızdaki bitkilerin çoğu Vadi'de yetişir."
+
+msgid "@mason Even if it's facing the flooding issues, it's still in better condition than the other two areas."
+msgstr "@mason Sık sık su bassa da öbür iki bölgeden daha iyi durumda."
+
+msgid "@mason The Barrens is... well, the barrens."
+msgstr "@mason Çorak Topraklar... e, adı üstünde."
+
+msgid "@mason And Refuge city has barely enough ground to stand on, let alone grow stuff!"
+msgstr "@mason Sığınak'ta bitki yetiştirmek bir yana, ayak basacak toprak bile zor bulunuyor!"
+
+msgid "@mason ...On a larger scale than this, I mean."
+msgstr "@mason ...yani burada yaptığımızdan daha büyük çapta."
+
+msgid "@niko_speak Oh! \\.\\.\\@niko You're a gardener, right?"
+msgstr "@niko_speak Ah! \\.\\.\\@niko Sen bahçıvansın, değil mi?"
+
+msgid "@mason Yup!"
+msgstr "@mason Evet!"
+
+msgid "@niko_speak Do you... happen to have any dirt?\\>\\n\\@niko For growing plants, I mean!"
+msgstr "@niko_speak Şey... biraz toprağın var mı?\\>\\n\\@niko Bitki yetiştirmek için!"
+
+msgid "@mason Yup!\\>\\nDo you need some?"
+msgstr "@mason Var!\\>\\nBiraz lazım mı?"
+
+msgid "@niko_speak Yes!\\>\\n\\@niko I'm supposed to plant this seed left behind by a plant lady..."
+msgstr "@niko_speak Evet!\\>\\n\\@niko Bitki hanımın bıraktığı tohumu dikmem gerek..."
+
+msgid "@niko_eyeclosed ...but the pot in the garden doesn't have any soil..."
+msgstr "@niko_eyeclosed ...ama bahçedeki saksıda hiç toprak yok..."
+
+msgid "@mason I see...."
+msgstr "@mason Anlıyorum...."
+
+msgid "@mason I know who you're talking about, yeah."
+msgstr "@mason Evet, kimden bahsettiğini de biliyorum."
+
+msgid "@mason Here, take this whole bag!"
+msgstr "@mason Buyur, bütün çuvalı al!"
+
+msgid "@niko_speak Thanks!"
+msgstr "@niko_speak Teşekkürler!"
+
+msgid "@mason Feel free to ask me about the plants!"
+msgstr "@mason Bitkilerle ilgili merak ettiğin bir şey olursa sor!"
+
+msgid "@mason Hello there!"
+msgstr "@mason Selam!"
+
+msgid "@niko_speak You have a lot of plants!"
+msgstr "@niko_speak Bir sürü bitkin var!"
+
+msgid "@mason I do!\\nGrew all of these myself, y'see."
+msgstr "@mason Evet!\\nGördüğün gibi hepsini ben yetiştirdim."
+
+msgid "@mason Feel free to ask me about them!"
+msgstr "@mason Merak ettiğin bir şey varsa sor!"
+
+msgid "@niko Empty flowerpot..."
+msgstr "@niko Boş bir saksı..."
+
+msgid "@niko Cactus."
+msgstr "@niko Kaktüs."
+
+msgid "@mason Cactus."
+msgstr "@mason Kaktüs."
+
+msgid "@niko_eyeclosed Cactus."
+msgstr "@niko_eyeclosed Kaktüs."
+
+msgid "@niko So... is it a tree?"
+msgstr "@niko Şey... bu bir ağaç mı?"
+
+msgid "@mason Only in name!"
+msgstr "@mason Yalnızca adı öyle!"
+
+msgid "@mason That's a phosphor tree."
+msgstr "@mason Bu bir fosfor ağacı."
+
+msgid "@niko_speak Oh! Like the ones we saw in the glen!"
+msgstr "@niko_speak Ah! Tıpkı Vadi'de gördüklerimiz gibi!"
+
+msgid "@niko I always wondered... where are the leaves?"
+msgstr "@niko Hep merak ediyordum... yaprakları nerede?"
+
+msgid "@niko2 They're not... dead, are they?"
+msgstr "@niko2 Bu ağaçlar... ölmemiş, değil mi?"
+
+msgid "@mason Oh, not at all!"
+msgstr "@mason Ah, hiç de bile!"
+
+msgid "@mason Although these trees are composed of a woody tissue, they're closer to grass, anatomy-wise."
+msgstr "@mason Dokuları odunsu ama yapıları çime daha çok benziyor."
+
+msgid "@niko ...So the branches are actually leaves?"
+msgstr "@niko ...Yani dallar aslında yaprak mı?"
+
+msgid "@mason Sorta!"
+msgstr "@mason Sayılır!"
+
+msgid "@mason What's interesting about these plants is the amount of phosphor sap they can generate."
+msgstr "@mason Bu bitkilerin ilginç yanı, bu kadar çok fosfor öz suyu üretebilmeleri."
+
+msgid "@niko Phosphor... that's the glowy stuff, right?"
+msgstr "@niko Fosfor... şu ışıldayan şey, değil mi?"
+
+msgid "@mason Phosphor can store light energy and slowly emit it over time."
+msgstr "@mason Fosfor ışık enerjisini depolayıp zaman içerisinde yavaşça yayabilir."
+
+msgid "@mason Most of the phosphor from this world still contains energy from before the sun went out."
+msgstr "@mason Dünyadaki fosforun çoğu hâlâ Güneş sönmeden önceki enerjiyi taşıyor."
+
+msgid "@mason Without the sun to recharge them, though..."
+msgstr "@mason Ama Güneş olmadan enerjilerini geri kazanamazlar..."
+
+msgid "@mason ...well, let's talk about something else."
+msgstr "@mason ...neyse, haydi başka bir şeyden bahsedelim."
+
+msgid "@niko The pots are labeled with different species names."
+msgstr "@niko Saksılarda farklı türlerin adları yazıyor."
+
+msgid "@niko Oh! The sprouts are stretching towards the sun..."
+msgstr "@niko Ah! Filizler Güneş'e doğru uzanıyor..."
+
+msgid "@mason Be sure not to touch these!"
+msgstr "@mason Bunlara dokunmamaya dikkat et!"
+
+msgid "@mason These are the plants have only recently sprouted."
+msgstr "@mason Bunlar daha yeni filizlenmiş bitkiler."
+
+msgid "@mason It's not easy for a plant to make it out there these days."
+msgstr "@mason Bugünlerde dışarıda bir bitkinin tutunması zor."
+
+msgid "@mason We got these growing lamps, but they're a poor substitute for the sun!"
+msgstr "@mason Bitki lambalarımız var ama Güneş'in yerini tutmuyorlar!"
+
+msgid "@mason Ah, black clovers..."
+msgstr "@mason Ah, kara yonca..."
+
+msgid "@mason Probably the only plant hardy enough to survive naturally outside the Glen."
+msgstr "@mason Muhtemelen Vadi'nin dışındaki bölgelerde de hayatta kalabilecek kadar dayanıklı tek bitki."
+
+msgid "@mason Personally? I think they're really boring to look at."
+msgstr "@mason Bana sorarsan bakması çok sıkıcı."
+
+msgid "@mason One of my customers really loves them though."
+msgstr "@mason Ama müşterilerimden biri bunlara bayılıyor."
+
+msgid "@mason I think all of the black clovers I'm growing here are for him, actually."
+msgstr "@mason Hatta burada yetiştirdiğim kara yoncaların hepsi onun için galiba."
+
+msgid "@mason ...Come to think of it, I haven't seen him in a while."
+msgstr "@mason ...Aklıma geldi de bayağıdır onu görmüyorum."
+
+msgid "@mason I wonder when is he coming to pick these up?"
+msgstr "@mason Acaba ne zaman gelip bunları alacak?"
+
+msgid "@mason The clover guy... he's actually pretty cool!"
+msgstr "@mason Şu yoncaları alan adam... aslında kafa dengi biri!"
+
+msgid "@mason He's an author, and apparently he's some sort of big deal? Or at least he's really passionate about his work."
+msgstr "@mason Bir yazar, hem de meşhur biriymiş galiba. En azından işine çok bağlı."
+
+msgid "@mason I don't know him that well, although sometimes I stumble across articles about him in the news..."
+msgstr "@mason Bazen haberlerde onunla ilgili yazılara rastlıyorum fakat onu çok da iyi tanımıyorum..."
+
+msgid "@mason I'd love to chat with him, if I run into him again!"
+msgstr "@mason Bir daha karşılaşırsak oturup iki laf etmeyi çok isterim!"
+
+msgid "@niko Black clovers."
+msgstr "@niko Kara yoncalar."
+
+msgid "@niko They're kinda shiny."
+msgstr "@niko Biraz parlıyorlar sanki."
+
+msgid "@niko It's wheat."
+msgstr "@niko Buğday."
+
+msgid "@mason That golden color is quite something, no?"
+msgstr "@mason Altın gibi parlıyor, güzel değil mi?"
+
+msgid "@niko_speak It's wheat!"
+msgstr "@niko_speak Bu buğday!"
+
+msgid "@niko Why is it in a flowerpot?"
+msgstr "@niko Niye saksıda peki?"
+
+msgid "@mason Well, doesn't it look nice?"
+msgstr "@mason Ee, güzel görünmüyor mu?"
+
+msgid "@niko I guess!"
+msgstr "@niko Öyle galiba!"
+
+msgid "@niko I like to stand in the middle of the wheat field back in my village."
+msgstr "@niko Köyümdeki buğday tarlasının ortasında durmayı seviyorum."
+
+msgid "@niko_speak It goes on for miles!"
+msgstr "@niko_speak Kilometrelerce uzanıyor!"
+
+msgid "@mason Ah... I wish I could have seen it!"
+msgstr "@mason Ah... Keşke ben de görebilseydim!"
+
+msgid "@mason In our world, wheat is usually only grown in small isolated plots."
+msgstr "@mason Bizim dünyada buğdayı genelde ayrı ayrı küçük tarlalarda yetiştirirler."
+
+msgid "@mason ...Or in a flowerpot."
+msgstr "@mason ...Ya da saksıda."
+
+msgid "@niko A small tree with leaves."
+msgstr "@niko Yaprakları olan küçük bir ağaç."
+
+msgid "@niko_eyeclosed ...Apparently they are rare."
+msgstr "@niko_eyeclosed ...Görünüşe göre bunlar oldukça nadir."
+
+msgid "@niko This tree has leaves!"
+msgstr "@niko Bu ağacın yaprakları var!"
+
+msgid "@mason Ah yes, true foliage is hard to come by nowadays."
+msgstr "@mason Evet, bugünlerde gerçek yeşillik bulmak zor."
+
+msgid "@mason You hardly ever see trees like these in the wild anymore."
+msgstr "@mason Bu ağaçlara artık doğada pek rastlanmıyor."
+
+msgid "@mason And the ones you do see are pretty much all raised artificially by people like me, mostly for nostalgia purposes."
+msgstr "@mason Gördüklerini de benim gibi insanlar yetiştiriyor, çoğu eski günlerin hatırına."
+
+msgid "@niko A small garden trowel. The handle part is shaped like... an owl?"
+msgstr "@niko Küçük bir bahçe kazması. Sapı... kaz şeklinde mi?"
+
+msgid "@niko_speak ..."
+msgstr "@niko_speak ..."
+
+msgid "@niko_83c I get it!"
+msgstr "@niko_83c Haa, anladım!"
+

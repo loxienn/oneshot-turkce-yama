@@ -1,0 +1,126 @@
+msgid "$Initially, the amount of noxious fumes emitted by the natural gas vents caught our team off-guard."
+msgstr "$İlk başta doğal gaz çıkışlarından yayılan zehirli gazın miktarı ekibimizi hazırlıksız yakaladı."
+
+msgid "$Thank goodness the medical team reacted as quickly as they did."
+msgstr "$Neyse ki sağlık ekibi çok hızlı müdahale etti."
+
+msgid "$Despite its failure, that first expedition did bring up some interesting observations about the Barrens."
+msgstr "$İlk keşif seferi başarısız oldu ama Çorak Topraklar hakkında ilginç gözlemler yaptık."
+
+msgid "$We found that there's not one, but two such vent zones."
+msgstr "$Böyle bir gaz çıkışı bölgesinin iki tane olduğunu keşfettik."
+
+msgid "$With fumes being pumped out at such high concentrations..."
+msgstr "$Dışarı böylesine yoğun gaz pompalanırken..."
+
+msgid "$...it seems a miracle that the gas hasn't spread anywhere else."
+msgstr "$...gazın başka hiçbir yere yayılmaması bir mucize gibi."
+
+msgid "$Our biologists concluded that the phosphor shrimp in the crater pools were actively consuming the gas."
+msgstr "$Biyologlarımız, krater göletlerindeki fosfor karideslerinin bu gazı durmadan tükettiği sonucuna vardı."
+
+msgid "$The shrimp in the ocean also prevent the gas from wafting off into the Glen."
+msgstr "$Okyanustaki karidesler gazın Vadi'ye yayılmasını da önlüyor."
+
+msgid "$If that's the case, then we owe a lot to these little guys!"
+msgstr "$Öyleyse bu ufaklıklara çok şey borçluyuz!"
+
+msgid "@niko_speak So...\\.\\. we're filling up the syringe, \\p?"
+msgstr "@niko_speak Yani...\\.\\. şırıngayı dolduruyoruz, \\p?"
+
+msgid "@niko I guess it's kind of like a funnel..."
+msgstr "@niko Sanırım bu bir huninin yerine geçebilir..."
+
+msgid "@niko But the liquid might be a bit too thick to fit in the needle..."
+msgstr "@niko Ama bu sıvı iğneden geçemeyecek kadar koyu olabilir..."
+
+msgid "@niko Hey, it actually went in!"
+msgstr "@niko Aa, gerçekten içine girdi!"
+
+msgid "@niko_eyeclosed Gross."
+msgstr "@niko_eyeclosed İğrenç."
+
+msgid "@niko You want me to fill the bottle with this stuff, \\p?"
+msgstr "@niko Şişeyi bununla doldurmamı mı istiyorsun, \\p?"
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko_eyeclosed It's too goopy to fit in the bottle opening..."
+msgstr "@niko_eyeclosed Öyle yapış yapış ki şişenin ağzından geçmiyor..."
+
+msgid "@niko It's like that one time years ago when I tried to put tomato chowder in a baby bottle..."
+msgstr "@niko Yıllar önce biberona domates çorbası koymaya çalışmıştım. Aynı onun gibi..."
+
+msgid "@niko_speak ...and then it got everywhere!"
+msgstr "@niko_speak ...Her yere bulaşmıştı!"
+
+msgid "@niko_eyeclosed On the table, on my clothes, on the baby, on the baby's clothes..."
+msgstr "@niko_eyeclosed Masaya, giysilerime, bebeğin üstüne, bebeğin kıyafetlerine..."
+
+msgid "@niko The grown-ups thought it was hilarious.\\> \\@niko_eyeclosed They took a bunch of pictures."
+msgstr "@niko Büyükler gülmekten kırıldı.\\> \\@niko_eyeclosed Bir sürü fotoğraf çektiler."
+
+msgid "@niko_speak And then they taught me how to use funnels!"
+msgstr "@niko_speak Sonra bana huni kullanmayı öğrettiler!"
+
+msgid "@niko_eyeclosed And then they also told me I shouldn't try to babysit until I'm older."
+msgstr "@niko_eyeclosed Bir de biraz daha büyümeden bebek bakmamamı söylediler."
+
+msgid "@niko ...anyway we should probably look for a funnel or something!"
+msgstr "@niko ...Neyse, huni gibi bir şey arasak iyi olur!"
+
+msgid "@niko Alright... lemme just take out the cork, and..."
+msgstr "@niko Tamam... tıpayı çıkarayım, sonra..."
+
+msgid "@niko_eyeclosed ...all the smoke escaped."
+msgstr "@niko_eyeclosed ...tüm duman kaçtı."
+
+msgid "@niko_speak There's already some of this stuff in the bottle, \\p!"
+msgstr "@niko_speak Şişede bundan var zaten, \\p!"
+
+msgid "@niko This pond sure looks different..."
+msgstr "@niko Bu gölet bir tuhaf..."
+
+msgid "@niko The water looks like... jelly?"
+msgstr "@niko Suyu... jöle gibi mi?"
+
+msgid "@niko It's formed a bubble over the surface of the pond."
+msgstr "@niko Göletin üstünde bir kabarcık oluşturmuş."
+
+msgid "@niko I guess you want me to fill the bottle with this gas, \\p?"
+msgstr "@niko Sanırım şişeyi gazla doldurmamı istiyorsun, \\p?"
+
+msgid "@niko That oughta do it."
+msgstr "@niko Bu kadarı yeter."
+
+msgid "@niko This bottle is already full of this smoke!"
+msgstr "@niko Şişe zaten tamamen dumanla dolu!"
+
+msgid "@niko Alright lemme just...\\> turn this bottle upside down..."
+msgstr "@niko Tamam...\\> şişeyi bir ters çevireyim..."
+
+msgid "@niko_eyeclosed ...aaaaand there goes the pond water."
+msgstr "@niko_eyeclosed ...Veee gitti gölet suyu."
+
+msgid "@niko But at least we have this smoke..."
+msgstr "@niko Ama en azından duman elimizde..."
+
+msgid "@niko_speak This vent is on the ground!"
+msgstr "@niko_speak Bu gaz çıkışı yerde!"
+
+msgid "@niko All the others are taller than me."
+msgstr "@niko Diğerlerinin hepsi benden uzun."
+
+msgid "[THE SKY IS DARK.]"
+msgstr "[GÖKYÜZÜ KARANLIK.]"
+
+msgid "@niko That it is."
+msgstr "@niko Öyle."
+
+msgid "[DO YOU KNOW WHEN THE SUN WILL BE BACK UP?]"
+msgstr "[GÜNEŞ'İN NE ZAMAN GERİ GELECEĞİNİ BİLİYOR MUSUN?]"
+
+msgid "@niko_speak We're working on it!"
+msgstr "@niko_speak Uğraşıyoruz!"
+

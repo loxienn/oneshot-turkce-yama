@@ -1,0 +1,54 @@
+msgid "@niko A jar of some sort of grain."
+msgstr "@niko Kavanozda tahıla benzer bir şey var."
+
+msgid "@niko This looks like flour!"
+msgstr "@niko Bu una benziyor!"
+
+msgid "@niko Oats."
+msgstr "@niko Yulaf."
+
+msgid "@niko Heads of wheat."
+msgstr "@niko Buğday başakları."
+
+msgid "A cat does sound nice..."
+msgstr "Kedi iyi fikir aslında..."
+
+msgid "Maybe I'll ask my cousin to find one in the city for me."
+msgstr "Belki kuzenimden şehirde bana bir kedi bulmasını isterim."
+
+msgid "He just moved there."
+msgstr "Oraya yeni taşındı."
+
+msgid "This is it... the last of our grain surpluses..."
+msgstr "İşte... ayırdığımız tahıldan geriye bu kaldı..."
+
+msgid "And now we're dealing with a vermin problem..."
+msgstr "Şimdi bir de haşereyle uğraşıyoruz..."
+
+msgid "@niko Maybe you can get cats?"
+msgstr "@niko Belki kedi alabilirsin?"
+
+msgid "@niko_eyeclosed Not that I'm a cat, I mean..."
+msgstr "@niko_eyeclosed Kedi olduğumdan değil yani..."
+
+msgid "@alula What's a cat?"
+msgstr "@alula Kedi ne?"
+
+msgid "@niko_eyeclosed Something that I'm not!"
+msgstr "@niko_eyeclosed Olmadığım bir şey!"
+
+msgid "@alula ?"
+msgstr "@alula ?"
+
+msgid "@niko_speak It's an animal that walks on four legs and hunts mice and rats!"
+msgstr "@niko_speak Dört ayaklı bir hayvan! Fare, sıçan falan avlıyor!"
+
+msgid "@alula_gasp Like a fox?"
+msgstr "@alula_gasp Tilki gibi mi?"
+
+msgid "@niko I... guess?"
+msgstr "@niko Sa...nırım?"
+
+msgid "@alula_speak Foxes are cool!"
+msgstr "@alula_speak Tilkiler çok havalı!"
+

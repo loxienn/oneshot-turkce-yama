@@ -1,0 +1,123 @@
+msgid "Don't lose faith."
+msgstr "İnancını yitirme."
+
+msgid "Sigh..."
+msgstr "Of..."
+
+msgid "@niko You alright?"
+msgstr "@niko Sen iyi misin?"
+
+msgid "Ah, the messiah. Perhaps this is a sign."
+msgstr "Ah, Mesih. Belki de bu bir işarettir."
+
+msgid "Tell me, do you think you can fix the world with the sun?"
+msgstr "Bu dünyayı Güneş'le düzeltebileceğini düşünüyor musun?"
+
+msgid "@niko_eyeclosed Honestly, I don't know..."
+msgstr "@niko_eyeclosed Dürüst olmak gerekirse bilmiyorum..."
+
+msgid "@niko I've been getting mixed messages..."
+msgstr "@niko Herkes başka bir şey söylüyor..."
+
+msgid "I know."
+msgstr "Biliyorum."
+
+msgid "But what do YOU think?"
+msgstr "Ama SEN ne düşünüyorsun?"
+
+msgid "@niko I... think...."
+msgstr "@niko Ben... sanırım...."
+
+msgid "@niko_speak ...I think I should listen to \\p!"
+msgstr "@niko_speak ...Sanırım \\p ne diyorsa onu yapmalıyım!"
+
+msgid "@niko After all, \\p helped me get this far."
+msgstr "@niko Sonuçta \\p sayesinde buraya kadar geldim."
+
+msgid "I will take your faith for an answer, then."
+msgstr "Öyleyse bu inancı cevabın olarak kabul ediyorum."
+
+msgid "@niko What do you mean by that?"
+msgstr "@niko Ne demek istiyorsun?"
+
+msgid "It means whatever you think it means."
+msgstr "Sen ne anladıysan o."
+
+msgid "[BEEP BOOP]"
+msgstr "[BİP BOP]"
+
+msgid "@niko Beep boop."
+msgstr "@niko Bip bop."
+
+msgid "@niko The elevator's button panel."
+msgstr "@niko Asansörün düğme paneli."
+
+msgid "@niko This elevator goes back up to the catwalks."
+msgstr "@niko Bu asansör yukarıdaki yaya platformlarına çıkar."
+
+msgid "@niko_speak We'll need to press the button if we wanna go back up!"
+msgstr "@niko_speak Yeniden yukarı çıkmak için düğmeye basmamız gerek!"
+
+msgid "@plight Anyway, it was nice meeting you... uh..."
+msgstr "@plight Neyse, tanışmak güzeldi... şey..."
+
+msgid "@niko_speak Niko!"
+msgstr "@niko_speak Niko!"
+
+msgid "@plight ...Right. See you around, kid."
+msgstr "@plight ...Evet. Görüşürüz, evlat."
+
+msgid "@plight Gotta run now!"
+msgstr "@plight Şimdi kaçmam lazım!"
+
+msgid "@niko He seems in a hurry..."
+msgstr "@niko Acelesi varmış gibi..."
+
+msgid "@niko I guess we should hurry too, \\p."
+msgstr "@niko Biz de acele etsek iyi olur, \\p."
+
+msgid "@niko_speak People are counting on us!"
+msgstr "@niko_speak İnsanlar bize güveniyor!"
+
+msgid "@niko Let's go find that library."
+msgstr "@niko Hadi şu kütüphaneyi bulalım."
+
+msgid "@niko It's locked from the inside."
+msgstr "@niko İçeriden kilitli."
+
+msgid "[EVENING NEWS! EVENING NEWS!]"
+msgstr "[AKŞAM HABERLERİ! AKŞAM HABERLERİ!]"
+
+msgid "[ARE YOU HERE TO PURCHASE A COPY?]"
+msgstr "[GAZETE ALMAYA MI GELDİNİZ?]"
+
+msgid "@niko ...No?"
+msgstr "@niko ...Hayır?"
+
+msgid "@niko_speak Newspapers are for grown-ups!"
+msgstr "@niko_speak Gazeteyi büyükler okur!"
+
+msgid "[GROWN... UPS?]"
+msgstr "[BÜYÜK...LER Mİ?]"
+
+msgid "@niko Yeah!"
+msgstr "@niko Evet!"
+
+msgid "[WHAT DOES THAT MEAN?]"
+msgstr "[BU NE DEMEK?]"
+
+msgid "@niko_speak It means people who aren't kids!"
+msgstr "@niko_speak Yani çocuk olmayanlar!"
+
+msgid "[KIDS?]"
+msgstr "[ÇOCUKLAR MI?]"
+
+msgid "@niko ...er... aren't you a kid?"
+msgstr "@niko ...Şey... sen de çocuk değil misin?"
+
+msgid "[I AM A ROBOT.]"
+msgstr "[BEN BİR ROBOTUM.]"
+
+msgid "@niko_eyeclosed Right..."
+msgstr "@niko_eyeclosed Doğru..."
+

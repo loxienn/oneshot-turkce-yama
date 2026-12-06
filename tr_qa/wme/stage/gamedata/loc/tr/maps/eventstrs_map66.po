@@ -1,0 +1,90 @@
+msgid "@alula_pout Niko?"
+msgstr "@alula_pout Niko?"
+
+msgid "@alula_oh Niko? What's wrong?"
+msgstr "@alula_oh Niko? Neyin var?"
+
+msgid "@niko Huh?"
+msgstr "@niko Ha?"
+
+msgid "@calamus_shock You looked like you were about to faint!"
+msgstr "@calamus_shock Bir an bayılacaksın sandım!"
+
+msgid "@niko_eyeclosed It happened again..."
+msgstr "@niko_eyeclosed Yine oldu..."
+
+msgid "@niko_speak Earlier I was in the Barrens area, and I kind of... saw something?\\>\\n\\@niko It was like a dream, but only for a split second..."
+msgstr "@niko_speak Biraz önce Çorak Topraklar'daydım. Bir şey gördüm sanki...\\>\\n\\@niko Rüya gibiydi ama bir göz açıp kapayıncaya kadar geçti..."
+
+msgid "@calamus_speak A vision?"
+msgstr "@calamus_speak Bir görü mü?"
+
+msgid "@niko2 Vision?"
+msgstr "@niko2 Görü ne?"
+
+msgid "@calamus Like something a prophet would see."
+msgstr "@calamus Bir kâhinin görebileceği türden bir şey."
+
+msgid "@niko_speak Whoa!"
+msgstr "@niko_speak Vay!"
+
+msgid "@calamus_speak I mean, if you can talk to \\p, it would make sense, right?"
+msgstr "@calamus_speak \\p ile konuşabildiğine göre olabilir, değil mi?"
+
+msgid "@niko I... guess?"
+msgstr "@niko Sa...nırım?"
+
+msgid "@calamus ...or not, I don't know. \\>\\n\\@calamus_smile I've only read about it before."
+msgstr "@calamus ...Ya da olmayabilir. Tam bilmiyorum. \\>\\n\\@calamus_smile Sadece kitaplarda okudum."
+
+msgid "@niko Oooh...\\>\\n\\@niko_speak Anyway, what is this place?"
+msgstr "@niko Haa...\\>\\n\\@niko_speak Neyse, burası neresi?"
+
+msgid "@niko It looks like it used to lead somewhere."
+msgstr "@niko Sanki eskiden buradan bir yere gidiliyormuş."
+
+msgid "@alula_speak Yeah, the sacred grounds!\\>\\n\\@alula It's been a while since we went there..."
+msgstr "@alula_speak Evet, kutsal topraklara!\\>\\n\\@alula Oraya gitmeyeli çok oldu..."
+
+msgid "@calamus We don't have a way getting there now, remember?\\>\\nThere isn't a boat and none of us can swim, and..."
+msgstr "@calamus Artık oraya gidemiyoruz, hatırladın mı?\\>\\nTeknemiz yok, hiçbirimiz de yüzme bilmiyoruz, bir de..."
+
+msgid "@niko_speak What's... the sacred grounds?"
+msgstr "@niko_speak Kutsal topraklar... ne demek?"
+
+msgid "@calamus It's where our people are buried."
+msgstr "@calamus Halkımızdan ölenleri oraya gömüyoruz."
+
+msgid "@alula Sometimes we go there to visit mom!\\>\\n\\@alula_oh Well, her grave, anyway."
+msgstr "@alula Bazen annemizi görmeye gidiyoruz!\\>\\n\\@alula_oh Yani... mezarını."
+
+msgid "@niko_eyeclosed Oh....\\>\\n\\@niko_speak -wait, how do you get there?\\>\\n\\@niko I thought you said there isn't a boat?"
+msgstr "@niko_eyeclosed Aa....\\>\\n\\@niko_speak Dur, peki oraya nasıl gidiyorsunuz?\\>\\n\\@niko Hani tekneniz yoktu?"
+
+msgid "@alula Oh, our friend helps us!"
+msgstr "@alula Aa, arkadaşımız bize yardım ediyor!"
+
+msgid "@calamus He has some sort of machine that allows him to fly."
+msgstr "@calamus Uçmasını sağlayan bir makinesi var."
+
+msgid "@alula Sometimes he takes us along!"
+msgstr "@alula Bazen bizi de götürüyor!"
+
+msgid "@calamus But like I was about to say, we haven't seen him around for a while."
+msgstr "@calamus Ama diyecektim ki... bir süredir ortalıkta görünmüyor."
+
+msgid "@alula I wonder when he'll come back?\\>\\nI wish we could go see mom again..."
+msgstr "@alula Acaba ne zaman döner?\\>\\nKeşke annemizi yine görebilsek..."
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@calamus Come on, Alula, let's go back to the courtyard now."
+msgstr "@calamus Hadi Alula, avluya dönelim artık."
+
+msgid "@alula_speak Okay!"
+msgstr "@alula_speak Tamam!"
+
+msgid "@niko It's a clover."
+msgstr "@niko Bu bir yonca."
+

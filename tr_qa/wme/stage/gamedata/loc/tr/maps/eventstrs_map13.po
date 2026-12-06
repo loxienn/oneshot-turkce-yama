@@ -1,0 +1,6 @@
+msgid "@niko These machines look like computers."
+msgstr "@niko Bu makineler bilgisayar gibi görünüyor."
+
+msgid "@ed [What's left of a computer terminal.]"
+msgstr "@ed [Bir bilgisayar terminalinden geriye kalanlar.]"
+

@@ -1,0 +1,87 @@
+msgid "@niko A heavy piece of metal set into the wall."
+msgstr "@niko Duvara yerleştirilmiş ağır bir metal parçası."
+
+msgid "@niko_eyeclosed I think it might be a door or some kind of vault."
+msgstr "@niko_eyeclosed Galiba bir kapı. Belki de bir tür kasa."
+
+msgid "@niko There's a small screen here, in the middle."
+msgstr "@niko Ortada küçük bir ekran var."
+
+msgid "@niko_eyeclosed The door is locked."
+msgstr "@niko_eyeclosed Kapı kilitli."
+
+msgid "@niko Looks like it's asking for a password."
+msgstr "@niko Parola istiyor gibi görünüyor."
+
+msgid "@niko2 The word \"DOCUMENTS\" is on the screen, above the password prompt."
+msgstr "@niko2 Parola kutusunun üstünde \"BELGELER\" yazıyor."
+
+msgid "@niko That wasn't it..."
+msgstr "@niko Bu da olmadı..."
+
+msgid "@niko_speak Looks like a door of some sort!"
+msgstr "@niko_speak Bir çeşit kapı gibi görünüyor!"
+
+msgid "@niko There's a glowing lock symbol on a small screen."
+msgstr "@niko Küçük ekranda parlayan bir kilit simgesi var."
+
+msgid "@rue_oh !!!"
+msgstr "@rue_oh !!!"
+
+msgid "@rue_oh You guys are... \\.\\.okay?"
+msgstr "@rue_oh Siz... \\.\\.iyi misiniz?"
+
+msgid "@cedric_sigh Yup!"
+msgstr "@cedric_sigh Evet!"
+
+msgid "@cedric_sigh2 When the factory started collapsing, I really thought we didn't have a chance..."
+msgstr "@cedric_sigh2 Fabrika çökmeye başlayınca işimiz bitti sandım..."
+
+msgid "@cedric3 ...Fortunately, the robot assembly rooms were built pretty tough."
+msgstr "@cedric3 ...neyse ki robot montaj odalarını sağlam yapmışlar."
+
+msgid "@cedric_hmm And... it actually did not take me long to bring Proto back."
+msgstr "@cedric_hmm Ayrıca... Proto'yu geri getirmem de o kadar uzun sürmedi."
+
+msgid "@cedric_smile ...all thanks to father's book!"
+msgstr "@cedric_smile ...babamın kitabı sayesinde!"
+
+msgid "@proto1c [He had made my design documents to be compatible with the assembly machines there.]"
+msgstr "@proto1c [Tasarım belgelerimi oradaki montaj makinelerine uygun hazırlamıştı.]"
+
+msgid "@cedric_smile All I had to do was scan in the blueprints and reconfigure some machine settings!"
+msgstr "@cedric_smile Teknik çizimleri taratıp makinelerin ayarını değiştirmem yetti!"
+
+msgid "@proto1b [...Father really does think of everything.]"
+msgstr "@proto1b [...Babamız gerçekten de her şeyi düşünmüş.]"
+
+msgid "@rue_smile Haha, that he does."
+msgstr "@rue_smile Haha, gerçekten de öyle."
+
+msgid "@rue_sigh I'm... just glad everyone is ok."
+msgstr "@rue_sigh Herkes sağ salim ya... bana o yeter."
+
+msgid "@niko_eyeclosed2 Me too..."
+msgstr "@niko_eyeclosed2 Ben de..."
+
+msgid "@niko_speak Things were looking really hopeless back there, weren't they, \\p?"
+msgstr "@niko_speak Az önce her şey umutsuz görünüyordu, değil mi, \\p?"
+
+msgid "@niko But... now that everyone's here, maybe we can still... fix everything...?"
+msgstr "@niko Ama... artık herkes burada. Belki hâlâ... her şeyi düzeltebiliriz...?"
+
+msgid "@proto2b [Or at least, you know, whatever's left.]"
+msgstr "@proto2b [Ya da en azından, ne kaldıysa artık.]"
+
+msgid "@cedric_smile Either way, we'll do everything we can to help you get there."
+msgstr "@cedric_smile Her hâlükârda, oraya varman için elimizden geleni yapacağız."
+
+msgid "@rue_smile Niko, will you lead us back to the room?"
+msgstr "@rue_smile Niko, bizi odaya geri götürür müsün?"
+
+msgid "@Niko Mhm.\\>\\n\\@niko_eyeclosed Let's do this."
+msgstr "@Niko Hı hı.\\>\\n\\@niko_eyeclosed Hadi yapalım."
+
+msgid "@niko The screen is off."
+msgstr "@niko Ekran kapalı."
+

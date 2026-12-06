@@ -1,0 +1,87 @@
+msgid "@niko_speak Wow...."
+msgstr "@niko_speak Vay be...."
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko I've... actually never been to a big city before!"
+msgstr "@niko Aslında... daha önce hiç büyük bir şehre gitmemiştim!"
+
+msgid "@niko All these lights... all these people..."
+msgstr "@niko Bütün bu ışıklar... bütün bu insanlar..."
+
+msgid "@niko I guess most of this world's population lives here..."
+msgstr "@niko Galiba bu dünyadaki insanların çoğu burada yaşıyor..."
+
+msgid "@niko It's very different from my village."
+msgstr "@niko Benim köyümden çok farklı."
+
+msgid "@niko_speak The village is very small, and surrounded by huge fields!"
+msgstr "@niko_speak Bizim köy küçücük, dört yanı kocaman tarlalarla çevrili!"
+
+msgid "@niko You saw a bit of that in one of my dreams from a while ago..."
+msgstr "@niko Bir süre önceki rüyalarımdan birinde birazını görmüştün..."
+
+msgid "@niko_speak The tallest buildings in our village are only two stories tall!"
+msgstr "@niko_speak Köydeki en yüksek binalar bile iki katlı!"
+
+msgid "@niko_speak What about you, \\p?"
+msgstr "@niko_speak Peki ya sen, \\p?"
+
+msgid "@niko Where do you live?"
+msgstr "@niko Sen nerede yaşıyorsun?"
+
+msgid "[\"A city\", \"A village\", \"Someplace else\"]"
+msgstr "[\"Şehirde\", \"Köyde\", \"Başka bir yerde\"]"
+
+msgid "@niko_speak A city? Like this?"
+msgstr "@niko_speak Şehirde mi? Bunun gibi mi?"
+
+msgid "@niko Wow...."
+msgstr "@niko Vay...."
+
+msgid "@niko_eyeclosed I can't imagine living in a city..."
+msgstr "@niko_eyeclosed Şehirde yaşamayı hayal bile edemiyorum..."
+
+msgid "@niko_speak Must be exciting!"
+msgstr "@niko_speak Çok heyecanlı olmalı!"
+
+msgid "@niko_eyeclosed ...And... kinda scary..."
+msgstr "@niko_eyeclosed ...Ve... biraz da korkunç..."
+
+msgid "@niko The view is nice, though!"
+msgstr "@niko Ama manzara harika!"
+
+msgid "@niko A village?"
+msgstr "@niko Köyde mi?"
+
+msgid "@niko_speak Just like me!"
+msgstr "@niko_speak Tıpkı benim gibi!"
+
+msgid "@niko Can you imagine living in a city like this?"
+msgstr "@niko Böyle bir şehirde yaşadığını hayal edebiliyor musun?"
+
+msgid "@niko_eyeclosed I can't..."
+msgstr "@niko_eyeclosed Ben hayal bile edemiyorum..."
+
+msgid "@niko_eyeclosed ...It's... kinda scary...."
+msgstr "@niko_eyeclosed ...Biraz... korkutucu...."
+
+msgid "@niko_speak But also really cool!"
+msgstr "@niko_speak Ama çok havalı!"
+
+msgid "@niko_speak Something that isn't a city or village?"
+msgstr "@niko_speak Şehir de köy de olmayan bir yer mi?"
+
+msgid "@niko ...."
+msgstr "@niko ...."
+
+msgid "@niko_speak Like a ship?"
+msgstr "@niko_speak Bir gemi gibi mi?"
+
+msgid "@niko_eyeclosed ...Well, maybe not a ship..."
+msgstr "@niko_eyeclosed ...Yani, belki bir gemi değildir ama..."
+
+msgid "@niko Can you imagine living in a city like this, though?"
+msgstr "@niko Böyle bir şehirde yaşadığını hayal edebiliyor musun?"
+

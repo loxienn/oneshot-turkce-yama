@@ -1,0 +1,24 @@
+msgid "@niko A bunch of words are on the screen."
+msgstr "@niko Ekranda bir sürü kelime var."
+
+msgid "@niko_eyeclosed I don't understand any of it..."
+msgstr "@niko_eyeclosed Hiçbirini anlamıyorum..."
+
+msgid "The luminescence index of liquid red phosphor decreased by a factor of 3.57% this past week."
+msgstr "Sıvı kırmızı fosforun ışıldama endeksi geçen hafta %3,57 düştü."
+
+msgid "Alarming, to say the least... that's the sharpest decline I've seen, and the number is only increasing."
+msgstr "Hafife alınacak bir şey değil... Gördüğüm en sert düşüş bu, kayıp da büyüyor."
+
+msgid "We will have to further concentrate the phosphor now, for it to be of any use."
+msgstr "İşe yaraması için fosforu daha da yoğunlaştırmamız gerek."
+
+msgid "It's hard to believe, but there's a good chance this city could run out of light in as little as six months."
+msgstr "İnanması zor ama şehir altı ay gibi kısa bir sürede ışıksız kalabilir."
+
+msgid "...What are we going to do?"
+msgstr "...Ne yapacağız?"
+
+msgid "If the city runs out of light, well...\\>\\nI don't want to think about what happens then."
+msgstr "Eğer şehrin ışığı sönerse...\\>\\nO zaman ne olacağını düşünmek bile istemiyorum."
+

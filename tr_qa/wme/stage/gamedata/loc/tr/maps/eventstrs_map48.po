@@ -1,0 +1,504 @@
+msgid "@niko The elevator's button panel."
+msgstr "@niko Asansörün düğme paneli."
+
+msgid "@niko_what Huh, there aren't any buttons..."
+msgstr "@niko_what Aa, burada düğme yok..."
+
+msgid "@plight_why Yuuup, that's a problem."
+msgstr "@plight_why Eveet, sıkıntı o zaten."
+
+msgid "@plight_2b There's usually a big button here that says \"GROUND\" on it."
+msgstr "@plight_2b Burada normalde üzerinde \"ZEMİN\" yazan kocaman bir düğme olur."
+
+msgid "@plight_2b Y'know, cuz it takes you to the ground area."
+msgstr "@plight_2b Hani, zemin kata indiriyor ya."
+
+msgid "@plight_wtf But now it's been ripped out? Or something?"
+msgstr "@plight_wtf Biri sökmüş mü ne?"
+
+msgid "@plight_2 I tried looking everywhere for it, to no avail."
+msgstr "@plight_2 Her yeri aradım ama bulamadım."
+
+msgid "@plight_worry M...maybe it exploded..."
+msgstr "@plight_worry B-belki de patlamıştır..."
+
+msgid "@niko_speak Do you think we'll have to make a new one?"
+msgstr "@niko_speak Sence yenisini yapmamız gerekecek mi?"
+
+msgid "@plight_worry ...what?"
+msgstr "@plight_worry ...Ne?"
+
+msgid "@plight_worry How?"
+msgstr "@plight_worry Nasıl?"
+
+msgid "@niko We'll figure it out!"
+msgstr "@niko Biz bunu halledeceğiz!"
+
+msgid "@niko That man said something about magnets, but I don't see a way to fit these in the panel by themselves."
+msgstr "@niko Adam mıknatıstan bahsetti ama bunlar tek başına panele takılacak gibi durmuyor."
+
+msgid "@niko The button fits snugly in the slot, but..."
+msgstr "@niko Düğme yuvaya tam oturdu ama..."
+
+msgid "@niko I'm not sure how to \"connect\" it."
+msgstr "@niko Nasıl \"bağlayacağımı\" bilmiyorum."
+
+msgid "@plight Hmm..."
+msgstr "@plight Hm..."
+
+msgid "@plight All I know is that the button works by some kind of magnetic technology."
+msgstr "@plight Bildiğim tek şey, düğmenin bir çeşit manyetik düzenekle çalıştığı."
+
+msgid "@plight_why ...Don't ask me how magnets work, though. I didn't even finish high school..."
+msgstr "@plight_why ...Ama mıknatıs nasıl çalışır, bana sorma. Liseyi bile bitirmedim..."
+
+msgid "@niko_speak Alright, let's hope this works!"
+msgstr "@niko_speak Tamam, bakalım işe yarayacak mı!"
+
+msgid "@niko The button fits snugly, and..."
+msgstr "@niko Düğme tam oturuyor, bir de..."
+
+msgid "@niko_speak I think I hear the machine powering on!"
+msgstr "@niko_speak Makinenin çalışmaya başladığını duyuyorum galiba!"
+
+msgid "@niko_what ..."
+msgstr "@niko_what ..."
+
+msgid "@niko_what The button completely fell apart!"
+msgstr "@niko_what Düğme tamamen parçalandı!"
+
+msgid "@plight_2b Hey, you tried."
+msgstr "@plight_2b Olsun, denedin ya."
+
+msgid "@niko Let's hope this works..."
+msgstr "@niko Umarım bu işe yarar..."
+
+msgid "[REACTIVATING ELEVATOR SERVICES.\\|.\\|.]"
+msgstr "[ASANSÖR HİZMETLERİ YENİDEN ETKİNLEŞTİRİLİYOR.\\|.\\|.]"
+
+msgid "[PLEASE INPUT SECURITY CODE TO CONTINUE]"
+msgstr "[DEVAM ETMEK İÇİN GÜVENLİK KODUNU GİRİN]"
+
+msgid "@plight_shock ...What?"
+msgstr "@plight_shock ...Ne?"
+
+msgid "@plight_wtf That's... never happened before."
+msgstr "@plight_wtf Bu... daha önce hiç olmamıştı."
+
+msgid "@niko_speak The... squares?"
+msgstr "@niko_speak ...Kareler mi?"
+
+msgid "@plight_worry Huh?"
+msgstr "@plight_worry Heh?"
+
+msgid "@niko_speak You saw them, right?"
+msgstr "@niko_speak Onları gördün, değil mi?"
+
+msgid "@niko They were on the door, and..."
+msgstr "@niko Kapının üstündeydiler, bir de..."
+
+msgid "@plight_2b Oh, nah. The square stuff happens all the time."
+msgstr "@plight_2b Yok, ondan değil. Kareler hep oluyor zaten."
+
+msgid "@plight I meant the whole \"security code\" thing."
+msgstr "@plight Şu \"güvenlik kodu\" işini diyorum."
+
+msgid "@plight But then again, the elevator hasn't been this broken before..."
+msgstr "@plight Gerçi asansör daha önce hiç bu kadar bozulmamıştı..."
+
+msgid "@niko Hmmm...."
+msgstr "@niko Hımmm...."
+
+msgid "@niko_speak I guess we should go look for a code, \\p..."
+msgstr "@niko_speak Gidip bir kod aramalıyız galiba, \\p..."
+
+msgid "@niko_eyeclosed That's not gonna work..."
+msgstr "@niko_eyeclosed Bu işe yaramayacak..."
+
+msgid "@niko Hmmm..."
+msgstr "@niko Hımm..."
+
+msgid "@niko_speak If it's been ripped out, how come there aren't any broken wires inside the empty slot?"
+msgstr "@niko_speak Eğer düğme sökülmüşse burada nasıl hiç kopuk kablo yok?"
+
+msgid "@plight Well, I'm no engineer, but...."
+msgstr "@plight Şey, pek mühendis sayılmam ama...."
+
+msgid "@plight_2b It's powered by some kind of magnetic technology, I know this much."
+msgstr "@plight_2b Bir tür manyetik düzenekle çalışıyor. Bildiğim bu."
+
+msgid "[PLEASE INPUT SECURITY CODE TO CONTINUE.]"
+msgstr "[DEVAM ETMEK İÇİN GÜVENLİK KODUNU GİRİN.]"
+
+msgid "@plight_shock What!"
+msgstr "@plight_shock Ne!"
+
+msgid "@plight_shock It works!"
+msgstr "@plight_shock Çalışıyor!"
+
+msgid "@plight_shock I don't know what you did, but it actually works!"
+msgstr "@plight_shock Ne yaptığın hakkında hiçbir fikrim yok, ama işe yaradı!"
+
+msgid "@plight_worry ..."
+msgstr "@plight_worry ..."
+
+msgid "@plight Good job, kid."
+msgstr "@plight İyi iş çıkardın, ufaklık."
+
+msgid "@plight You're a genius, you know that?"
+msgstr "@plight Biliyor musun, sen bir dâhisin!"
+
+msgid "@niko_speak Well, I had help from \\p too!"
+msgstr "@niko_speak Şey, bir de bana yardım eden biri vardı: \\p!"
+
+msgid "@plight_worry ...Oh, right."
+msgstr "@plight_worry ...Ah, doğru."
+
+msgid "@plight_worry The whole messiah business."
+msgstr "@plight_worry Şu Mesih olma meselesi."
+
+msgid "@plight ...Anyway, ready to go? I'll be up ahead."
+msgstr "@plight ...Neyse, hazır mısın? İleride bekliyorum."
+
+msgid "[\\c[1]ACCESS DENIED.\\c[0]]"
+msgstr "[\\c[1]ERİŞİM REDDEDİLDİ.\\c[0]]"
+
+msgid "@niko_speak The button works!"
+msgstr "@niko_speak Düğme çalışıyor!"
+
+msgid "@plight_worry Hey, where are you going?"
+msgstr "@plight_worry Hey, nereye gidiyorsun?"
+
+msgid "@plight_unknown Come ooonnnnnnn!"
+msgstr "@plight_unknown Hadiiiiiiii!"
+
+msgid "@plight_unknown Come ooonnnnnnnnnnnnnnnnnnnnnnnnnnnn!!!!!"
+msgstr "@plight_unknown Hadiiiiiiiiiiiiiiiiiiiiiiiiiiii!!!!!"
+
+msgid "@plight_unknown Work already!!!"
+msgstr "@plight_unknown Çalış artık!!!"
+
+msgid "@niko_speak Huh?"
+msgstr "@niko_speak Ha?"
+
+msgid "@niko What was that?"
+msgstr "@niko Bu da neydi?"
+
+msgid "@plight_unknown WHY. ISN'T. THIS. WORKING??!?"
+msgstr "@plight_unknown BU. ŞEY. NEDEN. ÇALIŞMIYOR??!?"
+
+msgid "@niko_speak ...I..."
+msgstr "@niko_speak ...Ben..."
+
+msgid "@niko_speak ....think someone might need help."
+msgstr "@niko_speak ....Birinin yardıma ihtiyacı var galiba."
+
+msgid "PATH CLOSED"
+msgstr "YOL KAPALI"
+
+msgid "TO: OFFICE"
+msgstr "OFİSE"
+
+msgid "@plight Come oonnn..."
+msgstr "@plight Hadiiiii..."
+
+msgid "@plight Come oonnnnnnn!"
+msgstr "@plight Hadiiiiiiii!"
+
+msgid "@plight I'm too busy for this!"
+msgstr "@plight Bununla uğraşacak vaktim yok!"
+
+msgid "@niko ...Uh"
+msgstr "@niko ...Şey."
+
+msgid "@niko_speak ....Excuse me..."
+msgstr "@niko_speak ....Affedersiniz..."
+
+msgid "@plight_shock Woah!"
+msgstr "@plight_shock Hop!"
+
+msgid "@plight ...you're... you!"
+msgstr "@plight ...Sen... sensin!"
+
+msgid "@plight_worry (Ah geez, I didn't think I was gonna run into...)"
+msgstr "@plight_worry (Eyvah, karşılaşacağımız hiç aklıma gelmemişti...)"
+
+msgid "@plight_why (...this is embarrassing...)"
+msgstr "@plight_why (...Ne utanç verici...)"
+
+msgid "@plight_worry er......"
+msgstr "@plight_worry ee......"
+
+msgid "@plight Is there, uh, anything I can help you with?"
+msgstr "@plight Şey, bir yardıma ihtiyacın var mı?"
+
+msgid "@niko_speak Yes please!"
+msgstr "@niko_speak Evet lütfen!"
+
+msgid "@niko I would like to know how to get to the surface!"
+msgstr "@niko Yüzeye nasıl ineceğimi öğrenmek istiyorum!"
+
+msgid "@plight_2 ...yeeahh... I was afraid you were gonna say that..."
+msgstr "@plight_2 ...Eveet... Bundan korkuyordum işte..."
+
+msgid "@plight Right now, this elevator is the only way to access the surface. But..."
+msgstr "@plight Şu an yüzeye inmenin tek yolu bu asansör. Ama..."
+
+msgid "@plight ....yeah, just take a look at it."
+msgstr "@plight ....Evet, şuna bir bak."
+
+msgid "@niko I-It looks like an elevator..."
+msgstr "@niko B-bir asansöre benziyor..."
+
+msgid "@plight_2 Well, you're not wrong, but..."
+msgstr "@plight_2 Doğru diyorsun ama..."
+
+msgid "@plight_why Go look at the button panel."
+msgstr "@plight_why Düğme paneline bir bak."
+
+msgid "@plight_2 I am not the button panel."
+msgstr "@plight_2 Ben düğme paneli değilim."
+
+msgid "@plight_shock Whoa! How did you make this?"
+msgstr "@plight_shock Vay! Bunu nasıl yaptın?"
+
+msgid "@niko_speak Out of a coffee can!"
+msgstr "@niko_speak Bir kahve kutusundan!"
+
+msgid "@plight_worry ...Coffee comes from cans?"
+msgstr "@plight_worry ...Kahve teneke kutuda mı satılır?"
+
+msgid "@plight_worry ......."
+msgstr "@plight_worry ......."
+
+msgid "@plight_2 ...Uh, go see if it works!"
+msgstr "@plight_2 ...Ee, çalışıyor mu bir bak!"
+
+msgid "@plight_shock Oh nice, are those magnets?"
+msgstr "@plight_shock Aa, güzel! Bunlar mıknatıs mı?"
+
+msgid "@plight_2b Looks like they're a bit loose, but...."
+msgstr "@plight_2b Biraz gevşek görünüyorlar, ama...."
+
+msgid "@plight_2 ...Ah well, go see if it works!"
+msgstr "@plight_2 ...Neyse, çalışıyor mu bir bak!"
+
+msgid "@plight_shock Oh wow, that sure is a lotta tape...."
+msgstr "@plight_shock Vay, ne çok bant kullanmışsın...."
+
+msgid "@plight But better safe than sorry, right?"
+msgstr "@plight Ama işi sağlama almak iyidir, değil mi?"
+
+msgid "@plight You don't want it to break on ya."
+msgstr "@plight Durduk yere bozulmasın sonra."
+
+msgid "@plight_why It was worth a shot, yeah."
+msgstr "@plight_why Evet, denemeye değerdi."
+
+msgid "@plight_why I'm losing so much time...\\nI'm not even timing it anymore..."
+msgstr "@plight_why Çok vakit kaybediyorum...\\nNe kadar geçti, saymayı bile bıraktım..."
+
+msgid "@plight_why I'm losing so much time...\\nProbably \\v[22] minutes of work already."
+msgstr "@plight_why Çok vakit kaybediyorum...\\n\\v[22] dakikadır uğraşıyorumdur artık."
+
+msgid "@plight_why I'm losing so much time..."
+msgstr "@plight_why Çok fazla zaman kaybediyorum..."
+
+msgid "@plight_why I hate this...."
+msgstr "@plight_why Bundan nefret ediyorum...."
+
+msgid "@plight Do you think you'll be able to make that button?"
+msgstr "@plight O düğmeyi yapabilir misin sence?"
+
+msgid "@plight_2 Well, no pressure, kid."
+msgstr "@plight_2 Telaşlanma, ufaklık. Zorunda değilsin."
+
+msgid "@plight_2b I'll just... stick with my original plan for now..."
+msgstr "@plight_2b Şimdilik... ilk planıma devam ederim..."
+
+msgid "@plight_2b Time to kick the door again."
+msgstr "@plight_2b Kapıyı tekrar tekmeleme zamanı."
+
+msgid "@plight_why My foot hurts..."
+msgstr "@plight_why Ayağım acıyor..."
+
+msgid "@plight 6, 3, 0, 1, 4..."
+msgstr "@plight 6, 3, 0, 1, 4..."
+
+msgid "@plight Guess I did it.\\> \\@plight_worry Somehow."
+msgstr "@plight Başardım galiba.\\> \\@plight_worry Nasıl olduysa."
+
+msgid "@niko_speak Did"
+msgstr "@niko_speak Sen"
+
+msgid "@niko_what Did you really try all the codes...\\> \\@niko_what2 starting from 0..."
+msgstr "@niko_what Gerçekten bütün kodları denedin mi...\\> \\@niko_what2 0'dan başlayarak..."
+
+msgid "@plight_smile Eh, it paid off."
+msgstr "@plight_smile Eh, işe yaradı."
+
+msgid "@niko_wtf Still!"
+msgstr "@niko_wtf Olsun!"
+
+msgid "@niko6 Now I feel kinda bad for telling him to help, \\p..."
+msgstr "@niko6 Şimdi ondan yardım istediğime üzüldüm biraz, \\p..."
+
+msgid "@niko_eyeclosed I didn't think he was gonna actually..."
+msgstr "@niko_eyeclosed Gerçekten kalkıp da..."
+
+msgid "@plight_smile Nah don't worry about it, just glad I could help."
+msgstr "@plight_smile Yok, takma kafana. Yardım edebildiysem ne mutlu."
+
+msgid "@niko_speak Thank... thank you!"
+msgstr "@niko_speak Te... teşekkür ederim!"
+
+msgid "@plight Yup.\\>\\nAnyway... you ready to go? I'll be up ahead."
+msgstr "@plight Evet.\\>\\nNeyse... gitmeye hazır mısın? Ben ileride olacağım."
+
+msgid "@plight \\v[26], \\v[27], \\v[28], \\v[29], \\v[30]..."
+msgstr "@plight \\v[26], \\v[27], \\v[28], \\v[29], \\v[30]..."
+
+msgid "[PLEASE MAKE HIM STOP.]"
+msgstr "[LÜTFEN ONU DURDURUN.]"
+
+msgid "@niko Hi."
+msgstr "@niko Selam."
+
+msgid "@plight Hi."
+msgstr "@plight Selam."
+
+msgid "@plight ...Can I help with anything?"
+msgstr "@plight ...Bir şeye yardım edeyim mi?"
+
+msgid "@plight Anything at all?"
+msgstr "@plight Hiç mi bir şey yok?"
+
+msgid "@plight_worry Being so unproductive for so long... It's really getting to me..."
+msgstr "@plight_worry Ne zamandır elimden hiçbir iş çıkmıyor... İyice bunaldım..."
+
+msgid "@niko I think \\p and I got it handled!"
+msgstr "@niko \\p ile hallettik galiba!"
+
+msgid "@niko What do you think, \\p?"
+msgstr "@niko Ne düşünüyorsun, \\p?"
+
+msgid "[\"Tell him to use random codes\", \"Tell him to stand there\"]"
+msgstr "[\"Rastgele kod denemesini söyle\", \"Olduğu yerde kalmasını söyle\"]"
+
+msgid "@niko Maybe you can just try out some numbers until you get it..."
+msgstr "@niko Belki tutana kadar birkaç sayı deneyebilirsin..."
+
+msgid "@niko_speak I mean, \\p and I did it before!"
+msgstr "@niko_speak Bunu \\p ile daha önce yapmıştık!"
+
+msgid "@niko_eyeclosed Took us a while, but..."
+msgstr "@niko_eyeclosed Biraz zaman almıştı ama..."
+
+msgid "@plight_worry ....seriously?"
+msgstr "@plight_worry ....Cidden mi?"
+
+msgid "@plight Alright, I suppose that's better than doing nothing."
+msgstr "@plight Pekâlâ, sanırım bu hiçbir şey yapmamaktan daha iyidir."
+
+msgid "@plight Let's see... 0, 0, 0, 0, 0..."
+msgstr "@plight Bakalım... 0, 0, 0, 0, 0..."
+
+msgid "@plight_why Yep, gonna be here for a while. 0, 0, 0, 0, 1....."
+msgstr "@plight_why Peki, bir süre burada olacağım. 0, 0, 0, 0, 1....."
+
+msgid "[\\c[1]ACCESS DENIED.\\c[0]\\| ...YOU AREN'T SERIOUSLY DOING THIS, ARE YOU?]"
+msgstr "[\\c[1]ERİŞİM REDDEDİLDİ.\\c[0]\\| ...BUNU CİDDEN DENEMİYORSUN, DEĞİL Mİ?]"
+
+msgid "@niko Maybe you can just take it easy for a while?"
+msgstr "@niko Belki biraz dinlensen iyi olur?"
+
+msgid "@plight_why Hooray..."
+msgstr "@plight_why Yaşasın..."
+
+msgid "@plight_why My least favorite thing to do..."
+msgstr "@plight_why Yapmayı en az sevdiğim şey..."
+
+msgid "TO: CAFE"
+msgstr "KAFEYE"
+
+msgid "[NO TRESPASSING!]"
+msgstr "[İZİNSİZ GİRMEYİN!]"
+
+msgid "@niko Oh...excuse me!"
+msgstr "@niko Ah... affedersin!"
+
+msgid "TO: APARTMENTS"
+msgstr "APARTMANLARA"
+
+msgid "TO:\\nOFFICE BUILDING AND\\nCAFE"
+msgstr "GİDİŞ:\\nOFİS BİNASI VE\\nKAFE"
+
+msgid "@niko It's an elevator."
+msgstr "@niko Bu bir asansör."
+
+msgid "@Niko It's an elevator."
+msgstr "@Niko Bir asansör."
+
+msgid "@niko_eyeclosed Apparently broken?"
+msgstr "@niko_eyeclosed Görünüşe göre bozuk?"
+
+msgid "@niko_speak Let's fix the elevator!"
+msgstr "@niko_speak Hadi asansörü tamir edelim!"
+
+msgid "@niko_speak It needs a code."
+msgstr "@niko_speak Kod gerekiyor."
+
+msgid "@niko_yawn *yawn* ..."
+msgstr "@niko_yawn *esner* ..."
+
+msgid "@niko I'm having trouble staying awake, \\p.\\>\\nWe should find a place for me to take a nap..."
+msgstr "@niko Gözümü açık tutamıyorum, \\p.\\>\\nKestirecek bir yer bulsak iyi olur..."
+
+msgid "@niko_speak Oh! Thank you for holding the elevator door open for me, mister!"
+msgstr "@niko_speak Aa! Asansörün kapısını tuttuğunuz için sağ olun!"
+
+msgid "@plight No prob, hop in."
+msgstr "@plight Tabii, atla."
+
+msgid "@plight Oh hey, welcome back..."
+msgstr "@plight Aa, hoş geldin yine..."
+
+msgid "@plight_worry That... sure took you a while, huh..."
+msgstr "@plight_worry Epey... sürdü, ha?"
+
+msgid "@niko2 Oh, shoot! You've been waiting this whole time?"
+msgstr "@niko2 Eyvah! Bunca zamandır bekliyor muydun?"
+
+msgid "@niko And... holding the door open?"
+msgstr "@niko Bir de... kapıyı açık mı tutuyordun?"
+
+msgid "@plight_worry Well I uh...\\.\\. didn't want to be rude..."
+msgstr "@plight_worry Şey...\\.\\. kabalık etmek istemedim..."
+
+msgid "@niko_eyeclosed I'm sorry, I should've told you to go on ahead..."
+msgstr "@niko_eyeclosed Üzgünüm, önden gitmeni söylemeliydim..."
+
+msgid "@plight Eh, don't worry about it."
+msgstr "@plight Eh, boş ver."
+
+msgid "@niko I'll need to push the button to open the doors."
+msgstr "@niko Kapıları açmak için düğmeye basmam gerekecek."
+
+msgid "[HELLO.]"
+msgstr "[MERHABA.]"
+
+msgid "[THIS AREA IS UNAUTHORIZED FOR DEMO.]"
+msgstr "[BU ALAN DENEME SÜRÜMÜNDE KAPALI.]"
+
+msgid "[SORRY ABOUT THE INCONVENIENCE.]"
+msgstr "[RAHATSIZLIK İÇİN ÖZÜR DİLERİM.]"
+
+msgid "@niko ...Demo?"
+msgstr "@niko ...Deneme sürümü?"
+
+msgid "[I CANNOT LET YOU THROUGH.]"
+msgstr "[SİZE İZİN VEREMEM.]"
+
+msgid "@niko_eyeclosed Oh well..."
+msgstr "@niko_eyeclosed Neyse..."
+

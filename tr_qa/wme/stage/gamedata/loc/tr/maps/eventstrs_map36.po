@@ -1,0 +1,39 @@
+msgid "@niko The fireflies light up this room."
+msgstr "@niko Ateş böcekleri bu odayı aydınlatıyor."
+
+msgid "Can you see \\p, too?"
+msgstr "Peki, \\p sana da görünüyor mu?"
+
+msgid "@niko_speak Nope! \\@niko I can only hear their voice in my head."
+msgstr "@niko_speak Hayır! \\@niko Sadece sesini duyuyorum. Kafamın içinde."
+
+msgid "@alula_gasp That's still really cool!"
+msgstr "@alula_gasp Yine de çok havalı!"
+
+msgid "Daddy says the world is very sick.\\nBut \\p can make it better again!"
+msgstr "Babam dünyanın çok hasta olduğunu söylüyor.\\nAma \\p onu iyileştirebilir!"
+
+msgid "...Are you \\p?"
+msgstr "...Yoksa \\p sen misin?"
+
+msgid "@niko Uh... not really.\\nI'm just the \"messiah\" they sent."
+msgstr "@niko Şey... pek sayılmaz.\\nBen sadece onun gönderdiği \"Mesih\"im."
+
+msgid "@niko_speak I can talk with \\p, though!"
+msgstr "@niko_speak Ama \\p ile konuşabiliyorum!"
+
+msgid "Wow!"
+msgstr "Vay be!"
+
+msgid "@alula_gasp Double wow!"
+msgstr "@alula_gasp İki kere vay be!"
+
+msgid "What's that like?"
+msgstr "Nasıl bir şey o?"
+
+msgid "@niko_speak Really cool!"
+msgstr "@niko_speak Çok havalı!"
+
+msgid "@niko Fish heads and tails."
+msgstr "@niko Balık başları ve kuyrukları."
+

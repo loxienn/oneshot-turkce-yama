@@ -1,0 +1,126 @@
+source	catalog	English
+events_map11.json	maps/eventstrs_map11.po	[I'M ALSO GONNA FOLLOW YOU]
+events_map11.json	maps/eventstrs_map11.po	@niko cool
+events_map11.json	maps/eventstrs_map11.po	[BEEP]
+events_map11.json	maps/eventstrs_map11.po	@niko greetings
+events_map11.json	maps/eventstrs_map11.po	[HI I LIKE CATS.]
+events_map11.json	maps/eventstrs_map11.po	@prophet [I Will Now Provide You With Vital Information!]
+events_map11.json	maps/eventstrs_map11.po	$If you notice a decline in the charge cycle within the warranty period, please contact the manufacturer.
+events_map11.json	maps/eventstrs_map11.po	@desktop You're already too late.\nNot much of the world\nremains.
+events_map11.json	maps/eventstrs_map11.po	@ed [The \c[2]Document\c[0] has found a place it belongs outside the game.]
+events_map11.json	maps/eventstrs_map11.po	@credits Special Thanks\n\lRedoplus \rAlmond-Goddess\n\lSaniblues \rFelixTheJudge\n
+events_map11.json	maps/eventstrs_map11.po	@credits \lNoxid \rAlbatrosssoup\n\lSauraen \rStanhoff\n\lKalkie \rKitsiinabox
+events_map11.json	maps/eventstrs_map11.po	[CUTSCENE EXAMPLE]
+events_map11.json	maps/eventstrs_map11.po	[NIKO IS CURRENTLY TALKING TO AN NPC.]
+events_map11.json	maps/eventstrs_map11.po	[WILL THE ROBOTS STILL FOLLOW NIKO I WONDER]
+events_map11.json	maps/eventstrs_map11.po	[I'M TALKING A LOT!]
+events_map11.json	maps/eventstrs_map11.po	@niko meow
+events_map11.json	maps/eventstrs_map11.po	[BEEP BOOP MORE DIALOG]
+events_map11.json	maps/eventstrs_map11.po	@niko I see
+events_map11.json	maps/eventstrs_map11.po	PHOTOGENIC LOCATIONS
+events_map11.json	maps/eventstrs_map11.po	"[""Maize"", ""Cafe"", ""Glenbot"", ""more""]"
+events_map11.json	maps/eventstrs_map11.po	MORE LOCATIONS
+events_map11.json	maps/eventstrs_map11.po	"[""Fish"", ""Trader"", ""Dorms""]"
+events_map11.json	maps/eventstrs_map11.po	$Dear Silver,
+events_map11.json	maps/eventstrs_map11.po	$I heard the news about the mine.
+events_map11.json	maps/eventstrs_map11.po	$I can't imagine what you're feeling.
+events_map11.json	maps/eventstrs_map11.po	$It's been two weeks.
+events_map11.json	maps/eventstrs_map11.po	$I know it must be hard, but you must leave soon too.
+events_map11.json	maps/eventstrs_map11.po	$It's only a matter of time before the rowbots are recalled.
+events_map11.json	maps/eventstrs_map11.po	$At least let me know you got my message, okay?
+events_map11.json	maps/eventstrs_map11.po	$ -Kip
+events_map11.json	maps/eventstrs_map11.po	@calamus This \. is an . pause
+events_map11.json	maps/eventstrs_map11.po	@calamus This \.\. is 2 . pauses, stacked
+events_map11.json	maps/eventstrs_map11.po	@calamus This \.\.\.\. is 4 . pauses, stacked
+events_map11.json	maps/eventstrs_map11.po	@calamus This \| is an | pause, it's about 4 . pauses long
+events_map11.json	maps/eventstrs_map11.po	@calamus This\nis a n line break
+events_map11.json	maps/eventstrs_map11.po	@calamus This  is a line break without n
+events_map11.json	maps/eventstrs_map11.po	@calamus This \> is a > function, \> it waits for player input
+events_map11.json	maps/eventstrs_map11.po	@calamus This \@calamus_smile is a @ function, it changes my face!
+events_map11.json	maps/eventstrs_map11.po	@calamus_smile This \>\@calamus is a @ function used along with >,  \>\@calamus_smile it changes my face mid- sentence
+events_map11.json	maps/eventstrs_map11.po	A handy guide to text colors!\n\c[4]blue\c[0], \c[2]green\c[0], \c[1]red\c[0] and \c[3]yellow\c[0]
+events_map11.json	maps/eventstrs_map11.po	"[""soup"", ""peas""]"
+events_map11.json	maps/eventstrs_map11.po	jinglejangle text text text more text
+events_map11.json	maps/eventstrs_map11.po	WOOOOO
+events_map11.json	maps/eventstrs_map11.po	English
+events_map11.json	maps/eventstrs_map11.po	"[""Yes"", ""No"", ""Maybe""]"
+events_map11.json	maps/eventstrs_map11.po	"[""START"", ""FINISH"", ""IMAGE A"", ""IMAGE B""]"
+events_map11.json	maps/eventstrs_map11.po	photos
+events_map11.json	maps/eventstrs_map11.po	postgame on
+events_map11.json	maps/eventstrs_map11.po	postgame off
+events_map11.json	maps/eventstrs_map11.po	@plight oneshot minus garfield
+events_map11.json	maps/eventstrs_map11.po	"[""Start house"", ""red sky"", ""red ground"", ""more""]"
+events_map11.json	maps/eventstrs_map11.po	"[""green"", ""blue"", ""cancel""]"
+events_map11.json	maps/eventstrs_map11.po	"[""SET"", ""RESET""]"
+events_map11.json	maps/eventstrs_map11.po	@plight_worry *internal screaming*
+events_map11.json	maps/eventstrs_map11.po	@niko_speak *external screaming*
+events_map11.json	maps/eventstrs_map11.po	"[""Yes"", ""No"", ""maybe"", ""so""]"
+events_map11.json	maps/eventstrs_map11.po	The savior is gone. All hope for the world is lost.
+events_map11.json	maps/eventstrs_map11.po	@niko Okay, here we go.
+events_map11.json	maps/eventstrs_map11.po	doc written
+events_map11.json	maps/eventstrs_map11.po	Go to the finale?
+events_map11.json	maps/eventstrs_map11.po	"[""Yes"", ""No""]"
+events_map11.json	maps/eventstrs_map11.po	"[""Niko"", ""Set journal 1"", ""Set journal 2"", ""close journal""]"
+events_map11.json	maps/eventstrs_map11.po	Hello Penguin
+events_map11.json	maps/eventstrs_map11.po	$this is a paragraph
+events_map11.json	maps/eventstrs_map11.po	$here's another paragraph
+events_map11.json	maps/eventstrs_map11.po	$new page
+events_map11.json	maps/eventstrs_map11.po	[I'M GONNA FOLLOW YOU NOW.]
+events_map11.json	maps/eventstrs_map11.po	@niko K
+events_map11.json	maps/eventstrs_map11.po	[STILL FOLLOWING]
+events_map11.json	maps/eventstrs_map11.po	[BOOP]
+events_map11.json	maps/eventstrs_map11.po	@niko Hello
+events_map243.json	maps/eventstrs_map243.po	 
+events_map244.json	maps/eventstrs_map244.po	[WATER SAMPLE COLLECTION IN PROGRESS...]
+events_map244.json	maps/eventstrs_map244.po	@niko_speak Oh no!\>\nThe bridge is out!
+events_map244.json	maps/eventstrs_map244.po	@niko There sure are a lot of vines growing around here now though...
+events_map248.json	maps/eventstrs_map248.po	@niko It's not safe to use this minecart anymore, \p.
+events_map248.json	maps/eventstrs_map248.po	@niko Some sort of small machine.
+events_map248.json	maps/eventstrs_map248.po	@niko I wonder what it does?
+events_map248.json	maps/eventstrs_map248.po	@niko_speak I can feel my hair standing up a little...
+events_map248.json	maps/eventstrs_map248.po	@niko It's a power cell...\nI think.
+events_map248.json	maps/eventstrs_map248.po	@niko_speak Oh!
+events_map248.json	maps/eventstrs_map248.po	"@niko_speak The word ""Prophetbot"" is written on the side."
+events_map248.json	maps/eventstrs_map248.po	@niko Didn't notice that earlier.
+events_map248.json	maps/eventstrs_map248.po	@silver [Let's go.]
+events_map248.json	maps/eventstrs_map248.po	@niko There are a lot of small, glowing shrimp swimming in the jar.
+events_map250.json	maps/eventstrs_map250.po	@niko3 The bridge is out...
+events_map250.json	maps/eventstrs_map250.po	@niko2 ...\>\nHe has no power...
+events_map250.json	maps/eventstrs_map250.po	@green_gatekeeper [Please do not approach.\>\nThis area is dangerous.]
+events_map250.json	maps/eventstrs_map250.po	@niko2 ...
+events_map250.json	maps/eventstrs_map250.po	@niko_eyeclosed The doorway is full of vines, \p...
+events_map252.json	maps/eventstrs_map252.po	@niko The elevator's button panel.
+events_map252.json	maps/eventstrs_map252.po	@plight_worry Hey, where are you going?
+events_map252.json	maps/eventstrs_map252.po	@plight_unknown Come ooonnnnnnn!
+events_map252.json	maps/eventstrs_map252.po	@plight_unknown Come ooonnnnnnnnnnnnnnnnnnnnnnnnnnnn!!!!!
+events_map252.json	maps/eventstrs_map252.po	@plight_unknown Work already!!!
+events_map252.json	maps/eventstrs_map252.po	@niko_speak Huh?
+events_map252.json	maps/eventstrs_map252.po	@niko Oh right... \@niko_eyeclosed The elevator guy.
+events_map252.json	maps/eventstrs_map252.po	@plight_unknown WHY. ISN'T. THIS. WORKING??!?
+events_map252.json	maps/eventstrs_map252.po	@niko_speak I think we should go talk to the guy first, \p...
+events_map252.json	maps/eventstrs_map252.po	PATH CLOSED
+events_map252.json	maps/eventstrs_map252.po	TO: OFFICE
+events_map252.json	maps/eventstrs_map252.po	TO: CAFE
+events_map252.json	maps/eventstrs_map252.po	[NO TRESPASSING!]
+events_map252.json	maps/eventstrs_map252.po	@niko Oh...excuse me!
+events_map252.json	maps/eventstrs_map252.po	TO: APARTMENTS
+events_map252.json	maps/eventstrs_map252.po	TO:\nOFFICE BUILDING AND\nCAFE
+events_map252.json	maps/eventstrs_map252.po	@niko It's an elevator.
+events_map252.json	maps/eventstrs_map252.po	@niko_speak Let's find another way down!
+events_map252.json	maps/eventstrs_map252.po	[HELLO.]
+events_map252.json	maps/eventstrs_map252.po	[THIS AREA IS UNAUTHORIZED FOR DEMO.]
+events_map252.json	maps/eventstrs_map252.po	[SORRY ABOUT THE INCONVENIENCE.]
+events_map252.json	maps/eventstrs_map252.po	@niko ...Demo?
+events_map252.json	maps/eventstrs_map252.po	[I CANNOT LET YOU THROUGH.]
+events_map256.json	maps/eventstrs_map256.po	@niko I can see a green glow in the distance.
+events_map256.json	maps/eventstrs_map256.po	@ed [The horizon glows a faint green.]
+events_map257.json	maps/eventstrs_map257.po	@kip I couldn't stop him...
+events_map257.json	maps/eventstrs_map257.po	@kip Sigh
+events_map257.json	maps/eventstrs_map257.po	@niko Hey
+events_map257.json	maps/eventstrs_map257.po	@kip Messiah?
+events_map257.json	maps/eventstrs_map257.po	@kip Oh... you came at an awful time
+events_map257.json	maps/eventstrs_map257.po	@kip come on, we have to get outta here.
+events_map257.json	maps/eventstrs_map257.po	@niko Where?
+events_map257.json	maps/eventstrs_map257.po	@kip Where everyone else is
+events_map96.json	maps/eventstrs_map96.po	THOU SHALT NOT PASS
+events_map96.json	maps/eventstrs_map96.po	@niko That sure is some books

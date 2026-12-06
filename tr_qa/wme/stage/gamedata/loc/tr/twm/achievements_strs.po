@@ -1,0 +1,90 @@
+msgid "CHAOTIC_EVIL:title=Chaotic Evil"
+msgstr "Kaotik Kötü"
+
+msgid "CHAOTIC_EVIL:description=\"Don't do that!\""
+msgstr "\"Sakın yapma!\""
+
+msgid "SHOCK:title=Shock"
+msgstr "Çarpıldım"
+
+msgid "SHOCK:description=Not fun."
+msgstr "Hiç eğlenceli değil."
+
+msgid "EXTREME_BARTERING:title=Extreme Bartering"
+msgstr "Sıkı Pazarlık"
+
+msgid "EXTREME_BARTERING:description=Exhausting all possibilities, are we?"
+msgstr "Bütün olasılıkları tüketiyoruz, öyle mi?"
+
+msgid "RAM_WHISPERER:title=Ram Whisperer"
+msgstr "Koçlara Fısıldayan"
+
+msgid "RAM_WHISPERER:description=Herd rams with ease."
+msgstr "Koçları kolayca güt."
+
+msgid "PANCAKES:title=Pancakes"
+msgstr "Krepler"
+
+msgid "PANCAKES:description=Favorite food."
+msgstr "En sevdiği yemek."
+
+msgid "WE_RIDE_AT_DAWN:title=We Ride at Dawn"
+msgstr "Şafakta Yola Çıkarız"
+
+msgid "WE_RIDE_AT_DAWN:description=Nyooooom"
+msgstr "Vıııın"
+
+msgid "SECRET:title=Secret"
+msgstr "Sır"
+
+msgid "SECRET:description=?????"
+msgstr "?????"
+
+msgid "BOOKWORM:title=Bookworm"
+msgstr "Kitap Kurdu"
+
+msgid "BOOKWORM:description=Read books in the library."
+msgstr "Kütüphanedeki kitapları oku."
+
+msgid "REBIRTH:title=Rebirth"
+msgstr "Yeniden Doğuş"
+
+msgid "REBIRTH:description=A sidequest."
+msgstr "Bir yan görev."
+
+msgid "ONESHOT:title=OneShot"
+msgstr "OneShot"
+
+msgid "ONESHOT:description=Back to its roots."
+msgstr "Köklerine dönüş."
+
+msgid "RETURN:title=Return"
+msgstr "Dönüş"
+
+msgid "RETURN:description=..."
+msgstr "..."
+
+msgid "WALLPAPER:title=Wallpaper Wizard"
+msgstr "Duvar Kâğıdı Ustası"
+
+msgid "WALLPAPER:description=Collect all wallpapers"
+msgstr "Tüm duvar kâğıtlarını topla"
+
+msgid "COLOR:title=Color Coordinator"
+msgstr "Renk Ustası"
+
+msgid "COLOR:description=Collect all themes"
+msgstr "Tüm temaları topla"
+
+msgid "FRIEND:title=Social Butterfly"
+msgstr "Sosyal Kelebek"
+
+msgid "FRIEND:description=Collect all friend entries"
+msgstr "Tüm arkadaş kayıtlarını topla"
+
+msgid "EVERYTHING:title=Thanks for Everything"
+msgstr "Her Şey İçin Teşekkürler"
+
+msgid "EVERYTHING:description=Collect all badges"
+msgstr "Tüm rozetleri topla"
+

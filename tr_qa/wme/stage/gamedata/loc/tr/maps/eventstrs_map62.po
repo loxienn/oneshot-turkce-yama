@@ -1,0 +1,84 @@
+msgid "@niko ...\\>\\n\\@niko_speak Sure is taking a while..."
+msgstr "@niko ...\\>\\n\\@niko_speak Epey uzun sürüyor..."
+
+msgid "@niko I guess this elevator leads to the top of the Tower, \\p..."
+msgstr "@niko Bu asansör Kule'nin tepesine çıkıyor galiba, \\p..."
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko_speak ...are you excited, \\p?\\>\\n\\@niko We're finally gonna save the world..."
+msgstr "@niko_speak ...Heyecanlı mısın, \\p?\\>\\n\\@niko Sonunda dünyayı kurtaracağız..."
+
+msgid "@niko_speak And I know it's for real this time, cuz you're here!"
+msgstr "@niko_speak Bu sefer gerçekten başaracağız, biliyorum. Çünkü sen buradasın!"
+
+msgid "@niko And then...\\>\\n\\@niko_speak ...I'll get to go home for real this time, too!"
+msgstr "@niko Sonra da...\\>\\n\\@niko_speak ...Bu sefer ben de gerçekten eve dönebileceğim!"
+
+msgid "@niko I can't wait to see everyone again..."
+msgstr "@niko Herkesi yeniden görmek için sabırsızlanıyorum..."
+
+msgid "@niko_speak Are you okay, \\p?\\>\\n\\@niko You seem a little quiet..."
+msgstr "@niko_speak İyi misin, \\p?\\>\\n\\@niko Biraz sessizsin..."
+
+msgid "[\"Niko.\", \"...\"]"
+msgstr "[\"Niko.\", \"...\"]"
+
+msgid "@niko_speak ...yeah?"
+msgstr "@niko_speak ...Evet?"
+
+msgid "@niko_speak ...?"
+msgstr "@niko_speak ...?"
+
+msgid "[\"I need to tell you something.\", \"...\"]"
+msgstr "[\"Sana bir şey söylemem gerek.\", \"...\"]"
+
+msgid "@niko ...I'm listening."
+msgstr "@niko ...Dinliyorum."
+
+msgid "@niko_speak What's going on, \\p?"
+msgstr "@niko_speak Ne oldu, \\p?"
+
+msgid "[\"We can't save both.\"]"
+msgstr "[\"İkisini birden kurtaramayız.\"]"
+
+msgid "@niko ...?"
+msgstr "@niko ...?"
+
+msgid "[\"The world... and you...\"]"
+msgstr "[\"Dünyayı... ve seni...\"]"
+
+msgid "@niko ...wh \\>\\@niko3 ...what's that supposed to mean, \\p?"
+msgstr "@niko ...ne...\\> \\@niko3 ...ne demek bu, \\p?"
+
+msgid "[\"To send you home...\"]"
+msgstr "[\"Seni eve göndermek için...\"]"
+
+msgid "[\"We must break the lightbulb.\"]"
+msgstr "[\"Ampulü parçalamalıyız.\"]"
+
+msgid "@niko_shock What??\\>\\n\\@niko3 ...But won't that... \\>\\n\\@niko_distressed2 ...But won't that end the world?"
+msgstr "@niko_shock Ne??\\>\\n\\@niko3 ...ama o zaman...\\>\\n\\@niko_distressed2 ...ama o zaman dünyanın sonu gelmez mi?"
+
+msgid "[\"Yeah.\", \"...\"]"
+msgstr "[\"Evet.\", \"...\"]"
+
+msgid "@niko_eyeclosed I don't want that to happen..."
+msgstr "@niko_eyeclosed Öyle olsun istemiyorum..."
+
+msgid "@niko2 So... what happens when we save the world?\\>\\n\\@niko_distressed ...what happens to me...?"
+msgstr "@niko2 Peki... dünyayı kurtarınca ne olacak?\\>\\n\\@niko_distressed ...Bana ne olacak...?"
+
+msgid "[\"I don't know.\", \"...\"]"
+msgstr "[\"Bilmiyorum.\", \"...\"]"
+
+msgid "@niko_shock You... don't?"
+msgstr "@niko_shock Sen... bilmiyor musun?"
+
+msgid "@niko3 ..."
+msgstr "@niko3 ..."
+
+msgid "@niko_distressed2 ....."
+msgstr "@niko_distressed2 ....."
+

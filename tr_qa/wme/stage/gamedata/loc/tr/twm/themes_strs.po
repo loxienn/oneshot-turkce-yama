@@ -1,0 +1,30 @@
+msgid "purple=Purple"
+msgstr "Mor"
+
+msgid "blue=Blue"
+msgstr "Mavi"
+
+msgid "teal=Cyan"
+msgstr "Camgöbeği"
+
+msgid "green=Green"
+msgstr "Yeşil"
+
+msgid "yellow=Yellow"
+msgstr "Sarı"
+
+msgid "red=Red"
+msgstr "Kırmızı"
+
+msgid "pink=Pink"
+msgstr "Pembe"
+
+msgid "orange=Orange"
+msgstr "Turuncu"
+
+msgid "white=White"
+msgstr "Beyaz"
+
+msgid "rainbow=Rainbow"
+msgstr "Gökkuşağı"
+

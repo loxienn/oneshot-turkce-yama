@@ -1,0 +1,51 @@
+msgid "@niko The fireflies light up this room."
+msgstr "@niko Ateş böcekleri bu odayı aydınlatıyor."
+
+msgid "@niko Full of dried beans."
+msgstr "@niko Kuru fasulye ile dolu."
+
+msgid "@niko An empty jar."
+msgstr "@niko Boş bir kavanoz."
+
+msgid "I'm getting dizzy!"
+msgstr "Başım dönüyor!"
+
+msgid "@niko_eyeclosed Told ya!"
+msgstr "@niko_eyeclosed Söylemiştim!"
+
+msgid "@alula_speak Why are you spinning around like that?"
+msgstr "@alula_speak Niye dönüp duruyorsun?"
+
+msgid "@niko_speak You're gonna get dizzy!"
+msgstr "@niko_speak Başın dönecek!"
+
+msgid "I'm the Tower!"
+msgstr "Ben Kule'yim!"
+
+msgid "@niko_speak Huh?"
+msgstr "@niko_speak Ha?"
+
+msgid "Grandpa says the Tower used to spin allll the time bringing sunlight to the world!"
+msgstr "Dedem, Kule eskiden durmadaaan dönüp dünyaya güneş ışığı saçarmış, diyor!"
+
+msgid "I wanna see it too!"
+msgstr "Ben de görmek istiyorum!"
+
+msgid "@alula_gasp Same!"
+msgstr "@alula_gasp Ben de!"
+
+msgid "@alula_pout I've only seen the sun when I was a little baby..."
+msgstr "@alula_pout Güneş'i bir tek bebekken görmüştüm..."
+
+msgid "@niko Well, I'm here now..."
+msgstr "@niko Şey, şimdi buradayım..."
+
+msgid "@niko I guess it'll only be a matter of time again."
+msgstr "@niko Galiba çok geçmeden yine görürsün."
+
+msgid "@niko You're gonna get dizzy if you keep spinning around like that..."
+msgstr "@niko Böyle dönüp durursan başın dönecek..."
+
+msgid "@niko_speak Peas!"
+msgstr "@niko_speak Bezelyeler!"
+

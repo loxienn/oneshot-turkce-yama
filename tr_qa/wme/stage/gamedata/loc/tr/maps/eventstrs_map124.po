@@ -1,0 +1,36 @@
+msgid "..............."
+msgstr "..............."
+
+msgid "@niko ......................."
+msgstr "@niko ......................."
+
+msgid "..............................."
+msgstr "..............................."
+
+msgid "@niko_speak ..................................."
+msgstr "@niko_speak ..................................."
+
+msgid "............................................."
+msgstr "............................................."
+
+msgid "@niko_eyeclosed ...okay."
+msgstr "@niko_eyeclosed ...Peki."
+
+msgid "@niko2 H-hello, penguin?"
+msgstr "@niko2 M-merhaba, penguen?"
+
+msgid "@niko It's a big penguin plush!"
+msgstr "@niko Bu büyük bir pelüş penguen!"
+
+msgid "@niko_speak Hello, penguin!"
+msgstr "@niko_speak Merhaba, penguen!"
+
+msgid "@niko_what ..."
+msgstr "@niko_what ..."
+
+msgid "@niko It's a pink flower."
+msgstr "@niko Pembe bir çiçek."
+
+msgid "@niko It's a wall of family photos."
+msgstr "@niko Duvar aile fotoğraflarıyla dolu."
+

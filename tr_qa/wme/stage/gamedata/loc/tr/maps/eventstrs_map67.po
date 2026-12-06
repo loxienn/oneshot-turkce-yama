@@ -1,0 +1,927 @@
+msgid "@cedric_talk It's you!"
+msgstr "@cedric_talk Sensin demek!"
+
+msgid "@niko !"
+msgstr "@niko !"
+
+msgid "@cedric_smile You are Niko, right?"
+msgstr "@cedric_smile Sen Niko'sun, değil mi?"
+
+msgid "@niko_speak Mhm!"
+msgstr "@niko_speak Hı hı!"
+
+msgid "@cedric_hmm You... um..."
+msgstr "@cedric_hmm Sen... şey..."
+
+msgid "@niko My name is Niko..."
+msgstr "@niko Benim adım Niko..."
+
+msgid "@cedric_smile Ah!"
+msgstr "@cedric_smile Aa!"
+
+msgid "@cedric_smile N-\\.\\.nice finally to meet you! \\@cedric_hmm \\>...no, wait."
+msgstr "@cedric_smile Ni-\\.\\.nihayet tanıştığımıza sevindim! \\@cedric_hmm \\>...Olmadı, dur."
+
+msgid "@cedric_sigh It is a pleasure to be of acquaintance at last, Niko."
+msgstr "@cedric_sigh Nihayet tanışma şerefine eriştim, Niko."
+
+msgid "@cedric_smile My name is Cedric."
+msgstr "@cedric_smile Adım Cedric."
+
+msgid "@niko2 Oh!"
+msgstr "@niko2 Aa!"
+
+msgid "@niko I'm supposed to be looking for you too!"
+msgstr "@niko Ben de seni bulacaktım!"
+
+msgid "@cedric I am aware."
+msgstr "@cedric Farkındayım."
+
+msgid "@cedric_hmm Prototype had contacted me earlier, saying that you would be on your way to the city."
+msgstr "@cedric_hmm Prototip daha önce bana ulaşmış, şehre doğru yola çıkacağını söylemişti."
+
+msgid "@niko_speak He did?"
+msgstr "@niko_speak Öyle mi?"
+
+msgid "@cedric He sent me a message after his memories were restored."
+msgstr "@cedric Anıları geri yüklendikten sonra bana bir mesaj gönderdi."
+
+msgid "@niko Oh..."
+msgstr "@niko Ah..."
+
+msgid "@cedric_hmm He told me to wait in the city, but I thought it'd be faster for me to pick you guys up."
+msgstr "@cedric_hmm Şehirde beklememi söyledi, ama sizi gelip almanın daha hızlı olacağını düşündüm."
+
+msgid "@cedric_sigh ...Turns out, that was a terrible idea."
+msgstr "@cedric_sigh ...Meğer berbat bir fikirmiş."
+
+msgid "@niko2 Pick... us up?"
+msgstr "@niko2 Bizi... almak mı?"
+
+msgid "@niko_pancakes ...wait... YOU can fly that plane??"
+msgstr "@niko_pancakes ...Dur... O uçağı SEN mi uçurabiliyorsun??"
+
+msgid "@cedric_hmm What...\\.\\. is a plane?"
+msgstr "@cedric_hmm Uçak...\\.\\. ne demek?"
+
+msgid "@niko_speak That thing behind you!"
+msgstr "@niko_speak Arkandaki şey!"
+
+msgid "@cedric_talk Oh! You mean the flying machine?"
+msgstr "@cedric_talk Aa! Uçan makineyi mi diyorsun?"
+
+msgid "@niko_speak They're called planes in my world!"
+msgstr "@niko_speak Onlara benim dünyamda uçak deniyor!"
+
+msgid "@cedric_hmm Oh..."
+msgstr "@cedric_hmm Aa..."
+
+msgid "@cedric_sigh ...I did not realize they existed in other worlds..."
+msgstr "@cedric_sigh ...Başka dünyalarda da olduğunu bilmiyordum..."
+
+msgid "@niko_speak ...wait! Are you the friend that Calamus and Alula was talking about, then?"
+msgstr "@niko_speak ...Dur! Calamus'la Alula'nın anlattığı arkadaşları sen misin yoksa?"
+
+msgid "@niko_speak Is this the same flying machine they were talking about?"
+msgstr "@niko_speak Sözünü ettikleri uçan makine bu mu?"
+
+msgid "@cedric I do not know anyone named Calamus or Alula."
+msgstr "@cedric Calamus veya Alula adında kimseyi tanımıyorum."
+
+msgid "@cedric_talk I think... they're meant to be friends with my father. \\>\\n\\@cedric_hmm ...in previous iterations of the..."
+msgstr "@cedric_talk Sanırım... babamla arkadaş olmaları gerekiyor. \\>\\n\\@cedric_hmm ...daha önceki döngülerde..."
+
+msgid "@niko2 ...your father?"
+msgstr "@niko2 ...Baban mı?"
+
+msgid "@cedric_talk He was the original owner of the flying machine... \\>\\n\\@cedric_hmm ...it's... one of his greatest inventions, actually."
+msgstr "@cedric_talk Bu uçan makinenin asıl sahibi oydu... \\>\\n\\@cedric_hmm ...bu... aslında onun en büyük buluşlarından birisi."
+
+msgid "@niko_pancakes YOUR DAD INVENTED PLANES???"
+msgstr "@niko_pancakes UÇAĞI BABAN MI İCAT ETTİ???"
+
+msgid "@cedric_hmm ...flying machine."
+msgstr "@cedric_hmm ...Uçan makine."
+
+msgid "@niko_pancakes IT'S COOL EITHER WAY!!"
+msgstr "@niko_pancakes ADI NE OLURSA OLSUN, ÇOK HAVALI!!"
+
+msgid "@cedric_smile Thanks?"
+msgstr "@cedric_smile Teşekkürler?"
+
+msgid "@cedric_talk But to answer your earlier question... I am proficient in operating the machine."
+msgstr "@cedric_talk Az önceki soruna gelince... Makineyi kullanmayı iyi bilirim."
+
+msgid "@cedric_hmm ...but ...something weird happened to the engine when I was in the air earlier..."
+msgstr "@cedric_hmm ...Ama... Az önce havadayken motora tuhaf bir şey oldu..."
+
+msgid "@cedric_sigh I had to make an emergency landing on this tiny island before I crashed into the city wall."
+msgstr "@cedric_sigh Şehir duvarına çarpmamak için bu küçücük adaya acil iniş yaptım."
+
+msgid "@niko3 You almost crashed? \\>\\n\\@niko4 That's terrible!"
+msgstr "@niko3 Az kalsın çarpıyor muydun?\\>\\n\\@niko4 Korkunç!"
+
+msgid "@cedric_sigh It was not pleasant, I will admit."
+msgstr "@cedric_sigh Pek hoş değildi, kabul ediyorum."
+
+msgid "@cedric_hmm I wonder if the engine problem has to do with the square particle disruptions..."
+msgstr "@cedric_hmm Acaba motordaki sorun kare parçacıkların yol açtığı bozulmayla mı ilgili..."
+
+msgid "@cedric I checked, but... there isn't any of that square stuff inside the machine itself."
+msgstr "@cedric Baktım ama... makinenin içinde karelerden eser yok."
+
+msgid "@cedric_hmm ...but I noticed some islands in the Glen are REALLY messed up now."
+msgstr "@cedric_hmm ...Ama Vadi'deki bazı adalar fena hâlde zarar görmüş."
+
+msgid "@niko_eyeclosed They are..."
+msgstr "@niko_eyeclosed Evet..."
+
+msgid "@cedric_sigh Sigh. \\>\\nGuess I should have listened to Proto in the first place."
+msgstr "@cedric_sigh Of...\\>\\nGaliba baştan Proto'yu dinlemeliydim."
+
+msgid "@cedric_hmm ...say, where is he?"
+msgstr "@cedric_hmm ...Bu arada, nerede o?"
+
+msgid "@cedric_talk He said he was coming with you..."
+msgstr "@cedric_talk Seninle geleceğini söylemişti..."
+
+msgid "@cedric Is he still back at the main islands?"
+msgstr "@cedric Hâlâ ana adalarda mı?"
+
+msgid "@niko3 Oh... actually..."
+msgstr "@niko3 Ah... aslında..."
+
+msgid "@niko4 ...back at the Barrens, he..."
+msgstr "@niko4 ...Çorak Topraklar'da, o..."
+
+msgid "@niko_upset There was a cave-in...\\.\\. and then a bunch of squares..."
+msgstr "@niko_upset Göçük oldu...\\.\\. Sonra bir sürü kare belirdi..."
+
+msgid "@niko_upset2 ...he...\\.\\. and the robot lady..."
+msgstr "@niko_upset2 ...O...\\.\\. bir de robot hanım..."
+
+msgid "@niko_distressed_talk ...neither of them made it out."
+msgstr "@niko_distressed_talk ...İkisi de oradan çıkamadı."
+
+msgid "@cedric_eek ..."
+msgstr "@cedric_eek ..."
+
+msgid "@cedric_eek No...."
+msgstr "@cedric_eek Hayır...."
+
+msgid "@niko_distressed ..."
+msgstr "@niko_distressed ..."
+
+msgid "@niko_distressed2 He...\\.\\. did give me this, though."
+msgstr "@niko_distressed2 Ama...\\.\\. bunu bana verdi."
+
+msgid "@niko3 This disk he pulled from his head..."
+msgstr "@niko3 Kafasından çıkardığı bu disk..."
+
+msgid "@cedric_talk Oh!!!"
+msgstr "@cedric_talk Ah!!!"
+
+msgid "@cedric_sigh2 Oh thank goodness."
+msgstr "@cedric_sigh2 Oh, şükürler olsun."
+
+msgid "@cedric_talk He gave you his main drive!"
+msgstr "@cedric_talk Sana ana diskini vermiş!"
+
+msgid "@cedric_hmm As long as I have this, I should be able to bring him back."
+msgstr "@cedric_hmm Bu elimdeyken onu geri getirebilirim sanırım."
+
+msgid "@niko2 R-really?"
+msgstr "@niko2 G-gerçekten mi?"
+
+msgid "@cedric_sigh It's gonna be hard, but yes."
+msgstr "@cedric_sigh Zor olacak, fakat evet."
+
+msgid "@cedric You need all three of us for the big door."
+msgstr "@cedric Büyük kapı için üçümüze de ihtiyacın var."
+
+msgid "@niko2 The...?"
+msgstr "@niko2 Ne...?"
+
+msgid "@cedric_hmm But first thing's first, we need to find a way to go to the city."
+msgstr "@cedric_hmm Ama önce şehre gitmenin bir yolunu bulmalıyız."
+
+msgid "@niko_eyeclosed Right...\\>\\nThe city gate is kind of kaput now."
+msgstr "@niko_eyeclosed Doğru ya...\\>\\nŞehir kapısı şu an pert."
+
+msgid "@cedric2 If this machine was working, we could just fly right in there..."
+msgstr "@cedric2 Makine çalışsaydı oraya uçarak girerdik..."
+
+msgid "@cedric_hmm I've isolated the issue with the machine, but I can't repair it with the stuff I have on hand."
+msgstr "@cedric_hmm Arızanın nerede olduğunu buldum ama elimdekilerle onaramam."
+
+msgid "@niko_speak Oh? What's wrong with it?"
+msgstr "@niko_speak Öyle mi? Makinenin neresi bozuk?"
+
+msgid "@cedric The \\c[2]battery\\c[0] in the engine is dead, and the engine has some \\c[2]gears\\c[0] that need to be replaced."
+msgstr "@cedric Motorun \\c[2]pili\\c[0] bitmiş. Bazı \\c[2]dişlileri\\c[0] de değiştirmek gerek."
+
+msgid "@niko ...\\>\\nDo you think you'll be able to fix it if \\p and I help you find those things?"
+msgstr "@niko ...\\>\\n\\p ile ben parçaları bulmana yardım etsek makineyi onarabilir misin?"
+
+msgid "@cedric_hmm ...maybe."
+msgstr "@cedric_hmm ...Belki."
+
+msgid "@cedric_sigh Problem is... the Glen isn't exactly a very high-tech area."
+msgstr "@cedric_sigh Ama şöyle bir sorun var... Vadi'de ileri teknoloji pek yok."
+
+msgid "@cedric_sigh ...I'm not sure if you'll be able to find anything so specialized here."
+msgstr "@cedric_sigh ...Böyle özel parçaları burada bulabilir misiniz, emin değilim."
+
+msgid "@niko_speak We'll try anyway!"
+msgstr "@niko_speak Yine de deneyeceğiz!"
+
+msgid "@niko_eyeclosed We can't really do anything else right now..."
+msgstr "@niko_eyeclosed Şu an elimizden başka bir şey gelmiyor..."
+
+msgid "@niko2 We found a battery..."
+msgstr "@niko2 Bir pil bulduk..."
+
+msgid "@cedric4 Another one?"
+msgstr "@cedric4 Bir tane daha mı?"
+
+msgid "@cedric_talk Oh, nice!"
+msgstr "@cedric_talk Ah, güzel!"
+
+msgid "@cedric3 I honestly wasn't expecting it..."
+msgstr "@cedric3 Doğrusu, hiç beklemiyordum..."
+
+msgid "@niko It's from the generator on one of the islands."
+msgstr "@niko Adalardan birindeki jeneratörden aldık."
+
+msgid "@cedric_talk The research station?"
+msgstr "@cedric_talk Araştırma istasyonundaki mi?"
+
+msgid "@niko2 Yeah."
+msgstr "@niko2 Evet."
+
+msgid "@niko_speak It was powering all the robots there...\\>\\n\\@niko_eyeclosed I felt bad for taking it..."
+msgstr "@niko_speak Oradaki bütün robotlar bu pille çalışıyordu...\\>\\n\\@niko_eyeclosed Almak içime sinmedi..."
+
+msgid "@cedric_hmm Ah..."
+msgstr "@cedric_hmm Aa..."
+
+msgid "@cedric_smile ...we can always just give it back later."
+msgstr "@cedric_smile ...İşimiz bitince geri veririz."
+
+msgid "@niko_eyeclosed Alright..."
+msgstr "@niko_eyeclosed Peki..."
+
+msgid "@cedric_hmm We still need a few \\c[2]gears\\c[0] to put this engine back together.\\>\\nPlease do what you must to find some."
+msgstr "@cedric_hmm Motoru toplamak için hâlâ birkaç \\c[2]dişli\\c[0] lazım.\\>\\nLütfen birkaç tane bulmaya çalış."
+
+msgid "@niko We found this one in the Barrens.\\>\\nIt wasn't working at first, but \\p and I managed to fix it!"
+msgstr "@niko Çorak Topraklar'da bulduk.\\>\\nBaşta bozuktu ama \\p ile onarmayı başardık!"
+
+msgid "@cedric_smile ...it's good that you thought to bring it with you then."
+msgstr "@cedric_smile ...İyi ki yanına almayı düşünmüşsün."
+
+msgid "@niko_speak Yup!"
+msgstr "@niko_speak Aynen!"
+
+msgid "@niko_speak We found a music box!"
+msgstr "@niko_speak Bir müzik kutusu bulduk!"
+
+msgid "@niko It... should have gears in it, right?"
+msgstr "@niko İçinde... dişli vardır, değil mi?"
+
+msgid "@cedric I assume so, but...\\>\\n..."
+msgstr "@cedric Öyle olmalı, fakat...\\>\\n..."
+
+msgid "@cedric_hmm This looks like one of the ones that my father made."
+msgstr "@cedric_hmm Babamın yaptıklarından birine benziyor."
+
+msgid "@niko_pancakes YOUR DAD MAKES MUSIC BOXES TOO?"
+msgstr "@niko_pancakes BABAN MÜZİK KUTULARI DA MI YAPIYOR??"
+
+msgid "@cedric_smile My dad makes a lot of things!"
+msgstr "@cedric_smile Babam bir sürü şey yapıyor!"
+
+msgid "@cedric_hmm Where did you get this from, by the way?"
+msgstr "@cedric_hmm Bu arada, bunu nereden buldun?"
+
+msgid "@niko_speak A trader from the village gave it to me!"
+msgstr "@niko_speak Köydeki bir tüccar bana verdi!"
+
+msgid "@cedric I see.\\>\\nI remember father saying that he used to trade with some of the people here."
+msgstr "@cedric Anladım.\\>\\nBabam burada birkaç kişiyle takas yaptığından söz ederdi."
+
+msgid "@cedric_smile He did always love traveling this world, despite..."
+msgstr "@cedric_smile Bu dünyayı gezmeye hep bayılırdı... Gerçi..."
+
+msgid "@cedric_hmm ...well."
+msgstr "@cedric_hmm ...Neyse."
+
+msgid "@cedric_sigh Ah, sorry, I started rambling."
+msgstr "@cedric_sigh Ah, bağışla. Lafı uzattım."
+
+msgid "@cedric_talk The gears in there are compatible with the engine."
+msgstr "@cedric_talk Buradaki dişliler motorla uyumlu."
+
+msgid "@cedric_sigh Although it pains me to have to take it apart..."
+msgstr "@cedric_sigh Yalnız, kutuyu sökmek içime sinmiyor..."
+
+msgid "@niko2 Oh...\\.\\. I'm sorry!"
+msgstr "@niko2 Ah...\\.\\. Kusura bakma!"
+
+msgid "@cedric_hmm It's fine..."
+msgstr "@cedric_hmm Önemli değil..."
+
+msgid "@cedric We still need a \\c[3]battery\\c[0] to get this engine running.\\>\\nPlease do what you must to find one."
+msgstr "@cedric Bu motoru çalıştırmak için hâlâ bir \\c[3]pil\\c[0] lazım.\\>\\nLütfen bir tane bulmaya çalış."
+
+msgid "@niko_eyeclosed Sorry... I forgot..."
+msgstr "@niko_eyeclosed Üzgünüm... Unuttum..."
+
+msgid "@niko What parts do we need to find again?"
+msgstr "@niko Hangi parçaları bulmamız gerekiyordu?"
+
+msgid "@cedric We still need a \\c[3]battery\\c[0] to get this engine running."
+msgstr "@cedric Bu motorun çalışması için hâlâ bir \\c[3]pil\\c[0] lazım."
+
+msgid "@cedric_hmm We still need a few \\c[2]gears\\c[0] to put this engine back together."
+msgstr "@cedric_hmm Motoru toplamak için hâlâ birkaç \\c[2]dişli\\c[0] lazım."
+
+msgid "@cedric_hmm A \\c[2]battery\\c[0] for the engine, and a few \\c[2]gears\\c[0] to replace the broken ones."
+msgstr "@cedric_hmm Motora bir \\c[2]pil\\c[0], bir de kırılanların yerine takacak birkaç \\c[2]dişli\\c[0]."
+
+msgid "@cedric If you could find me the parts I need, I should be able to get this machine off the ground again."
+msgstr "@cedric Gereken parçaları bulabilirsen makineyi yeniden havalandırabilirim."
+
+msgid "@niko We made it!"
+msgstr "@niko Başardık!"
+
+msgid "@calamus C'mon, Alula.\\>\\nLet's go pay our respects..."
+msgstr "@calamus Hadi, Alula.\\>\\nGidip onu analım..."
+
+msgid "@alula Okay!"
+msgstr "@alula Tamam!"
+
+msgid "@cedric_smile Looks like the flying machine has a chance after all!"
+msgstr "@cedric_smile Demek uçan makinenin hâlâ bir şansı var!"
+
+msgid "@cedric I just have to assemble the pieces now, but it might take a while..."
+msgstr "@cedric Bir tek parçaları birleştirmek kaldı. Biraz sürebilir..."
+
+msgid "@cedric_smile Do you mind keeping me company?"
+msgstr "@cedric_smile Bana biraz eşlik eder misin?"
+
+msgid "@niko How's it going?"
+msgstr "@niko Nasıl gidiyor?"
+
+msgid "@cedric Slow..."
+msgstr "@cedric Yavaş..."
+
+msgid "@cedric_hmm The connectors in the battery were not designed for this type of engine, so I have to shift around some of these ports."
+msgstr "@cedric_hmm Pilin bağlantıları bu motora göre yapılmamış. Bazı yuvaların yerini değiştirmem gerekiyor."
+
+msgid "@cedric_sigh ...and there's this bolt that keeps getting stuck, and..."
+msgstr "@cedric_sigh ...bir de bu cıvata durmadan sıkışıyor..."
+
+msgid "@niko_eyeclosed ...ah."
+msgstr "@niko_eyeclosed ...Aa."
+
+msgid "@cedric_smile ...don't worry! I am making decent progress!"
+msgstr "@cedric_smile ...Merak etme! Epey ilerledim."
+
+msgid "@cedric We should be able to make it to the city by tonight."
+msgstr "@cedric Bu geceye kadar şehre varabiliriz herhâlde."
+
+msgid "@niko_eyeclosed If you say so..."
+msgstr "@niko_eyeclosed Sen öyle diyorsan..."
+
+msgid "@niko4 ..."
+msgstr "@niko4 ..."
+
+msgid "@niko3 ...what...\\.\\. will happen once we get there?"
+msgstr "@niko3 ...Oraya...\\.\\. varınca ne olacak?"
+
+msgid "@cedric_hmm We need to bring Proto back first."
+msgstr "@cedric_hmm Öncelikle Proto'yu geri getirmeliyiz."
+
+msgid "@cedric_talk And then we need to go find one more person."
+msgstr "@cedric_talk Sonra bir kişiyi daha bulmamız gerek."
+
+msgid "@cedric You may have already met her, actually..."
+msgstr "@cedric Aslında onunla zaten tanışmış olabilirsin..."
+
+msgid "@cedric_talk Do you remember her from the last time you were in this world?"
+msgstr "@cedric_talk Onu bu dünyaya önceki gelişinden hatırlıyor musun?"
+
+msgid "@niko I..."
+msgstr "@niko Ben..."
+
+msgid "@niko3 ...what does she...\\> look like?"
+msgstr "@niko3 ...Peki...\\> nasıl görünüyor?"
+
+msgid "@cedric2 This is going to sound strange, but..."
+msgstr "@cedric2 Kulağa tuhaf gelecek, fakat..."
+
+msgid "@cedric_talk She is a fox."
+msgstr "@cedric_talk O bir tilki."
+
+msgid "@niko_speak ...Rue?"
+msgstr "@niko_speak ...Rue?"
+
+msgid "@cedric_talk You've met?"
+msgstr "@cedric_talk Tanıştınız mı?"
+
+msgid "@niko_eyeclosed I... think so..."
+msgstr "@niko_eyeclosed Evet... galiba..."
+
+msgid "@niko_eyeclosed The memories are still really blurry, though..."
+msgstr "@niko_eyeclosed Ama anılarım hâlâ çok bulanık..."
+
+msgid "@niko2 ...oh..."
+msgstr "@niko2 ...ah..."
+
+msgid "@niko_eyeclosed I.... DO remember talking to a fox at one point..."
+msgstr "@niko_eyeclosed Yalnız.... bir ara bir tilkiyle konuştuğumu HATIRLIYORUM..."
+
+msgid "@cedric_talk You've met Rue?"
+msgstr "@cedric_talk Rue'yla tanıştın mı?"
+
+msgid "@cedric_sigh I see..."
+msgstr "@cedric_sigh Anlıyorum..."
+
+msgid "@niko2 Oh, um..."
+msgstr "@niko2 Aa, şey..."
+
+msgid "@niko_eyeclosed I... don't think I know what you're talking about."
+msgstr "@niko_eyeclosed Ben... neden söz ettiğini anladığımı sanmıyorum."
+
+msgid "@cedric_sigh Worth a shot."
+msgstr "@cedric_sigh Bir sorayım dedim."
+
+msgid "@cedric_hmm Rue can be... elusive."
+msgstr "@cedric_hmm Bazen... Rue'yu bulmak kolay olmuyor."
+
+msgid "@cedric_talk Even if she IS the least hidden one of us..."
+msgstr "@cedric_talk Gerçi içimizde en az saklanan o..."
+
+msgid "@niko_eyeclosed My memories are still really blurry, though..."
+msgstr "@niko_eyeclosed Ama anılarım hâlâ çok bulanık..."
+
+msgid "@niko_upset ....sigh."
+msgstr "@niko_upset ....Of."
+
+msgid "@niko_distressed2 It's just... hard... y'know?"
+msgstr "@niko_distressed2 Sadece... çok zor, anlıyor musun?"
+
+msgid "@niko_eyeclosed Proto told me to think of this world like a dream."
+msgstr "@niko_eyeclosed Proto bu dünyayı bir rüya gibi düşünmemi söyledi."
+
+msgid "@niko_distressed2 But then I get so caught up with..."
+msgstr "@niko_distressed2 Ama sonra kendimi öyle kaptırıyorum ki..."
+
+msgid "@niko_distressed And I just...\\.\\. kinda...\\> forget..."
+msgstr "@niko_distressed Sonra da...\\.\\. şey... \\>unutuyorum işte..."
+
+msgid "@niko_distressed2 I forget that everything here is supposed to be...\\.\\. not real..."
+msgstr "@niko_distressed2 Buradaki her şeyin...\\.\\. güya gerçek olmadığını unutuyorum..."
+
+msgid "@niko_distressed ...and then... I remember."
+msgstr "@niko_distressed ...Sonra... birden hatırlıyorum."
+
+msgid "@niko_eyeclosed ...and then I just get really sad..."
+msgstr "@niko_eyeclosed ...O zaman da içim çok acıyor..."
+
+msgid "@niko_upset2 ...I know this is for me to go home, but..."
+msgstr "@niko_upset2 ...Bütün bunlar eve dönebileyim diye, biliyorum ama..."
+
+msgid "@niko_upset Knowing that none of it mattered in the first place..."
+msgstr "@niko_upset Daha en başından hiçbirinin önemi olmadığını bilmek..."
+
+msgid "@niko_eyeclosed ...am I just\\.\\. trapped here for no reason...?"
+msgstr "@niko_eyeclosed ...Yani...\\.\\. boş yere mi mahsur kaldım burada?"
+
+msgid "@cedric2 ..."
+msgstr "@cedric2 ..."
+
+msgid "@niko_eyeclosed Proto also told me to not ask anyone in the world about this..."
+msgstr "@niko_eyeclosed Proto burada kimseye bu konuyu sormamamı da söyledi..."
+
+msgid "@niko_distressed2 Saying how \"they don't understand\"..."
+msgstr "@niko_distressed2 \"Anlamıyorlar,\" dedi..."
+
+msgid "@niko_distressed But... what about him?"
+msgstr "@niko_distressed Ama... peki ya o?"
+
+msgid "@niko_distressed2 How did HE know....?"
+msgstr "@niko_distressed2 Peki O nereden biliyordu....?"
+
+msgid "@cedric ..."
+msgstr "@cedric ..."
+
+msgid "@niko3 ...How do YOU know?"
+msgstr "@niko3 ...SEN nereden biliyorsun?"
+
+msgid "@niko_eyeclosed Aren't you guys ALL supposed to be code?"
+msgstr "@niko_eyeclosed HEPİNİZ koddan ibaret değil misiniz...?"
+
+msgid "@cedric_hmm ...well..."
+msgstr "@cedric_hmm ...Şey..."
+
+msgid "@niko_eyeclosed I'm not sure what to even believe anymore..."
+msgstr "@niko_eyeclosed Artık neye inanacağımı bile bilmiyorum..."
+
+msgid "@cedric_sigh ..."
+msgstr "@cedric_sigh ..."
+
+msgid "@cedric_sigh I wish Rue was here..."
+msgstr "@cedric_sigh Keşke Rue burada olsaydı..."
+
+msgid "@cedric3 She's SO much better at explaining this sort of thing."
+msgstr "@cedric3 Böyle şeyleri açıklamada benden ÇOK daha iyi."
+
+msgid "@cedric_sigh I'm doing a terrible job of it!"
+msgstr "@cedric_sigh Ben elime yüzüme bulaştırdım!"
+
+msgid "@cedric_sigh2 I bet Proto was even less tactful, wasn't he..."
+msgstr "@cedric_sigh2 Proto daha da patavatsızdı, değil mi..."
+
+msgid "@cedric_sigh I'm afraid I must risk sounding callous, but..."
+msgstr "@cedric_sigh Biraz duyarsız gelebilir ama söylemem gerek..."
+
+msgid "@cedric2 ...please, you need not concern yourself with how \"real\" everything is, for now."
+msgstr "@cedric2 ...Lütfen şimdilik her şeyin ne kadar \"gerçek\" olduğunu düşünme."
+
+msgid "@cedric_talk The plan is already in motion, we cannot allow for distractions."
+msgstr "@cedric_talk Planı uygulamaya başladık. Dikkatimiz dağılmamalı."
+
+msgid "@cedric_hmm Father is putting everything into this one last run of the world."
+msgstr "@cedric_hmm Babam her şeyini dünyanın bu son çalıştırılışına yatırdı."
+
+msgid "@cedric_sigh The last chance for him to fix everything."
+msgstr "@cedric_sigh Her şeyi düzeltmek için son şansı."
+
+msgid "@niko2 Your father... is involved in the World Machine?"
+msgstr "@niko2 Babanın... Dünya Makinesi'yle ilgisi mi var?"
+
+msgid "@cedric3 You... \\.\\.could say that."
+msgstr "@cedric3 Öyle...\\.\\. denebilir."
+
+msgid "@cedric_sigh The acceleration of square particle anomalies was not accounted for at all, though."
+msgstr "@cedric_sigh Ama kare parçacık anomalilerinin bu kadar hızlı artacağı hiç hesaba katılmamış."
+
+msgid "@cedric The patch was only built to accomodate the normal rate they appear, but..."
+msgstr "@cedric Yama kareler olağan hızda ortaya çıktığında işe yarayacak şekilde tasarlandı ama..."
+
+msgid "@cedric_sigh2 ...they're accumulating at frightening speeds, now."
+msgstr "@cedric_sigh2 ...Şimdi korkutucu bir hızla birikiyorlar."
+
+msgid "@cedric_sigh Proto even lost his body..."
+msgstr "@cedric_sigh Proto vücudunu bile kaybetti..."
+
+msgid "@cedric2 Thankfully, he gave you the disk just in time."
+msgstr "@cedric2 Neyse ki diski sana tam zamanında verdi."
+
+msgid "@niko3 So... what happened to him anyway?"
+msgstr "@niko3 Peki... ona ne oldu?"
+
+msgid "@niko3 What happens to...\\.\\. ANYONE who gets caught in the squares?"
+msgstr "@niko3 Karelere yakalanan...\\.\\. herhangi birine NE oluyor?"
+
+msgid "@niko_eyeclosed I only know it's bad..."
+msgstr "@niko_eyeclosed Kötü bir şey, tek bildiğim bu..."
+
+msgid "@cedric_hmm Well, you know how the simulation works, right?"
+msgstr "@cedric_hmm Simülasyonun nasıl çalıştığını biliyorsun, değil mi?"
+
+msgid "@niko_upset2 How everything...\\.\\. is code....?"
+msgstr "@niko_upset2 Her şeyin...\\.\\. koddan ibaret olduğunu mu?"
+
+msgid "@cedric Specifically, everything is generated from pre-existing code."
+msgstr "@cedric Daha doğrusu, her şey önceden var olan koddan üretiliyor."
+
+msgid "@cedric The squares can cause damage to that code..."
+msgstr "@cedric Kareler bu koda zarar verebilir..."
+
+msgid "@cedric_sigh ...most of the time, irreversible damage."
+msgstr "@cedric_sigh ...Çoğu zaman onarılamayacak zararlar."
+
+msgid "@cedric_sigh Father has lost some friends in previous iterations of the simulation."
+msgstr "@cedric_sigh Babam simülasyonun önceki döngülerinde bazı arkadaşlarını kaybetti."
+
+msgid "@cedric3 It took him forever to develop the current, much more stable version."
+msgstr "@cedric3 Şimdiki çok daha kararlı sürümü geliştirmek yıllarını aldı."
+
+msgid "@niko4 ...you're making it sound like...\\.\\. your dad built the simulation himself..."
+msgstr "@niko4 ...Sanki...\\.\\. simülasyonu baban yapmış gibi konuşuyorsun..."
+
+msgid "@niko3 ...wait, DID he?"
+msgstr "@niko3 ...Dur, YAPTI MI?"
+
+msgid "@cedric_sigh Yeah..."
+msgstr "@cedric_sigh Evet..."
+
+msgid "@niko4 But... how?"
+msgstr "@niko4 Ama... nasıl?"
+
+msgid "@niko_what If everyone in this world is code..."
+msgstr "@niko_what Bu dünyadaki herkes koddan ibaretse..."
+
+msgid "@niko2 ...how can he build...\\.\\. \\@niko_what himself...?"
+msgstr "@niko2 ...nasıl yapabilir ki...\\.\\. \\@niko_what kendi kendini...?"
+
+msgid "@cedric2 That's...\\.\\. um...\\>\\n\\@cedric_sigh not really what happened."
+msgstr "@cedric2 Şey...\\.\\. ee...\\>\\n\\@cedric_sigh Olay pek öyle olmadı."
+
+msgid "@niko3 So... what happened?"
+msgstr "@niko3 Peki... ne oldu?"
+
+msgid "@cedric_sigh2 ...like I said, you shouldn't concern yourself with..."
+msgstr "@cedric_sigh2 ...Dediğim gibi, kafanı yormana gerek yok bu..."
+
+msgid "@cedric4 ...with"
+msgstr "@cedric4 ...bu..."
+
+msgid "@niko_distressed ....."
+msgstr "@niko_distressed ....."
+
+msgid "@cedric_sigh ...alright, alright...."
+msgstr "@cedric_sigh ...Peki, peki...."
+
+msgid "@cedric3 Did Prototype....\\.\\. ever tell you about the old world?"
+msgstr "@cedric3 Prototip....\\.\\. sana hiç eski dünyadan söz etti mi?"
+
+msgid "@niko3 He... DID say something about being built to greet the messiah of the old world."
+msgstr "@niko3 Eski dünyanın Mesih'ini karşılamak için yapıldığını SÖYLEMİŞTİ..."
+
+msgid "@niko_eyeclosed I was um...\\.\\. too caught up with the other stuff at the time to think about it..."
+msgstr "@niko_eyeclosed Şey...\\.\\. O sırada başka şeylere öyle dalmıştım ki üstünde düşünmedim..."
+
+msgid "@cedric2 Ah, you know OF it at least, then."
+msgstr "@cedric2 Aa, en azından varlığından haberin var demek."
+
+msgid "@cedric_sigh Alright... here we go."
+msgstr "@cedric_sigh Pekâlâ... işte başlıyorum."
+
+msgid "@cedric My father... myself... the other two..."
+msgstr "@cedric Babam... ben... bir de öbür ikisi..."
+
+msgid "@cedric3 None of us are part of the simulation itself."
+msgstr "@cedric3 Hiçbirimiz simülasyonun parçası değiliz."
+
+msgid "@cedric_sigh Our home world....\\> the \"real\" world... \\.\\.was actually destroyed a long time ago."
+msgstr "@cedric_sigh Bizim dünyamız....\\>\"gerçek\" dünya...\\.\\. aslında çok uzun zaman önce yok oldu."
+
+msgid "@niko_shock ..."
+msgstr "@niko_shock ..."
+
+msgid "@cedric In the years leading up to the calamity, scientists from all over the world tried to stop it, but the outlook was bleak."
+msgstr "@cedric Felaketten önceki yıllarda dünyanın dört bir yanından bilim insanları onu önlemeye çalıştı ama umut pek yoktu."
+
+msgid "@cedric A vague prophecy about a messiah from another world became everyone's last bastion of hope."
+msgstr "@cedric Başka bir dünyadan gelecek Mesih'le ilgili belirsiz bir kehanet herkesin son umudu oldu."
+
+msgid "@cedric3 Prophetbot....\\.\\. er, Prototype... \\.\\.was built to predict the future, about the specifics of this messiah."
+msgstr "@cedric3 Kehanet Robotu....\\.\\. Şey, Prototip...\\.\\. Geleceği görüp bu Mesih hakkında bilgi versin diye yapıldı."
+
+msgid "@cedric_sigh2 But as his predictions turned out, the messiah would not have been able to arrive to our world in time."
+msgstr "@cedric_sigh2 Ama yaptığı tahminlere göre, Mesih dünyamıza zamanında varamayacaktı."
+
+msgid "@cedric4 In fact, the messiah would not even have been born before our world ended."
+msgstr "@cedric4 Hatta dünyamız sona erdiğinde Mesih henüz doğmuş bile olmayacaktı."
+
+msgid "@niko3 ..."
+msgstr "@niko3 ..."
+
+msgid "@cedric Disheartened, most people abandoned their research and resolved to peacefully live out their final years."
+msgstr "@cedric Umudu kırılanların çoğu araştırmayı bıraktı. Son yıllarını huzur içinde geçirmeye karar verdiler."
+
+msgid "@cedric3 But... some people did the opposite."
+msgstr "@cedric3 Ama... bazı insanlar tam tersini yaptı."
+
+msgid "@cedric_sigh Even though saving the world was impossible, they didn't want our existence to be in vain."
+msgstr "@cedric_sigh Dünyayı kurtarmak imkânsızdı ama varlığımız boşa gitsin istemiyorlardı."
+
+msgid "@cedric2 And that's...\\.\\. where my father came in."
+msgstr "@cedric2 İşte...\\.\\. babam o noktada devreye girdi."
+
+msgid "@cedric_talk With the last of his resources...\\>\\nhe built his most ambitious project yet."
+msgstr "@cedric_talk Elinde kalan imkânlarla...\\>\\nbugüne kadarki en iddialı projesini hayata geçirdi."
+
+msgid "@cedric ...\"The World Machine\"."
+msgstr "@cedric ...\"Dünya Makinesi\"."
+
+msgid "@cedric2 A large, detailed facsimile of the old world, generated from a pool of memories collected from everyone he knew."
+msgstr "@cedric2 Eski dünyanın devasa, ayrıntılı bir kopyası. Tanıdığı herkesten topladığı anılarla oluşturdu."
+
+msgid "@cedric4 ...after a heavy amount of modification and an added narrative, my father was able to convert the entire structure into code."
+msgstr "@cedric4 ...Büyük değişiklikler yaptı ve bir hikâye ekledi. Sonra bütün yapıyı koda dönüştürebildi."
+
+msgid "@niko3 ...how did that code.... escape the old world?"
+msgstr "@niko3 ...O kod eski dünyadan.... nasıl çıktı?"
+
+msgid "@cedric_hmm I have no idea."
+msgstr "@cedric_hmm Hiç fikrim yok."
+
+msgid "@cedric What I do know is, there is no equipment back home that was powerful enough to run the code independently."
+msgstr "@cedric Bildiğim tek şey, dünyamızda kodu kendi başına çalıştıracak güçte bir donanım olmadığı."
+
+msgid "@cedric So, asides from the standard hardware, it also needed to borrow the mental processing abilities of a living person."
+msgstr "@cedric Yani standart donanımın yanı sıra canlı birinin zihinsel işlem gücünü de ödünç alması gerekiyordu."
+
+msgid "@cedric Father used himself for that, during the initial testing phases."
+msgstr "@cedric Babam, ilk test aşamalarında kendini denek olarak kullandı."
+
+msgid "@cedric2 Like I said, it took many iterations for him to make the experience stable enough."
+msgstr "@cedric2 Dediğim gibi, simülasyonu kararlı hâle getirmek için defalarca yeniden denedi."
+
+msgid "@cedric_sigh2 ...but as you can see, even that's breaking down."
+msgstr "@cedric_sigh2 ...Ama gördüğün gibi o sürüm bile dağılıyor."
+
+msgid "@niko2 Ah..."
+msgstr "@niko2 Aa..."
+
+msgid "@cedric Father caught on to the issue in the last minute, but did not have enough time to fix it."
+msgstr "@cedric Babam sorunu son anda fark etti ama düzeltmeye vakti kalmadı."
+
+msgid "@cedric4 After the world ended...\\.\\. the code kinda just ended up...\\>\\n\\@cedric3 floating in the void, indefinitely."
+msgstr "@cedric4 Dünya yok olduktan sonra...\\.\\. kod öylece...\\>\\n\\@cedric3 boşlukta süzülüp durdu, ne zamana dek bilinmez."
+
+msgid "@cedric_sigh ...waiting for a willing operator to install it onto their own hardware."
+msgstr "@cedric_sigh ...Onu kendi donanımına kuracak bir gönüllü bekledi."
+
+msgid "@niko3 ...\\p?"
+msgstr "@niko3 ...\\p?"
+
+msgid "@cedric Yeah."
+msgstr "@cedric Evet."
+
+msgid "@cedric The operator... \\.\\.\\p.... \\.\\.would then generate the universe using the code, becoming god in the process."
+msgstr "@cedric Operatör... \\.\\.yani \\p.... \\.\\.kodu çalıştırıp evreni yaratacak, böylece o evrenin tanrısı olacaktı."
+
+msgid "@niko So... \\p was the living person you needed to borrow?"
+msgstr "@niko Yani... \\p, zihnini ödünç almanız gereken o canlı kişi miydi?"
+
+msgid "@cedric3 ....No?"
+msgstr "@cedric3 ....Hayır?"
+
+msgid "@cedric That.... would be you."
+msgstr "@cedric O kişi.... sensin."
+
+msgid "@niko3 But why me?"
+msgstr "@niko3 Ama neden ben?"
+
+msgid "@niko ...."
+msgstr "@niko ...."
+
+msgid "@niko_eyeclosed (I... should've asked that question a long time ago, shouldn't I...)"
+msgstr "@niko_eyeclosed (Bu soruyu... çok önceden sormalıydım, değil mi...)"
+
+msgid "@cedric3 I do not know."
+msgstr "@cedric3 Bilmiyorum."
+
+msgid "@cedric_hmm ...we...\\.\\. really need to get going."
+msgstr "@cedric_hmm ...Artık...\\.\\. gerçekten gitmemiz gerek."
+
+msgid "@niko_speak It's a plane!"
+msgstr "@niko_speak Bu bir uçak!"
+
+msgid "@cedric2 ...flying machine!"
+msgstr "@cedric2 ...Uçan makine!"
+
+msgid "@niko Right."
+msgstr "@niko Doğru."
+
+msgid "@niko It's a tent."
+msgstr "@niko Çadır."
+
+msgid "@niko Just a wrench."
+msgstr "@niko Bir İngiliz anahtarı, hepsi bu."
+
+msgid "@calamus_smile2 At least I still got my sister..."
+msgstr "@calamus_smile2 En azından kardeşim yanımda..."
+
+msgid "@calamus_sad This is her grave..."
+msgstr "@calamus_sad Annemin mezarı bu..."
+
+msgid "@niko3 Ah..."
+msgstr "@niko3 Aa..."
+
+msgid "@calamus_sad It's been years, but..."
+msgstr "@calamus_sad Yıllar geçti, fakat..."
+
+msgid "@calamus_sad ...It's still... \\.\\.hard, y'know?"
+msgstr "@calamus_sad ...Hâlâ...\\.\\. zor geliyor, anlıyor musun?"
+
+msgid "@calamus_sad Sigh..."
+msgstr "@calamus_sad Of..."
+
+msgid "@calamus_sad Alula....\\.\\.\\n\\@calamus_smile wanna help me look for some flowers for mom later?"
+msgstr "@calamus_sad Alula....\\.\\.\\n\\@calamus_smile Sonra annemiz için çiçek toplamama yardım eder misin?"
+
+msgid "@alula_gasp \\.\\.Y\\.E\\.S"
+msgstr "@alula_gasp \\.\\.E\\.VE\\.T"
+
+msgid "@calamus_smile2 ..."
+msgstr "@calamus_smile2 ..."
+
+msgid "@calamus We're just about done here, so let us know when you want to go back to the ruins."
+msgstr "@calamus Burada işimiz bitmek üzere. Harabelere dönmek istediğinde söyle, olur mu?"
+
+msgid "@niko Okay."
+msgstr "@niko Tamam."
+
+msgid "@niko Hey, do you know where I could find a battery?"
+msgstr "@niko Bir şey soracağım. Nereden pil bulabilirim?"
+
+msgid "@calamus Good question.."
+msgstr "@calamus Güzel soru.."
+
+msgid "@calamus_heh We...\\.\\. don't really use electricity in the Glen."
+msgstr "@calamus_heh Biz...\\.\\. Vadi'de elektrik kullanmıyoruz."
+
+msgid "@niko_eyeclosed Ah."
+msgstr "@niko_eyeclosed Aa."
+
+msgid "@calamus_speak Oh, but there are robots at the research station!\\>\\nIf there's a battery anywhere, they'd know where it is."
+msgstr "@calamus_speak Aa, ama araştırma istasyonunda robotlar var!\\>\\nBuralarda pil varsa onlar bilir."
+
+msgid "@niko Gotcha, thanks!"
+msgstr "@niko Tamamdır, teşekkürler!"
+
+msgid "@alula_speak I hope she can see us wherever she is!"
+msgstr "@alula_speak Umarım nerede olursa olsun bizi görebiliyordur!"
+
+msgid "@alula_gasp MOM YOU'RE NOT GONNA BELIEVE WHAT HAPPENED TODAY WE MET THE MESSIAH AND"
+msgstr "@alula_gasp ANNE, BUGÜN NELER OLDU BİLEMEZSİN, MESİH'LE TANIŞTIK VE"
+
+msgid "@alula_oh ..."
+msgstr "@alula_oh ..."
+
+msgid "@alula_speak ...hi Niko!"
+msgstr "@alula_speak ...Selam, Niko!"
+
+msgid "@niko_speak Hi!"
+msgstr "@niko_speak Selam!"
+
+msgid "@alula Didja find any... \\@alula_pout ...any..."
+msgstr "@alula Hiç buldun mu... \\@alula_pout ...şey..."
+
+msgid "@alula_oh ...what were you looking for again?"
+msgstr "@alula_oh ...Ne arıyordun sen?"
+
+msgid "@niko_speak Gears?"
+msgstr "@niko_speak Dişliler?"
+
+msgid "@alula_speak Gears!\\>\\n\\@alula Didja find any of those?"
+msgstr "@alula_speak Dişliler!\\>\\n\\@alula Onlardan hiç bulabildin mi?"
+
+msgid "@niko No, but... I found this music box though!"
+msgstr "@niko Hayır, ama... bir müzik kutusu buldum!"
+
+msgid "@alula_gasp Ooooh!"
+msgstr "@alula_gasp Aaaah!"
+
+msgid "@niko Do you know where I could find some gears?"
+msgstr "@niko Nerede dişli bulabilirim, biliyor musun?"
+
+msgid "@alula Gears?\\>\\nWhat's... that?"
+msgstr "@alula Dişli mi?\\>\\nO da... ne?"
+
+msgid "@niko_speak It's like...\\.\\. A metal circle thing with teeth!"
+msgstr "@niko_speak Şey gibi...\\.\\. Dişleri olan metal bir çember!"
+
+msgid "@alula_speak A circle... with teeth?!"
+msgstr "@alula_speak Bir çember... dişleri mi var?!"
+
+msgid "@alula_speak Haha, that sounds so silly!\\>\\nLike something Magpie would have!"
+msgstr "@alula_speak Haha, çok komikmiş!\\>\\nMagpie'ın topladığı şeylere benziyor!"
+
+msgid "@niko Magpie?"
+msgstr "@niko Magpie?"
+
+msgid "@alula Y'know, the trader guy!"
+msgstr "@alula Şu tüccar var ya, o!"
+
+msgid "@alula He collects all kinds of funny stuff!"
+msgstr "@alula Ne kadar tuhaf şey varsa topluyor!"
+
+msgid "@alula_speak I mean, he even keeps around broken glass and junk!"
+msgstr "@alula_speak Düşünsene, kırık camı bile biriktiriyor! Bir sürü ıvır zıvırı var!"
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko_speak ...Oh yeah!\\>\\n\\@niko I think I know who you're talking about."
+msgstr "@niko_speak ...Evet!\\>\\n\\@niko Galiba kimden bahsettiğini biliyorum."
+
+msgid "@alula_speak He's such a weirdo!"
+msgstr "@alula_speak Çok tuhaf biri!"
+
+msgid "@niko It's a crowbar."
+msgstr "@niko Bir levye."
+
+msgid "@niko_eyeclosed Looks like a piece from this plane."
+msgstr "@niko_eyeclosed Bu uçaktan bir parça gibi görünüyor."
+
+msgid "@niko It's a fire."
+msgstr "@niko Bir kamp ateşi."
+

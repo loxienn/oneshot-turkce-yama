@@ -1,0 +1,42 @@
+msgid "@niko_eyeclosed ...The remains of a potted plant."
+msgstr "@niko_eyeclosed ...bir saksı bitkisinden geriye kalanlar."
+
+msgid "@niko The title is \"City Life: What to Expect\""
+msgstr "@niko Başlığı \"Şehir Hayatı: Ne Beklemelisiniz\""
+
+msgid "@niko_speak Something has been chewing on this plant..."
+msgstr "@niko_speak Bir şey kemirmiş bu bitkiyi..."
+
+msgid "I just moved here from the Glen. Things are so different in the city...."
+msgstr "Vadi'den yeni taşındım. Şehirde her şey çok farklı...."
+
+msgid "You've been to the Glen, right?"
+msgstr "Vadi'de bulunmuştun, değil mi?"
+
+msgid "@niko Yeah!"
+msgstr "@niko Evet!"
+
+msgid "Everything's so green back there...."
+msgstr "Orada her şey yemyeşil...."
+
+msgid "I really miss it!"
+msgstr "Vadi'yi çok özlüyorum!"
+
+msgid "My neighbor gave me some plants to cheer me up, but..."
+msgstr "Komşum beni neşelendirmek için birkaç bitki verdi ama..."
+
+msgid ".....I should probably get a muzzle for Betsy there."
+msgstr ".....Betsy için bir ağızlık alsam iyi olacak."
+
+msgid "@niko It's a landscape portrait of the Glen."
+msgstr "@niko Vadi'nin manzarasını gösteren bir tablo."
+
+msgid "@niko A picture of a ram, wearing a little pink bow."
+msgstr "@niko Küçük pembe bir fiyonk takmış bir koçun resmi."
+
+msgid "@niko_eyeclosed Not much is left of this plant..."
+msgstr "@niko_eyeclosed Bu bitkiden geriye fazla bir şey kalmamış..."
+
+msgid "@niko_eyeclosed ...The entire plant was eaten..."
+msgstr "@niko_eyeclosed ...bitkinin tamamı yenmiş..."
+

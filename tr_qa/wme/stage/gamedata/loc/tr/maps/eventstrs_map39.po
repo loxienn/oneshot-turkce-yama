@@ -1,0 +1,144 @@
+msgid "@niko2 It's the sun."
+msgstr "@niko2 Bu Güneş."
+
+msgid "@niko We're leaving it with her for now."
+msgstr "@niko Şimdilik ona bırakıyoruz."
+
+msgid "@alula_pout ...ah."
+msgstr "@alula_pout ...Aa."
+
+msgid "@niko_surprised T-\\.The light's gone out...!"
+msgstr "@niko_surprised I-\\.Işık söndü...!"
+
+msgid "@niko_shock ..."
+msgstr "@niko_shock ..."
+
+msgid "@niko_distressed \\p..."
+msgstr "@niko_distressed \\p..."
+
+msgid "@niko_distressed2 Do you know... what happened?"
+msgstr "@niko_distressed2 Ne olduğunu... biliyor musun?"
+
+msgid "[\"No\"]"
+msgstr "[\"Hayır\"]"
+
+msgid "@niko_speak You...\\.\\. \\@niko really?"
+msgstr "@niko_speak Yani...\\.\\. \\@niko gerçekten bilmiyor musun?"
+
+msgid "@niko_speak but...\\. but...\\.\\."
+msgstr "@niko_speak Ama...\\. Ama...\\.\\."
+
+msgid "@niko_distressed Oh....."
+msgstr "@niko_distressed Ah....."
+
+msgid "@niko_distressed What am I gonna do?"
+msgstr "@niko_distressed Ne yapacağım?"
+
+msgid "@niko_speak It...\\. lit up again?"
+msgstr "@niko_speak Tekrar...\\. yandı mı?"
+
+msgid "@niko_eyeclosed ...phew."
+msgstr "@niko_eyeclosed ...Oh be."
+
+msgid "@niko What should I do, \\p?"
+msgstr "@niko Ne yapmalıyım, \\p?"
+
+msgid "[\"Give her the sun\", \"Don't\"]"
+msgstr "[\"Güneş'i ona ver\", \"Verme\"]"
+
+msgid "@niko Here!"
+msgstr "@niko İşte!"
+
+msgid "@maize .\\..\\..\\..\\..\\.."
+msgstr "@maize .\\..\\..\\..\\..\\.."
+
+msgid "@maize .......\\.warm..."
+msgstr "@maize .......\\. Sıcak..."
+
+msgid "@maize_smile1 I have... almost forgotten..."
+msgstr "@maize_smile1 Neredeyse... unutmuştum..."
+
+msgid "@maize_smile1 It's so warm..."
+msgstr "@maize_smile1 Çok sıcak..."
+
+msgid "@niko That's... good, right?"
+msgstr "@niko Bu... iyi bir şey, değil mi?"
+
+msgid "@maize_smile1 Th...the vines should be gone now..."
+msgstr "@maize_smile1 Sa... sarmaşıklar çekilmiştir artık..."
+
+msgid "@maize_smile2 I'm not afraid anymore."
+msgstr "@maize_smile2 Artık korkmuyorum."
+
+msgid "@maize_smile2 Thank you..."
+msgstr "@maize_smile2 Teşekkürler..."
+
+msgid "@alula_oh ...\\.\\.\\@alula_pout ..."
+msgstr "@alula_oh ...\\.\\. \\@alula_pout ..."
+
+msgid "@niko_speak ...Alula? You okay?"
+msgstr "@niko_speak ...Alula? İyi misin?"
+
+msgid "@niko_eyeclosed ...she just looked away."
+msgstr "@niko_eyeclosed ...Bakışlarını kaçırdı sadece."
+
+msgid "@niko_distressed2 She's gone..."
+msgstr "@niko_distressed2 O gitti..."
+
+msgid "@niko Oh... \\>\\nThere's something on the ground here."
+msgstr "@niko Ah... \\>\\nYerde bir şey var."
+
+msgid "@niko_speak It looks like... a kernel of corn?"
+msgstr "@niko_speak Sanki... mısır tanesi bu?"
+
+msgid "@niko She must've left it behind."
+msgstr "@niko Geride bırakmış olmalı."
+
+msgid "@maize ...S...\\.\\. savior...?"
+msgstr "@maize ...K...\\.\\.kurtarıcı...?"
+
+msgid "@maize I can't believe it...\\.\\.\\nYou're real..."
+msgstr "@maize Buna inanamıyorum...\\.\\.\\nSen gerçeksin..."
+
+msgid "@niko_shock ....miss?"
+msgstr "@niko_shock ....Hanımefendi?"
+
+msgid "@niko_speak Are you... alright?"
+msgstr "@niko_speak Siz... iyi misiniz?"
+
+msgid "@maize No...."
+msgstr "@maize Hayır...."
+
+msgid "@niko_speak W-we should get you to the village! \\.\\.\\nMaybe they could-"
+msgstr "@niko_speak S-sizi köye götürmeliyiz! \\.\\.\\nBelki oradakiler-"
+
+msgid "@maize It's.... okay...\\.\\nIt's okay.....\\.\\n...too late for me."
+msgstr "@maize Sorun.... değil... \\.\\nSorun değil..... \\.\\n...Benim için çok geç."
+
+msgid "@niko_speak But..."
+msgstr "@niko_speak Ama..."
+
+msgid "@maize ...the sun...."
+msgstr "@maize ...Güneş...."
+
+msgid "@maize I haven't seen it... I haven't felt it in so long..."
+msgstr "@maize Uzun zamandır görmedim... sıcaklığını hissetmedim..."
+
+msgid "@maize ...\\.\\.Savior, if it's not too much trouble...\\.\\.\\nCan you lend me the sun for a while?"
+msgstr "@maize ...\\.\\. Kurtarıcı, sana zahmet olmazsa...\\.\\.\\nGüneş'i bir süreliğine bana ödünç verir misin?"
+
+msgid "@niko I...\\.\\. \\@niko_speak Will it make you better?"
+msgstr "@niko Şey...\\.\\. \\@niko_speak Bu... iyileşmenize yardım eder mi?"
+
+msgid "@maize .\\..\\..\\.No.\\. It will not save me."
+msgstr "@maize .\\..\\..\\. Hayır.\\. Bu beni kurtarmayacak."
+
+msgid "@maize I just want to experience the sun one more time before I... \\.\\.Well..."
+msgstr "@maize Güneş'i son bir kez hissetmek istiyorum, hani ben... \\.\\.Şey..."
+
+msgid "@niko_eyeclosed Oh..."
+msgstr "@niko_eyeclosed Aa..."
+
+msgid "@maize Would it...\\.\\.\\nWould it be too selfish of me to ask?"
+msgstr "@maize Bunu...\\.\\.\\nBunu istemem bencillik olur mu?"
+

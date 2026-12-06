@@ -1,0 +1,39 @@
+msgid "@Niko A landscape painting."
+msgstr "@Niko Bir manzara resmi."
+
+msgid "[Are You. An Intruder?]"
+msgstr "[Siz. İzinsiz mi girdiniz?]"
+
+msgid "[Because If You Are... I, Model 8-XM Home Security Bot (TM) Serial Number 39232B839W4, Will Have To Report You.]"
+msgstr "[Öyleyse... ben, 39232B839W4 seri numaralı 8-XM model Ev Güvenlik Robotu (TM), sizi ihbar etmek zorundayım.]"
+
+msgid "@niko Oh, sorry..."
+msgstr "@niko Aa, özür dilerim..."
+
+msgid "@niko_eyeclosed I... kinda just walked in because the door was unlocked..."
+msgstr "@niko_eyeclosed Kapı kilitli değildi de... Ben de öylece girdim..."
+
+msgid "@niko_speak Do you want me to leave?"
+msgstr "@niko_speak Çıkmamı ister misin?"
+
+msgid "[Scanning for Suspicious Activity.\\..\\..\\.]"
+msgstr "[Şüpheli Hareketler Taranıyor.\\..\\..\\.]"
+
+msgid "[Suspicious Activities Detected: 0 ]"
+msgstr "[Tespit Edilen Şüpheli Hareket: 0]"
+
+msgid "@niko_eyeclosed Well, I guess as long as I don't do anything bad..."
+msgstr "@niko_eyeclosed Şey, kötü bir şey yapmadığım sürece..."
+
+msgid "[I Am. Still Monitoring You]"
+msgstr "[Sizi. Hâlâ izliyorum.]"
+
+msgid "[Alert Level Has Been Set To Low]"
+msgstr "[Uyarı düzeyi düşük olarak ayarlandı.]"
+
+msgid "@niko_speak Don't worry! I promise I'll be a good guest!"
+msgstr "@niko_speak Merak etme! Uslu bir misafir olacağıma söz veriyorum!"
+
+msgid "@niko An abstract painting."
+msgstr "@niko Soyut bir resim."
+

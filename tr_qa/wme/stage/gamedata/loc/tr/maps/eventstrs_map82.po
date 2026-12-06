@@ -1,0 +1,57 @@
+msgid "@niko Lots of tiny shrimp swimming in this jar..."
+msgstr "@niko Bu kavanozda yüzen bir sürü küçük karides var..."
+
+msgid "@niko It's looking a little dim..."
+msgstr "@niko Biraz sönük duruyor..."
+
+msgid "$Apparently, phase 1 of the evacuation ended prematurely."
+msgstr "$Anlaşılan tahliyenin 1. aşaması vaktinden önce bitti."
+
+msgid "$The big ships started malfunctioning only after a few round trips."
+msgstr "$Büyük gemiler daha birkaç kez gidip gelmişti ki arızalanmaya başladı."
+
+msgid "$They said it was due to... something with squares?"
+msgstr "$Karelerle ilgili bir şeyden olmuş... öyle dediler galiba?"
+
+msgid "$I'm not sure what they mean by that."
+msgstr "$Neyi kastettiklerini bilmiyorum."
+
+msgid "$Bummer, looks like they won't be able to transport most of these surplus bots to the city at this rate."
+msgstr "$Böyle giderse elde kalan robotların çoğunu şehre taşıyamayacaklar. Tüh."
+
+msgid "$And we worked so hard on those!"
+msgstr "$Oysa ne kadar uğraşmıştık!"
+
+msgid "$But I suppose the rowbots are busy enough with transporting people as is."
+msgstr "$Rowbot'lar zaten insanları taşımakla yeterince meşguldür."
+
+msgid "$I think it's going to be our turn soon..."
+msgstr "$Bence yakında bizim sıramız da gelecek..."
+
+msgid "$Looks like they're evacuating the few tamed robots we have here."
+msgstr "$Görünüşe göre evcilleştirilmiş olan bir avuç robotu da tahliye ediyorlar."
+
+msgid "$Makes sense... no point in keeping them in the Barrens if all the people are already gone."
+msgstr "$Mantıklı... herkes çoktan gittiyse onları Çorak Topraklar'da tutmanın anlamı yok."
+
+msgid "$I wonder if the engineer is going too..."
+msgstr "$Mühendis de gidecek mi merak ediyorum..."
+
+msgid "@niko I'm scared of ladders..."
+msgstr "@niko Merdivenlerden korkuyorum..."
+
+msgid "@niko Oh! It's another one of these small machines."
+msgstr "@niko Ah! O küçük makinelerden bir tanesi daha."
+
+msgid "@niko_speak I can feel my hair standing up a little..."
+msgstr "@niko_speak Saçlarım biraz diken diken oluyor sanki..."
+
+msgid "@niko It's a power cell...\\nI think."
+msgstr "@niko Bir güç hücresi...\\nGaliba."
+
+msgid "@niko_speak There's writing on this one too!"
+msgstr "@niko_speak Şunda da yazı var!"
+
+msgid "@niko It says \"Guardian of Residential Area\"."
+msgstr "@niko \"Yerleşim Alanının Koruyucusu\" yazıyor."
+

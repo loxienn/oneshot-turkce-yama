@@ -1,0 +1,24 @@
+msgid "Nope... not looking forward to that water shortage."
+msgstr "Of... Şu su kıtlığı hiç iyi olmayacak."
+
+msgid "Oh, hey there."
+msgstr "Ah, merhaba."
+
+msgid "@niko_pancakes You have a lot of fish!"
+msgstr "@niko_pancakes Bir sürü balığın var!"
+
+msgid "Yeah... I'm worried about them."
+msgstr "Evet... Balıklar için endişeleniyorum."
+
+msgid "@niko Oh?"
+msgstr "@niko Öyle mi?"
+
+msgid "I heard something about how the square particle stuff just took out a major pipeline."
+msgstr "Duyduğuma göre kare parçacıklar ana boru hatlarından birini devre dışı bırakmış."
+
+msgid "I guess I should take advantage of the running water while I still can..."
+msgstr "Sular hâlâ akıyorken fırsatı değerlendirmek lazım..."
+
+msgid "@niko_speak It's a big fishtank!"
+msgstr "@niko_speak Büyük bir akvaryum!"
+

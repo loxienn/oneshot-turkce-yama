@@ -1,0 +1,102 @@
+msgid "@niko_speak What IS that?"
+msgstr "@niko_speak Bu da ne?"
+
+msgid "@niko You want me use the crowbar to open the safe, \\p? \\>\\nI'll... try!"
+msgstr "@niko Kasayı levyeyle açmamı mı istiyorsun, \\p?\\>\\nBir... deneyeyim!"
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko2 The door is sealed flush! \\>\\@niko_eyeclosed We might need the code after all..."
+msgstr "@niko2 Kapının kenarında levyeyi sokacak aralık yok!\\> \\@niko_eyeclosed Galiba yine de kod gerekecek..."
+
+msgid "@niko A metal safe.\\nSeems like it's locked with a 6-digit code."
+msgstr "@niko Metal bir kasa.\\nGaliba 6 haneli bir kodla kilitli."
+
+msgid "@niko I don't... remember seeing any 6-digit codes. Do you, \\p?"
+msgstr "@niko 6 haneli bir kod görmedim galiba. Sen gördün mü, \\p?"
+
+msgid "[ENTER CODE:]"
+msgstr "[KODU GİR:]"
+
+msgid "@niko_speak Woah! It worked!"
+msgstr "@niko_speak Vay be! İşe yaradı!"
+
+msgid "@niko2 Wait, how did you know the code,\\n\\p?\\>\\n\\@niko_eyeclosed I still don't remember seeing one..."
+msgstr "@niko2 Bir dakika, kodu nereden bildin,\\n\\p?\\>\\n\\@niko_eyeclosed Hâlâ öyle bir kod gördüğümü hatırlamıyorum..."
+
+msgid "[\"I had some help.\", \"I have my ways.\"]"
+msgstr "[\"Biraz yardım aldım.\", \"Kendime göre yöntemlerim var.\"]"
+
+msgid "@niko_speak Really?\\>\\n\\@niko From who?"
+msgstr "@niko_speak Gerçekten mi?\\>\\n\\@niko Kimden?"
+
+msgid "[\"Don't worry about it.\"]"
+msgstr "[\"Boş ver.\"]"
+
+msgid "@niko Okay..."
+msgstr "@niko Tamam..."
+
+msgid "@niko I...\\.\\. see!"
+msgstr "@niko Anlı...\\.\\.yorum!"
+
+msgid "[\"What's in the safe, Niko?\"]"
+msgstr "[\"Kasada ne var, Niko?\"]"
+
+msgid "@niko Oh! Right.\\n\\.\\.Let's see..."
+msgstr "@niko Aa, doğru ya!\\n\\.\\.Bakalım..."
+
+msgid "@niko_speak Ah!\\.\\. I found a gas mask!"
+msgstr "@niko_speak Ah!\\.\\. Bir gaz maskesi buldum!"
+
+msgid "@niko_speak Also... there's this weird-looking book!"
+msgstr "@niko_speak Bir de... şöyle tuhaf bir kitap var!"
+
+msgid "@niko I can't read it, though..."
+msgstr "@niko Ama okuyamıyorum..."
+
+msgid "@niko2 ...not that I can't read or anything! Because I can!"
+msgstr "@niko2 ...okuma yazma bilmediğimden değil! Biliyorum tabii!"
+
+msgid "@niko_eyeclosed I just don't know what language this is..."
+msgstr "@niko_eyeclosed Sadece bunun hangi dilde olduğunu bilmiyorum..."
+
+msgid "@niko_eyeclosed That wasn't it..."
+msgstr "@niko_eyeclosed Bu değildi..."
+
+msgid "@niko It's empty."
+msgstr "@niko Boş."
+
+msgid "$Although the poisonous gas is highly localized to the vent zones, Barrens workers were still recommended to wear gas masks."
+msgstr "$Zehirli gaz, gaz çıkışlarının çevresiyle sınırlı olsa da Çorak Topraklar'daki işçilere gaz maskesi takmaları önerildi."
+
+msgid "$These masks were mandatory around active vent sites, of course."
+msgstr "$Elbette bu maskeleri etkin gaz çıkışlarının yakınında takmak zorunluydu."
+
+msgid "$As more and more of the workforce got replaced by robots, we found ourselves with a surplus of abandoned gas masks."
+msgstr "$İşçilerin yerini gittikçe daha fazla robot aldıkça kullanılmayan gaz maskeleri birikti."
+
+msgid "$It seemed like a waste to get rid of them all, so we kept a few for emergencies."
+msgstr "$Hepsini atmaya kıyamadık. Acil durumlar için birkaçını sakladık."
+
+msgid "$The sun will not return and the abyss is calling my name."
+msgstr "$Güneş geri dönmeyecek ve uçurum beni çağırıyor."
+
+msgid "$I'm sorry, everyone..."
+msgstr "$Hepinizden özür dilerim..."
+
+msgid "$...for choosing to leave before the darkness suffocates us all."
+msgstr "$...karanlık hepimizi boğmadan gitmeyi seçtiğim için."
+
+msgid "@niko A torn page with faded ink."
+msgstr "@niko Mürekkebi solmuş, yırtık bir sayfa."
+
+msgid "$XX/XX/XX\\n\\nWith the mining operations going smoothly, materials are no longer our limiting factor."
+msgstr "$XX/XX/XX\\n\\nMadencilik sorunsuz ilerliyor. Artık malzeme sıkıntısı bizi kısıtlamıyor."
+
+msgid "$We will be able to build more resilient robots, both in body and mind."
+msgstr "$Artık hem bedenleri hem zihinleri daha dayanıklı robotlar yapabileceğiz."
+
+msgid "$Specifically, the discovery of metal alloy 291 will likely allow the development of highly efficient circuitry."
+msgstr "$Özellikle 291 numaralı metal alaşımının keşfi, yüksek verimli devreler geliştirmeyi mümkün kılabilir."
+

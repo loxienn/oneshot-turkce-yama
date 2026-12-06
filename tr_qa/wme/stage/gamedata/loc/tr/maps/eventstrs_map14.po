@@ -1,0 +1,501 @@
+msgid "@prophet [Ah!]"
+msgstr "@prophet [Aa!]"
+
+msgid "@prophet [That Lightbulb...! You Are Here!]"
+msgstr "@prophet [O ampul...! Geldin demek!]"
+
+msgid "@niko M-\\.\\.\\@niko2 me?"
+msgstr "@niko B-\\.\\.\\@niko2 ben mi?"
+
+msgid "@prophet [Yes!]"
+msgstr "@prophet [Evet!]"
+
+msgid "@prophet [Welcome To Our World, Friend!]"
+msgstr "@prophet [Dünyamıza hoş geldin, dostum!]"
+
+msgid "@prophet [I Am Most Humbled By Your Presence.\\. Yes!]"
+msgstr "@prophet [Burada olman benim için büyük onur.\\. Evet!]"
+
+msgid "@niko Uh, thanks..."
+msgstr "@niko Eh, teşekkürler..."
+
+msgid "@niko2 ..."
+msgstr "@niko2 ..."
+
+msgid "@niko3 .\\..\\.."
+msgstr "@niko3 .\\..\\.."
+
+msgid "@niko_eyeclosed Sorry...\\.\\. I'm a little lost..."
+msgstr "@niko_eyeclosed Kusura bakma...\\.\\. Yolumu biraz şaşırdım galiba..."
+
+msgid "@prophet [Ah Right!\\.\\. Allow Me To Explain Some Things.]"
+msgstr "@prophet [Aa, doğru!\\.\\. İzin ver, birkaç şeyi açıklayayım.]"
+
+msgid "@prophet [May I First Ask How You Arrived Here?]"
+msgstr "@prophet [Önce buraya nasıl geldiğini sorabilir miyim?]"
+
+msgid "@niko3 I'm... not sure..."
+msgstr "@niko3 Ben... emin değilim..."
+
+msgid "@niko2 I woke up in this...\\.\\. weird house.\\>\\n\\@niko_speak It was really dark!"
+msgstr "@niko2 Şu...\\.\\. tuhaf evde uyandım.\\>\\n\\@niko_speak Çok karanlıktı!"
+
+msgid "@prophet_omg [Oh!] \\>\\n\\@prophet [So You Woke Up In An Unfamiliar, Dark Location?]"
+msgstr "@prophet_omg [Aa!]\\>\\n\\@prophet [Demek hiç tanımadığın, karanlık bir yerde uyandın?]"
+
+msgid "@niko Mhm!"
+msgstr "@niko Hı hı!"
+
+msgid "@prophet_omg [Just As My Prophecy Foretold. Yes!]"
+msgstr "@prophet_omg [Tıpkı kehanetimde söylendiği gibi. Evet!]"
+
+msgid "@prophet [You Are The Savior We Have Been Waiting For!]"
+msgstr "@prophet [Beklediğimiz kurtarıcı sensin!]"
+
+msgid "@prophet [You Will Be The One To Save Our World From Eternal Darkness.]"
+msgstr "@prophet [Dünyamızı bitmeyen karanlıktan sen kurtaracaksın.]"
+
+msgid "@niko2 ...um."
+msgstr "@niko2 ...Şey."
+
+msgid "@prophet [I Will Now Provide You With Vital Information!]"
+msgstr "@prophet [Şimdi sana hayati bilgiler vereceğim!]"
+
+msgid "@prophet [Please Ask Me Anything!]"
+msgstr "@prophet [Lütfen, merak ettiğin her şeyi sor!]"
+
+msgid "@Niko Ah, well...."
+msgstr "@Niko Ah, şey...."
+
+msgid "@niko_speak Can you tell me about..."
+msgstr "@niko_speak Bana anlatır mısın..."
+
+msgid "[\"...this world\", \"...the lightbulb\", \"...about \\\\p\", \"...going home\"]"
+msgstr "[\"...bu dünyayı\", \"...ampulü\", \"...\\\\p hakkında bildiklerini\", \"...eve dönüşü\"]"
+
+msgid "@prophet [\\p Is The Name Of Our God.]"
+msgstr "@prophet [Tanrımızın adı \\p.]"
+
+msgid "@prophet [Always Look To Them For Guidance.]\\>\\n[You've Already Received More Than You Realize...]"
+msgstr "@prophet [Yol göstermesi için hep ona danış.]\\>\\n[Sandığından daha çok yardım aldın bile...]"
+
+msgid "@niko When I woke up in that house...\\>\\n\\@niko_speak For some reason, I called out a name."
+msgstr "@niko O evde uyandığımda...\\>\\n\\@niko_speak Nedense bir ad söyleyip seslendim."
+
+msgid "@niko \"\\p\"."
+msgstr "@niko \"\\p\"."
+
+msgid "@niko_eyeclosed I'm not sure why I did that.\\>\\n\\@niko_speak But then, I saw it on a computer too!"
+msgstr "@niko_eyeclosed Niye öyle yaptığımı bilmiyorum.\\>\\n\\@niko_speak Sonra bilgisayarda da aynı adı gördüm!"
+
+msgid "@prophet_omg [Ah,\\.\\. That Would Be Our God!]"
+msgstr "@prophet_omg [Aa,\\.\\. O bizim tanrımız!]"
+
+msgid "@niko_pancakes Oh!\\> Right!\\>\\n\\@niko I... think I..."
+msgstr "@niko_pancakes Aa!\\> Doğru!\\>\\n\\@niko Galiba... ben..."
+
+msgid "@niko3 ...I feel like I remember something about that."
+msgstr "@niko3 ...Bununla ilgili bir şey hatırlıyor gibiyim."
+
+msgid "@prophet_omg [You do?]"
+msgstr "@prophet_omg [Hatırlıyor musun?]"
+
+msgid "@prophet_hmm [But wait... Did You Not Just Arrive Here?]"
+msgstr "@prophet_hmm [Ama bir dakika... Daha yeni gelmedin mi?]"
+
+msgid "@prophet_hmm [I Was The One Who Was Supposed To Inform You Of That.]"
+msgstr "@prophet_hmm [Bunu sana benim söylemem gerekiyordu.]"
+
+msgid "@prophet [So... How Did You Know?]"
+msgstr "@prophet [Peki... nereden bildin?]"
+
+msgid "@niko_speak ... \\>\\@niko ...hm..."
+msgstr "@niko_speak ... \\>\\@niko ...Hım..."
+
+msgid "@niko_eyeclosed It just made sense, I guess!"
+msgstr "@niko_eyeclosed Mantıklı geldi herhâlde!"
+
+msgid "@prophet_hmm [Ah...]"
+msgstr "@prophet_hmm [Aa...]"
+
+msgid "@prophet_omg [Have You Already Contacted \\p, Then?]"
+msgstr "@prophet_omg [O hâlde \\p ile çoktan temasa geçtin mi?]"
+
+msgid "@niko Nope!\\>\\nI just have to close my eyes and focus, right?"
+msgstr "@niko Hayır!\\>\\nSadece gözlerimi kapatıp odaklanmam gerekiyor, değil mi?"
+
+msgid "@niko_eyeclosed2 ...hey, \\p? ...God?"
+msgstr "@niko_eyeclosed2 ...Şey, \\p? ...Tanrım?"
+
+msgid "@niko_eyeclosed This is going to sound weird, but... \\>\\n\\@niko_eyeclosed2 Have we... met... before?"
+msgstr "@niko_eyeclosed Tuhaf gelecek ama...\\>\\n\\@niko_eyeclosed2 Daha önce... karşılaştık mı?"
+
+msgid "[\"Yes\", \"No\"]"
+msgstr "[\"Evet\", \"Hayır\"]"
+
+msgid "@niko_eyeclosed2 Ah!\\>\\n\\@niko_eyeclosed But... I don't know who you are, though..."
+msgstr "@niko_eyeclosed2 Ah!\\>\\n\\@niko_eyeclosed Ama... Yine de kim olduğunu bilmiyorum..."
+
+msgid "@niko_eyeclosed It's just a weird feeling that I have..."
+msgstr "@niko_eyeclosed İçimde tuhaf bir his var, o kadar..."
+
+msgid "@niko_eyeclosed2 Oh... I bet I'm just being silly, aren't I..."
+msgstr "@niko_eyeclosed2 Ah... Saçmalıyorum galiba, değil mi..."
+
+msgid "@niko_eyeclosed Sorry..."
+msgstr "@niko_eyeclosed Affedersin..."
+
+msgid "@niko_eyeclosed Ah, I thought not..."
+msgstr "@niko_eyeclosed Aa, ben de öyle tahmin etmiştim..."
+
+msgid "@niko_eyeclosed2 That was a silly question..."
+msgstr "@niko_eyeclosed2 Saçma bir soruydu zaten..."
+
+msgid "@niko_eyeclosed But...\\.\\. it's nice to meet you, \\p!"
+msgstr "@niko_eyeclosed Ama...\\.\\. seninle tanıştığıma memnun oldum, \\p!"
+
+msgid "@niko_eyeclosed My name is Niko!"
+msgstr "@niko_eyeclosed Adım Niko!"
+
+msgid "@niko_speak I just contacted \\p, yeah!"
+msgstr "@niko_speak \\p ile az önce iletişim kurdum, evet!"
+
+msgid "@prophet [Do Not Be Afraid To Ask \\p For Assistance.]\\>\\n[You Are The Messiah After All.]"
+msgstr "@prophet [Yardım istemekten çekinme. Bunun için \\p var.]\\>\\n[Ne de olsa Mesih sensin.]"
+
+msgid "@prophet [Remember Your Duty.]"
+msgstr "@prophet [Görevini unutma.]"
+
+msgid "@prophet [Surely You Have More Questions!]"
+msgstr "@prophet [Mutlaka başka soruların da vardır!]"
+
+msgid "[\"...this world\", \"...the lightbulb\", \"...the computer\", \"...going home\"]"
+msgstr "[\"...bu dünyayı\", \"...ampulü\", \"...bilgisayarı\", \"...eve dönüşü\"]"
+
+msgid "@prophet [The Name Of Our God Is Apparently \\p.\\nI Must Admit This Is A Surprise...]"
+msgstr "@prophet [Görünüşe göre tanrımızın adı \\p.\\nBunun beni şaşırttığını itiraf etmeliyim...]"
+
+msgid "@niko In the house, I found this... computer."
+msgstr "@niko Evde bir şey buldum... bir bilgisayar."
+
+msgid "@niko It kept saying stuff like\\n\\>\\@niko_speak \"Your actions here will affect Niko.\""
+msgstr "@niko Şöyle şeyler söyleyip durdu:\\n\\>\\@niko_speak \"Burada yaptıkların Niko'yu etkileyecek.\""
+
+msgid "@niko_speak But... \\.\\.\\c[3]I'm\\c[0] Niko!"
+msgstr "@niko_speak Ama...\\.\\. \\c[3]Ben\\c[0] Niko'yum!"
+
+msgid "@niko Are those messages meant for someone else?"
+msgstr "@niko Bu mesajlar başkası için mi yazılmış?"
+
+msgid "@prophet_hmm [Hm...]"
+msgstr "@prophet_hmm [Hım...]"
+
+msgid "@prophet [If I Had To Guess, They Might Be Trying To Pass The Message To \\p.]"
+msgstr "@prophet [Tahminimce mesajı \\p alsın diye uğraşıyorlar.]"
+
+msgid "@niko ...\\p?"
+msgstr "@niko ... \\p?"
+
+msgid "@prophet [If You Are Here, That Means \\p Is Here Also.]"
+msgstr "@prophet [Sen buradaysan burada birisi daha var demektir: \\p.]"
+
+msgid "@prophet [\\p Will Provide Guidance For Your Journey.]"
+msgstr "@prophet [Bu yolculukta sana \\p yol gösterecek.]"
+
+msgid "@prophet [In Fact, They Already Have.]"
+msgstr "@prophet [Hatta sana yol gösterdi bile.]"
+
+msgid "@niko_speak Really?"
+msgstr "@niko_speak Gerçekten mi?"
+
+msgid "@niko I haven't seen anyone though..."
+msgstr "@niko Yine de kimseyi görmedim..."
+
+msgid "@prophet [Have You...\\.\\. Not Contacted \\p Yet?]"
+msgstr "@prophet [Henüz...\\.\\. \\p ile iletişime geçmedin mi?]"
+
+msgid "@niko I don't think so."
+msgstr "@niko Geçtiğimi sanmıyorum."
+
+msgid "@prophet [Being The Bringer Of Our Sun, You Have The Sacred Ability To Communicate Directly With \\p.]"
+msgstr "@prophet [Güneşimizi getiren kişi olarak kutsal bir yeteneğin var. \\p ile doğrudan konuşabilirsin.]"
+
+msgid "@prophet_hmm [...An Ability That No One Else Possesses, Certainly Not I.]"
+msgstr "@prophet_hmm [...Bu yetenek başka kimsede yok. Bende bile.]"
+
+msgid "@prophet [Please Close Your Eyes And Focus.]"
+msgstr "@prophet [Lütfen gözlerini kapat ve odaklan.]"
+
+msgid "@niko_eyeclosed Alright..."
+msgstr "@niko_eyeclosed Peki..."
+
+msgid "@niko_eyeclosed Hello?"
+msgstr "@niko_eyeclosed Merhaba?"
+
+msgid "@niko_eyeclosed ...\\p?\\nAre you...\\| there?"
+msgstr "@niko_eyeclosed ...\\p?\\nOrada...\\| mısın?"
+
+msgid "[\"Yes\", \"That is not my name\"]"
+msgstr "[\"Evet\", \"Bu benim adım değil\"]"
+
+msgid "@niko_eyeclosed2 Oh!"
+msgstr "@niko_eyeclosed2 Ah!"
+
+msgid "@niko_eyeclosed2 N-\\.nice to meet you, \\p!"
+msgstr "@niko_eyeclosed2 M-\\.memnun oldum, \\p!"
+
+msgid "@niko_eyeclosed O-\\|oh..."
+msgstr "@niko_eyeclosed A-\\|ah..."
+
+msgid "@niko_eyeclosed Well.\\..\\..\\. what is your name, then?"
+msgstr "@niko_eyeclosed Peki.\\..\\..\\. O zaman adın ne?"
+
+msgid "@niko_eyeclosed But that's... what I said."
+msgstr "@niko_eyeclosed Ama ben de... öyle dedim."
+
+msgid "@niko_eyeclosed2 Oh! Your name is... \\>\\n\\@niko_what ..."
+msgstr "@niko_eyeclosed2 Ah! Senin ismin... \\>\\n\\@niko_what ..."
+
+msgid "@niko_eyeclosed2 I don't think I'm supposed to say that word, but..."
+msgstr "@niko_eyeclosed2 O kelimeyi söylememem gerekiyor galiba ama..."
+
+msgid "@niko_pancakes Really? \\>\\nThat's your name too?"
+msgstr "@niko_pancakes Gerçekten mi? \\>\\nSenin adın da mı o?"
+
+msgid "@niko_speak Oh! \\>\\n\\@niko That's almost the same as my name..."
+msgstr "@niko_speak Aa!\\>\\n\\@niko Adın neredeyse benimkiyle aynı..."
+
+msgid "@niko_speak In fact, I think they're actually pronounced the same!"
+msgstr "@niko_speak Hatta söylenişleri de aynı galiba!"
+
+msgid "@niko_eyeclosed2 Is that your... name?"
+msgstr "@niko_eyeclosed2 Bu senin... ismin mi?"
+
+msgid "@niko_eyeclosed But I already have parents..."
+msgstr "@niko_eyeclosed Ama benim zaten annem babam var..."
+
+msgid "@niko_eyeclosed This'll be confusing..."
+msgstr "@niko_eyeclosed İşler karışacak..."
+
+msgid "@niko_eyeclosed Anyways..."
+msgstr "@niko_eyeclosed Her neyse..."
+
+msgid "@niko_what ....really?\\>\\n\\@niko_what2 That's... your name?"
+msgstr "@niko_what ....Gerçekten mi?\\>\\n\\@niko_what2 Adın... bu mu?"
+
+msgid "@niko_eyeclosed2 Gross!\\>\\n\\@niko_eyeclosed Er... I mean...."
+msgstr "@niko_eyeclosed2 İğrenç!\\>\\n\\@niko_eyeclosed Eh... Yani...."
+
+msgid "@niko_speak I actually heard someone! \\>\\n\\@niko They said their name is \\p, though..."
+msgstr "@niko_speak Birinin sesini duydum gerçekten!\\>\\n\\@niko Ama kendi adının \\p olduğunu söyledi..."
+
+msgid "@niko_pancakes This is incredible..."
+msgstr "@niko_pancakes Bu inanılmaz..."
+
+msgid "@prophet_hmm [It Seems The Recorded Name Was Incorrect.]"
+msgstr "@prophet_hmm [Kayıtlı ad yanlış görünüyor.]"
+
+msgid "@prophet [Updating Database...]"
+msgstr "@prophet [Veri tabanı güncelleniyor...]"
+
+msgid "@niko Hm?"
+msgstr "@niko Hı?"
+
+msgid "@prophet [Update Complete.]"
+msgstr "@prophet [Güncelleme tamamlandı.]"
+
+msgid "@niko_speak I actually heard someone! \\>\\n\\@niko_pancakes They told me their name is actually \\p!"
+msgstr "@niko_speak Gerçekten birini duydum! \\>\\n\\@niko_pancakes Bana adının \\p olduğunu söyledi!"
+
+msgid "@niko_pancakes The same as mine!"
+msgstr "@niko_pancakes Benimkiyle aynı!"
+
+msgid "@prophet [Ah. Perhaps It Was Fate.]"
+msgstr "@prophet [Aa. Belki de kaderdi.]"
+
+msgid "@prophet_hmm [But It Seems The Recorded Name Was Incorrect.]"
+msgstr "@prophet_hmm [Ama kayıtlı ad yanlış görünüyor.]"
+
+msgid "@niko_speak I actually heard someone!\\>\\n\\@niko_pancakes They told me their name is actually \\p!"
+msgstr "@niko_speak Gerçekten birini duydum!\\>\\n\\@niko_pancakes Adının aslında \\p olduğunu söyledi!"
+
+msgid "@niko_pancakes It sounds just like my name!"
+msgstr "@niko_pancakes Söylenişi benimkinin aynısı!"
+
+msgid "@niko_speak I actually heard someone! \\>\\n\\@niko They said their name is \\p..."
+msgstr "@niko_speak Gerçekten birini duydum! \\>\\n\\@niko Adının \\p olduğunu söyledi..."
+
+msgid "@niko_wtf2 I still don't think I should be saying that..."
+msgstr "@niko_wtf2 Yine de o kelimeyi söylemem doğru değil..."
+
+msgid "@prophet [Why?]"
+msgstr "@prophet [Neden?]"
+
+msgid "@niko_eyeclosed It's a bad word!"
+msgstr "@niko_eyeclosed Bu kötü bir kelime!"
+
+msgid "@prophet [Bad...\\.\\. Word?]"
+msgstr "@prophet [Kötü...\\.\\. kelime?]"
+
+msgid "@niko_eyeclosed Nevermind."
+msgstr "@niko_eyeclosed Boş ver."
+
+msgid "@prophet [Do Not Be Afraid To Ask \\p For Assistance.]\\n\\>[You Are The Messiah After All.]"
+msgstr "@prophet [Yardım istemekten çekinme. Bunun için \\p var.]\\n\\>[Ne de olsa Mesih sensin.]"
+
+msgid "@niko I think that's all I have to ask for now."
+msgstr "@niko Sanırım şimdilik sormam gereken her şeyi sordum."
+
+msgid "@prophet [Excellent!] \\>\\n[I Wish You Luck.]"
+msgstr "@prophet [Harika!]\\>\\n[İyi şanslar.]"
+
+msgid "@prophet [I Wish You Luck On The Rest Of Your Journey.]"
+msgstr "@prophet [Yolculuğunun devamında sana iyi şanslar.]"
+
+msgid "@prophet [Hello Again.]"
+msgstr "@prophet [Tekrar merhaba.]"
+
+msgid "@niko Hi!"
+msgstr "@niko Selam!"
+
+msgid "@niko_speak \\p and I are gonna leave now! \\@niko We found a robot that can take us closer to the Tower!"
+msgstr "@niko_speak \\p ile ben artık gidiyoruz! \\@niko Bizi Kule'ye yaklaştıracak bir robot bulduk!"
+
+msgid "@prophet_omg [Oh!]"
+msgstr "@prophet_omg [Ah!]"
+
+msgid "@niko Thanks for helping me and answering my questions!"
+msgstr "@niko Yardım ettiğin, bir de sorularımı yanıtladığın için sağ ol!"
+
+msgid "@prophet_omg [That Means I have Fulfilled My Purpose!]"
+msgstr "@prophet_omg [Demek görevimi yerine getirdim!]"
+
+msgid "@prophet [Are There More Questions You Wish To Ask?]"
+msgstr "@prophet [Başka sormak istediğin bir şey var mı?]"
+
+msgid "@niko"
+msgstr "@niko"
+
+msgid "@prophet [Go On Then, Ask Away.]"
+msgstr "@prophet [Öyleyse çekinme, sor.]"
+
+msgid "[\"...the barrens\", \"...the prophecy\", \"...the tower\"]"
+msgstr "[\"...Çorak Topraklar'ı\", \"...kehaneti\", \"...Kule'yi\"]"
+
+msgid "@niko It's so...\\.\\. empty here..."
+msgstr "@niko Burası...\\.\\. çok boş..."
+
+msgid "@prophet [That's Why It's Called The Barrens.]"
+msgstr "@prophet [Bu yüzden adı Çorak Topraklar.]"
+
+msgid "@niko ...are there... ANY people living in this area?"
+msgstr "@niko ...Burada... HİÇ yaşayan biri var mı?"
+
+msgid "@niko ...besides robots, I mean."
+msgstr "@niko ...robotlar dışında, yani."
+
+msgid "@prophet [I Do Not Know.]"
+msgstr "@prophet [Bilmiyorum.]"
+
+msgid "@prophet [I Was Not Built To Wander.]"
+msgstr "@prophet [Etrafta dolaşmak için yapılmadım.]"
+
+msgid "@niko ...not...\\. built to?"
+msgstr "@niko ...Bunun için...\\. \"yapılmadın\" mı?"
+
+msgid "@niko So...\\.\\. you just stand here?\\>\\n\\@niko_eyeclosed Must be boring..."
+msgstr "@niko Yani...\\.\\. sadece burada duruyorsun? \\>\\n\\@niko_eyeclosed Sıkıcı olmalı..."
+
+msgid "@niko_speak Do you at least have friends?\\>\\n\\@niko Robot...\\. friends?"
+msgstr "@niko_speak Hiç arkadaşın var mı bari?\\>\\n\\@niko Robot...\\. arkadaş?"
+
+msgid "@prophet [I Cannot Desire Companionship.]\\>\\n\\@prophet_hmm [I Have Not Been Tamed.]"
+msgstr "@prophet [Arkadaşlık İsteyemem.]\\>\\n\\@prophet_hmm [Evcilleştirilmedim.]"
+
+msgid "@niko Not... tamed?"
+msgstr "@niko Evcilleştiril... medin mi?"
+
+msgid "@prophet [There Was No Time.]"
+msgstr "@prophet [Zaman yoktu.]"
+
+msgid "@niko I see..."
+msgstr "@niko Anlıyorum..."
+
+msgid "@niko So...\\.\\.\\n\\@niko_speak What is this prophecy, exactly?"
+msgstr "@niko Peki...\\.\\.\\n\\@niko_speak Bu kehanet tam olarak ne diyor?"
+
+msgid "@prophet [The Prophet Predicted That A Savior Will Arrive From Another Land.]"
+msgstr "@prophet [Kâhin, başka bir diyardan bir kurtarıcının geleceğini öngördü.]"
+
+msgid "@prophet [The Savior Will Wake Up In A Strange House, Find The Sun, And Illuminate The World.]"
+msgstr "@prophet [Kurtarıcı tuhaf bir evde uyanacak, Güneş'i bulacak ve dünyayı aydınlatacak.]"
+
+msgid "@niko Oh..."
+msgstr "@niko Ah..."
+
+msgid "@niko_speak What else did you... uh, foresee?"
+msgstr "@niko_speak Başka ne... şey, öngördün?"
+
+msgid "@prophet [What Do You Mean?]"
+msgstr "@prophet [Ne demek istiyorsun?]"
+
+msgid "@niko_speak What else did you see in the prophecy?"
+msgstr "@niko_speak Kehanette başka ne gördün?"
+
+msgid "@prophet [???]"
+msgstr "@prophet [???]"
+
+msgid "@niko_speak Wait...\\.\\. You ARE the prophet, right?"
+msgstr "@niko_speak Dur...\\.\\. Kâhin SEN değil misin?"
+
+msgid "@prophet [Good Heavens, No!]"
+msgstr "@prophet [Aman, hayır!]"
+
+msgid "@niko_speak But you called it \"my prophecy\" earlier..."
+msgstr "@niko_speak Ama az önce \"benim kehanetim\" demiştin..."
+
+msgid "@prophet [That Just Means It Is Built Into My Programming.]"
+msgstr "@prophet [Bu, kehanetin programımda yazılı olduğu anlamına gelir.]"
+
+msgid "@niko ...Your... \\.\\.\\@niko_speak what?"
+msgstr "@niko ...Senin... \\.\\.\\@niko_speak neyin?"
+
+msgid "@prophet [Ah. My Programming Is What Guides Me.]"
+msgstr "@prophet [Aa. Bana programım yol gösterir.]"
+
+msgid "@prophet_hmm [I Am A Robot, After All.]"
+msgstr "@prophet_hmm [Ne de olsa robotum.]"
+
+msgid "@niko_speak How tall is the Tower?"
+msgstr "@niko_speak Kule'nin boyu ne kadar?"
+
+msgid "@niko I can't seem to even see the top..."
+msgstr "@niko Tepesini bile göremiyorum..."
+
+msgid "@prophet [I Am Not Allowed To Answer.]"
+msgstr "@prophet [Bunu yanıtlamama izin yok.]"
+
+msgid "@niko But... how do I get up there?"
+msgstr "@niko Ama... oraya nasıl çıkacağım?"
+
+msgid "@prophet [In Time, \\p Will Know What To Do.]"
+msgstr "@prophet [Zamanı gelince ne yapılacağını \\p bilecek.]"
+
+msgid "@niko_eyeclosed I... see."
+msgstr "@niko_eyeclosed Anlı...yorum."
+
+msgid "@niko It's alright, thank you."
+msgstr "@niko Sorun değil, teşekkürler."
+
+msgid "@prophet [In That Case, I Wish You Safe Travels.]"
+msgstr "@prophet [Öyleyse yolun açık olsun.]"
+
+msgid "@ed [What's left of a robot.]"
+msgstr "@ed [Bir robottan geriye kalanlar.]"
+
+msgid "@niko A robot."
+msgstr "@niko Bir robot."
+
+msgid "@niko_eyeclosed It's beyond repair."
+msgstr "@niko_eyeclosed Onarılacak hâli yok."
+

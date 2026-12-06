@@ -1,0 +1,48 @@
+msgid "@niko_eyeclosed She's still asleep..."
+msgstr "@niko_eyeclosed Hâlâ uyuyor..."
+
+msgid "None of us have been sleeping very well in light of recent events..."
+msgstr "Son olaylardan beri hiçbirimiz iyi uyuyamıyoruz..."
+
+msgid "The square particles took out a few of my robots last week, and"
+msgstr "Geçen hafta şu kareler birkaç robotumu devre dışı bıraktı, bir de..."
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko_eyeclosed She fell asleep..."
+msgstr "@niko_eyeclosed Uyuyakaldı..."
+
+msgid "@niko A coffee machine. It's almost empty."
+msgstr "@niko Bir kahve makinesi. Neredeyse boş."
+
+msgid "I can barely keep my eyes open, man..."
+msgstr "Dostum, gözlerim kapanıyor..."
+
+msgid "How does Dr. Silverpoint get all that energy?"
+msgstr "Dr. Silverpoint nasıl bu kadar enerjik olabiliyor?"
+
+msgid "@niko A warm pot of coffee."
+msgstr "@niko Bir sürahi sıcak kahve."
+
+msgid "Hmm... I wonder what The Author would do in this situation..."
+msgstr "Hım... Acaba Yazar böyle bir durumda ne yapardı?"
+
+msgid "Dr. Silverpoint usually references his works."
+msgstr "Dr. Silverpoint genelde onun çalışmalarını kaynak gösterir."
+
+msgid "@niko Hey \\p?"
+msgstr "@niko Şey, \\p?"
+
+msgid "@niko_speak Doesn't the lady look... kind of familiar to you?"
+msgstr "@niko_speak Bu kadın sana da... tanıdık geliyor mu?"
+
+msgid "@niko I wonder if she's related to the robot lady who gave me the amber."
+msgstr "@niko Acaba bana kehribarı veren robot hanımla akraba mı?"
+
+msgid "@niko_eyeclosed I almost want to ask her about it..."
+msgstr "@niko_eyeclosed Bir yanım ona sormak istiyor..."
+
+msgid "@niko ...should I?"
+msgstr "@niko ...Sorsam mı?"
+

@@ -1,0 +1,9 @@
+msgid "@niko The wood is neatly stacked in the fireplace."
+msgstr "@niko Odunlar şömineye özenle dizilmiş."
+
+msgid "@niko It's a sink."
+msgstr "@niko Lavabo."
+
+msgid "@niko There's nothing in the fridge..."
+msgstr "@niko Buzdolabında hiçbir şey yok..."
+

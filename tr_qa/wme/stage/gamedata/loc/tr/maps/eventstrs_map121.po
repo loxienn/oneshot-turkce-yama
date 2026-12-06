@@ -1,0 +1,96 @@
+msgid "@niko A pile of large books."
+msgstr "@niko Üst üste yığılmış büyük kitaplar."
+
+msgid "@niko A photograph of the city skyline."
+msgstr "@niko Şehir manzarasının bir fotoğrafı."
+
+msgid "@niko It's a photograph of the cafe.\\>\\nLooks like it was a busy day..."
+msgstr "@niko Kafenin bir fotoğrafı.\\>\\nYoğun bir günde çekilmiş gibi görünüyor..."
+
+msgid "@Niko A coffee machine."
+msgstr "@Niko Bir kahve makinesi."
+
+msgid "@niko_speak It's very warm!"
+msgstr "@niko_speak Çok sıcak!"
+
+msgid "@niko A photograph of some buildings."
+msgstr "@niko Birkaç binanın fotoğrafı."
+
+msgid "@niko It looks like I can unlock this door..."
+msgstr "@niko Görünüşe göre bu kapının kilidini açabilirim..."
+
+msgid "@niko A photograph of the mines.\\>\\nThere are many robots at work in the photo, extracting large deposits of ore."
+msgstr "@niko Madenlerin fotoğrafı.\\>\\nResimde büyük miktarda cevher çıkaran bir sürü robot var."
+
+msgid "@niko Just a trash can..."
+msgstr "@niko Sadece bir çöp tenekesi..."
+
+msgid "@niko Coffee cups."
+msgstr "@niko Kahve fincanları."
+
+msgid "@niko_speak I'm too young to drink coffee!"
+msgstr "@niko_speak Kahve içmek için çok küçüğüm!"
+
+msgid "@niko A photograph of a factory."
+msgstr "@niko Bir fabrikanın fotoğrafı."
+
+msgid "@niko It looks like I can unlatch this door..."
+msgstr "@niko Galiba bu kapının sürgüsünü açabilirim..."
+
+msgid "@niko A photograph of the Tower.\\>\\nThe sunlight makes it hard to make out much in this photo."
+msgstr "@niko Kule'nin fotoğrafı.\\>\\nGüneş ışığından fazla bir şey belli olmuyor."
+
+msgid "@niko A photograph of some railings."
+msgstr "@niko Korkulukların fotoğrafı."
+
+msgid "Hey there."
+msgstr "Selam."
+
+msgid "@niko Hello."
+msgstr "@niko Merhaba."
+
+msgid "You the messiah?"
+msgstr "Sen Mesih misin?"
+
+msgid "@niko Mhm!"
+msgstr "@niko Hı hı!"
+
+msgid "......"
+msgstr "......"
+
+msgid "I like your scarf."
+msgstr "Atkını sevdim."
+
+msgid "@niko_speak Thank you!"
+msgstr "@niko_speak Teşekkür ederim!"
+
+msgid "@niko Mama made it for me!"
+msgstr "@niko Annem yaptı!"
+
+msgid "Tell her I like her needlework."
+msgstr "El işini beğendiğimi ona söyle."
+
+msgid "@niko_speak I will!"
+msgstr "@niko_speak Peki!"
+
+msgid "@niko ...when I see her again!"
+msgstr "@niko ...onu tekrar gördüğümde söylerim!"
+
+msgid "@niko A photograph of a house in the Glen.\\>\\nLooks like it was taken when people were still living in the ruins..."
+msgstr "@niko Vadi'deki bir evin fotoğrafı.\\>\\nGaliba harabelerde hâlâ insanlar yaşarken çekilmiş..."
+
+msgid "@niko They look like phonebooks."
+msgstr "@niko Telefon rehberi gibi görünüyorlar."
+
+msgid "@niko Some of the pages are dog-eared."
+msgstr "@niko Sayfalardan bazılarının kenarları kıvrılmış."
+
+msgid "@niko This fridge has magnets on it!"
+msgstr "@niko Buzdolabının üstünde mıknatıslar var!"
+
+msgid "@niko Maybe they'll come in handy?"
+msgstr "@niko Belki işimize yararlar?"
+
+msgid "@niko I hope nobody will mind us taking them..."
+msgstr "@niko Umarım bunları almamıza kimse bir şey demez..."
+

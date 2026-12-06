@@ -1,0 +1,237 @@
+msgid "@rowbot [.\\..\\..\\..]"
+msgstr "@rowbot [.\\..\\..\\..]"
+
+msgid "@rowbot [OH!]"
+msgstr "@rowbot [AA!]"
+
+msgid "@rowbot [THIS IS AMBER FROM THE GLEN.]"
+msgstr "@rowbot [BU KEHRİBAR VADİ'DEN GELMİŞ.]"
+
+msgid "@rowbot [I CAN REMEMBER NOW!]"
+msgstr "@rowbot [ŞİMDİ HATIRLADIM!]"
+
+msgid "@rowbot [ACTIVATING TRACKING SYSTEM...]"
+msgstr "@rowbot [TAKİP SİSTEMİ DEVREYE GİRİYOR...]"
+
+msgid "@rowbot [SETTING COURSE...]"
+msgstr "@rowbot [ROTA BELİRLENİYOR...]"
+
+msgid "@rowbot [WAIT.\\>\\nTHIS BOAT IS OVER CAPACITY.]"
+msgstr "@rowbot [BEKLE.\\>\\nTEKNENİN KAPASİTESİ AŞILDI.]"
+
+msgid "@rowbot [YOU'LL NEED TO LEAVE BEHIND SOME OF YOUR POSSESSIONS.]"
+msgstr "@rowbot [EŞYALARINDAN BAZILARINI BURADA BIRAKMAN GEREKİYOR.]"
+
+msgid "@niko Oh.\\>\\n\\@niko_eyeclosed Well... I don't think I'll be needing this crowbar anymore...\\>\\nOr this gas mask and gloves..."
+msgstr "@niko Ah.\\>\\n\\@niko_eyeclosed Peki... Artık bu levyeye ihtiyacım olduğunu sanmıyorum...\\>\\nYa da bu gaz maskesi ve eldivenlere..."
+
+msgid "@rowbot [THAT IS ACCEPTABLE.\\>\\nONWARDS WE GO.]"
+msgstr "@rowbot [BU UYGUN.\\>\\nYOLA DEVAM EDİYORUZ.]"
+
+msgid "@niko um.... \\p?"
+msgstr "@niko Şey.... \\p?"
+
+msgid "@niko Is it alright if... you let me take a nap somewhere before we go?"
+msgstr "@niko Gitmeden önce bir yerde biraz kestirsem... olur mu?"
+
+msgid "@niko_eyeclosed I'm so tired I can't even see straight anymore..."
+msgstr "@niko_eyeclosed O kadar yorgunum ki artık doğru dürüst göremiyorum..."
+
+msgid "@rowbot [HAVE YOU TALKED TO THE HEAD ENGINEER YET?]"
+msgstr "@rowbot [BAŞMÜHENDİSLE KONUŞTUN MU?]"
+
+msgid "@rowbot [SHE LIVES NEAR THE MINE ENTRANCE.]"
+msgstr "@rowbot [MADEN GİRİŞİNİN YANINDA YAŞIYOR.]"
+
+msgid "@rowbot [I WOULD HAVE GIVEN YOU THE COORDINATES, BUT...]"
+msgstr "@rowbot [KOORDİNATLARI VEREBİLİRDİM AMA...]"
+
+msgid "@niko_speak I need something I can use to wash the robot with!"
+msgstr "@niko_speak Bu robotu temizlemek için bir şeye ihtiyacım var!"
+
+msgid "@niko_eyeclosed A sponge alone isn't going to remove all this rust..."
+msgstr "@niko_eyeclosed Bir sünger tek başına tüm bu pası gideremez..."
+
+msgid "@niko Alright.... hold still..."
+msgstr "@niko Tamam.... sabit dur..."
+
+msgid "@rowbot [I HAVE NO OTHER CHOICE.]"
+msgstr "@rowbot [BAŞKA SEÇENEĞİM YOK.]"
+
+msgid "@niko_speak There!"
+msgstr "@niko_speak İşte!"
+
+msgid "@niko How's that?"
+msgstr "@niko Nasıl oldu?"
+
+msgid "@rowbot [...I...]"
+msgstr "@rowbot [...BEN...]"
+
+msgid "@rowbot [...CAN MOVE AGAIN.]"
+msgstr "@rowbot [...YENİDEN HAREKET EDEBİLİYORUM.]"
+
+msgid "@rowbot [THANK YOU!]"
+msgstr "@rowbot [TEŞEKKÜRLER!]"
+
+msgid "@rowbot [I AM ABLE TO FULFILL MY PURPOSE AGAIN.]"
+msgstr "@rowbot [GÖREVİMİ YENİDEN YERİNE GETİREBİLİRİM.]"
+
+msgid "@rowbot [WHERE WOULD YOU LIKE TO GO?]"
+msgstr "@rowbot [NEREYE GİTMEK İSTERSİN?]"
+
+msgid "@niko_speak Can you take me to the Tower?"
+msgstr "@niko_speak Beni Kule'ye götürür müsün?"
+
+msgid "@rowbot [CALCULATING...]"
+msgstr "@rowbot [HESAPLANIYOR...]"
+
+msgid "@rowbot [CLOSEST DESTINATION TO THE TOWER IS...]"
+msgstr "@rowbot [KULE'YE EN YAKIN HEDEF...]"
+
+msgid "@rowbot [THE GLEN, PORT NUMBER - ]"
+msgstr "@rowbot [VADİ, LİMAN NUMARASI - ]"
+
+msgid "@rowbot [MY BUILT-IN NAVIGATION CIRCUITS HAVE FRIED.]"
+msgstr "@rowbot [KENDİ YÖN BULMA DEVRELERİM YANDI.]"
+
+msgid "@niko_speak I'm....\\.\\. \\@niko_eyeclosed gonna assume that's not good."
+msgstr "@niko_speak Şey....\\.\\. \\@niko_eyeclosed bu iyi bir şey değil galiba."
+
+msgid "@rowbot [IT IS NOT GOOD AT ALL.]"
+msgstr "@rowbot [HİÇ İYİ DEĞİL.]"
+
+msgid "@rowbot [ONCE AGAIN I CANNOT FOLLOW MY PROGRAMMING.]"
+msgstr "@rowbot [YİNE PROGRAMIMI UYGULAYAMIYORUM.]"
+
+msgid "@niko Aw..."
+msgstr "@niko Ah..."
+
+msgid "@niko_speak Is there anything I can do to help?"
+msgstr "@niko_speak Yardımcı olabileceğim bir şey var mı?"
+
+msgid "@rowbot [IN THE EVENT OF AN ERROR, YOU SHOULD SPEAK WITH THE HEAD ENGINEER.]"
+msgstr "@rowbot [ARIZA OLURSA BAŞMÜHENDİSLE KONUŞ.]"
+
+msgid "@rowbot [SHE WILL KNOW WHAT TO DO.]"
+msgstr "@rowbot [O NE YAPILACAĞINI BİLİR.]"
+
+msgid "@niko_speak Wait! I need to protect my hands!"
+msgstr "@niko_speak Bekle! Ellerimi korumam gerek!"
+
+msgid "@niko_eyeclosed I don't wanna burn off my fingers..."
+msgstr "@niko_eyeclosed Parmaklarımı yakmak istemiyorum..."
+
+msgid "@niko Hang in there!"
+msgstr "@niko Dayan!"
+
+msgid "@rowbot [I AM FUNCTIONAL!]"
+msgstr "@rowbot [ÇALIŞIR DURUMDAYIM!]"
+
+msgid "@rowbot [WAS IT YOU WHO FIXED THE GENERATOR?]"
+msgstr "@rowbot [JENERATÖRÜ ONARAN SEN MİYDİN?]"
+
+msgid "@niko_speak Well, \\p helped me!"
+msgstr "@niko_speak Şey, \\p bana yardım etti!"
+
+msgid "@niko But yeah!"
+msgstr "@niko Ama evet!"
+
+msgid "@rowbot [HELLO. NICE TO MEET YOU.]"
+msgstr "@rowbot [MERHABA. TANIŞTIĞIMA MEMNUN OLDUM.]"
+
+msgid "@rowbot [I AM ROWBOT #310.]"
+msgstr "@rowbot [BEN ROWBOT #310.]"
+
+msgid "@rowbot [WOULD YOU LIKE ME TO TAKE YOU SOMEWHERE?]"
+msgstr "@rowbot [SENİ BİR YERE GÖTÜREYİM Mİ?]"
+
+msgid "@rowbot [...]"
+msgstr "@rowbot [...]"
+
+msgid "@niko_speak Are you... okay?"
+msgstr "@niko_speak Sen... iyi misin?"
+
+msgid "@rowbot [I CANNOT MOVE.]"
+msgstr "@rowbot [KIPIRDAYAMIYORUM.]"
+
+msgid "@niko_eyeclosed Well, you're still really rusty..."
+msgstr "@niko_eyeclosed Şey, hâlâ paslısın..."
+
+msgid "@rowbot [THAT IS TRUE.]"
+msgstr "@rowbot [BU DOĞRU.]"
+
+msgid "@niko Hold on... \\p and I will find a way to help you!"
+msgstr "@niko Dayan... \\p ile ben sana yardım etmenin bir yolunu bulacağız!"
+
+msgid "@niko I don't...think this battery is supposed to be for the robot..."
+msgstr "@niko Bu pil... bu robot için değil galiba..."
+
+msgid "@niko_speak Um... hello?"
+msgstr "@niko_speak Şey... merhaba?"
+
+msgid "@rowbot_off ..."
+msgstr "@rowbot_off ..."
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko This robot doesn't have power."
+msgstr "@niko Bu robotta elektrik yok."
+
+msgid "@niko_speak It might help us get across the ocean if we fix it!"
+msgstr "@niko_speak Onarabilirsek bizi okyanusun öbür ucuna götürebilir!"
+
+msgid "@niko \\p, are you there?"
+msgstr "@niko \\p, orada mısın?"
+
+msgid "[\"Yes\", \"No\"]"
+msgstr "[\"Evet\", \"Hayır\"]"
+
+msgid "@niko_speak Oh, good!"
+msgstr "@niko_speak Ah, güzel!"
+
+msgid "@niko_eyeclosed Aw, bummer!"
+msgstr "@niko_eyeclosed Tüh, olmadı!"
+
+msgid "@niko ...wait. \\.\\.\\@niko_speak You just answered me!"
+msgstr "@niko ...bir dakika. \\.\\.\\@niko_speak Az önce cevap verdin!"
+
+msgid "@niko_eyeclosed ...you sure have a sense of humor, \\p..."
+msgstr "@niko_eyeclosed ...şakacıymışsın, \\p..."
+
+msgid "@niko_speak There's a robot here, attached to a boat."
+msgstr "@niko_speak Burada, tekneye bağlı bir robot var."
+
+msgid "@niko It doesn't seem to have power, and its joints are rusted over as well."
+msgstr "@niko Elektriği yok galiba. Eklemleri de pas tutmuş."
+
+msgid "@niko_speak But I think we should be able to fix it!"
+msgstr "@niko_speak Ama bence onarabiliriz!"
+
+msgid "@niko After all, we'll need to cross this ocean to get to the Tower..."
+msgstr "@niko Sonuçta Kule'ye varmak için bu okyanusu geçmemiz gerek..."
+
+msgid "@rowbot [`P%\\.\\.#L\\.E  A\\.SE D0 \\.N0@\\.\\. T AP \\.PRO%\\.\\.4AC \\.\\.H]"
+msgstr "@rowbot [`L%\\.\\.#Ü\\.T  F\\.E\\.N@\\.\\. Y4 \\.KL%\\.\\.AŞMA \\.\\.YIN]"
+
+msgid "@niko3 Oh no!\\>\\nIs there anything I can do to help?"
+msgstr "@niko3 Olamaz!\\>\\nYardım edebilmek için yapabileceğim bir şey var mı?"
+
+msgid "@rowbot [IT\\. % \\.\\.IS DA-`\\.NGER\\.OU%S TO T\\.\\.RY A  ND A \\.$SIS\\.T M  E.]"
+msgstr "@rowbot [BANA\\. % \\.\\.YAR-\\.`DIM E T\\.ME%YE K A L\\.K\\.$MAK\\. TEH\\.LİKELİ.]"
+
+msgid "@rowbot [L\\.\\.EA\\.VE  `\\.T#HIS A\\.R`E \\.A.]"
+msgstr "@rowbot [B\\.\\.U\\.RA  `\\.#YI T\\.E`R \\.K EDİN.]"
+
+msgid "@niko3 ..."
+msgstr "@niko3 ..."
+
+msgid "@niko2 Oh no...\\>\\nIt's some weird... square stuff?"
+msgstr "@niko2 Olamaz...\\>\\nBunlar tuhaf... kare şeyler mi?"
+
+msgid "@niko I can see a green glow in the distance."
+msgstr "@niko Uzaklarda yeşil bir parıltı görebiliyorum."
+
+msgid "@ed [The horizon glows a faint green.]"
+msgstr "@ed [Ufukta soluk yeşil bir ışık var.]"
+

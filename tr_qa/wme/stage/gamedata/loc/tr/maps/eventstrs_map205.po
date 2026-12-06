@@ -1,0 +1,21 @@
+msgid "@calamus_sad At least the courtyard is unaffected for now..."
+msgstr "@calamus_sad En azından avluya şimdilik bir şey olmamış..."
+
+msgid "@niko It's a ball."
+msgstr "@niko Bu bir top."
+
+msgid "@alula That's mine!\\>\\n\\@alula_pout It doesn't bounce around as much as it used to, though..."
+msgstr "@alula O benim!\\>\\n\\@alula_pout Ama eskisi kadar zıplamıyor..."
+
+msgid "@alula_pout We usually get to the burial grounds through our friend, but..."
+msgstr "@alula_pout Mezarlığa normalde arkadaşımızın yardımıyla gideriz ama..."
+
+msgid "@alula_oh ...he hasn't been here in forever!"
+msgstr "@alula_oh ...Buralara uğramayalı çok oldu!"
+
+msgid "@calamus Normally this courtyard would be where we meet up..."
+msgstr "@calamus Normalde bu avluda buluşuruz..."
+
+msgid "@alula I hope he comes back soon..."
+msgstr "@alula Umarım yakında döner..."
+

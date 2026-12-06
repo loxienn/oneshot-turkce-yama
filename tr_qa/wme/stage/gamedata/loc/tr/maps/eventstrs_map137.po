@@ -1,0 +1,159 @@
+msgid "@rue We will meet again."
+msgstr "@rue Yeniden karşılaşacağız."
+
+msgid "@niko ...?"
+msgstr "@niko ...?"
+
+msgid "@rue_talk So you found a way back after all."
+msgstr "@rue_talk Sonunda geri dönmenin bir yolunu bulmuşsun."
+
+msgid "@niko_speak Eh? \\>\\n\\@niko But I've never been here before..."
+msgstr "@niko_speak Ha?\\>\\n\\@niko Ama ben buraya hiç gelmedim ki..."
+
+msgid "@rue That means..."
+msgstr "@rue Demek ki..."
+
+msgid "@rue ..."
+msgstr "@rue ..."
+
+msgid "@rue_talk Have you... met the others?"
+msgstr "@rue_talk Diğerleriyle... tanıştın mı?"
+
+msgid "@niko2 ...others? \\>\\n\\@niko2 You're the only fox I've seen..."
+msgstr "@niko2 ...Diğerleri mi?\\>\\n\\@niko2 Gördüğüm tek tilki sensin..."
+
+msgid "@niko_speak Wait! There's that one plush in Calamus and Alula's house, right \\p?"
+msgstr "@niko_speak Dur! Alula'yla Calamus'un evinde pelüş tilki vardı, değil mi, \\p?"
+
+msgid "@rue_sad Sigh."
+msgstr "@rue_sad Of."
+
+msgid "@rue It's not time."
+msgstr "@rue Henüz zamanı gelmedi."
+
+msgid "@rue ...we will meet again."
+msgstr "@rue ...Yeniden karşılaşacağız."
+
+msgid "@rue_smile Hello, Niko."
+msgstr "@rue_smile Merhaba, Niko."
+
+msgid "@niko Hello..."
+msgstr "@niko Merhaba..."
+
+msgid "@rue ...oh?"
+msgstr "@rue ...Öyle mi?"
+
+msgid "@rue_talk You're back again..."
+msgstr "@rue_talk Yeniden gelmişsin..."
+
+msgid "@rue But... \\.\\.\\@rue_sad I said it was not time..."
+msgstr "@rue Ama...\\.\\. \\@rue_sad Daha zamanı değil, demiştim..."
+
+msgid "@rue Are you here to keep me company, then?"
+msgstr "@rue Yoksa bana eşlik etmeye mi geldin?"
+
+msgid "@rue_smile Guess I can't refuse that."
+msgstr "@rue_smile Bunu geri çeviremem herhâlde."
+
+msgid "@rue ...I am Rue."
+msgstr "@rue ...Ben Rue."
+
+msgid "@rue_sad You will probably not remember my name in a while.\\.\\.\\n\\@rue_smile ...But I would still like to know yours."
+msgstr "@rue_sad Bir süre sonra adımı hatırlamayacaksın herhâlde.\\.\\.\\n\\@rue_smile ...Yine de seninkini bilmek isterim."
+
+msgid "@niko I'm... \\.\\.not sure what you're talking about."
+msgstr "@niko Ne demek istediğini... \\.\\.pek anlamadım."
+
+msgid "@niko_speak But my name is Niko!"
+msgstr "@niko_speak Ama adım Niko!"
+
+msgid "@rue ...Niko."
+msgstr "@rue ...Niko."
+
+msgid "@rue_smile I shall remember that!"
+msgstr "@rue_smile Bunu aklımda tutacağım!"
+
+msgid "@rue_smile I'm glad you do not mind coming back."
+msgstr "@rue_smile Geri dönmek senin için sorun olmadı, sevindim."
+
+msgid "@rue_talk To be perfectly honest..."
+msgstr "@rue_talk Dürüst olmak gerekirse..."
+
+msgid "@rue_sad It may be this way for a while, actually."
+msgstr "@rue_sad Bir süre daha böyle kalabilir."
+
+msgid "@rue ...But in time, that will change."
+msgstr "@rue ...Ama zamanla değişecek."
+
+msgid "@niko2 The... sun?"
+msgstr "@niko2 Şu... Güneş mi?"
+
+msgid "@rue_smile \\p can see this, right?"
+msgstr "@rue_smile \\p bunu görebiliyor, değil mi?"
+
+msgid "@niko ...yeah?"
+msgstr "@niko ...Evet?"
+
+msgid "@rue_smile Then \\p will understand."
+msgstr "@rue_smile Öyleyse \\p anlayacaktır."
+
+msgid "@rue_smile Oh, you're here!"
+msgstr "@rue_smile Aa, geldin!"
+
+msgid "@rue I was starting to miss you..."
+msgstr "@rue Seni özlemeye başlamıştım..."
+
+msgid "@rue_smile ...Guess I got used to your company, after all."
+msgstr "@rue_smile ...Galiba yanımda olmana alışmışım."
+
+msgid "@niko2 ...pardon?"
+msgstr "@niko2 ...Efendim?"
+
+msgid "@rue Do not worry. Carry on."
+msgstr "@rue Endişelenme. Devam et."
+
+msgid "@niko There's no one here..."
+msgstr "@niko Burada kimse yok..."
+
+msgid "@niko It's a big tree, with leaves!\\>\\nHaven't seen one of these since I was back home..."
+msgstr "@niko Yapraklı kocaman bir ağaç!\\>\\nEvden ayrıldığımdan beri böyle bir ağaç görmemiştim..."
+
+msgid "@niko_speak Whoa!\\>\\n\\@niko \\p? Did you see that fox just now?"
+msgstr "@niko_speak Aa!\\>\\n\\@niko \\p? Az önceki tilkiyi gördün mü?"
+
+msgid "@niko_speak It just ran behind the tree..."
+msgstr "@niko_speak Az önce ağacın arkasına kaçtı..."
+
+msgid "@rue_dark ..."
+msgstr "@rue_dark ..."
+
+msgid "@rue_dark I'm sorry if you are looking for me."
+msgstr "@rue_dark Beni arıyorsan kusura bakma."
+
+msgid "@rue_dark But I cannot talk to you."
+msgstr "@rue_dark Fakat seninle konuşamam."
+
+msgid "@rue_dark Not now..."
+msgstr "@rue_dark Şimdi olmaz..."
+
+msgid "@niko Um..."
+msgstr "@niko Şey..."
+
+msgid "@rue_dark But... can you promise me something?"
+msgstr "@rue_dark Ama... bana bir söz verebilir misin?"
+
+msgid "@niko Huh?"
+msgstr "@niko Ha?"
+
+msgid "@rue_dark If... you can find a way to return..."
+msgstr "@rue_dark Eğer... geri dönmenin bir yolunu bulursan..."
+
+msgid "@rue_dark ...please do."
+msgstr "@rue_dark ...Lütfen dön."
+
+msgid "@niko Er...\\.\\. \\@niko2 What... do you mean by that?"
+msgstr "@niko Şey...\\.\\. \\@niko2 Ne... demek istiyorsun?"
+
+msgid "@niko ...\\>\\n\\@niko_eyeclosed No reply..."
+msgstr "@niko ...\\>\\n\\@niko_eyeclosed Cevap yok..."
+

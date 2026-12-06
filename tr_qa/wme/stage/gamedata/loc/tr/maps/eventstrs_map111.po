@@ -1,0 +1,6 @@
+msgid "@niko A potted plant..."
+msgstr "@niko Saksıdaki bir bitki..."
+
+msgid "@niko_speak This one has a pink flower on it."
+msgstr "@niko_speak Bunda pembe bir çiçek var."
+

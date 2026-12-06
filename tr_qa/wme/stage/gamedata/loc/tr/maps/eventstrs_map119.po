@@ -1,0 +1,114 @@
+msgid "@ed [You are testing my patience.]"
+msgstr "@ed [Sabrımı sınıyorsun.]"
+
+msgid "@ed [Do you really want the answer?]"
+msgstr "@ed [Cevabı gerçekten istiyor musun?]"
+
+msgid "[\"Yes\", \"No\"]"
+msgstr "[\"Evet\", \"Hayır\"]"
+
+msgid "@ed [When you view the film, it fills your entire window into our world, yes?]"
+msgstr "@ed [Film, baktığında dünyamıza açılan pencerenin tamamını kaplıyor, değil mi?]"
+
+msgid "@ed [I believe you refer to the action I describe as \"dragging\".]"
+msgstr "@ed [Anlattığım harekete \"sürüklemek\" diyorsun sanırım.]"
+
+msgid "@ed [The void is beyond the borders of your view.]"
+msgstr "@ed [Boşluk, görebildiğin alanın sınırlarının ötesinde.]"
+
+msgid "@ed [Through the void, and back again...]"
+msgstr "@ed [Boşluktan geçirip geri getir...]"
+
+msgid "@ed [Are you just here to waste more of my time?]"
+msgstr "@ed [Yine vaktimi çalmaya mı geldin?]"
+
+msgid "@ed [Sigh.]"
+msgstr "@ed [Of.]"
+
+msgid "@ed [Still clueless?]"
+msgstr "@ed [Hâlâ bir fikrin yok mu?]"
+
+msgid "@ed [Figures.]"
+msgstr "@ed [Şaşırmadım.]"
+
+msgid "@ed [Want another tip?]"
+msgstr "@ed [Bir ipucu daha ister misin?]"
+
+msgid "@ed [There's a void beyond the four walls that bind our world to yours. The edges of your viewport, where everything is obscured...]"
+msgstr "@ed [Dünyamızı seninkine bağlayan dört duvarın ötesinde boşluk var. Ekranının kenarları, her şeyin gözden kaybolduğu yer...]"
+
+msgid "@ed [I'm sure you know what I'm talking about.]"
+msgstr "@ed [Neyi kastettiğimi biliyorsun.]"
+
+msgid "@ed [Pass the film through the void and back again.]"
+msgstr "@ed [Filmi boşluğun içinden geçirip geri getir.]"
+
+msgid "@ed [Fine, keep at it.]"
+msgstr "@ed [Peki, devam et.]"
+
+msgid "@ed [It's not like I'm going anywhere.]"
+msgstr "@ed [Nasıl olsa bir yere gidecek değilim.]"
+
+msgid "@ed [Looking for a code, are you?]"
+msgstr "@ed [Kod mu arıyorsun?]"
+
+msgid "@ed [You're going to need this soon.]"
+msgstr "@ed [Buna yakında ihtiyacın olacak.]"
+
+msgid "@ed [Take this film and expose it to the void.]"
+msgstr "@ed [Bu filmi al ve boşluğa çıkar.]"
+
+msgid "@ed [The answer will be revealed when you bring it back again.]"
+msgstr "@ed [Onu geri getirince cevap ortaya çıkacak.]"
+
+msgid "@niko The computer printed out a strange transparent sheet..."
+msgstr "@niko Bilgisayar saydam, tuhaf bir kâğıt çıkardı..."
+
+msgid "@ed [So, you figured out the code without fully exposing the film.]"
+msgstr "@ed [Demek filmi boşluğa tam çıkarmadan kodu çözdün.]"
+
+msgid "@ed [Good for you.]"
+msgstr "@ed [Aferin.]"
+
+msgid "@ed [...]"
+msgstr "@ed [...]"
+
+msgid "@ed [You didn't need my help for this puzzle.]"
+msgstr "@ed [Bu bulmaca için yardımıma ihtiyacın olmadı.]"
+
+msgid "@ed [And yet you're still here talking to me?]"
+msgstr "@ed [Buna rağmen hâlâ burada benimle konuşuyor musun?]"
+
+msgid "@ed [How quaint.]"
+msgstr "@ed [Ne kadar da tuhaf.]"
+
+msgid "@niko The screen is off."
+msgstr "@niko Ekran kapalı."
+
+msgid "@niko A heavy piece of metal set into the wall."
+msgstr "@niko Duvara yerleştirilmiş ağır bir metal parçası."
+
+msgid "@niko_eyeclosed I think it might be a door or some kind of vault."
+msgstr "@niko_eyeclosed Galiba bir kapı. Belki de bir tür kasa."
+
+msgid "@niko There's a small screen here, in the middle."
+msgstr "@niko Ortada küçük bir ekran var."
+
+msgid "@niko Looks like it's asking for a password."
+msgstr "@niko Parola istiyor gibi görünüyor."
+
+msgid "@niko That wasn't it..."
+msgstr "@niko Bu da olmadı..."
+
+msgid "@niko_eyeclosed The door is locked."
+msgstr "@niko_eyeclosed Kapı kilitli."
+
+msgid "@niko2 The word \"DOCUMENTS\" is on the screen, above the password prompt."
+msgstr "@niko2 Parola kutusunun üstünde \"BELGELER\" yazıyor."
+
+msgid "@niko_speak Looks like a door of some sort!"
+msgstr "@niko_speak Bir çeşit kapı gibi görünüyor!"
+
+msgid "@niko There's a glowing lock symbol on a small screen."
+msgstr "@niko Küçük ekranda parlayan bir kilit simgesi var."
+

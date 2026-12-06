@@ -1,0 +1,39 @@
+msgid "@niko The pathway is blocked...."
+msgstr "@niko Yol bloke olmuş...."
+
+msgid "@niko_speak ...by blocks!"
+msgstr "@niko_speak ...Bloklarla!"
+
+msgid "@alula_speak Haha!"
+msgstr "@alula_speak Haha!"
+
+msgid "@niko Oh, shoot!"
+msgstr "@niko Tüh!"
+
+msgid "@niko_eyeclosed Looks like we can't get past that block..."
+msgstr "@niko_eyeclosed Anlaşılan bu bloğu geçemiyoruz..."
+
+msgid "@alula_pout ..."
+msgstr "@alula_pout ..."
+
+msgid "@alula_speak Seriously?"
+msgstr "@alula_speak Cidden mi?"
+
+msgid "@alula I'll be up ahead!"
+msgstr "@alula Ben önden gideyim!"
+
+msgid "@niko_what ..."
+msgstr "@niko_what ..."
+
+msgid "@niko_eyeclosed ...I have literally never thought of that."
+msgstr "@niko_eyeclosed ...Bunu cidden hiç düşünmemiştim."
+
+msgid "@calamus_heh You kinda get used to all the debris after living here for a while."
+msgstr "@calamus_heh Burada biraz yaşayınca yıkıntılara alışıyorsun."
+
+msgid "@calamus_smile Come on, our house isn't far from here."
+msgstr "@calamus_smile Hadi, evimiz hemen şurada."
+
+msgid "@calamus Oh, Niko, did you come by for a visit?\\>\\n\\@calamus_smile Our house is up here, please follow me."
+msgstr "@calamus Aa, Niko! Bizi görmeye mi geldin?\\>\\n\\@calamus_smile Evimiz yukarıda. Benimle gel."
+

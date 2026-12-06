@@ -1,0 +1,321 @@
+msgid "@mason Black clovers are so resilient...\\> I wonder how they do it?"
+msgstr "@mason Kara yoncalar ne kadar dayanıklı...\\> Nasıl başarıyorlar acaba?"
+
+msgid "@plight Stress makes you tougher I suppose...\\> that and lots of coffee."
+msgstr "@plight Stres insanı sağlamlaştırıyor galiba...\\> Bir de bol bol kahve."
+
+msgid "@mason Nah, if you water a plant with coffee they just die."
+msgstr "@mason Yok, bitkiye kahve verirsen kuruyup gidiyor."
+
+msgid "@mason ...don't ask me how I know this."
+msgstr "@mason ...Nereden bildiğimi sorma."
+
+msgid "@mason It's really a shame that the Glen is starting to erode so fast now..."
+msgstr "@mason Vadi'nin artık bu kadar hızlı aşınmaya başlaması çok üzücü..."
+
+msgid "@mason Soon, the world won't have much room for plants left..."
+msgstr "@mason Yakında, dünyada bitkiler için fazla yer kalmayacak..."
+
+msgid "@mason ...asides from black clovers, I mean."
+msgstr "@mason ...kara yoncalar dışında yani."
+
+msgid "@plight Oh hey, gardening guy...\\>\\nDidn't I fix your lights last week?"
+msgstr "@plight Aa, bahçıvan...\\>\\nGeçen hafta lambalarını ben onarmamış mıydım?"
+
+msgid "@mason Mr. Lamplighter!\\>\\nYou wouldn't BELIEVE the day I just had."
+msgstr "@mason Bay Fenerci!\\>\\nBugün başıma gelenlere İNANAMAZSIN."
+
+msgid "@plight_worry2 Guess those lights kinda got fixed for nothing, huh..."
+msgstr "@plight_worry2 O lambaları boşuna onarmışız galiba..."
+
+msgid "@mason Right??\\>\\nWorst of all, I had to leave my poor plants behind too!"
+msgstr "@mason Değil mi??\\>\\nEn kötüsü de zavallı bitkilerimi orada bırakmak zorunda kaldım!"
+
+msgid "@niko_eyeclosed Sorry to hear..."
+msgstr "@niko_eyeclosed Bunu duyduğuma üzüldüm..."
+
+msgid "@mason Oh, speaking of plants..."
+msgstr "@mason Ah, bitkilerden bahsetmişken..."
+
+msgid "@mason I heard the Glen is just COVERED in vines now."
+msgstr "@mason Duyduğuma göre Vadi'yi baştan aşağı sarmaşık sarmış."
+
+msgid "@mason Is that true?"
+msgstr "@mason Doğru mu?"
+
+msgid "@niko_eyeclosed ...yeah..."
+msgstr "@niko_eyeclosed ...evet..."
+
+msgid "@niko2 The plant lady was using them to keep the land from falling away..."
+msgstr "@niko2 Bitki hanım, toprak dağılıp gitmesin diye sarmaşıkları kullanıyordu..."
+
+msgid "@mason The plant spirit?\\> Maize?"
+msgstr "@mason Bitki ruhu mu?\\> Maize mi?"
+
+msgid "@mason I figured..."
+msgstr "@mason Öyle tahmin etmiştim..."
+
+msgid "@mason ...say, how is she doing?"
+msgstr "@mason ...Peki, nasıl?"
+
+msgid "@niko_distressed2 ..."
+msgstr "@niko_distressed2 ..."
+
+msgid "@mason ...ah."
+msgstr "@mason ...Aa."
+
+msgid "@mason ...she's... gone, isn't she?"
+msgstr "@mason ...artık... yok, değil mi?"
+
+msgid "@niko_eyeclosed She said she was using up the last of her powers..."
+msgstr "@niko_eyeclosed Son gücünü kullandığını söyledi..."
+
+msgid "@mason I wouldn't be surprised."
+msgstr "@mason Öyleyse şaşırmam."
+
+msgid "@mason She always did her best to protect everyone..."
+msgstr "@mason Herkesi korumak için hep elinden geleni yapardı..."
+
+msgid "@mason Bummer!"
+msgstr "@mason Kahretsin!"
+
+msgid "@mason I had to leave most of my plants behind."
+msgstr "@mason Bitkilerimin çoğunu geride bırakmak zorunda kaldım."
+
+msgid "@mason This stinks!"
+msgstr "@mason Bu berbat!"
+
+msgid "@niko Milk and sugar."
+msgstr "@niko Süt ve şeker."
+
+msgid "@niko_speak I like both!"
+msgstr "@niko_speak İkisini de severim!"
+
+msgid "@niko_eyeclosed ...but not in coffee."
+msgstr "@niko_eyeclosed ...ama kahvenin içinde değil."
+
+msgid "[SQUARES ARE BAD]"
+msgstr "[KARELER KÖTÜDÜR]"
+
+msgid "[SQUARES MAKE THE PEOPLE EVACUATE]"
+msgstr "[KARELER YÜZÜNDEN İNSANLAR TAHLİYE EDİLİR]"
+
+msgid "[EVACUATION MAKES THE GIRL SAD]"
+msgstr "[TAHLİYE KIZI ÜZÜYOR]"
+
+msgid "@plight_worry Sad and also screaming on the inside constantly.\\>\\n\\@plight_why Like I am."
+msgstr "@plight_worry Üzgün bir yandan, içinden durmadan çığlık atıyor bir yandan.\\>\\n\\@plight_why Benim gibi."
+
+msgid "@ling_hm So..."
+msgstr "@ling_hm Ee..."
+
+msgid "@ling Can I...\\> get you guys anything to eat?"
+msgstr "@ling Size... \\>yiyecek bir şeyler getireyim mi?"
+
+msgid "@ling_smile Or maybe a coffee?"
+msgstr "@ling_smile Ya da kahve?"
+
+msgid "@plight_worry Normally I'd go for the coffee but if I drink any right now I might actually have a heart attack."
+msgstr "@plight_worry Normalde kahve derdim ama şu an içersem sahiden kalbime inecek galiba."
+
+msgid "@ling_sigh Ah...\\>\\nI know how that is..."
+msgstr "@ling_sigh Ah...\\>\\nNasıl bir his, bilirim..."
+
+msgid "@niko6 Yeah...\\>\\nI would've probably asked for some pancakes around now."
+msgstr "@niko6 Evet...\\>\\nNormalde şimdi krep isterdim herhâlde."
+
+msgid "@niko_eyeclosed But there just isn't enough time..."
+msgstr "@niko_eyeclosed Ama hiç vaktimiz yok..."
+
+msgid "@ling Can I...\\> get you anything to eat?"
+msgstr "@ling Sana... \\>yiyecek bir şey getireyim mi?"
+
+msgid "@niko2 No thank you!"
+msgstr "@niko2 Yok, sağ ol!"
+
+msgid "@niko_eyeclosed (Even though I could go for some pancakes right now...)"
+msgstr "@niko_eyeclosed (Gerçi şu an canım krep çekti...)"
+
+msgid "@niko_eyeclosed (There just isn't time...)"
+msgstr "@niko_eyeclosed (Şu an zaman yok...)"
+
+msgid "@ling_hm At least people won't starve here..."
+msgstr "@ling_hm Bari burada kimse aç kalmaz..."
+
+msgid "@ling_smile The perks of using a cafe as an emergency shelter, huh?"
+msgstr "@ling_smile Kafeyi acil durum barınağına çevirmenin böyle faydaları da var, ha?"
+
+msgid "@ling2 Oh!"
+msgstr "@ling2 Ah!"
+
+msgid "@ling Hello, Messiah!\\n\\>\\@ling_hm And... um... \\@ling_smile Tall guy!"
+msgstr "@ling Merhaba, Mesih!\\n\\>\\@ling_hm Bir de... şey... \\@ling_smile Uzun boylu arkadaş!"
+
+msgid "@ling_hm You guys, um..."
+msgstr "@ling_hm Siz, şey..."
+
+msgid "@ling_sigh You came at a bad time..."
+msgstr "@ling_sigh Kötü bir zamanda geldin..."
+
+msgid "@ling_hm The apartments in the west sector got destroyed by squares a day ago..."
+msgstr "@ling_hm Batı tarafındaki apartmanları dün kareler yok etti..."
+
+msgid "@plight_worry2 Oh yeah, I saw..."
+msgstr "@plight_worry2 Evet, gördüm..."
+
+msgid "@ling_sigh Terrible, isn't it?"
+msgstr "@ling_sigh Korkunç, değil mi?"
+
+msgid "@niko_eyeclosed Yeah..."
+msgstr "@niko_eyeclosed Evet..."
+
+msgid "@ling_hm2 Ah, but at least the evacuees seem to be doing ok."
+msgstr "@ling_hm2 Ah, ama en azından tahliye edilenler iyi durumda görünüyor."
+
+msgid "@ling_hm2 We're letting them stay here for now."
+msgstr "@ling_hm2 Şimdilik burada kalmalarına izin veriyoruz."
+
+msgid "@plight That's nice of you."
+msgstr "@plight Çok düşüncelisin."
+
+msgid "@ling_smile Well, someone has to help!"
+msgstr "@ling_smile Birinin yardım etmesi gerek!"
+
+msgid "@ling Hello, Messiah!"
+msgstr "@ling Merhaba, Mesih!"
+
+msgid "@ling_hm You, um..."
+msgstr "@ling_hm Sen, ee..."
+
+msgid "@Niko A coffee machine."
+msgstr "@Niko Bir kahve makinesi."
+
+msgid "@niko_speak It's nearly full!"
+msgstr "@niko_speak Neredeyse dolu!"
+
+msgid "Scarves are great."
+msgstr "Atkılar harikadır."
+
+msgid "If I had my stuff back... I'd knit one for everyone here!"
+msgstr "İplerim yanımda olsa... buradaki herkese bir tane örerdim!"
+
+msgid "@plight That DOES sound nice...\\>\\nmine's looking a bit ratty..."
+msgstr "@plight İYİ olurdu doğrusu...\\>\\nBenimki de iyice yıprandı..."
+
+msgid "I'll say!\\>\\nWhen was the last time you even WASHED that thing?"
+msgstr "Hem de nasıl!\\>\\nEn son ne zaman YIKADIN sen onu?"
+
+msgid "@plight_worry I DO wash it!\\nI swear!"
+msgstr "@plight_worry YIKIYORUM!\\nVallahi!"
+
+msgid "@plight_sigh The coffee stains just won't go away..."
+msgstr "@plight_sigh Kahve lekeleri bir türlü çıkmıyor..."
+
+msgid "Hey."
+msgstr "Selam."
+
+msgid "@plight Hey."
+msgstr "@plight Selam."
+
+msgid "@niko Hi..."
+msgstr "@niko Selam..."
+
+msgid "Is it me, or is it really cold outside?"
+msgstr "Ben mi üşüyorum, yoksa dışarısı gerçekten soğuk mu?"
+
+msgid "@niko2 ...y'know, now that you've mentioned it..."
+msgstr "@niko2 ...şimdi sen söyleyince fark ettim de..."
+
+msgid "@niko_eyeclosed (it IS really chilly this time around, \\p...)"
+msgstr "@niko_eyeclosed (Bu SEFER hava gerçekten soğuk, \\p...)"
+
+msgid "@plight_worry2 No kidding!"
+msgstr "@plight_worry2 Hem de nasıl!"
+
+msgid "Good thing you're both wearing scarves, huh?"
+msgstr "İyi ki ikiniz de atkı takıyorsunuz, değil mi?"
+
+msgid "@niko Mhm!"
+msgstr "@niko Hı hı!"
+
+msgid "Good thing you've got a scarf, huh?"
+msgstr "İyi ki atkın var, değil mi?"
+
+msgid "..............."
+msgstr "..............."
+
+msgid "@niko ......................."
+msgstr "@niko ......................."
+
+msgid "..............................."
+msgstr "..............................."
+
+msgid "@niko_speak ..................................."
+msgstr "@niko_speak ..................................."
+
+msgid "............................................."
+msgstr "............................................."
+
+msgid "@niko_eyeclosed ...same as usual, huh..."
+msgstr "@niko_eyeclosed ...her zamanki gibi, ha..."
+
+msgid "@niko_eyeclosed Now's not really the time to talk to penguins, \\p..."
+msgstr "@niko_eyeclosed Şimdi penguenlerle konuşmanın sırası değil, \\p..."
+
+msgid "@niko2 Oh, it's that penguin..."
+msgstr "@niko2 Aa, şu penguen..."
+
+msgid "@niko_eyeclosed ...yep."
+msgstr "@niko_eyeclosed ...evet."
+
+msgid "I don't know what I'm gonna do without Model C-WT 2nd gen unit 4E!"
+msgstr "2. nesil C-WT modeli 4E birimi olmadan ne yapacağımı bilmiyorum!"
+
+msgid "@plight_2 Robots... they're really something, huh..."
+msgstr "@plight_2 Robotlar... ne acayip şeyler, değil mi..."
+
+msgid "Our apartment got evacuated while my parents were at work..."
+msgstr "Annemle babam işteyken apartmanımızı boşalttılar..."
+
+msgid "...I'm waiting for them to pick us up now."
+msgstr "...şimdi gelip bizi almalarını bekliyorum."
+
+msgid "I hope they're ok..."
+msgstr "Umarım iyilerdir..."
+
+msgid "@plight Must be tough waiting by yourself..."
+msgstr "@plight Tek başına beklemek zor olmalı..."
+
+msgid "Well, at least my robot's with me!"
+msgstr "Olsun, en azından robotum yanımda!"
+
+msgid "At least my robot's with me..."
+msgstr "En azından robotum benimle..."
+
+msgid "Bessie's lookin pretty bummed about this too..."
+msgstr "Bessie'nin de canı sıkkın gibi..."
+
+msgid "There there, girl..."
+msgstr "Aman kızım, üzülme..."
+
+msgid "Dang it!"
+msgstr "Kahretsin!"
+
+msgid "I JUST moved into my apartment!"
+msgstr "Daha yeni daireme taşınmıştım!"
+
+msgid "Now where am I gonna go!"
+msgstr "Şimdi nereye gideceğim?!"
+
+msgid "@plight Damn, sorry to hear your place got ruined.\\>\\nMust be rough..."
+msgstr "@plight Hay aksi, evinin yıkılmasına üzüldüm.\\>\\nZor olmalı..."
+
+msgid "@plight ..."
+msgstr "@plight ..."
+
+msgid "@plight_worry2 Can't help but worry that my own place is next, now..."
+msgstr "@plight_worry2 Şimdi de sırada benim ev var diye endişelenmeden duramıyorum..."
+
+msgid "You should grab your stuff while you still can!"
+msgstr "Fırsatın varken gidip eşyalarını almalısın!"
+

@@ -1,0 +1,63 @@
+msgid "I'm catching fireflies for mommy!"
+msgstr "Annem için ateş böceği yakalıyorum!"
+
+msgid "@niko The horizon is glowing blue."
+msgstr "@niko Ufuk mavi mavi parlıyor."
+
+msgid "@rowbot [HERE IS YOUR STOP. THE GLEN.]"
+msgstr "@rowbot [DURAĞIN BURASI. VADİ.]"
+
+msgid "@niko Thank you!"
+msgstr "@niko Teşekkür ederim!"
+
+msgid "@rowbot [THERE SHOULD BE A VILLAGE TO THE NORTH. BUT THAT'S ALL I CAN RECALL.]"
+msgstr "@rowbot [KUZEYDE BİR KÖY OLMALI. TEK HATIRLADIĞIM BU.]"
+
+msgid "@niko_speak Oh, that's good to know!"
+msgstr "@niko_speak Aa, aklımda olsun!"
+
+msgid "@rowbot [FAREWELL.]"
+msgstr "@rowbot [ELVEDA.]"
+
+msgid "@rowbot [MAY YOUR MISSION BE A SUCCESS.]"
+msgstr "@rowbot [GÖREVİNDE BAŞARILI OLMANI DİLERİM.]"
+
+msgid "@niko_speak A-Are you leaving?"
+msgstr "@niko_speak G-gidiyor musun?"
+
+msgid "@rowbot [YES.\\>\\nI MUST RETURN TO MY STATION.]"
+msgstr "@rowbot [EVET.\\>\\nİSTASYONUMA GERİ DÖNMELİYİM.]"
+
+msgid "@niko But you'll be all alone again..."
+msgstr "@niko Ama yeniden yalnız kalacaksın..."
+
+msgid "@rowbot [IT'S OKAY.]"
+msgstr "@rowbot [ÖNEMLİ DEĞİL.]"
+
+msgid "@rowbot [I HAVE NOT BEEN TAMED.]"
+msgstr "@rowbot [BEN EVCİLLEŞTİRİLMEDİM.]"
+
+msgid "Hm..."
+msgstr "Hım..."
+
+msgid "Nothing's biting..."
+msgstr "Oltaya gelen yok..."
+
+msgid "Hi I'm an inaccessible npc."
+msgstr "Selam, ben ulaşılamayan bir NPC'yim."
+
+msgid "@niko A few small fish are in the bottom of this jar."
+msgstr "@niko Kavanozun dibinde birkaç küçük balık var."
+
+msgid "@niko These are filled with small, dried fish."
+msgstr "@niko İçlerinde küçük, kurutulmuş balıklar var."
+
+msgid "@niko_speak It's full of fish heads!"
+msgstr "@niko_speak Balık kafalarıyla dolu!"
+
+msgid "@niko Filled with small, dried fish."
+msgstr "@niko Küçük, kurutulmuş balıklarla dolu."
+
+msgid "@niko_speak These look like crab shells."
+msgstr "@niko_speak Yengeç kabukları gibi görünüyorlar."
+

@@ -1,0 +1,63 @@
+msgid "@niko A robot. It's beyond repair..."
+msgstr "@niko Bir robot. Onarılacak hâli kalmamış..."
+
+msgid "@niko_huh Just a head..."
+msgstr "@niko_huh Sadece bir kafa..."
+
+msgid "@niko_huh ...just a head. Yikes."
+msgstr "@niko_huh ...sadece bir kafa. Ne korkunç."
+
+msgid "@niko Piece of a robot. It's badly damaged..."
+msgstr "@niko Bir robotun parçası. Ağır hasar görmüş..."
+
+msgid "@niko A big machine..."
+msgstr "@niko Büyük bir makine..."
+
+msgid "@niko Looks like a press used to crush metal."
+msgstr "@niko Metali ezmek için kullanılan bir prese benziyor."
+
+msgid "@niko_speak Ah...\\> \\@niko do you want me to crush the pipe in here, \\p?"
+msgstr "@niko_speak Aa...\\> \\@niko Boruyu burada ezmemi mi istiyorsun, \\p?"
+
+msgid "@niko_huh Ohh, but I don't wanna get too close..."
+msgstr "@niko_huh Ahh, ama fazla yaklaşmak istemiyorum..."
+
+msgid "@niko_eyeclosed ..."
+msgstr "@niko_eyeclosed ..."
+
+msgid "@niko_eyeclosed That was scary..."
+msgstr "@niko_eyeclosed Çok korktum..."
+
+msgid "@niko_wtf ....\\p!"
+msgstr "@niko_wtf ....\\p!"
+
+msgid "@niko_eyeclosed I am NOT going to put the sun here."
+msgstr "@niko_eyeclosed Güneş'i buraya ASLA koymam."
+
+msgid "@niko Why...\\.\\. would you want to smash a bottle here, \\p?"
+msgstr "@niko Neden...\\.\\. burada bir şişe parçalamak istiyorsun, \\p?"
+
+msgid "@niko_speak The shards would get everywhere!"
+msgstr "@niko_speak Parçalar her yere saçılır!"
+
+msgid "@niko_eyeclosed I hope we don't have to use this again, \\p..."
+msgstr "@niko_eyeclosed Umarım bunu tekrar kullanmak zorunda kalmayız, \\p..."
+
+msgid "@niko_speak Oh! This machine is still running!"
+msgstr "@niko_speak Ah! Bu makine hâlâ çalışıyor!"
+
+msgid "@niko Maybe I shouldn't stand so close to it..."
+msgstr "@niko Belki de ona bu kadar yakın durmamalıyım..."
+
+msgid "@niko_wtf Wh...what if my scarf got caught in there? And then it'll pull me in, and...."
+msgstr "@niko_wtf Ya... ya atkım takılırsa? Sonra beni de içine çeker, sonra da...."
+
+msgid "@niko_huh ...not gonna finish that sentence."
+msgstr "@niko_huh ...bu cümleyi bitirmesem daha iyi."
+
+msgid "@niko_eyeclosed What's left of a robot's arm."
+msgstr "@niko_eyeclosed Bir robot kolundan geriye kalanlar."
+
+msgid "@niko_eyeclosed I'm not even sure what this is supposed to be..."
+msgstr "@niko_eyeclosed Bunun ne olması gerektiğinden bile emin değilim..."
+

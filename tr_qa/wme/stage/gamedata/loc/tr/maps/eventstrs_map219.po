@@ -1,0 +1,6 @@
+msgid "CAFE"
+msgstr "KAFE"
+
+msgid "MEOW"
+msgstr "MİYAV"
+

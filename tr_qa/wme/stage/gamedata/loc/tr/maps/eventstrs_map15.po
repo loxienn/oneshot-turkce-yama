@@ -1,0 +1,201 @@
+msgid "@niko This bar should open it."
+msgstr "@niko Bu çubukla açabilirim herhâlde."
+
+msgid "@niko_eyeclosed The pipe won't fit under the cracks, \\p!"
+msgstr "@niko_eyeclosed Boru çatlakların altına sığmıyor, \\p!"
+
+msgid "@niko We'll need to flatten it somehow..."
+msgstr "@niko Onu bir şekilde düzleştirmemiz lazım..."
+
+msgid "@niko The screwdriver's not nearly big enough to pry it open."
+msgstr "@niko Tornavida onu kanırtıp açmak için çok küçük."
+
+msgid "@niko_speak This box looks interesting!"
+msgstr "@niko_speak Bu kutu ilginç görünüyor!"
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko_eyeclosed I wish I had something to pry it open with..."
+msgstr "@niko_eyeclosed Keşke onu kanırtıp açacak bir şeyim olsaydı..."
+
+msgid "@niko There's a little metal cube and some broken glass in here..."
+msgstr "@niko İçinde küçük bir metal küp ve cam kırıkları var..."
+
+msgid "@niko_speak Looks like what used to be a machine part."
+msgstr "@niko_speak Galiba bir aralar bir makine parçasıymış."
+
+msgid "@niko It says 'Solar Battery' on the side."
+msgstr "@niko Yanında 'Güneş Enerjili Pil' yazıyor."
+
+msgid "@niko It's empty now."
+msgstr "@niko Şu an boş."
+
+msgid "@niko Still got some shards of glass at the bottom, though."
+msgstr "@niko Dibinde birkaç cam kırığı var ama."
+
+msgid "$1. A robot may not injure a living person or, through inaction, allow a person to come to harm."
+msgstr "$1. Bir robot, yaşayan bir kişiye zarar veremez ya da hareketsiz kalarak ona zarar gelmesine izin veremez."
+
+msgid "$2. A robot must obey the orders given to it by people, except where such orders would conflict with the First Law."
+msgstr "$2. Bir robot, Birinci Yasa'yla çelişmedikçe insanların verdiği emirlere uymalıdır."
+
+msgid "$3. A robot must protect its own existence as long as such protection does not conflict with the First or Second Law."
+msgstr "$3. Bir robot, Birinci ya da İkinci Yasa'yla çelişmedikçe kendi varlığını korumalıdır."
+
+msgid "@niko It's a faded poster."
+msgstr "@niko Solmuş bir poster."
+
+msgid "$REMINDER TO ALL WORKERS:"
+msgstr "$BÜTÜN ÇALIŞANLARA HATIRLATILIR:"
+
+msgid "$The rarest form of blue phosphor is found during the phosphor shrimp's spawn period."
+msgstr "$Mavi fosforun en nadir biçimi, fosfor karideslerinin yumurtlama döneminde bulunur."
+
+msgid "$If you observe a pond with a bubbled-over surface, please contact management immediately!"
+msgstr "$Yüzeyinde kabarcık oluşmuş bir gölet görürseniz derhâl yönetime bildirin!"
+
+msgid "$We will dispatch a harvest team ASAP."
+msgstr "$En kısa sürede bir toplama ekibi göndereceğiz."
+
+msgid "@niko A robot without power."
+msgstr "@niko Elektriği olmayan bir robot."
+
+msgid "[I AM FUNCTIONAL!]"
+msgstr "[ÇALIŞIYORUM!]"
+
+msgid "[DID YOU POWER THE GENERATOR?]"
+msgstr "[JENERATÖRÜ ÇALIŞTIRAN SEN MİSİN?]"
+
+msgid "@niko I...\\.\\. \\@niko_speak guess we did!"
+msgstr "@niko Şey...\\.\\. \\@niko_speak galiba biz çalıştırdık!"
+
+msgid "@niko Right, \\p?"
+msgstr "@niko Değil mi, \\p?"
+
+msgid "$Five new positions available at the mines."
+msgstr "$Madenlerde beş kişilik iş var."
+
+msgid "$Housing and other provisions are included upon hiring."
+msgstr "$İşe girenlere konut ve diğer ihtiyaçlar sağlanır."
+
+msgid "$First come, first serve."
+msgstr "$Başvuru sırasına göre işe alınır."
+
+msgid "@niko A robot."
+msgstr "@niko Bir robot."
+
+msgid "@niko It seems to be ok! Just doesn't have power."
+msgstr "@niko Sağlam görünüyor! Bir tek elektriği yok."
+
+msgid "[I CAN WALK!]"
+msgstr "[YÜRÜYEBİLİYORUM!]"
+
+msgid "$The use of a robot as our replacement head engineer seems unorthodox."
+msgstr "$Başmühendisin yerine robot atamak alışılmadık bir karar."
+
+msgid "$...especially the one responsible for last year's incident."
+msgstr "$...özellikle de geçen yılki olaydan sorumlu olanı."
+
+msgid "$I suppose they had to get her away from the city, but that doesn't make it easier to swallow for those of us who work here!"
+msgstr "$Onu şehirden uzaklaştırmaları gerekmiş olabilir ama burada çalışan bizler için bunu kabullenmek hiç kolay değil!"
+
+msgid "$I hope that man knows what he's doing."
+msgstr "$Umarım bu adam ne yaptığını biliyordur."
+
+msgid "$--Management"
+msgstr "$--Yönetim"
+
+msgid "$SELF-CHARGING SOLAR BATTERY MODEL N-87\\n(One year warranty included)"
+msgstr "$KENDİNİ ŞARJ EDEN GÜNEŞ ENERJİLİ PİL MODEL N-87\\n(Bir yıl garantili)"
+
+msgid "$Simply place your self-charging battery in full daylight with the lens facing up."
+msgstr "$Kendi kendini şarj eden pili, merceği yukarı bakacak şekilde doğrudan güneş ışığına bırakın."
+
+msgid "$Charges in seconds, no external power is needed."
+msgstr "$Saniyeler içinde şarj olur, harici güç gerekmez."
+
+msgid "$TROUBLESHOOTING MANUAL."
+msgstr "$SORUN GİDERME KILAVUZU."
+
+msgid "$If the battery fails to charge, check to see if the lens on the front side has not been dislodged during transport."
+msgstr "$Pil şarj olmuyorsa öndeki merceğin taşınırken yerinden çıkıp çıkmadığını kontrol edin."
+
+msgid "$One charge cycle will last about ten days."
+msgstr "$Bir tam şarj on gün kadar dayanacaktır."
+
+msgid "$If you notice a decline in the charge cycle within the warranty period, please contact the manufacturer."
+msgstr "$Garanti süresi içinde şarj çevrimlerinde bir düşüş fark ederseniz üreticiye başvurun."
+
+msgid "@niko It won't turn on."
+msgstr "@niko Açılmıyor."
+
+msgid "@niko The screen says \"DOCUMENTS\"."
+msgstr "@niko Ekranda \"BELGELER\" yazıyor."
+
+msgid "@niko_eyeclosed I can't seem to make the computer do anything else..."
+msgstr "@niko_eyeclosed Bilgisayara başka bir şey yaptıramıyorum galiba..."
+
+msgid "@ed [The code is contained within a \\c[2]Document\\c[0].]"
+msgstr "@ed [Kod bir \\c[2]Belgede\\c[0] yazıyor.]"
+
+msgid "@ed [The \\c[2]Document\\c[0] has found a place it belongs outside the game.]"
+msgstr "@ed [\\c[2]Belge\\c[0], oyunun dışında kendine yer buldu.]"
+
+msgid "Do you know where to find Documents, \\p?"
+msgstr "Belgeler klasörünün nerede olduğunu biliyor musun, \\p?"
+
+msgid "@ed [Good. Start looking.]"
+msgstr "@ed [Güzel. Aramaya başla.]"
+
+msgid "@ed [Don't you know that there's a designated area for \\c[2]Documents\\c[0] on your own machine?]"
+msgstr "@ed [Sisteminde \\c[2]Belgeler\\c[0] için ayrılmış bir klasör olduğunu bilmiyor musun?]"
+
+msgid "@ed [Some god you are.]"
+msgstr "@ed [Sen de tanrı olacaksın, öyle mi.]"
+
+msgid "@ed [...]"
+msgstr "@ed [...]"
+
+msgid "@ed [Look in the Documents folder on your computer.]"
+msgstr "@ed [Sistemindeki Belgeler klasörüne bak.]"
+
+msgid "@ed [I don't think I could've made it any more clear.]"
+msgstr "@ed [Bundan daha açık söyleyemezdim.]"
+
+msgid "@ed [I see you've made progress in this world, \\p.]"
+msgstr "@ed [Bu dünyada ilerleme kaydettiğini görüyorum, \\p.]"
+
+msgid "@ed [But that progress stops here.]"
+msgstr "@ed [Ama buradan öteye gidemezsin.]"
+
+msgid "@ed [I believe you need a code to unlock a certain box.]"
+msgstr "@ed [Belli bir kutuyu açmak için bir kod gerekiyor galiba.]"
+
+msgid "@ed [Well, the code no longer exists in THIS world.]"
+msgstr "@ed [Kod artık BU dünyada değil.]"
+
+msgid "...Do you understand what this means, \\p?"
+msgstr "...Bunun ne anlama geldiğini biliyor musun, \\p?"
+
+msgid "@ed [You... still don't know the extent of the world's deterioration, do you, \\p?]"
+msgstr "@ed [Dünyanın ne kadar bozulduğunu... hâlâ bilmiyorsun, değil mi, \\p?]"
+
+msgid "@ed [Sigh.]"
+msgstr "@ed [Of.]"
+
+msgid "@ed [...most of the time, stray pieces of this world would be lost to blissful nothingness.]"
+msgstr "@ed [...Genelde bu dünyadan kopan parçalar huzurlu bir hiçlikte yitip giderdi.]"
+
+msgid "@ed [But this code, this \\c[2]Document\\c[0], is an exception.]"
+msgstr "@ed [Ama bu kod, bu \\c[2]Belge\\c[0], bir istisna.]"
+
+msgid "@ed [I was able to salvage it, because Niko needs the code to progress.]"
+msgstr "@ed [Niko'nun ilerlemek için o koda ihtiyacı var. Bu yüzden kodu kurtarabildim.]"
+
+msgid "@ed [Now, go find it.]"
+msgstr "@ed [Şimdi gidip onu bul.]"
+
+msgid "@niko Dusty shelves."
+msgstr "@niko Tozlu raflar."
+

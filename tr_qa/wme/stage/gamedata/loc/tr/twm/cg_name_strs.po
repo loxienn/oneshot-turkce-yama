@@ -1,0 +1,264 @@
+msgid "cg_wake1=Wake"
+msgstr "Uyanış"
+
+msgid "cg_wake2=Wake"
+msgstr "Uyanış"
+
+msgid "cg_wake3=Wake"
+msgstr "Uyanış"
+
+msgid "cg_wake4=Wake"
+msgstr "Uyanış"
+
+msgid "cg_wake5=Wake"
+msgstr "Uyanış"
+
+msgid "cg_desktop=Desktop"
+msgstr "Masaüstü"
+
+msgid "b0=Basement"
+msgstr "Bodrum"
+
+msgid "b1=Basement"
+msgstr "Bodrum"
+
+msgid "b2=Basement"
+msgstr "Bodrum"
+
+msgid "b3=Basement"
+msgstr "Bodrum"
+
+msgid "b4=Basement"
+msgstr "Bodrum"
+
+msgid "b5=Basement"
+msgstr "Bodrum"
+
+msgid "b6=Basement"
+msgstr "Bodrum"
+
+msgid "b7=Basement"
+msgstr "Bodrum"
+
+msgid "b8=Basement"
+msgstr "Bodrum"
+
+msgid "b9=Basement"
+msgstr "Bodrum"
+
+msgid "cg_door1=Door"
+msgstr "Kapı"
+
+msgid "cg_door2=Door"
+msgstr "Kapı"
+
+msgid "cg_blue=Barrens Reveal"
+msgstr "Çorak Topraklar'la İlk Karşılaşma"
+
+msgid "cg_map=Map of the World"
+msgstr "Dünya Haritası"
+
+msgid "cg_amber=Amber Pendant"
+msgstr "Kehribar Kolye"
+
+msgid "cg_boat1=Rowbot"
+msgstr "Rowbot"
+
+msgid "cg_boat2=Rowbot"
+msgstr "Rowbot"
+
+msgid "cg_boat3=Rowbot"
+msgstr "Rowbot"
+
+msgid "cg_green=Glen Reveal"
+msgstr "Vadi'yle İlk Karşılaşma"
+
+msgid "cg_afeather=Feather"
+msgstr "Tüy"
+
+msgid "cg_red=Refuge Reveal"
+msgstr "Sığınak'la İlk Karşılaşma"
+
+msgid "cg_adice=Dice"
+msgstr "Zar"
+
+msgid "cg_tower1=Tower"
+msgstr "Kule"
+
+msgid "cg_tower2=Tower"
+msgstr "Kule"
+
+msgid "cg_tower3=Tower"
+msgstr "Kule"
+
+msgid "cg_tower4=Tower"
+msgstr "Kule"
+
+msgid "cg_tower5=Tower"
+msgstr "Kule"
+
+msgid "choice00=Choice"
+msgstr "Seçim"
+
+msgid "remember5=Memory"
+msgstr "Anı"
+
+msgid "cg_credits1=Credits"
+msgstr "Jenerik"
+
+msgid "cg_credits1B=Credits"
+msgstr "Jenerik"
+
+msgid "cg_credits2=Credits"
+msgstr "Jenerik"
+
+msgid "cg_credits3=Credits"
+msgstr "Jenerik"
+
+msgid "cg_credits4=Credits"
+msgstr "Jenerik"
+
+msgid "cg_credits5=Credits"
+msgstr "Jenerik"
+
+msgid "sol_journal_glow1=Journal"
+msgstr "Günlük"
+
+msgid "sol_journal_glow2=Journal"
+msgstr "Günlük"
+
+msgid "sol_mine1=Minecart"
+msgstr "Maden Vagonu"
+
+msgid "sol_mine2=Minecart"
+msgstr "Maden Vagonu"
+
+msgid "sol_mine3=Minecart"
+msgstr "Maden Vagonu"
+
+msgid "sol_mine4=Minecart"
+msgstr "Maden Vagonu"
+
+msgid "sol_mine5=Minecart"
+msgstr "Maden Vagonu"
+
+msgid "sol_glenboat1=Boat"
+msgstr "Tekne"
+
+msgid "sol_glenboat2=Boat"
+msgstr "Tekne"
+
+msgid "sol_glenboat3=Boat"
+msgstr "Tekne"
+
+msgid "sol_glenboat4=Boat"
+msgstr "Tekne"
+
+msgid "sol_flight1=Flight"
+msgstr "Uçuş"
+
+msgid "sol_flight2=Flight"
+msgstr "Uçuş"
+
+msgid "sol_flight3=Flight"
+msgstr "Uçuş"
+
+msgid "sol_flight4=Flight"
+msgstr "Uçuş"
+
+msgid "sol_rue=Rue"
+msgstr "Rue"
+
+msgid "cg_dream1_1=Dream 1"
+msgstr "Rüya 1"
+
+msgid "cg_dream1_2=Dream 1"
+msgstr "Rüya 1"
+
+msgid "cg_dream1_3=Dream 1"
+msgstr "Rüya 1"
+
+msgid "cg_dream1_4=Dream 1"
+msgstr "Rüya 1"
+
+msgid "cg_dream2_1=Dream 2"
+msgstr "Rüya 2"
+
+msgid "cg_dream2_2=Dream 2"
+msgstr "Rüya 2"
+
+msgid "cg_dream2_3=Dream 2"
+msgstr "Rüya 2"
+
+msgid "cg_dream2_4=Dream 2"
+msgstr "Rüya 2"
+
+msgid "cg_dream2_5=Dream 2"
+msgstr "Rüya 2"
+
+msgid "cg_dream3_1=Dream 3"
+msgstr "Rüya 3"
+
+msgid "cg_dream3_2=Dream 3"
+msgstr "Rüya 3"
+
+msgid "cg_dream3_3=Dream 3"
+msgstr "Rüya 3"
+
+msgid "cg_dream3_4=Dream 3"
+msgstr "Rüya 3"
+
+msgid "cg_dream4_1=Dream 4"
+msgstr "Rüya 4"
+
+msgid "cg_dream4_2=Dream 4"
+msgstr "Rüya 4"
+
+msgid "cg_dream4_3=Dream 4"
+msgstr "Rüya 4"
+
+msgid "cg_dream4_4=Dream 4"
+msgstr "Rüya 4"
+
+msgid "cg_dream5_1=Dream 5"
+msgstr "Rüya 5"
+
+msgid "cg_dream5_2=Dream 5"
+msgstr "Rüya 5"
+
+msgid "cg_dream5_3=Dream 5"
+msgstr "Rüya 5"
+
+msgid "cg_dream5_4=Dream 5"
+msgstr "Rüya 5"
+
+msgid "book_clover=Clover"
+msgstr "Yonca"
+
+msgid "book_dice=Dice"
+msgstr "Zar"
+
+msgid "book_fauna=Fauna"
+msgstr "Hayvanlar"
+
+msgid "book_phosphor1=Phosphor 1"
+msgstr "Fosfor 1"
+
+msgid "book_phosphor2=Phosphor 2"
+msgstr "Fosfor 2"
+
+msgid "book_phosphor3=Phosphor 3"
+msgstr "Fosfor 3"
+
+msgid "book_phosphor4=Phosphor 4"
+msgstr "Fosfor 4"
+
+msgid "book_prophet=Prophet"
+msgstr "Kâhin"
+
+msgid "book_prophetbot=ProphetBot"
+msgstr "Kehanet Robotu"
+
+msgid "book_sketch=Sketch"
+msgstr "Eskiz"
+

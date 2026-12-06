@@ -1,0 +1,18 @@
+msgid "@niko I can't sleep now, \\p."
+msgstr "@niko Şimdi uyuyamam, \\p."
+
+msgid "@niko_speak I gotta take this guy to the elevators!"
+msgstr "@niko_speak Bu adamı asansörlere götürmeliyim!"
+
+msgid "@niko_eyeclosed I'm a little tired from walking."
+msgstr "@niko_eyeclosed Yürümekten biraz yoruldum."
+
+msgid "@niko_speak Is it alright if I take a nap?"
+msgstr "@niko_speak Biraz kestirsem olur mu?"
+
+msgid "[\"Yes\", \"No\"]"
+msgstr "[\"Evet\", \"Hayır\"]"
+
+msgid "@niko_eyeclosed Ah, well... \\>\\n\\@niko I suppose there's more work to do."
+msgstr "@niko_eyeclosed Eh, neyse... \\>\\n\\@niko Galiba daha yapacak iş var."
+

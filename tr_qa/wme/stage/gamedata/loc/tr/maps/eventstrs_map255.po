@@ -1,0 +1,135 @@
+msgid "@niko2 ..."
+msgstr "@niko2 ..."
+
+msgid "@niko6 This is the room I first woke up in..."
+msgstr "@niko6 Burası ilk uyandığım oda..."
+
+msgid "@niko_speak \\p? Are you still here?"
+msgstr "@niko_speak \\p? Hâlâ burada mısın?"
+
+msgid "@niko2 ...\\p?"
+msgstr "@niko2 ...\\p?"
+
+msgid "[\"Yes?\"]"
+msgstr "[\"Evet?\"]"
+
+msgid "@niko_pancakes \\p!!!"
+msgstr "@niko_pancakes \\p!!!"
+
+msgid "@niko_speak I... I think..."
+msgstr "@niko_speak Ben... Galiba..."
+
+msgid "@niko_pancakes I think it worked!!!"
+msgstr "@niko_pancakes Galiba işe yaradı!!!"
+
+msgid "[\"It did!\"]"
+msgstr "[\"Yaradı!\"]"
+
+msgid "@niko_speak The sun is back!\\>\\nAnd I actually got to see it this time!"
+msgstr "@niko_speak Güneş geri döndü!\\>\\nBu sefer onu görebildim de!"
+
+msgid "@niko_pancakes We... actually did it...!"
+msgstr "@niko_pancakes Biz... sahiden başardık...!"
+
+msgid "@niko5 So... \\>\\@niko6 what do we do now?"
+msgstr "@niko5 Peki... \\>\\@niko6 şimdi ne yapacağız?"
+
+msgid "@niko I guess I should figure out how to get home from here..."
+msgstr "@niko Galiba buradan eve nasıl gideceğimi bulmam gerek..."
+
+msgid "@niko2 Wait..."
+msgstr "@niko2 Bir dakika..."
+
+msgid "@niko2 This... \\.\\.isn't a door, is it?"
+msgstr "@niko2 Bu...\\.\\. bir kapı değil, değil mi?"
+
+msgid "@niko This looks like one of those portals we saw all the way back in the city."
+msgstr "@niko Şehirde gördüğümüz o geçitlere benziyor."
+
+msgid "@niko6 In the room behind the big clock."
+msgstr "@niko6 Hani büyük saatin arkasındaki odada."
+
+msgid "@niko And... and..."
+msgstr "@niko Bir de... Bir de..."
+
+msgid "@niko_speak I see a wheat field on the other side!"
+msgstr "@niko_speak Öbür tarafta bir buğday tarlası görüyorum!"
+
+msgid "@niko_pancakes ...I see my village..."
+msgstr "@niko_pancakes ...köyümü görüyorum..."
+
+msgid "@niko_pancakes I hear...\\.\\. my mama...."
+msgstr "@niko_pancakes Annemi...\\.\\. duyuyorum...."
+
+msgid "@niko2 She's looking for me..."
+msgstr "@niko2 Beni arıyor..."
+
+msgid "@niko3 ...."
+msgstr "@niko3 ...."
+
+msgid "@niko3 Ah, \\p..."
+msgstr "@niko3 Ah, \\p..."
+
+msgid "@niko5 This...\\.\\. isnt the first time we've said goodbye, is it?"
+msgstr "@niko5 Bu...\\.\\. ilk vedamız değil, değil mi?"
+
+msgid "@niko_distressed2 But... this'll be the last time, won't it?"
+msgstr "@niko_distressed2 Ama... sonuncusu olacak, öyle değil mi?"
+
+msgid "@niko_distressed I don't think we'll ever see each other again after this..."
+msgstr "@niko_distressed Bundan sonra bir daha görüşemeyiz herhâlde..."
+
+msgid "@niko_eyeclosed ..."
+msgstr "@niko_eyeclosed ..."
+
+msgid "@niko_distressed ...and... what will become of the world?"
+msgstr "@niko_distressed ...Bir de... bu dünyaya ne olacak?"
+
+msgid "@niko_eyeclosed2 ...after all we've been through."
+msgstr "@niko_eyeclosed2 ...bunca şey yaşadıktan sonra."
+
+msgid "@niko3 After everything we've done..."
+msgstr "@niko3 Birlikte bunca şey yaptıktan sonra..."
+
+msgid "@niko_distressed2 I still... \\>\\@niko_distressed don't know..."
+msgstr "@niko_distressed2 Hâlâ... \\>\\@niko_distressed bilmiyorum..."
+
+msgid "[\"This place...\"]"
+msgstr "[\"Burası...\"]"
+
+msgid "[\"These people...\"]"
+msgstr "[\"Buradaki insanlar...\"]"
+
+msgid "[\"Won't stop existing.\"]"
+msgstr "[\"Yok olup gitmeyecekler.\"]"
+
+msgid "[\"They'll be in your memory.\"]"
+msgstr "[\"Onları sen hatırlayacaksın.\"]"
+
+msgid "[\"They'll be in my memory, too\"]"
+msgstr "[\"Ben de hatırlayacağım.\"]"
+
+msgid "@niko2 ...."
+msgstr "@niko2 ...."
+
+msgid "@niko2 I... \\>\\@niko_speak promise I'll never forget this world!"
+msgstr "@niko2 Ben... \\>\\@niko_speak söz veriyorum, bu dünyayı hiç unutmayacağım!"
+
+msgid "@niko3 I promise... \\@niko I'll never forget you, \\p."
+msgstr "@niko3 Söz veriyorum... \\@niko Seni hiç unutmayacağım, \\p."
+
+msgid "@niko2 So... take care of yourself, okay?"
+msgstr "@niko2 Kendine iyi bak, tamam mı?"
+
+msgid "[\"You too.\"]"
+msgstr "[\"Sen de.\"]"
+
+msgid "@niko Mhm...."
+msgstr "@niko Hı hı...."
+
+msgid "[\"Goodbye, Niko.\"]"
+msgstr "[\"Hoşça kal, Niko.\"]"
+
+msgid "@niko2 Goodbye, \\p..."
+msgstr "@niko2 Hoşça kal, \\p..."
+

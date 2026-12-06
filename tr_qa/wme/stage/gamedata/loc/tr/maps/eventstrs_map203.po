@@ -1,0 +1,156 @@
+msgid "@maize_thisisfine Do not worry.\\>\\nI am fine."
+msgstr "@maize_thisisfine Kaygılanma.\\>\\nİyiyim."
+
+msgid "@maize_stress Hello..."
+msgstr "@maize_stress Merhaba..."
+
+msgid "@niko2 I...\\.\\. um...\\> have something to ask of you..."
+msgstr "@niko2 Ben...\\.\\. şey...\\> Senden bir şey isteyecektim..."
+
+msgid "@maize_thisisfine ...yes?"
+msgstr "@maize_thisisfine ...Evet?"
+
+msgid "@niko5 It looks like most of the bridges around the Glen are broken, and..."
+msgstr "@niko5 Vadi'deki köprülerin çoğu yıkılmış galiba. Bir de..."
+
+msgid "@maize_stress ...that's right...\\.\\. the bridges..."
+msgstr "@maize_stress ...Doğru...\\.\\. Köprüler..."
+
+msgid "@maize_stress You...\\.\\. need to cross them on your pilgrimage...."
+msgstr "@maize_stress Kutsal yolculuğunda...\\.\\. o köprülerden geçmen gerek...."
+
+msgid "@maize_thisisfine ...would you\\.\\. ...like me to fix them?"
+msgstr "@maize_thisisfine ...Onarmamı...\\.\\. ister misin?"
+
+msgid "@niko2 Yeah! \\>\\@niko4 Is it possible?"
+msgstr "@niko2 Evet! \\>\\@niko4 Mümkün mü?"
+
+msgid "@maize_stress ..."
+msgstr "@maize_stress ..."
+
+msgid "@maize_strain ...difficult."
+msgstr "@maize_strain ...Zor."
+
+msgid "@maize_stress ...bridges...\\.\\. are in very specific locations, over water..."
+msgstr "@maize_stress ...Köprülerin...\\.\\. suyun üstünde, belli noktalarda olması gerek..."
+
+msgid "@maize_strain ...need to find the right points... \\. \\.\\nvines must be very strong, too..."
+msgstr "@maize_strain ...Yerlerini iyi seçmeliyim... \\.\\.\\nSarmaşıklar da çok sağlam olmalı..."
+
+msgid "@maize_stress ...an undertaking."
+msgstr "@maize_stress ...Büyük iş."
+
+msgid "@niko_eyeclosed Ah..."
+msgstr "@niko_eyeclosed Ah..."
+
+msgid "@maize_stress ...but, possible."
+msgstr "@maize_stress ...Ama yapılabilir."
+
+msgid "@maize_thisisfine I...\\.\\. intend to use the last of my strength."
+msgstr "@maize_thisisfine Ben...\\.\\. kalan bütün gücümü kullanacağım."
+
+msgid "@niko3 ..."
+msgstr "@niko3 ..."
+
+msgid "@maize_strain ...please stand back."
+msgstr "@maize_strain ...Lütfen geri çekil."
+
+msgid "@niko_shock ..."
+msgstr "@niko_shock ..."
+
+msgid "@niko3 ...what... happened?"
+msgstr "@niko3 ...Ne... oldu?"
+
+msgid "@niko3 Are you okay...?"
+msgstr "@niko3 İyi misin...?"
+
+msgid "@niko_distressed_talk ...are you..."
+msgstr "@niko_distressed_talk ...Yoksa sen..."
+
+msgid "@niko_distressed .\\..\\.."
+msgstr "@niko_distressed .\\..\\.."
+
+msgid "@niko_distressed2 .\\..\\.."
+msgstr "@niko_distressed2 .\\..\\.."
+
+msgid "@niko_distressed2 ..."
+msgstr "@niko_distressed2 ..."
+
+msgid "@maize_stress ...S...\\.\\.savior..."
+msgstr "@maize_stress ...K...\\.\\. kurtarıcı..."
+
+msgid "@maize_thisisfine ......\\.you're\\.\\. ...here to see me...?"
+msgstr "@maize_thisisfine ...... \\.Beni görmeye\\.\\.... mi geldin?"
+
+msgid "@niko_shock ...what... \\.\\@niko3 happened to you?"
+msgstr "@niko_shock ...Ne... \\.\\@niko3 oldu sana?"
+
+msgid "@maize_stress ...\\>\\nhold on."
+msgstr "@maize_stress ...\\>\\nBir dakika."
+
+msgid "@maize_stress ...I.... \\.\\.need to concentrate"
+msgstr "@maize_stress ...Ben.... \\.\\.odaklanmalıyım."
+
+msgid "@niko2 ...?"
+msgstr "@niko2 ...?"
+
+msgid "@maize_strain !!!!"
+msgstr "@maize_strain !!!!"
+
+msgid "@maize_strain ...the islands... \\.\\.will collapse... \\>if I don't do something..."
+msgstr "@maize_strain ...Adalar...\\.\\. çökecek...\\> Bir şey yapmazsam..."
+
+msgid "@maize_strain ...that's why... \\.\\.the vines..."
+msgstr "@maize_strain ...İşte bu yüzden...\\.\\. sarmaşıklar..."
+
+msgid "@niko2 ...\\>you're... making the vines grow..."
+msgstr "@niko2 ...\\> Sarmaşıkları sen... büyütüyorsun..."
+
+msgid "@niko4 ...is that why there are vines everywhere?"
+msgstr "@niko4 ...O yüzden mi her yeri sarmaşıklar sardı?"
+
+msgid "@niko3 Are you... \\.\\.trying to hold the land together?"
+msgstr "@niko3 Sen...\\.\\. toprağı bir arada tutmaya mı çalışıyorsun?"
+
+msgid "@maize_stress My powers... the best I could do. Yes."
+msgstr "@maize_stress Gücüm... en fazla buna yetti. Evet."
+
+msgid "@niko3 That's..."
+msgstr "@niko3 Bu..."
+
+msgid "@niko2 Should I leave the sun here for you? \\>\\n\\@niko4 I know you wanted to see it..."
+msgstr "@niko2 Güneş'i senin yanında bırakayım mı? \\>\\n\\@niko4 Onu görmek istediğini biliyorum..."
+
+msgid "@maize_thisisfine ...tempting... \\>\\nBut I musn't..."
+msgstr "@maize_thisisfine ...Çok isterdim... \\>\\nAma olmaz..."
+
+msgid "@maize_stress ...the sun brings me comfort, but..."
+msgstr "@maize_stress ...Güneş içimi rahatlatıyor ama..."
+
+msgid "@maize_stress Stress is good... for this, fear is good..."
+msgstr "@maize_stress Bunun için... gerilmek işe yarıyor. Korkmak da..."
+
+msgid "@maize_strain ...makes me strong.\\> ...vines grow faster."
+msgstr "@maize_strain ...Bana güç veriyor.\\>...Sarmaşıklar daha çabuk büyüyor."
+
+msgid "@niko4 But..."
+msgstr "@niko4 Ama..."
+
+msgid "@maize_stress If I'm at ease... \\.\\.the vines might retreat."
+msgstr "@maize_stress Rahatlarsam...\\.\\. sarmaşıklar geri çekilebilir."
+
+msgid "@niko4 ..."
+msgstr "@niko4 ..."
+
+msgid "@maize_stress They're all in danger, savior..."
+msgstr "@maize_stress Hepsi tehlikede, kurtarıcı..."
+
+msgid "@maize_strain The villagers...\\.\\. the children..."
+msgstr "@maize_strain Köylüler...\\.\\. çocuklar..."
+
+msgid "@maize_strain ...my final hours...\\> mustn't go to waste."
+msgstr "@maize_strain ...Son saatlerim...\\> boşa geçmemeli."
+
+msgid "@maize_thisisfine The people deserve to live... even if just for another day..."
+msgstr "@maize_thisisfine Bu insanlar yaşamayı hak ediyor... Bir gün daha olsa bile..."
+

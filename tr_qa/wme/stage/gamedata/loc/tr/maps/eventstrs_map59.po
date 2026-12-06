@@ -1,0 +1,72 @@
+msgid "@niko \\p? Are you there?"
+msgstr "@niko \\p? Orada mısın?"
+
+msgid "[\"Yes\", \"No\", \"That's not my name\"]"
+msgstr "[\"Evet\", \"Hayır\", \"Bu benim adım değil\"]"
+
+msgid "@niko_speak Ah, me too!"
+msgstr "@niko_speak Aa, ben de!"
+
+msgid "@niko ...I mean... I'm awake now."
+msgstr "@niko ...yani... şimdi uyandım."
+
+msgid "@niko_eyeclosed \\p... I know you're here..."
+msgstr "@niko_eyeclosed \\p... Burada olduğunu biliyorum..."
+
+msgid "@niko_speak ...Oh."
+msgstr "@niko_speak ...Aa."
+
+msgid "@niko_eyeclosed I'm sorry, I'm a little confused... I just woke up..."
+msgstr "@niko_eyeclosed Affedersin, kafam biraz karışık... Yeni uyandım..."
+
+msgid "@niko Can you tell me your name again?"
+msgstr "@niko Adını tekrar söyleyebilir misin?"
+
+msgid "@niko_eyeclosed ..."
+msgstr "@niko_eyeclosed ..."
+
+msgid "@niko_eyeclosed I had another bad dream."
+msgstr "@niko_eyeclosed Yine kötü bir rüya gördüm."
+
+msgid "@niko I know I have nothing to worry about with you here, but..."
+msgstr "@niko Sen buradayken korkmam gerekmez, biliyorum ama..."
+
+msgid "@niko_eyeclosed Can I really save everyone with this lightbulb?"
+msgstr "@niko_eyeclosed Bu ampulle gerçekten herkesi kurtarabilecek miyim?"
+
+msgid "@niko ...Let's get going now."
+msgstr "@niko ...hadi, gidelim artık."
+
+msgid "@niko These vines look tough, but I think I can manage to cut them!"
+msgstr "@niko Sarmaşıklar sağlam görünüyor ama kesebilirim galiba!"
+
+msgid "@niko_speak That did it!"
+msgstr "@niko_speak Başardım!"
+
+msgid "@niko Ready to go, \\p?"
+msgstr "@niko Gitmeye hazır mısın, \\p?"
+
+msgid "@niko The clipper handles won't budge..."
+msgstr "@niko Makasın sapları yerinden oynamıyor..."
+
+msgid "@niko ...It's not broken, is it?"
+msgstr "@niko ...Bozuk değil, değil mi?"
+
+msgid "@niko There are some really tangled-up vines in the way."
+msgstr "@niko Yolumuza çıkmış, birbirine dolanmış sarmaşıklar var."
+
+msgid "@niko It looks like an oil can..."
+msgstr "@niko Bir yağdanlığa benziyor..."
+
+msgid "@niko This might be useful. I'll take it with me."
+msgstr "@niko İşe yarayabilir. Yanıma alayım."
+
+msgid "@niko I think I might be carrying something else I can use this with already."
+msgstr "@niko Yanımda bununla kullanabileceğim başka bir şey var galiba."
+
+msgid "@niko Maybe I should check my pockets again?"
+msgstr "@niko Ceplerime bir daha mı baksam?"
+
+msgid "@niko I don't think we need to go that way..."
+msgstr "@niko Bu yoldan gitmemiz gerektiğini düşünmüyorum..."
+

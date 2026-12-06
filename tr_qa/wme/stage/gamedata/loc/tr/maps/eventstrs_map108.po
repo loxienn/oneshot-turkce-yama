@@ -1,0 +1,81 @@
+msgid "@niko A stapler."
+msgstr "@niko Bir zımba."
+
+msgid "@niko_speak It's bolted to the table..."
+msgstr "@niko_speak Masaya cıvatalamışlar..."
+
+msgid "[I AM THE POWER ROOM MECHANIC.]"
+msgstr "[GÜÇ ODASININ BAKIMINDAN SORUMLUYUM.]"
+
+msgid "[DO YOU HAVE AN ISSUE TO REPORT?]"
+msgstr "[BİLDİRECEĞİNİZ BİR SORUN VAR MI?]"
+
+msgid "@niko Do you know anything about an elevator code?"
+msgstr "@niko Asansör kodu hakkında bir şey biliyor musunuz?"
+
+msgid "[ELEVATOR CODE...]"
+msgstr "[ASANSÖR KODU...]"
+
+msgid "[COMMAND NOT RECOGNIZED]"
+msgstr "[KOMUT TANIMLANAMADI]"
+
+msgid "@niko_eyeclosed Well, worth a shot."
+msgstr "@niko_eyeclosed Peki, denemeye değerdi."
+
+msgid "@niko Yeah, actually..."
+msgstr "@niko Evet, aslında..."
+
+msgid "@niko_speak The surface access elevator appears to be broken!"
+msgstr "@niko_speak Yüzeye inen asansör bozuk galiba!"
+
+msgid "@niko There's a button missing, and..."
+msgstr "@niko Bir düğme eksik, bir de..."
+
+msgid "@niko_speak Can you go take a look?"
+msgstr "@niko_speak Gidip bakabilir misiniz?"
+
+msgid "[...]"
+msgstr "[...]"
+
+msgid "[LEAVING THIS ROOM IS NOT IN MY PROGRAMMING.]"
+msgstr "[BU ODADAN AYRILMAK PROGRAMIMDA YOK.]"
+
+msgid "@niko_eyeclosed Ah, nevermind..."
+msgstr "@niko_eyeclosed Ah, boş verin..."
+
+msgid "[I AM ONLY ABLE TO FIX ISSUES IN THIS BUILDING.]"
+msgstr "[SADECE BU BİNADAKİ SORUNLARI GİDEREBİLİRİM.]"
+
+msgid "[SORRY FOR THE INCONVENIENCE.]"
+msgstr "[RAHATSIZLIK İÇİN ÖZÜR DİLERİM.]"
+
+msgid "@niko It's okay..."
+msgstr "@niko Sorun değil..."
+
+msgid "$They are just bolted so people won't steal them."
+msgstr "$Kimse çalmasın diye cıvatalamışlar."
+
+msgid "$Feel free to use, though!"
+msgstr "$Yine de kullanmaktan çekinmeyin!"
+
+msgid "@niko Some kind of computer terminal..."
+msgstr "@niko Bir çeşit bilgisayar terminali..."
+
+msgid "@niko A tape dispenser."
+msgstr "@niko Bir bant makarası."
+
+msgid "@niko Oh, of course! I gotta tape it together or it might fall apart."
+msgstr "@niko Aa, tabii! Parçaları bantlamam gerek, yoksa dağılır!"
+
+msgid "@niko_speak Good thinking, \\p!"
+msgstr "@niko_speak İyi fikir, \\p!"
+
+msgid "@niko Oh, I could hold it together with tape."
+msgstr "@niko Ah, bantla bunları bir arada tutabilirim."
+
+msgid "@niko_eyeclosed I should've done this in the first place..."
+msgstr "@niko_eyeclosed Bunu en başta yapmalıydım..."
+
+msgid "@niko If I cut off a piece of tape to keep it would just lose its stickiness."
+msgstr "@niko Banttan bir parça koparsam yanımda dururken yapışkanlığı gider."
+

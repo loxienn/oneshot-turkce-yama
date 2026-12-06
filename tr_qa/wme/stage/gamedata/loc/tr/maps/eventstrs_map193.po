@@ -1,0 +1,15 @@
+msgid "@niko It's a staff."
+msgstr "@niko Bu bir asa."
+
+msgid "@niko_speak Reminds me of the one that robot from the Barrens was holding!"
+msgstr "@niko_speak Çorak Topraklar'daki robotun elinde de böyle bir şey vardı!"
+
+msgid "@niko_speak It's an orb! \\>\\@niko The material looks like amber."
+msgstr "@niko_speak Bir küre! \\>\\@niko Kehribardan yapılmış gibi."
+
+msgid "@niko Some kind of cloak or shawl, folded neatly."
+msgstr "@niko Özenle katlanmış bir şal ya da pelerin."
+
+msgid "@niko A pair of shoes and some jewelry."
+msgstr "@niko Bir çift ayakkabı ve biraz mücevher."
+

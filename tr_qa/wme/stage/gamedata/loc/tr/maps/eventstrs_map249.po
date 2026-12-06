@@ -1,0 +1,138 @@
+msgid "@niko A bulletin board with lots of papers on it."
+msgstr "@niko Üzeri kâğıt dolu bir ilan panosu."
+
+msgid "@niko It's a piece of amber on a string."
+msgstr "@niko İpe takılmış bir kehribar parçası."
+
+msgid "@niko_eyeclosed Looks just like that necklace the robot lady showed me..."
+msgstr "@niko_eyeclosed Robot hanımın bana gösterdiği kolyeye ne kadar benziyor..."
+
+msgid "@niko It's a big photo."
+msgstr "@niko Büyük bir fotoğraf."
+
+msgid "@niko2 Wait, no...\\.\\. it's a painting!"
+msgstr "@niko2 Bir dakika, hayır...\\.\\. bu bir tablo!"
+
+msgid "@niko_eyeclosed Hard to tell at first..."
+msgstr "@niko_eyeclosed İlk bakışta belli olmuyor..."
+
+msgid "@niko A coat rack with a scarf and a big jacket."
+msgstr "@niko Bir askıda atkı ve kocaman bir ceket var."
+
+msgid "@rue_talk The room ahead doesn't really lead anywhere, but..."
+msgstr "@rue_talk Önümüzdeki oda hiçbir yere çıkmıyor aslında ama..."
+
+msgid "@rue \\p should still remember what to do here."
+msgstr "@rue Burada ne yapmak gerektiğini \\p hâlâ hatırlıyordur."
+
+msgid "@niko It's a stack of books."
+msgstr "@niko Bir kitap yığını."
+
+msgid "@niko_speak They're watercolor sticks!"
+msgstr "@niko_speak Sulu boya çubukları!"
+
+msgid "@cedric_sigh Of course, this is just a copy of it..."
+msgstr "@cedric_sigh Tabii bu, odanın bir kopyası sadece..."
+
+msgid "@cedric This is my father's study."
+msgstr "@cedric Burası babamın çalışma odası."
+
+msgid "@cedric_sigh It feels like...\\.\\. he's still here, doesn't it?"
+msgstr "@cedric_sigh Sanki...\\.\\. hâlâ buradaymış gibi, değil mi?"
+
+msgid "@cedric_sigh ...like he's still with us."
+msgstr "@cedric_sigh ...hâlâ bizimle birlikteymiş gibi."
+
+msgid "@rue_sad ...Yeah."
+msgstr "@rue_sad ...Evet."
+
+msgid "@proto2b [...]"
+msgstr "@proto2b [...]"
+
+msgid "@niko_speak Photos too!"
+msgstr "@niko_speak Fotoğraflar da var!"
+
+msgid "@niko It's a shelf full of books."
+msgstr "@niko Kitaplarla dolu bir raf."
+
+msgid "@niko It's a tea set."
+msgstr "@niko Bir çay takımı."
+
+msgid "@niko There's a glass tea set on the table."
+msgstr "@niko Masada cam bir çay takımı var."
+
+msgid "@cedric_hmm Tea DOES sound really nice right now..."
+msgstr "@cedric_hmm Aslında şimdi biraz çayımız olsa fena olmazdı..."
+
+msgid "@cedric_sigh Too bad there's no water in here..."
+msgstr "@cedric_sigh Ne yazık ki burada su yok..."
+
+msgid "@niko Black clovers in a glass case."
+msgstr "@niko Cam kutuda kara yoncalar var."
+
+msgid "@niko It's a big book on the table."
+msgstr "@niko Masada büyük bir kitap var."
+
+msgid "@niko It's a pilot's helmet."
+msgstr "@niko Bir pilot kaskı."
+
+msgid "@niko The door is gone."
+msgstr "@niko Kapı gitmiş."
+
+msgid "@niko2 The door is... gone?"
+msgstr "@niko2 Kapı... gitmiş mi?"
+
+msgid "@proto2b [Well, the door does not exist without us there.]"
+msgstr "@proto2b [Eh, biz orada değilsek kapı da yok.]"
+
+msgid "@niko_eyeclosed Guess I can't go back out, huh..."
+msgstr "@niko_eyeclosed Galiba geri dönemeyeceğim, ha..."
+
+msgid "@proto2 [...Do you need to?]"
+msgstr "@proto2 [...Dönmen şart mı?]"
+
+msgid "@niko_eyeclosed ...not really."
+msgstr "@niko_eyeclosed ...Pek sayılmaz."
+
+msgid "@rue_sigh That was... quite peculiar..."
+msgstr "@rue_sigh Bu... oldukça tuhaftı..."
+
+msgid "@cedric_sigh2 I'll say!"
+msgstr "@cedric_sigh2 Aynen!"
+
+msgid "@proto_jealous [...]"
+msgstr "@proto_jealous [...]"
+
+msgid "@cedric_talk Hey, this is..."
+msgstr "@cedric_talk Aa, bu..."
+
+msgid "@rue_oh ...The World Machine."
+msgstr "@rue_oh ...Dünya Makinesi."
+
+msgid "@niko_speak It's a blueprint!"
+msgstr "@niko_speak Bir teknik çizim!"
+
+msgid "@niko A big, detailed drawing of a machine with lots of tv screens."
+msgstr "@niko Üzerinde bir sürü televizyon ekranı olan makinenin büyük, ayrıntılı bir çizimi."
+
+msgid "@proto2b [...That's called a blueprint, Niko.]"
+msgstr "@proto2b [...Buna teknik çizim denir, Niko.]"
+
+msgid "@niko_pancakes ...So THAT's what a blueprint is!"
+msgstr "@niko_pancakes ...Demek teknik çizim böyle bir şeymiş!"
+
+msgid "@proto2b [...This place contains a lot of memories.]"
+msgstr "@proto2b [...Buranın çok anısı var.]"
+
+msgid "@proto_eyeclosed [I am... grateful, to see it again.]"
+msgstr "@proto_eyeclosed [Burayı yeniden görebildiğim için... minnettarım.]"
+
+msgid "@niko A box filled with folders and loose paper."
+msgstr "@niko Klasörler ve dosyalanmamış kâğıtlarla dolu bir kutu."
+
+msgid "@niko A scribbly drawing is pinned up here."
+msgstr "@niko Buraya bir çizim karalayıp asmışlar."
+
+msgid "@niko A box full of notebooks and sketchbooks."
+msgstr "@niko Not ve çizim defterleriyle dolu bir kutu."
+

@@ -1,0 +1,120 @@
+msgid "@red_gatekeeper [...Interesting Book You Got There...]"
+msgstr "@red_gatekeeper [...İlginç bir kitap var elinde...]"
+
+msgid "@red_gatekeeper [It Is Written In A Language I Do Not Recognize.]"
+msgstr "@red_gatekeeper [Tanımadığım bir dilde yazılmış.]"
+
+msgid "@red_gatekeeper [...Perhaps You Should Find A Way To Decipher It When You're At The Library.]"
+msgstr "@red_gatekeeper [...Kütüphaneye gidince belki yazıyı çözmenin bir yolunu bulursun.]"
+
+msgid "@red_gatekeeper [It May Be Of Help.]"
+msgstr "@red_gatekeeper [İşine yarayabilir.]"
+
+msgid "@red_gatekeeper [Hello Again, Messiah, Do You Need Help?]"
+msgstr "@red_gatekeeper [Yeniden merhaba, Mesih. Yardıma ihtiyacın var mı?]"
+
+msgid "@niko Well..."
+msgstr "@niko Şey..."
+
+msgid "[\"Explain again\", \"No\"]"
+msgstr "[\"Tekrar açıkla\", \"Hayır\"]"
+
+msgid "@red_gatekeeper [Very Well. You Need To Find A Way To Get To The Library On The Surface.]"
+msgstr "@red_gatekeeper [Pekâlâ. Yüzeydeki kütüphaneye gitmenin bir yolunu bulmalısın.]"
+
+msgid "@red_gatekeeper [Off You Go Then, Off You Go...]"
+msgstr "@red_gatekeeper [Hadi, yoluna devam et. Hadi...]"
+
+msgid "@red_gatekeeper [Ah, The Sun.]"
+msgstr "@red_gatekeeper [Ah, Güneş.]"
+
+msgid "@red_gatekeeper [Hello, Messiah. Welcome To The Refuge.]"
+msgstr "@red_gatekeeper [Merhaba, Mesih. Sığınak'a hoş geldin.]"
+
+msgid "@red_gatekeeper [Do You Understand What You Must Do Here?]"
+msgstr "@red_gatekeeper [Burada ne yapman gerektiğini biliyor musun?]"
+
+msgid "@niko I'm supposed to go inside the Tower, right?"
+msgstr "@niko Kule'ye girmem gerekiyor, değil mi?"
+
+msgid "@niko I already see the Tower! So I guess we must be close."
+msgstr "@niko Kule'yi şimdiden görüyorum! Yakınız demek."
+
+msgid "@niko_speak Where's the entrance?"
+msgstr "@niko_speak Giriş nerede?"
+
+msgid "@red_gatekeeper [On The Surface.]"
+msgstr "@red_gatekeeper [Yüzeyde.]"
+
+msgid "@niko_speak The surface?"
+msgstr "@niko_speak Yüzey mi?"
+
+msgid "@red_gatekeeper [Look Down, Small One.]"
+msgstr "@red_gatekeeper [Aşağı bak, ufaklık.]"
+
+msgid "@niko Oooh, \\.\\.\\@niko_speak we're pretty high up!"
+msgstr "@niko Aaah, \\.\\.\\@niko_speak oldukça yüksekteyiz!"
+
+msgid "@niko_speak I guess I gotta get down a lot of stairs! \\>\\n\\@niko Or find an elevator."
+msgstr "@niko_speak Bir sürü merdiven inmem gerek galiba!\\>\\n\\@niko Ya da bir asansör bulmalıyım."
+
+msgid "@red_gatekeeper [Correct.]"
+msgstr "@red_gatekeeper [Doğru.]"
+
+msgid "@red_gatekeeper [However, The Tower Is A Sacred Place.]"
+msgstr "@red_gatekeeper [Ancak Kule kutsal bir yerdir.]"
+
+msgid "@red_gatekeeper [Finding The Entrance May Be Easy, But That Alone Will Not Be Enough.]"
+msgstr "@red_gatekeeper [Girişi bulmak kolay olabilir ama bu tek başına yeterli olmaz.]"
+
+msgid "@niko What... do you mean?"
+msgstr "@niko Ne demek... istiyorsun?"
+
+msgid "@red_gatekeeper [Once You Reach The Surface, I Recommend Visiting The Library For Leads.]"
+msgstr "@red_gatekeeper [Yüzeye inince kütüphaneye uğramanı öneririm. Orada ipucu bulabilirsin.]"
+
+msgid "@niko Alright..."
+msgstr "@niko Peki..."
+
+msgid "@niko_speak Thank you!"
+msgstr "@niko_speak Teşekkür ederim!"
+
+msgid "@red_gatekeeper [Off You Go, Then. I Wish You Luck.]"
+msgstr "@red_gatekeeper [Öyleyse yoluna devam et. İyi şanslar.]"
+
+msgid "@red_gatekeeper [I'm Afraid This Area Is Off-Limits For You.]"
+msgstr "@red_gatekeeper [Korkarım bu alana giremezsin.]"
+
+msgid "@red_gatekeeper [Only The Bearer Of The Sacred Kernel Is Permitted Access To The Garden.]"
+msgstr "@red_gatekeeper [Bahçeye yalnızca Kutsal Tane'yi taşıyan kişi girebilir.]"
+
+msgid "@niko_speak Oh! \\.\\.\\@niko Like...\\.\\. a kernel of corn...?"
+msgstr "@niko_speak Aa!\\.\\. \\@niko Mısır tanesi...\\.\\. gibi mi?"
+
+msgid "@niko_speak I have this! \\.\\.\\>\\@niko It was left behind by the plant lady in the Glen."
+msgstr "@niko_speak Bende bu var! \\.\\.\\>\\@niko Vadi'deki bitki hanım bıraktı."
+
+msgid "@red_gatekeeper [...\\>That Is Indeed The Kernel.]"
+msgstr "@red_gatekeeper [...\\>Bu gerçekten de o Tane.]"
+
+msgid "@red_gatekeeper [Then, It Is Your Duty To Regrow Her.\\>\\nDo You Understand What You Must Do?]"
+msgstr "@red_gatekeeper [Öyleyse onu yeniden yetiştirmek senin görevin.\\>\\nNe yapman gerektiğini anladın mı?]"
+
+msgid "@niko Um..."
+msgstr "@niko Şey..."
+
+msgid "[\"Yes\", \"No\"]"
+msgstr "[\"Evet\", \"Hayır\"]"
+
+msgid "@red_gatekeeper [Good.]"
+msgstr "@red_gatekeeper [Güzel.]"
+
+msgid "@red_gatekeeper [Take The Seed To The Garden.\\>\\nPlant It In The Pot In The Center.]"
+msgstr "@red_gatekeeper [Tohumu bahçeye götür.\\>\\nOrtadaki saksıya ek.]"
+
+msgid "@red_gatekeeper [You May Now Pass Through Here To Access The Garden.]"
+msgstr "@red_gatekeeper [Bahçeye gitmek için artık buradan geçebilirsin.]"
+
+msgid "@niko_eyeclosed I don't want to go back..."
+msgstr "@niko_eyeclosed Geri dönmek istemiyorum..."
+

@@ -1,0 +1,93 @@
+msgid "@niko_speak It's a fish stew!"
+msgstr "@niko_speak Balık güveci bu!"
+
+msgid "@niko A fishing pole."
+msgstr "@niko Bir olta."
+
+msgid "@alula_gasp My brother knows how to fish too!"
+msgstr "@alula_gasp Abim de balık tutmayı biliyor!"
+
+msgid "@alula But I don't!"
+msgstr "@alula Ama ben bilmiyorum!"
+
+msgid "@niko Same!"
+msgstr "@niko Ben de bilmiyorum!"
+
+msgid "@niko An empty jar."
+msgstr "@niko Boş bir kavanoz."
+
+msgid "@niko A jar of worms."
+msgstr "@niko İçi solucan dolu bir kavanoz."
+
+msgid "@niko_eyeclosed Gross!"
+msgstr "@niko_eyeclosed İğrenç!"
+
+msgid "There was a time where our people used to live in these ruins."
+msgstr "Bir zamanlar halkımız bu harabelerde yaşardı."
+
+msgid "But due to flooding, most of us have moved to less permanent settlements."
+msgstr "Ama su basınca çoğumuz daha geçici yerleşimlere taşındık."
+
+msgid "@niko Flooding?"
+msgstr "@niko Su basması mı?"
+
+msgid "Aye, the land has gotten brittle..."
+msgstr "Aynen, toprak iyice kırılganlaştı..."
+
+msgid "The Glen used to be in one piece, you know?"
+msgstr "Vadi eskiden tek parçaydı, biliyor muydun?"
+
+msgid "But now it's just a bunch of islands that get smaller and smaller."
+msgstr "Şimdiyse gitgide küçülen birkaç adadan ibaret."
+
+msgid "@niko_eyeclosed Ah..."
+msgstr "@niko_eyeclosed Ah..."
+
+msgid "@niko Do you still live here?"
+msgstr "@niko Hâlâ burada mı yaşıyorsun?"
+
+msgid "Sort of."
+msgstr "Sayılır."
+
+msgid "Fish populations near the village are thinning, so we fisherfolk are making temporary shelter here."
+msgstr "Köyün çevresinde balık azalıyor. Biz balıkçılar da buraya geçici bir barınak kuruyoruz."
+
+msgid "@niko_speak Makes sense!"
+msgstr "@niko_speak Mantıklı!"
+
+msgid "The deeper ruins have been abandoned for a while, though."
+msgstr "Yine de daha derinlerdeki harabeler uzun süredir terk edilmiş durumda."
+
+msgid "...but I do see some kids coming in and out of those."
+msgstr "...ama çocukların oralara girip çıktığını görüyorum."
+
+msgid "I think they actually live there?"
+msgstr "Galiba gerçekten orada yaşıyorlar?"
+
+msgid "... hey, now that I think about it..."
+msgstr "...aa, şimdi aklıma geldi..."
+
+msgid "Aren't YOU one of those kids?"
+msgstr "SEN de o çocuklardan birisi değil misin?"
+
+msgid "@alula_speak Yeah! \\@alula It's just me and my brother! \\>\\n\\@alula_pout Or is it... \"my brother and I\"?"
+msgstr "@alula_speak Evet! \\@alula Bir ben varım, bir de abim!\\>\\n\\@alula_pout Yoksa... \"abimle ben\" mi demeliydim?"
+
+msgid "Well, I hope you kids stay safe!"
+msgstr "Umarım kendinize dikkat edersiniz, çocuklar!"
+
+msgid "If y'all keed need somewhere less dangerous to live, the village or the city are good places."
+msgstr "Daha güvenli bir yer ararsanız köy de şehir de olur."
+
+msgid "I hope you and your brother stay safe!"
+msgstr "Umarım abinle ikinize de bir şey olmaz!"
+
+msgid "I hope those kids are safe..."
+msgstr "Umarım çocuklar güvendedir..."
+
+msgid "@niko These are filled with small, dried fish."
+msgstr "@niko İçlerinde küçük, kurutulmuş balıklar var."
+
+msgid "@niko Warm coals."
+msgstr "@niko Sıcak korlar."
+

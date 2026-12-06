@@ -1,0 +1,51 @@
+msgid "@niko It's a box of medical tools."
+msgstr "@niko Tıbbi malzemelerle dolu bir kutu."
+
+msgid "@niko Most of them are broken or rusted beyond use, but..."
+msgstr "@niko Çoğu kırılmış veya kullanılamayacak kadar paslanmış ama..."
+
+msgid "@niko_speak This plastic syringe seems to be okay."
+msgstr "@niko_speak Bu plastik şırınga sağlam görünüyor."
+
+msgid "[HELLO, PERSON!]"
+msgstr "[MERHABA, ZİYARETÇİ!]"
+
+msgid "[ARE YOU SEEKING ADMISSION INTO THE INFIRMARY?]"
+msgstr "[REVİRE GİRMEK Mİ İSTİYORSUNUZ?]"
+
+msgid "@niko No?"
+msgstr "@niko Hayır?"
+
+msgid "[OH. CARRY ON, THEN.]"
+msgstr "[AH. DEVAM EDİN ÖYLEYSE.]"
+
+msgid "[HELLO, PERSON OF ORGANIC MAKEUP!]"
+msgstr "[MERHABA, ORGANİK YAPILI KİŞİ!]"
+
+msgid "[WELCOME TO THE INFIRMARY]"
+msgstr "[REVİRE HOŞ GELDİN]"
+
+msgid "[SCANNING FOR INJURIES...]"
+msgstr "[YARA TARAMASI YAPILIYOR...]"
+
+msgid "[...]"
+msgstr "[...]"
+
+msgid "@niko Um..."
+msgstr "@niko Şey..."
+
+msgid "[SCAN COMPLETE]"
+msgstr "[TARAMA TAMAMLANDI]"
+
+msgid "[INJURIES DETECTED: NONE]"
+msgstr "[HİÇBİR YARAYA RASTLANMADI]"
+
+msgid "[TREATMENT REQUIRED: NONE]"
+msgstr "[GEREKEN TEDAVİ: YOK]"
+
+msgid "[YOU ARE GOOD TO GO.]"
+msgstr "[GİDEBİLİRSİN.]"
+
+msgid "@niko Er... thanks?"
+msgstr "@niko Şey... teşekkürler?"
+

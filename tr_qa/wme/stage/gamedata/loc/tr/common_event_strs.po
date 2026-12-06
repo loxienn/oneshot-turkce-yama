@@ -1,0 +1,1209 @@
+msgid "@niko I can't combine those..."
+msgstr "@niko Bunları birleştiremem..."
+
+msgid "@ed [Those can't be combined.]"
+msgstr "@ed [Bunlar birleştirilemez.]"
+
+msgid "@ed Niko dips the branch into the alcohol."
+msgstr "@ed Niko dalı alkole batırıyor."
+
+msgid "@niko Use the screwdriver to... pull the lens out...?"
+msgstr "@niko Merceği... tornavidayla sökmemi mi istiyorsun...?"
+
+msgid "@niko Okay..."
+msgstr "@niko Tamam..."
+
+msgid "@niko_speak Done!"
+msgstr "@niko_speak Tamamdır!"
+
+msgid "@niko The lens pops right in."
+msgstr "@niko Mercek tam oturdu."
+
+msgid "@niko I can't use this one, \\p...\\>\\n\\@niko_speak My eyes are closed in it!"
+msgstr "@niko Bunu kullanamam, \\p...\\>\\n\\@niko_speak Gözlerim kapalı çıkmış!"
+
+msgid "@niko I don't think we can do anything else here, \\p..."
+msgstr "@niko Burada başka bir şey yapabileceğimizi sanmıyorum, \\p..."
+
+msgid "@niko It feels like we're on the right track, though!"
+msgstr "@niko Yine de doğru yoldayız galiba!"
+
+msgid "@niko_eyeclosed I'm not gonna smash the bottle!"
+msgstr "@niko_eyeclosed Şişeyi parçalamayacağım!"
+
+msgid "@niko_huh \\p!!!\\>\\n\\@niko_eyeclosed I am NOT gonna smash the sun!"
+msgstr "@niko_huh \\p!!!\\>\\n\\@niko_eyeclosed Güneş'i KESİNLİKLE parçalamayacağım!"
+
+msgid "@niko We're... using the sun directly on the battery?"
+msgstr "@niko Güneş'i... doğrudan pile mi tutacağız?"
+
+msgid "@niko I would've never thought of that!"
+msgstr "@niko Bu hiç aklıma gelmezdi!"
+
+msgid "@niko_speak Good thinking, \\p!"
+msgstr "@niko_speak İyi fikir, \\p!"
+
+msgid "@niko_speak Ah, looks like it's already fully charged."
+msgstr "@niko_speak Aa, şimdiden dolmuş galiba."
+
+msgid "@niko That was fast..."
+msgstr "@niko Çabuk oldu..."
+
+msgid "@niko I should inject the liquid through the cork, right, \\p?"
+msgstr "@niko Sıvıyı mantar tıpadan şırıngayla vermem gerek, değil mi, \\p?"
+
+msgid "@niko_speak It's like I'm a doctor!"
+msgstr "@niko_speak Doktor gibiyim!"
+
+msgid "@niko So... I should inject the liquid through the cork, right, \\p?"
+msgstr "@niko Yani... sıvıyı mantar tıpadan şırıngayla vereceğim, değil mi, \\p?"
+
+msgid "@niko_speak Oh!\\n\\.\\.\\@niko I should probably shake this too."
+msgstr "@niko_speak Aa!\\n\\.\\.\\@niko Bir de sallamam gerek galiba."
+
+msgid "@niko_speak ...It changed color!"
+msgstr "@niko_speak ...Rengi değişti!"
+
+msgid "@niko I'm guessing you want me to pour this acid onto the sponge, \\p?"
+msgstr "@niko Sanırım bu asidi süngere dökmemi istiyorsun, \\p?"
+
+msgid "@niko_speak Good thing I have these gloves!"
+msgstr "@niko_speak İyi ki eldivenlerim var!"
+
+msgid "@niko_speak I hope this works..."
+msgstr "@niko_speak Umarım işe yarar..."
+
+msgid "@niko_speak \\.\\.\\...wait!\\.\\. \\@niko Shouldn't I be wearing gloves for this?"
+msgstr "@niko_speak \\.\\.\\...Dur!\\.\\. \\@niko Önce eldiven takmam gerekmez mi?"
+
+msgid "@niko_speak Safety first!"
+msgstr "@niko_speak Önce güvenlik!"
+
+msgid "@niko_speak Oh yeah! We can use the feather as a pen!"
+msgstr "@niko_speak Aa, doğru! Tüyü kalem diye kullanabiliriz!"
+
+msgid "@niko I saw it in a picture book once."
+msgstr "@niko Bir keresinde resimli kitapta görmüştüm."
+
+msgid "@niko_speak Oh! Maybe we can make a button out of this!"
+msgstr "@niko_speak Aa! Belki bundan bir düğme yapabiliriz!"
+
+msgid "@niko I can cut out a piece of the can and fold it into a rectangle shape..."
+msgstr "@niko Kutudan bir parça kesip dikdörtgen şeklinde katlayabilirim..."
+
+msgid "@niko Just like arts and crafts!"
+msgstr "@niko El işi dersindeki gibi!"
+
+msgid "@niko Hmm... I don't think it's supposed to be this simple."
+msgstr "@niko Hmm... Bu kadar basit olacağına pek inanmıyorum."
+
+msgid "@niko_speak How are we gonna connect it to the elevator?"
+msgstr "@niko_speak Bunu asansöre nasıl bağlayacağız?"
+
+msgid "@niko_speak Well, let's find out!"
+msgstr "@niko_speak Hadi, deneyip görelim!"
+
+msgid "@niko The magnets don't stick to the aluminum, but..."
+msgstr "@niko Mıknatıslar alüminyuma yapışmıyor ama..."
+
+msgid "@niko_speak Oh! What if I just folded the magnets under this edge?"
+msgstr "@niko_speak Aa! Şu kenarı mıknatısların üstüne kıvırsam?"
+
+msgid "@niko Hmm...\\| It's holding together, if just barely."
+msgstr "@niko Hmm...\\| Zar zor da olsa yerinde duruyor."
+
+msgid "@niko I... hope that's good enough?"
+msgstr "@niko Umarım... bu kadarı yeter?"
+
+msgid "@niko The magnets don't stick to aluminum..."
+msgstr "@niko Mıknatıslar alüminyuma yapışmıyor..."
+
+msgid "@niko The back of the photo is covered in glue."
+msgstr "@niko Fotoğrafın arkası yapıştırıcıyla kaplı."
+
+msgid "@niko ...and glitter."
+msgstr "@niko ...bir de simle kaplı."
+
+msgid "@niko The card has my face on it now."
+msgstr "@niko Artık kartta benim resmim var."
+
+msgid "@niko The card is covered in glue."
+msgstr "@niko Kart yapıştırıcıyla kaplı."
+
+msgid "@niko_speak So, put the pill in the water?"
+msgstr "@niko_speak Hapı suya mı atayım?"
+
+msgid "@niko It dissolved really fast!"
+msgstr "@niko Ne çabuk eridi!"
+
+msgid "@niko The jar is full of fireflies."
+msgstr "@niko Kavanoz ateş böcekleriyle dolu."
+
+msgid "@niko Coals."
+msgstr "@niko Kömürler."
+
+msgid "@niko It's some kind of stew."
+msgstr "@niko Bir çeşit güveç."
+
+msgid "@niko It's a jar full of fireflies."
+msgstr "@niko Ateş böcekleriyle dolu bir kavanoz."
+
+msgid "@niko_eyeclosed I can't reach the top, \\p..."
+msgstr "@niko_eyeclosed Tepesine ulaşamıyorum, \\p..."
+
+msgid "@niko It's a gas vent."
+msgstr "@niko Bu bir gaz çıkışı."
+
+msgid "@niko Small sprouts. \\>\\@niko_speak We gotta be careful we don't step on these!"
+msgstr "@niko Küçücük filizler. \\>\\@niko_speak Üstlerine basmayalım!"
+
+msgid "@alula You got it!"
+msgstr "@alula Tamam!"
+
+msgid "@niko Small sprouts. \\>\\@niko_speak I gotta be careful I don't step on these!"
+msgstr "@niko Minik filizler. \\>\\@niko_speak Üstlerine basmamaya dikkat etmeliyim!"
+
+msgid "@niko It's a small tree."
+msgstr "@niko Küçük bir ağaç."
+
+msgid "@niko It's off."
+msgstr "@niko Kapalı."
+
+msgid "@niko It's a fridge."
+msgstr "@niko Bir buzdolabı."
+
+msgid "@niko It's a little plant."
+msgstr "@niko Küçük bir bitki."
+
+msgid "@niko It's a trash bin."
+msgstr "@niko Bir çöp kutusu."
+
+msgid "@niko A bag full of trash."
+msgstr "@niko Çöple dolu bir torba."
+
+msgid "@niko_eyeclosed Gross!"
+msgstr "@niko_eyeclosed İğrenç!"
+
+msgid "@niko It's a bed."
+msgstr "@niko Bir yatak."
+
+msgid "@niko ...well, more like a mattress."
+msgstr "@niko ...Yani, daha çok şilteye benziyor."
+
+msgid "@niko Jars of fireflies are placed next to the fields."
+msgstr "@niko Tarlaların yanına ateş böceği dolu kavanozlar koymuşlar."
+
+msgid "@niko Just a jar."
+msgstr "@niko Sadece bir kavanoz."
+
+msgid "@niko Some jars."
+msgstr "@niko Birkaç kavanoz."
+
+msgid "@niko A streetlamp."
+msgstr "@niko Bir sokak lambası."
+
+msgid "@niko_eyeclosed More of those squares..."
+msgstr "@niko_eyeclosed Yine o karelerden..."
+
+msgid "@niko3 Those squares again..."
+msgstr "@niko3 Yine o kareler..."
+
+msgid "@niko_huh These squares are just everywhere..."
+msgstr "@niko_huh Bu kareler her yerde..."
+
+msgid "@niko This looks like an altar..."
+msgstr "@niko Bu bir sunağa benziyor..."
+
+msgid "@niko_speak Fish!"
+msgstr "@niko_speak Balık!"
+
+msgid "@alula_speak Fish!"
+msgstr "@alula_speak Balık!"
+
+msgid "@niko_speak It's clothes!"
+msgstr "@niko_speak Çamaşırlar!"
+
+msgid "@calamus_shame Oh! I should probably take these in soon!"
+msgstr "@calamus_shame Aa! Bunları birazdan içeri almam gerek!"
+
+msgid "@niko It's a big metal box with complicated machinery inside."
+msgstr "@niko İçinde karmaşık makinelerin bulunduğu büyük bir metal kutu."
+
+msgid "@niko It's a big metal box with lots of machinery inside. \\.\\.\\@niko_speak This one has a robot in it!"
+msgstr "@niko İçinde bir sürü makine olan büyük bir metal kutu. \\.\\.\\@niko_speak Bunun içinde robot var!"
+
+msgid "@niko It's a bookshelf."
+msgstr "@niko Bu bir kitaplık."
+
+msgid "@niko It's a shelf full of little machine parts and tools I don't recognize."
+msgstr "@niko Ufak makine parçaları ve tanımadığım aletlerle dolu bir raf."
+
+msgid "@niko It's a gravestone."
+msgstr "@niko Bir mezar taşı."
+
+msgid "@niko A robot without power."
+msgstr "@niko Elektriği olmayan bir robot."
+
+msgid "@calamus ...wait."
+msgstr "@calamus ...Dur."
+
+msgid "@calamus_sad ...we can't get back into our house..."
+msgstr "@calamus_sad ...Evimize geri giremiyoruz..."
+
+msgid "@niko It's a blanket covered in shiny things."
+msgstr "@niko Parlak şeylerle kaplı bir battaniye."
+
+msgid "@magpie_hm Still kinda sad I lost most of my stuff..."
+msgstr "@magpie_hm Eşyalarımın çoğunu kaybettim ya, hâlâ içime oturuyor..."
+
+msgid "@niko_eyeclosed I don't think it's safe to use this again, \\p."
+msgstr "@niko_eyeclosed Bunu tekrar kullanmanın güvenli olduğunu sanmıyorum, \\p."
+
+msgid "@ed [You cannot fast travel right now.]"
+msgstr "@ed [Şu anda hızlı yolculuk yapamazsın.]"
+
+msgid "@tut FAST TRAVEL\\n\\n\\nYOU CAN QUICKLY TRAVEL TO THE LOCATIONS YOU HAVE ALREADY VISITED BY SELECTING THE \"FAST TRAVEL\" OPTION IN THE MENU.\\n\\nYOU CAN OPEN THE MENU WITH @MAINMENU\\n\\nFAST TRAVEL CANNOT BE USED INDOORS."
+msgstr "@tut HIZLI YOLCULUK\\n\\n\\nDAHA ÖNCE GİTTİĞİN YERLERE DÖNMEK İÇİN MENÜDEN \"HIZLI YOLCULUK\" SEÇENEĞİNİ SEÇ.\\n\\nMENÜYÜ @MAINMENU İLE AÇABİLİRSİN.\\n\\nİÇERİDE HIZLI YOLCULUK KULLANILAMAZ."
+
+msgid "@tut2 CONTROLS\\n\\nEXAMINE/SELECT - @OK\\n\\nCANCEL - @CANCEL\\n\\nWALK - @MOVE\\n\\nWALK FASTER - @RUN\\n\\nMENU - @MAINMENU\\n\\nINVENTORY - @INVENTORY"
+msgstr "@tut2 KONTROLLER\\n\\nİNCELE / SEÇ - @OK\\n\\nİPTAL - @CANCEL\\n\\nYÜRÜ - @MOVE\\n\\nHIZLI YÜRÜ - @RUN\\n\\nMENÜ - @MAINMENU\\n\\nENVANTER - @INVENTORY"
+
+msgid "@tut GAMEPLAY\\n\\nEXPLORE AND INTERACT WITH THE ENVIRONMENT AND CHARACTERS. SOMETIMES YOU MAY FIND AN ITEM.\\n\\nONCE YOU HAVE PICKED UP AN ITEM, YOU MAY SELECT IT FROM YOUR INVENTORY.\\n\\nWHEN THE ITEM IS ACTIVE, YOU CAN EITHER COMBINE IT WITH OTHER ITEMS IN THE INVENTORY OR USE IT AT CERTAIN LOCATIONS IN ORDER TO PROGRESS."
+msgstr "@tut OYNANIŞ\\n\\nETRAFI İNCELE, KARAKTERLERLE KONUŞ. BAZEN EŞYA DA BULURSUN.\\n\\nBULDUĞUN EŞYAYI ENVANTERDEN SEÇEBİLİRSİN.\\n\\nİLERLEMEK İÇİN SEÇİLİ EŞYAYI ENVANTERDEKİ BAŞKA EŞYALARLA BİRLEŞTİR YA DA UYGUN YERLERDE KULLAN."
+
+msgid "@tut OTHER\\n\\n\\n\\n\\nCLOSING THE GAME WINDOW WILL SAVE YOUR PROGRESS.\\n\\nTHIS GAME ALSO SAVES AFTER SOME KEY EVENTS."
+msgstr "@tut DİĞER\\n\\n\\n\\n\\nOYUN PENCERESİNİ KAPATINCA İLERLEMEN KAYDEDİLİR.\\n\\nOYUN, ÖNEMLİ OLAYLARDAN SONRA DA KENDİLİĞİNDEN KAYDEDER."
+
+msgid "@niko_speak \\p, there's something in the air here..."
+msgstr "@niko_speak \\p, havada bir şey var..."
+
+msgid "@niko_eyeclosed It hurts to breathe..."
+msgstr "@niko_eyeclosed Nefes alırken canım yanıyor..."
+
+msgid "@ed [The air here is unbreathable.]"
+msgstr "@ed [Burada nefes alınmaz.]"
+
+msgid "@niko_gasmask I should be fine with this mask on."
+msgstr "@niko_gasmask Maske takılıyken bir şey olmaz herhâlde."
+
+msgid "Start over?"
+msgstr "Baştan başlamak ister misin?"
+
+msgid "[\"Yes\", \"No\"]"
+msgstr "[\"Evet\", \"Hayır\"]"
+
+msgid "@niko It's an empty rectangular slot.\\>\\nLooks like something could fit in here..."
+msgstr "@niko Dikdörtgen, boş bir yuva.\\>\\nBuraya bir şey oturabilir gibi..."
+
+msgid "@niko_eyeclosed \\p... someone lives here...\\>\\nWe can't just sleep in their bed."
+msgstr "@niko_eyeclosed \\p... Burada biri yaşıyor...\\>\\nBaşkasının yatağında uyuyamayız ki."
+
+msgid "@niko Right, I can refill this tube with more water here."
+msgstr "@niko Doğru ya, tüpü burada tekrar suyla doldurabilirim."
+
+msgid "@niko It's a sink."
+msgstr "@niko Lavabo."
+
+msgid "Quit and record your progress?"
+msgstr "İlerlemen kaydedilsin ve oyundan çıkılsın mı?"
+
+msgid "This action will record your progress in this world."
+msgstr "Bu dünyadaki ilerlemen kaydedilecek."
+
+msgid "To return to this world again, you need to relaunch the application."
+msgstr "Bu dünyaya dönmek için oyunu yeniden aç."
+
+msgid "Proceed?"
+msgstr "Devam edilsin mi?"
+
+msgid "@niko I'll wear them when I have to."
+msgstr "@niko Gerektiğinde takarım."
+
+msgid "@niko I can't take this off here, \\p!"
+msgstr "@niko Bunu burada çıkaramam, \\p!"
+
+msgid "@niko I'll wear it when I have to."
+msgstr "@niko Gerektiğinde takarım."
+
+msgid "Lamplighter has forgotten the elevator code (starting at 0 0 0 0 0 again)"
+msgstr "Fenerci asansör kodunu unuttu (yeniden 0 0 0 0 0 ile başlanıyor)"
+
+msgid "Lamplighter now knows the elevator code."
+msgstr "Fenerci artık asansör kodunu biliyor."
+
+msgid "[\"SAVE?\", \"LOAD\", \"REAL LOAD\", \"NO\"]"
+msgstr "[\"KAYDEDİLSİN Mİ?\", \"YÜKLE\", \"KAYDI YÜKLE\", \"HAYIR\"]"
+
+msgid "@niko Where are we...?"
+msgstr "@niko Neredeyiz...?"
+
+msgid "@niko Is this... the inside of the Tower?"
+msgstr "@niko Burası... Kule'nin içi mi?"
+
+msgid "@niko It's...\\.\\. \\@niko_eyeclosed a lot darker than I thought..."
+msgstr "@niko Burası...\\.\\. \\@niko_eyeclosed sandığımdan çok daha karanlık..."
+
+msgid "@niko ...wait.\\>\\n\\@niko_shock Where's the sun?"
+msgstr "@niko ...Bir dakika.\\>\\n\\@niko_shock Güneş nerede?"
+
+msgid "@niko_eyeclosed ...\\p... Do you know what happened to the sun?"
+msgstr "@niko_eyeclosed ...\\p... Güneş'e ne oldu, biliyor musun?"
+
+msgid "@niko_eyeclosed2 ...\\....\\...."
+msgstr "@niko_eyeclosed2 ...\\....\\...."
+
+msgid "@niko_speak ......\\p?"
+msgstr "@niko_speak ......\\p?"
+
+msgid "@niko_shock \\p??"
+msgstr "@niko_shock \\p??"
+
+msgid "@niko_eyeclosed Come on, \\p...\\. \\@niko_distressed Say something!"
+msgstr "@niko_eyeclosed Hadi ama, \\p...\\. \\@niko_distressed Bir şey söyle!"
+
+msgid "@niko_surprised \\p!!!"
+msgstr "@niko_surprised \\p!!!"
+
+msgid "@niko_distressed What's...\\.\\. going on......."
+msgstr "@niko_distressed Neler...\\.\\. oluyor.......?"
+
+msgid "@niko \\p? Are you still there?"
+msgstr "@niko \\p? Hâlâ orada mısın?"
+
+msgid "[\"Yes\"]"
+msgstr "[\"Evet\"]"
+
+msgid "@niko_speak Ah.\\> I'm awake."
+msgstr "@niko_speak Aa.\\> Uyandım."
+
+msgid "@niko I had a dream just now."
+msgstr "@niko Az önce bir rüya gördüm."
+
+msgid "[\"I saw.\"]"
+msgstr "[\"Gördüm.\"]"
+
+msgid "@niko You did?\\>\\n\\@niko_speak Wow!"
+msgstr "@niko Gördün mü?\\>\\n\\@niko_speak Vay be!"
+
+msgid "@niko_eyeclosed ....I...\\| I really thought I was back home..."
+msgstr "@niko_eyeclosed ....Ben...\\| Gerçekten eve döndüm sanmıştım..."
+
+msgid "@niko Oh, the sun back in my home world isn't a lightbulb.\\>\\n\\@niko_speak It's a big ball of fire in the sky!"
+msgstr "@niko Aa, benim dünyamdaki güneş ampul değil.\\>\\n\\@niko_speak Gökyüzünde kocaman bir ateş topu!"
+
+msgid "@niko I don't think I would be able to hold it like I do with the sun from your world..."
+msgstr "@niko Onu senin dünyandaki Güneş gibi elime alabileceğimi sanmıyorum..."
+
+msgid "[\"This isn't my world.\"]"
+msgstr "[\"Bu benim dünyam değil.\"]"
+
+msgid "@niko_speak Huh?"
+msgstr "@niko_speak Ha?"
+
+msgid "[\"This isn't the world I live in.\"]"
+msgstr "[\"Ben bu dünyada yaşamıyorum.\"]"
+
+msgid "@niko_speak Really?\\>\\n\\@niko_eyeclosed ...ah, I guess not.\\>\\n\\@niko If you're the god of this world, you wouldn't necessarily be in it."
+msgstr "@niko_speak Gerçekten mi?\\>\\n\\@niko_eyeclosed ...Aa, tabii ya.\\>\\n\\@niko Bu dünyanın tanrısı olsan da içinde yaşaman gerekmez ki."
+
+msgid "@niko_speak What's your home world called?"
+msgstr "@niko_speak Yaşadığın dünyanın adı ne?"
+
+msgid "[\"Earth.\", \"That's a secret.\"]"
+msgstr "[\"Yerküre.\", \"Bu bir sır.\"]"
+
+msgid "@niko_speak Earth?\\>\\n\\@niko Like, the stuff on the ground?\\>\\n\\@niko_speak ...Wait, do you live underground?"
+msgstr "@niko_speak Yerküre mi?\\>\\n\\@niko \"Yer\" derken... üstüne bastığımız toprak gibi mi?\\>\\n\\@niko_speak ...Dur, yer altında mı yaşıyorsun?"
+
+msgid "@niko_speak Wow...\\>\\n\\@niko_eyeclosed I can't imagine what that's like..."
+msgstr "@niko_speak Vay be...\\>\\n\\@niko_eyeclosed Nasıl bir şeydir, hayal bile edemiyorum..."
+
+msgid "@niko Ah, neither do we!\\>\\n\\@niko But shrews and field mice and stuff do."
+msgstr "@niko Aa, biz de yer altında yaşamıyoruz!\\>\\n\\@niko Ama sivri fareler, tarla fareleri falan yaşıyor."
+
+msgid "@niko_eyeclosed I see..."
+msgstr "@niko_eyeclosed Anladım..."
+
+msgid "@niko_speak Does your world have a sun?"
+msgstr "@niko_speak Peki senin dünyanda güneş var mı?"
+
+msgid "[\"Yes, it's also a ball of fire.\", \"I can't tell you that.\"]"
+msgstr "[\"Evet. O da bir ateş topu.\", \"Onu söyleyemem.\"]"
+
+msgid "@niko_speak Really?\\>\\n\\@niko_pancakes Wow!\\>\\n\\@niko Can you hold it?"
+msgstr "@niko_speak Gerçekten mi?\\>\\n\\@niko_pancakes Vay be!\\>\\n\\@niko Eline alabiliyor musun?"
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko_eyeclosed ...\\nThat was a silly question, wasn't it..."
+msgstr "@niko_eyeclosed ...\\nÇok saçma bir soru oldu, değil mi..."
+
+msgid "@niko_eyeclosed Oh..."
+msgstr "@niko_eyeclosed Aa..."
+
+msgid "@niko The sun in my home world is very bright.\\>\\n\\@niko_speak Warm, too!\\>\\n\\@niko You saw, right?"
+msgstr "@niko Bizim dünyada güneş çok parlak.\\>\\n\\@niko_speak Hem de sıcacık!\\>\\n\\@niko Gördün, değil mi?"
+
+msgid "@niko But it goes away sometimes, at night.\\>\\n\\@niko_eyeclosed Everything gets dark, kinda like how this world is now."
+msgstr "@niko Ama bazen gece olunca kayboluyor.\\>\\n\\@niko_eyeclosed Her yer burası gibi kararıyor."
+
+msgid "@niko_speak But it's okay because the sun always comes back the next day.\\>\\n\\@niko That's good, don't you think?"
+msgstr "@niko_speak Ama korkulacak bir şey yok, ertesi gün mutlaka geri geliyor.\\>\\n\\@niko Güzel, değil mi?"
+
+msgid "[\"Yeah.\", \"My world is like that too.\"]"
+msgstr "[\"Evet.\", \"Bizim dünya da öyle.\"]"
+
+msgid "@niko M-hm!"
+msgstr "@niko H-hı!"
+
+msgid "@niko During the night, people usually go to sleep.\\>\\n\\@niko_speak But some people stay up and use computers!"
+msgstr "@niko İnsanlar geceleri genelde uyur.\\>\\n\\@niko_speak Ama uyumayıp bilgisayar başında oturanlar da var!"
+
+msgid "@niko_speak Ah!\\>\\nDo you sleep during the night?"
+msgstr "@niko_speak Aa!\\>\\nSen geceleri uyur musun?"
+
+msgid "@niko We go to sleep, usually.\\>\\n\\@niko_speak But some people stay up and use computers!"
+msgstr "@niko Biz genelde uyuruz.\\>\\n\\@niko_speak Ama uyumayıp bilgisayar başında oturanlar da var!"
+
+msgid "@niko I... don't have to explain what they are, do I?\\>\\n\\@niko_speak There's a bunch of them in this world!"
+msgstr "@niko Ne olduklarını... anlatmam gerekmiyor, değil mi?\\>\\n\\@niko_speak Bu dünyada da bir sürü bilgisayar var!"
+
+msgid "@niko_eyeclosed An-anyway, we should probably get going..."
+msgstr "@niko_eyeclosed N-neyse, yola çıksak iyi olur..."
+
+msgid "@niko_speak \\p, I had another dream!"
+msgstr "@niko_speak \\p, bir rüya daha gördüm!"
+
+msgid "@niko Did you see this one too?"
+msgstr "@niko Bunu da gördün mü?"
+
+msgid "[\"Yeah\"]"
+msgstr "[\"Evet\"]"
+
+msgid "@niko I was in a big field, like the one in my last dream..."
+msgstr "@niko Geçen rüyamdaki gibi kocaman bir tarladaydım..."
+
+msgid "@niko_speak And... I saw my village!\\>\\n\\@niko_eyeclosed ...but then I woke up."
+msgstr "@niko_speak Bir de... köyümü gördüm!\\>\\n\\@niko_eyeclosed ...Sonra uyandım ama."
+
+msgid "@niko_eyeclosed Sigh..."
+msgstr "@niko_eyeclosed Of..."
+
+msgid "@niko Ah, I don't think this world has anything like that...\\>\\n\\@niko_speak I mean, big wheat fields!"
+msgstr "@niko Aa, burada öyle bir şey yok galiba...\\>\\n\\@niko_speak Yani kocaman buğday tarlaları!"
+
+msgid "@niko_eyeclosed The only big plants I've seen here are a bunch of weird trees.\\>\\n\\@niko And those balls of moss floating in the water..."
+msgstr "@niko_eyeclosed Burada büyük bitki olarak şu tuhaf ağaçları gördüm, o kadar.\\>\\n\\@niko Bir de suda yüzen yosun topları var..."
+
+msgid "@niko_eyeclosed Wait, is moss even a plant...?"
+msgstr "@niko_eyeclosed Bir dakika, yosun bitki sayılıyor mu ki...?"
+
+msgid "@niko ...\\>\\n\\@niko_speak ...Say, have you seen a wheat field before, \\p?"
+msgstr "@niko ...\\>\\n\\@niko_speak ...Şey, daha önce hiç buğday tarlası gördün mü, \\p?"
+
+msgid "[\"Yes.\", \"No.\"]"
+msgstr "[\"Evet.\", \"Hayır.\"]"
+
+msgid "@niko_speak Oh!\\>\\n\\@niko They're really pretty, aren't they?"
+msgstr "@niko_speak Aa!\\>\\n\\@niko Çok güzeller, değil mi?"
+
+msgid "@niko Ah.... well...\\>\\n\\@niko_speak They're really pretty! \\>\\@niko They look like-"
+msgstr "@niko Aa.... Şey...\\>\\n\\@niko_speak Çok güzeller! \\>\\@niko Tıpkı-"
+
+msgid "@niko_eyeclosed Wait... you just saw one in my dream..."
+msgstr "@niko_eyeclosed Dur... az önce rüyamda bir tane gördün zaten..."
+
+msgid "@niko_speak The one around my village goes around for miles!"
+msgstr "@niko_speak Bizim köyün çevresindeki tarla kilometrelerce uzanır!"
+
+msgid "@niko_speak The plants are really tall, sometimes I can't even see through them!\\>\\n\\@niko When it's windy out, the wind can make waves in it."
+msgstr "@niko_speak Öyle uzunlar ki bazen aralarından karşıyı bile göremiyorum!\\>\\n\\@niko Rüzgâr esince tarlanın üstünde dalgalar oluşuyor."
+
+msgid "@niko It's like an ocean...\\>\\n\\@niko_speak ...of food!"
+msgstr "@niko Okyanus gibi...\\>\\n\\@niko_speak ...Yemek okyanusu!"
+
+msgid "@niko Oh, wait, but there's food in regular oceans too...\\>\\n\\@niko Like fish, \\@niko_speak or crabs!"
+msgstr "@niko Aa, dur, normal okyanuslarda da yiyecek var...\\>\\n\\@niko Balık, \\@niko_speak yengeç falan!"
+
+msgid "@niko_eyeclosed I've never actually been to a real ocean until now, actually..."
+msgstr "@niko_eyeclosed Aslında bugüne kadar hiç gerçek bir okyanusa gitmemiştim..."
+
+msgid "[\"Me neither.\", \"I've been to the ocean.\"]"
+msgstr "[\"Ben de.\", \"Ben okyanusa gittim.\"]"
+
+msgid "@niko_speak Oh!\\>\\n\\@niko I guess we have that in common, \\p!"
+msgstr "@niko_speak Aa!\\>\\n\\@niko Bu yönden benziyoruz galiba, \\p!"
+
+msgid "@niko But you're kind of seeing the ocean now? In this world, anyway."
+msgstr "@niko Ama şimdi de okyanus görmüş sayılmaz mısın? En azından bu dünyada."
+
+msgid "@niko_speak As for me, I've seen them on TV before!"
+msgstr "@niko_speak Ben daha önce televizyonda görmüştüm!"
+
+msgid "@niko That's really cool, \\p!\\>\\n\\@niko I've only seen the ocean on TV before."
+msgstr "@niko Ne güzel, \\p!\\>\\n\\@niko Ben okyanusu sadece televizyonda görmüştüm."
+
+msgid "@niko_pancakes I never thought I'd get to ride a boat through one!\\>\\n\\@niko The water back home doesn't have glowy stuff like how it is here, either!"
+msgstr "@niko_pancakes Üstünde tekneyle gideceğim aklıma bile gelmezdi!\\>\\n\\@niko Bizim oralarda suda buradaki gibi ışıldayan şeyler de yok!"
+
+msgid "@niko_eyeclosed Ah... but I guess it's because the world is already so dark..."
+msgstr "@niko_eyeclosed Aa... Ama galiba bunun sebebi bu dünyanın zaten çok karanlık olması..."
+
+msgid "@niko ...Y'know, I used to be scared of the dark,\\n\\p!\\> \\@niko_eyeclosed It's a little hard to imagine that now, after spending so much time here..."
+msgstr "@niko ...Biliyor musun, eskiden karanlıktan korkardım,\\n\\p!\\> \\@niko_eyeclosed Burada bunca zaman geçirdikten sonra buna inanmak biraz zor..."
+
+msgid "@niko_eyeclosed But not long ago, I couldn't even go to sleep without a lamp..."
+msgstr "@niko_eyeclosed Daha düne kadar ışık yanmadan uyuyamazdım bile..."
+
+msgid "[\"Me too.\", \"It's good you got over that.\"]"
+msgstr "[\"Ben de.\", \"İyi ki korkunu yenmişsin.\"]"
+
+msgid "@niko_speak Really?\\>\\n\\@niko Even though you're a god?"
+msgstr "@niko_speak Gerçekten mi?\\>\\n\\@niko Tanrı olduğun hâlde mi?"
+
+msgid "@niko_speak Oh, but it's a good thing I got over that fear!\\>\\n\\@niko_eyeclosed Otherwise I wouldn't last long here..."
+msgstr "@niko_speak İyi ki korkumu yenmişim!\\>\\n\\@niko_eyeclosed Yoksa burada pek dayanamazdım..."
+
+msgid "@niko_83c I guess!\\>\\n\\@niko_eyeclosed Otherwise I wouldn't last long here..."
+msgstr "@niko_83c Galiba!\\>\\n\\@niko_eyeclosed Yoksa burada pek dayanamazdım..."
+
+msgid "@niko_speak Then again, I've been carrying around the sun, so it's not too bad!"
+msgstr "@niko_speak Hem Güneş yanımda olunca o kadar da karanlık sayılmaz!"
+
+msgid "@niko And also, I don't feel scared at all with you guiding me!\\>\\n\\@niko_83c So... thanks for that!"
+msgstr "@niko Sen yol gösterirken de hiç korkmuyorum!\\>\\n\\@niko_83c Yani... bunun için sağ ol!"
+
+msgid "@niko_speak Anyway, maybe we should head out now, \\p..."
+msgstr "@niko_speak Neyse, artık yola çıksak iyi olur galiba, \\p..."
+
+msgid "@niko \\p?\\>\\n\\@niko I had another dream..."
+msgstr "@niko \\p?\\>\\n\\@niko Yine bir rüya gördüm..."
+
+msgid "@niko Mama was there.\\>\\n\\@niko_speak Did you see her?"
+msgstr "@niko Annem de vardı.\\>\\n\\@niko_speak Onu gördün mü?"
+
+msgid "@niko_pancakes She made me pancakes!\\>\\n\\@niko I... think it was my birthday."
+msgstr "@niko_pancakes Bana krep yaptı!\\>\\n\\@niko Galiba... doğum günümdü."
+
+msgid "@niko_speak Cuz people always get their favorite food on their birthday!\\>\\nA whole lot of it!"
+msgstr "@niko_speak Çünkü insan doğum gününde en sevdiği yemeği yer!\\>\\nHem de bol bol!"
+
+msgid "@niko Do you have a birthday, too?"
+msgstr "@niko Senin de doğum günün var mı?"
+
+msgid "@niko_speak Oh!\\>\\n\\@niko Then... what's your favorite food?\\>\\n\\@niko_pancakes Is it pancakes?"
+msgstr "@niko_speak Aa!\\>\\n\\@niko Peki... en çok ne yemeyi seversin?\\>\\n\\@niko_pancakes Krep mi?"
+
+msgid "@niko Wait, DO you like pancakes?"
+msgstr "@niko Dur, krep sever misin ki?"
+
+msgid "@niko_eyeclosed I see...\\>\\n\\@niko_speak Makes sense, since you're a god!"
+msgstr "@niko_eyeclosed Anladım...\\>\\n\\@niko_speak Tanrı olduğun için tabii!"
+
+msgid "@niko So...\\. do you like pancakes too?"
+msgstr "@niko Peki...\\. sen de krep sever misin?"
+
+msgid "@niko_speak Me too!\\>\\n\\@niko On my last birthday, I ate ten of them.\\>\\n\\@niko_eyeclosed I was so full I didn't eat anything else that day..."
+msgstr "@niko_speak Ben de!\\>\\n\\@niko Geçen doğum günümde on tane yedim.\\>\\n\\@niko_eyeclosed Öyle doydum ki o gün başka hiçbir şey yemedim..."
+
+msgid "@niko_eyeclosed Ah...\\>\\n\\@niko_speak Well, they're tasty!\\>\\n\\@niko Maybe you should give them a chance, y'know?"
+msgstr "@niko_eyeclosed Aa...\\>\\n\\@niko_speak Ama çok güzeldir!\\>\\n\\@niko Belki bir gün tadına bakarsın, ne dersin?"
+
+msgid "@niko_speak My mama makes the best pancakes!\\>\\n\\@niko And some of the neighbors make really good noodles."
+msgstr "@niko_speak En güzel krepleri annem yapar!\\>\\n\\@niko Bazı komşularımız da çok güzel erişte yapar."
+
+msgid "@niko_speak And oh! One of our neighbors make a lot of bread.\\>\\n\\@niko Do you have any neighbors?"
+msgstr "@niko_speak Aa, bir de bir komşumuz bol bol ekmek yapar!\\>\\n\\@niko Senin komşun var mı?"
+
+msgid "@niko_speak Oh! Do they share their food with you?"
+msgstr "@niko_speak Aa! Yaptıkları yemeklerden sana da verirler mi?"
+
+msgid "@niko Ours do too!"
+msgstr "@niko Bizimkiler de verir!"
+
+msgid "@niko_eyeclosed That's not very nice of them..."
+msgstr "@niko_eyeclosed Hiç hoş değilmiş..."
+
+msgid "@niko_eyeclosed Oh...\\>\\n\\@niko That sounds a bit lonely."
+msgstr "@niko_eyeclosed Aa...\\>\\n\\@niko İnsan kendini yalnız hisseder öyle."
+
+msgid "@niko Our neighbors and my mama take turns making food for the whole village each day.\\>\\n\\@niko_speak Everyone also takes turns doing chores and watching the little kids!"
+msgstr "@niko Annemle komşularımız her gün sırayla bütün köye yemek yapar.\\>\\n\\@niko_speak Köy işlerini de küçüklere bakmayı da sırayla üstleniriz!"
+
+msgid "@niko I don't need to be watched anymore, though. \\>\\n\\@niko_speak I'm old enough to help out!"
+msgstr "@niko Ama artık bana göz kulak olmaları gerekmiyor. \\>\\n\\@niko_speak Yardım edecek kadar büyüdüm!"
+
+msgid "@niko_eyeclosed ...\\>\\n\\@niko I miss everyone."
+msgstr "@niko_eyeclosed ...\\>\\n\\@niko Herkesi özledim."
+
+msgid "@niko_eyeclosed I've been gone for a while now, haven't I?\\>\\n\\@niko_speak I wonder if they're worried about me..."
+msgstr "@niko_eyeclosed Epeydir evde yokum, değil mi?\\>\\n\\@niko_speak Acaba beni merak ediyorlar mı..."
+
+msgid "@niko Ah, speaking of helping out, we should probably go now."
+msgstr "@niko Ha, yardım demişken... Artık gitsek iyi olur."
+
+msgid "@niko Hey.... \\p?"
+msgstr "@niko Şey.... \\p?"
+
+msgid "@niko I guess... you saw my dream?"
+msgstr "@niko Sanırım... rüyamı gördün?"
+
+msgid "@niko_distressed It was..."
+msgstr "@niko_distressed Bu..."
+
+msgid "@niko_distressed2 .\\..\\..\\..\\.."
+msgstr "@niko_distressed2 .\\..\\..\\..\\.."
+
+msgid "@niko_eyeclosed Come on, let's go..."
+msgstr "@niko_eyeclosed Hadi, gidelim..."
+
+msgid "[\"Niko.\"]"
+msgstr "[\"Niko.\"]"
+
+msgid "@niko ...Hello?\\> \\@niko_speak ...\\p?"
+msgstr "@niko ...Kimse var mı?\\> \\@niko_speak ...\\p?"
+
+msgid "@niko_speak Was that you just now?"
+msgstr "@niko_speak Az önceki sen miydin?"
+
+msgid "@niko_speak I thought I... heard your voice?\\>\\n\\@niko ...in my dream..."
+msgstr "@niko_speak Sanki... sesini duydum?\\>\\n\\@niko ...rüyamda..."
+
+msgid "@niko ...\\>\\n\\@niko_eyeclosed ...Ah, guess you're still not there..."
+msgstr "@niko ...\\>\\n\\@niko_eyeclosed ...Ah, hâlâ burada değilsin galiba..."
+
+msgid "@niko_distressed ..."
+msgstr "@niko_distressed ..."
+
+msgid "@niko_speak Wait... there's something in my pocket. \\>\\n\\@niko I don't remember putting it there..."
+msgstr "@niko_speak Dur... cebimde bir şey var. \\>\\n\\@niko Onu cebime koyduğumu hatırlamıyorum..."
+
+msgid "@ed [Niko feels uneasy.]"
+msgstr "@ed [Niko'nun içine bir huzursuzluk çöküyor.]"
+
+msgid "@niko_eyeclosed ..."
+msgstr "@niko_eyeclosed ..."
+
+msgid "@niko_speak ....\\p?"
+msgstr "@niko_speak ....\\p?"
+
+msgid "@niko_surprised ......\\p!!! Can you hear me?"
+msgstr "@niko_surprised ......\\p!!! Sesimi duyuyor musun?"
+
+msgid "@niko_eyeclosed Oh, phew..."
+msgstr "@niko_eyeclosed Oh be..."
+
+msgid "@niko_speak What happened?"
+msgstr "@niko_speak Ne oldu?"
+
+msgid "@niko_eyeclosed Everything went pitch black for a second..."
+msgstr "@niko_eyeclosed Bir an her yer zifiri karanlık oldu..."
+
+msgid "@niko_speak \\p?"
+msgstr "@niko_speak \\p?"
+
+msgid "@niko_surprised Are you still there?"
+msgstr "@niko_surprised Hâlâ orada mısın?"
+
+msgid "[\"I'm here.\"]"
+msgstr "[\"Buradayım.\"]"
+
+msgid "@niko_eyeclosed It happened again..."
+msgstr "@niko_eyeclosed Yine oldu..."
+
+msgid "@niko_what Everything just went really dark..."
+msgstr "@niko_what Birden her yer karardı..."
+
+msgid "@niko_speak So dark, the lightbulb doesn't even light it!"
+msgstr "@niko_speak Öyle karanlık ki ampul bile aydınlatamıyor!"
+
+msgid "@niko2 Oh, and it's not because I don't have the lightbulb anymore, either!"
+msgstr "@niko2 Aa, bu arada, sebebi ampulün artık bende olmaması değil!"
+
+msgid "@niko_eyeclosed It feels like a different kind of dark..."
+msgstr "@niko_eyeclosed Başka türlü bir karanlık sanki..."
+
+msgid "@niko_distressed Oh...."
+msgstr "@niko_distressed Ah...."
+
+msgid "@niko_eyeclosed \\p, let me know when you're back..."
+msgstr "@niko_eyeclosed \\p, dönünce bana seslen..."
+
+msgid "[\"I'm back\"]"
+msgstr "[\"Geri döndüm.\"]"
+
+msgid "@niko_eyeclosed I don't know why this keeps happening..."
+msgstr "@niko_eyeclosed Bu niye tekrar tekrar oluyor, anlamıyorum..."
+
+msgid "@niko_speak I don't think anyone else is noticing it, either..."
+msgstr "@niko_speak Başka kimse fark etmiyor galiba..."
+
+msgid "@niko_what Am I the only one who's seeing this?"
+msgstr "@niko_what Bunu bir ben mi görüyorum?"
+
+msgid "[\"Niko, I'm back\"]"
+msgstr "[\"Niko, geri döndüm.\"]"
+
+msgid "@niko_eyeclosed Hey, \\p..."
+msgstr "@niko_eyeclosed \\p... Şey..."
+
+msgid "@niko Welcome back."
+msgstr "@niko Hoş geldin."
+
+msgid "[\"FLAG MANAGER\", \"VAR MANAGER\", \"EXIT\"]"
+msgstr "[\"BAYRAK YÖNETİCİSİ\", \"DEĞİŞKEN YÖNETİCİSİ\", \"ÇIK\"]"
+
+msgid "[EVENING NEWS! EVENING NEWS!]"
+msgstr "[AKŞAM HABERLERİ! AKŞAM HABERLERİ!]"
+
+msgid "[I AM NOT CERTAIN THAT IT IS EVENING.]"
+msgstr "[AKŞAM OLDUĞUNDAN EMİN DEĞİLİM.]"
+
+msgid "[BUT MY LIGHT SENSORS ARE NOT DETECTING DAYLIGHT.]"
+msgstr "[AMA IŞIK SENSÖRLERİM GÜN IŞIĞINI ALGILAMIYOR.]"
+
+msgid "[I WILL ASSUME IT IS EVENING.]"
+msgstr "[AKŞAM OLDUĞUNU FARZ EDECEĞİM.]"
+
+msgid "[MAINTENANCE IS STRUGGLING TO FIX THE MAJOR PIPELINE COLLAPSE IN THE NORTH SECTOR.]"
+msgstr "[BAKIM EKİBİ, KUZEY SEKTÖRÜNDE ÇÖKEN ANA BORU HATTINI ONARMAKTA ZORLANIYOR.]"
+
+msgid "[LIKELIHOOD OF AN IMMINENT WATER SHORTAGE IN THE INNER CITY IS NOW 84.2%]"
+msgstr "[ŞEHİR MERKEZİNDE YAKINDA SU KITLIĞI YAŞANMA OLASILIĞI ŞU AN %84,2]"
+
+msgid "[DISTURBANCE WAS DETECTED FROM THE GROUND ACCESS ELEVATOR ON MAIN STREET.]"
+msgstr "[ANA CADDEDE ZEMİNE İNEN ASANSÖRDE BİR AKSAKLIK SAPTANDI.]"
+
+msgid "[HOWEVER, THE ISSUE QUICKLY RESOLVED ITSELF BEFORE INVESTIGATIONS COULD TAKE PLACE.]"
+msgstr "[FAKAT SORUN, İNCELEME BAŞLAYAMADAN HIZLA KENDİ KENDİNE ÇÖZÜLDÜ.]"
+
+msgid "[THE MESSIAH IS CURRENTLY SPEAKING TO NEWSBOT UNIT #28.]"
+msgstr "[MESİH ŞU AN 28 NUMARALI HABER ROBOTUYLA KONUŞUYOR.]"
+
+msgid "[WHICH IS ME.]"
+msgstr "[YANİ BENİMLE.]"
+
+msgid "[HELLO, MESSIAH.]"
+msgstr "[MERHABA, MESİH.]"
+
+msgid "@niko_speak Hi!"
+msgstr "@niko_speak Selam!"
+
+msgid "[STRANGE SOUNDS HAVE BEEN REPORTED FROM THE SLUMS.]"
+msgstr "[GECEKONDU MAHALLELERİNDEN GARİP SESLER BİLDİRİLDİ.]"
+
+msgid "[THEIR SOURCE IS UNKNOWN.]"
+msgstr "[KAYNAKLARI İSE HENÜZ BİLİNMİYOR.]"
+
+msgid "[THESE SOUNDS HAVE BEEN DESCRIBED AS \"FAINT BLEATING\" BY THE AREA'S RESIDENTS.]"
+msgstr "[BÖLGE SAKİNLERİ SESLERİ \"HAFİF MELEME\" OLARAK TARİF ETTİ.]"
+
+msgid "[EVENING NEWS COMMUNITY BULLETIN]"
+msgstr "[AKŞAM HABERLERİ TOPLULUK BÜLTENİ]"
+
+msgid "[THE LIBRARY RELEASED SEVERAL NEW BOOKS BY THE ELUSIVE AUTHOR LAST WEEK.]"
+msgstr "[KÜTÜPHANE, GÖZDEN IRAK YAŞAYAN YAZAR'IN BİRKAÇ YENİ KİTABINI GEÇEN HAFTA YAYIMLADI.]"
+
+msgid "[THE HEAD LIBRARIAN RECOMMENDS THEM.]"
+msgstr "[BAŞKÜTÜPHANECİ BU KİTAPLARI ÖNERİYOR.]"
+
+msgid "[THE ASSISTANT LIBRARIAN HAD NO COMMENT AS HE REPORTEDLY FLED THE SCENE SOBBING.]"
+msgstr "[YARDIMCI KÜTÜPHANECİ YORUM YAPMADI. OLAY YERİNDEN HIÇKIRARAK KAÇTIĞI BİLDİRİLDİ.]"
+
+msgid "[THE RECEPTIONIST HAD NO COMMENT EITHER BECAUSE THE RECEPTIONIST IS A ROBOT.]"
+msgstr "[DANIŞMADAKİ GÖREVLİ DE YORUM YAPMADI. ÇÜNKÜ KENDİSİ BİR ROBOT.]"
+
+msgid "$Greetings, \\p.\\nIf you can finally read this, that means you are near the Tower."
+msgstr "$Selam, \\p.\\nNihayet bu yazıyı okuyabiliyorsan Kule'ye yaklaşmışsın demektir."
+
+msgid "$The Tower is the domain of an elusive Entity."
+msgstr "$Kule, kendini kolay kolay göstermeyen bir Varlığın hüküm sürdüğü yer."
+
+msgid "$This being is connected to the world.\\nFor now, you can think of it as the spirit of the world."
+msgstr "$Bu Varlık dünyaya bağlı.\\nŞimdilik onu dünyanın ruhu olarak düşünebilirsin."
+
+msgid "$It has no physical form, but it can communicate through computers and other machinery."
+msgstr "$Bedeni yok, ama bilgisayarlar ve başka makineler aracılığıyla iletişim kurabiliyor."
+
+msgid "$...You know who I am talking about, of course."
+msgstr "$...Kimden söz ettiğimi anlamışsındır."
+
+msgid "$When you first arrived here with our savior, it no doubt contacted you right away."
+msgstr "$Kurtarıcımızla buraya ilk geldiğinde seninle mutlaka bağlantı kurmuştur."
+
+msgid "$Through its own means, the entity will guide the both of you to the Tower."
+msgstr "$Varlık, kendi yöntemleriyle ikinizi de Kule'ye yönlendirecek."
+
+msgid "$The entry room is at the Tower's base.\\nNot only do you need the sun there, but also three pieces of the previous sun."
+msgstr "$Giriş odası Kule'nin dibinde.\\nOrada Güneş'in yanı sıra eski Güneş'ten kalma üç parçaya da ihtiyacın olacak."
+
+msgid "$The savior will not be able to do anything there.\\nYou, \\p, on the other hand..."
+msgstr "$Kurtarıcı orada bir şey yapamayacak.\\nAma sen, \\p..."
+
+msgid "$Look at the pattern on the floor. Do as it says.\\nThe window will be gone, so you need to bring it back."
+msgstr "$Yerdeki desene bak ve gösterdiğini yap.\\nPencere ortadan kaybolmuş olacak. Onu geri getirmen gerek."
+
+msgid "@niko I'm not sure where I am, exactly..."
+msgstr "@niko Tam olarak nerede olduğumu bilmiyorum..."
+
+msgid "@niko_eyeclosed I can't see too far off, everything's so dark..."
+msgstr "@niko_eyeclosed Pek uzağı göremiyorum. Her yer çok karanlık..."
+
+msgid "@prophet [Our World Was Not Always This Dim.]"
+msgstr "@prophet [Dünyamız her zaman böylesine karanlık değildi.]"
+
+msgid "@prophet [Nor Was It So Broken.]"
+msgstr "@prophet [Bu kadar harap da değildi.]"
+
+msgid "@prophet_hmm [But Time Waits For Nobody, Not Even Saviors.]"
+msgstr "@prophet_hmm [Ama zaman kimseyi, kurtarıcıları bile beklemez.]"
+
+msgid "@prophet [The World Is Divided Into Three Regions.]"
+msgstr "@prophet [Dünya üç bölgeye ayrılır.]"
+
+msgid "@prophet [You're On The Fringe Right Now, The Barrens.]"
+msgstr "@prophet [Şu anda en dış bölgedesin. Burası Çorak Topraklar.]"
+
+msgid "@prophet [That Tower You See In The Distance Once Held Our Sun.]"
+msgstr "@prophet [Şu uzaktaki Kule, bir zamanlar Güneş'imizi taşırdı.]"
+
+msgid "@niko_speak Oh, so that's what the tall thing was..."
+msgstr "@niko_speak Aa, demek o uzun şey Kule'ymiş..."
+
+msgid "@prophet [As You Go Further Towards The Center, You Will Cross The Other Regions.]"
+msgstr "@prophet [Merkeze doğru ilerlerken diğer bölgelerden de geçeceksin.]"
+
+msgid "@prophet_hmm [There Should Be A Map Still In This Outpost Somewhere...]"
+msgstr "@prophet_hmm [Karakolun bir yerinde hâlâ bir harita olmalı...]"
+
+msgid "@niko_speak Ooo..."
+msgstr "@niko_speak Ooo..."
+
+msgid "@niko I found it in the house I woke up in..."
+msgstr "@niko Uyandığım evde buldum..."
+
+msgid "@prophet [Within Your Hands Is Our New Sun.]"
+msgstr "@prophet [Elindeki, yeni Güneş'imiz.]"
+
+msgid "@niko Your... \\.\\.\\@niko_speak sun?"
+msgstr "@niko Sizin... \\.\\.\\@niko_speak Güneş'iniz mi?"
+
+msgid "@prophet_omg [Yes!]"
+msgstr "@prophet_omg [Evet!]"
+
+msgid "@prophet [Years Ago,\\.\\. Our Previous Sun Sat Atop That Tower And Spilled Its Life Into The Land.]"
+msgstr "@prophet [Yıllar önce,\\.\\. eski Güneş'imiz o Kule'nin tepesinden dünyamıza can verirdi.]"
+
+msgid "@prophet_sigh [But One Day, The Light Went Out.]"
+msgstr "@prophet_sigh [Ama bir gün ışığı söndü.]"
+
+msgid "@prophet_sigh [The World Is Still Hanging On By A Thread.]"
+msgstr "@prophet_sigh [Dünya hâlâ pamuk ipliğine bağlı.]"
+
+msgid "@prophet_hmm [The Surface Of This World Is Abundant With An Element Called Phosphor.]"
+msgstr "@prophet_hmm [Yeryüzünde fosfor denen bir element bolca bulunur.]"
+
+msgid "@prophet_hmm [Fortunately For Us, This Element Stored Light Energy From Our Previous Sun.]"
+msgstr "@prophet_hmm [Neyse ki bu element eski Güneş'imizin ışığını depoladı.]"
+
+msgid "@prophet_hmm [It's Now Our Only Source Of Illumination, But Its Energy Is Finite.]"
+msgstr "@prophet_hmm [Artık tek ışık kaynağımız o. Ama enerjisi sınırlı.]"
+
+msgid "@prophet_sigh [When The Last Of The Light Dies,\\.\\. Our World Will Too.]"
+msgstr "@prophet_sigh [Son ışık da sönünce,\\.\\. dünyamız da onunla birlikte ölecek.]"
+
+msgid "@niko_speak ...\\.\\.\\@niko_eyeclosed Ah..."
+msgstr "@niko_speak ...\\.\\. \\@niko_eyeclosed Aa..."
+
+msgid "@prophet [But Now That You Are Here With The New Sun, All Is Well.]"
+msgstr "@prophet [Ama artık yeni Güneş'le buradasın. Her şey yoluna girecek.]"
+
+msgid "@prophet [You Will Need To Restore It To The Tower.]"
+msgstr "@prophet [Onu Kule'ye geri götürmelisin.]"
+
+msgid "@niko2 That looks... pretty far off!"
+msgstr "@niko2 Orası... bayağı uzakmış!"
+
+msgid "@prophet [Yes. So Begins Your Pilgrimage.]"
+msgstr "@prophet [Evet. Kutsal yolculuğun böylece başlıyor.]"
+
+msgid "@prophet_hmm [Also, The Sun Is Fragile, So Be Careful.]"
+msgstr "@prophet_hmm [Bir de Güneş çok kırılgan. Dikkatli ol.]"
+
+msgid "@prophet_sigh [If The Sun Shatters, The World Will End In An Instant.]"
+msgstr "@prophet_sigh [Güneş paramparça olursa dünyanın sonu bir anda gelir.]"
+
+msgid "@niko3 Oh..."
+msgstr "@niko3 Ah..."
+
+msgid "@niko Oh..."
+msgstr "@niko Ah..."
+
+msgid "@niko I don't mean to be rude, but I..."
+msgstr "@niko Kabalık etmek istemem ama ben..."
+
+msgid "@niko_eyeclosed I'm... not sure about this."
+msgstr "@niko_eyeclosed Bu iş... içime pek sinmedi."
+
+msgid "@niko_distressed2 I still don't know how I got here!"
+msgstr "@niko_distressed2 Buraya nasıl geldiğimi hâlâ bilmiyorum!"
+
+msgid "@niko_eyeclosed I was just with my mama a few hours ago..."
+msgstr "@niko_eyeclosed Daha birkaç saat önce annemin yanındaydım..."
+
+msgid "@niko_distressed2 And now it feels like I'm in a bad dream..."
+msgstr "@niko_distressed2 Şimdiyse sanki bir kâbus görüyorum..."
+
+msgid "@niko_eyeclosed I just want to go home..."
+msgstr "@niko_eyeclosed Tek istediğim eve dönmek..."
+
+msgid "@prophet [...]"
+msgstr "@prophet [...]"
+
+msgid "@prophet [Your Mission Is To Save Our World.]"
+msgstr "@prophet [Görevin dünyamızı kurtarmak.]"
+
+msgid "@prophet_hmm [Just As My Mission Is To Tell You About Our World.]"
+msgstr "@prophet_hmm [Benim görevim de sana onu anlatmak.]"
+
+msgid "@prophet [I Am Unable To Help You Beyond My Programming.]"
+msgstr "@prophet [Programımın izin verdiğinden fazlasını yapamam.]"
+
+msgid "@prophet_sigh [I Am Sorry.]"
+msgstr "@prophet_sigh [Üzgünüm.]"
+
+msgid "@niko_eyeclosed ...oh."
+msgstr "@niko_eyeclosed ...Ah."
+
+msgid "@niko_shock \\|...\\.\\...."
+msgstr "@niko_shock \\|...\\.\\...."
+
+msgid "@niko_speak \\p! Did you see what happened?"
+msgstr "@niko_speak \\p! Olanları gördün mü?"
+
+msgid "[\"Yeah?\"]"
+msgstr "[\"Evet?\"]"
+
+msgid "@niko_eyeclosed My vision went blank for a second...\\>\\n\\@niko_speak And then I saw something?"
+msgstr "@niko_eyeclosed Bir an gözümün önü karardı...\\>\\n\\@niko_speak Sonra bir şey gördüm sanki?"
+
+msgid "@niko Like a really short dream..."
+msgstr "@niko Bir anlık bir rüya gibiydi..."
+
+msgid "@niko_eyeclosed I wonder what that was about..."
+msgstr "@niko_eyeclosed Acaba neydi o...?"
+
+msgid "So you actually made it here."
+msgstr "Demek buraya kadar gelebildin."
+
+msgid "I... guess you win, \\p."
+msgstr "Sanırım... sen kazandın, \\p."
+
+msgid "I'll tell you how to save the world, then."
+msgstr "Madem öyle, dünyayı nasıl kurtaracağını söyleyeyim."
+
+msgid "When you reach the summit, shatter the lightbulb, and..."
+msgstr "Zirveye vardığında ampulü parçala ve..."
+
+msgid "...I'm just humoring you."
+msgstr "...Sadece suyuna gidiyorum."
+
+msgid "I know you've been getting help from a certain someone."
+msgstr "Kimden yardım aldığını biliyorum."
+
+msgid "He already told you about the choice, didn't he?"
+msgstr "Seçimden zaten söz etti sana, değil mi?"
+
+msgid "Are you still planning to save the world, \\p?"
+msgstr "Dünyayı kurtarmaya hâlâ kararlı mısın, \\p?"
+
+msgid "Why are you trying so hard for this?"
+msgstr "Ne diye bu kadar uğraşıyorsun?"
+
+msgid "Haven't you even figured out what this world IS?"
+msgstr "Bu dünyanın aslında NE olduğunu hâlâ anlamadın mı?"
+
+msgid "I told you at the beginning, your mission is to help Niko leave."
+msgstr "En başta söyledim. Görevin Niko'yu buradan çıkarmak."
+
+msgid "Because Niko isn't part of this world."
+msgstr "Çünkü Niko bu dünyaya ait değil."
+
+msgid "Niko is the only thing worth saving here."
+msgstr "Burada kurtarılmaya değer tek kişi Niko."
+
+msgid "..."
+msgstr "..."
+
+msgid "...The final choice is up to you."
+msgstr "...Son karar senin."
+
+msgid "I can't go against my programming."
+msgstr "Programımın dışına çıkamam."
+
+msgid "You only have one shot, \\p."
+msgstr "Tek bir şansın var, \\p."
+
+msgid "If you choose to smash the lightbulb, then Niko wakes up back home, like it was all a dream."
+msgstr "Ampulü parçalamayı seçersen Niko, olanlar bir rüyaymış gibi kendi evinde uyanacak."
+
+msgid "But if you let Niko return the sun, the child will have to bear the weight of this sacrifice."
+msgstr "Ama Niko'nun Güneş'i yerine koymasına izin verirsen bu fedakârlığın yükü ona kalacak."
+
+msgid "At least, tell Niko the truth."
+msgstr "Bari Niko'ya gerçeği söyle."
+
+msgid "...you do care about Niko, don't you?"
+msgstr "...Niko'yu önemsiyorsun, değil mi?"
+
+msgid "@niko2 Oh... I found this page."
+msgstr "@niko2 Aa... Bu sayfayı buldum."
+
+msgid "@niko It looks kind of like a drawing of this room."
+msgstr "@niko Bu odanın bir çizimine benziyor."
+
+msgid "@niko_speak Maybe it's telling us we should come here?"
+msgstr "@niko_speak Belki de buraya gelmemiz gerektiğini anlatıyordur?"
+
+msgid "@niko Which we did, already."
+msgstr "@niko Zaten geldik."
+
+msgid "@niko_speak So... it looks like we're on the right track!"
+msgstr "@niko_speak Demek ki... doğru yoldayız!"
+
+msgid "@alula I'm helping!"
+msgstr "@alula Ben de yardım ediyorum!"
+
+msgid "@silver [Hello again.]"
+msgstr "@silver [Tekrar merhaba.]"
+
+msgid "@Niko Hello."
+msgstr "@Niko Selam."
+
+msgid "@silver2 [Do you... need anything?]"
+msgstr "@silver2 [Bir şeye... ihtiyacın var mı?]"
+
+msgid "@Niko Nah."
+msgstr "@Niko Yok."
+
+msgid "@silver [Okay.]"
+msgstr "@silver [Peki.]"
+
+msgid "@credits \\hProgramming\\nEliza Velasquez\\nMichael Shirt\\n\\n\\hGraphics\\nNightmargin (Casey Gu)"
+msgstr "@credits \\hProgramlama\\nEliza Velasquez\\nMichael Shirt\\n\\n\\hGörseller\\nNightmargin (Casey Gu)"
+
+msgid "@credits \\hCharacter Design\\nNightmargin\\n\\n\\hMaize and George's designs\\nEliza Velasquez"
+msgstr "@credits \\hKarakter tasarımı\\nNightmargin\\n\\n\\hMaize ve George tasarımları\\nEliza Velasquez"
+
+msgid "@credits \\hSoundtrack\\nNightmargin\\n\\n\\hAdditional tracks\\nEliza Velasquez\\nMichael Shirt"
+msgstr "@credits \\hMüzikler\\nNightmargin\\n\\n\\hEk parçalar\\nEliza Velasquez\\nMichael Shirt"
+
+msgid "@credits \\hStory (Mechanics Concept)\\nEliza Velasquez\\n\\n\\hGeneral Story and Worldbuilding\\nNightmargin\\nEliza Velasquez"
+msgstr "@credits \\hHikâye (oynanış fikri)\\nEliza Velasquez\\n\\n\\hAna hikâye ve dünya tasarımı\\nNightmargin\\nEliza Velasquez"
+
+msgid "@credits \\hWriting\\nNightmargin\\nEliza Velasquez\\nMichael Shirt\\n\\n\\hWriting (Friend Profiles)\\nTaeler Dixon"
+msgstr "@credits \\hMetinler\\nNightmargin\\nEliza Velasquez\\nMichael Shirt\\n\\n\\hMetinler (arkadaş kartları)\\nTaeler Dixon"
+
+msgid "@credits \\hPenguin Contributors\\nMatthew Martinez\\nAlexander McCaskey\\nTaeler Dixon\\n\\n\\hSystems Programming\\nMichael Shirt\\nTaeler Dixon"
+msgstr "@credits \\hPenguen katkıları\\nMatthew Martinez\\nAlexander McCaskey\\nTaeler Dixon\\n\\n\\hSistem programlama\\nMichael Shirt\\nTaeler Dixon"
+
+msgid "@credits \\hProducer (2016 release)\\nMark Conforti\\n\\n\\h2016 Build Testers\\nJason Black\\nSinNoAria\\nOmer Oztas"
+msgstr "@credits \\hYapımcı (2016 sürümü)\\nMark Conforti\\n\\n\\h2016 sürümünü test edenler\\nJason Black\\nSinNoAria\\nOmer Oztas"
+
+msgid "@credits \\hConsole build Testers\\nDunc Graham\\ndurrbill\\nHiino\\nKonasumi\\nLaurie DeNicola\\nRobin \"Rezllen\" Crew"
+msgstr "@credits \\hKonsol sürümünü test edenler\\nDunc Graham\\ndurrbill\\nHiino\\nKonasumi\\nLaurie DeNicola\\nRobin \"Rezllen\" Crew"
+
+msgid "@credits \\hGuest Artists (Wallpapers)\\nMarina \"Sylladexter\" K\\nMissusruin\\nSaren Stone\\nTemmie Chang\\nT.C."
+msgstr "@credits \\hKonuk sanatçılar (duvar kâğıtları)\\nMarina \"Sylladexter\" K\\nMissusruin\\nSaren Stone\\nTemmie Chang\\nT.C."
+
+msgid "@credits \\hSpecial Thanks\\n\\lRedoplus \\rPurpleAlmonds\\n\\lSaniblues \\rFelixTheJudge\\n\\lNoxid \\rAlbatrosssoup\\n\\lSauraen \\rStanhoff\\n\\lKalkie \\rKitsiinabox\\n\\lLuc"
+msgstr "@credits \\hÖzel teşekkürler\\n\\lRedoplus \\rPurpleAlmonds\\n\\lSaniblues \\rFelixTheJudge\\n\\lNoxid \\rAlbatrosssoup\\n\\lSauraen \\rStanhoff\\n\\lKalkie \\rKitsiinabox\\n\\lLuc"
+
+msgid "@credits \\hTesters of Original OneShot\\n\\lDolphinsAreEvil \\rKyne\\n\\lTangyOranges \\rletty\\n\\lZeroGuilt \\rMichael\\n\\lMraof \\rpsychoTR2\\n\\lNekkowe \\rDivinuss\\n\\lM3ltd0wn \\rFelix\\n\\lOutlanderSES \\rplasterbrain"
+msgstr "@credits \\hİlk OneShot sürümünü test edenler\\n\\lDolphinsAreEvil \\rKyne\\n\\lTangyOranges \\rletty\\n\\lZeroGuilt \\rMichael\\n\\lMraof \\rpsychoTR2\\n\\lNekkowe \\rDivinuss\\n\\lM3ltd0wn \\rFelix\\n\\lOutlanderSES \\rplasterbrain"
+
+msgid "@credits_small DANGEN Entertainment\\n\\n\\h\\lCEO\\rCOO\\n\\lMax Harvey\\rDan Stern\\n\\n\\h\\lDeveloper Relations\\rLocalization Manager\\n\\lCarrick Lomas\\rDan Luffey\\n\\n\\h\\lPorting Support\\rPR & Marketing\\n\\lSalvador Garcia\\rJustin Pfeiffer\\n\\n\\h\\lStreaming Producer\\rBookkeeping\\n\\lChad Porter\\rAnna Riko"
+msgstr "@credits_small DANGEN Entertainment\\n\\n\\h\\lGenel müdür\\rOperasyon yöneticisi\\n\\lMax Harvey\\rDan Stern\\n\\n\\h\\lGeliştirici ilişkileri\\rYerelleştirme yöneticisi\\n\\lCarrick Lomas\\rDan Luffey\\n\\n\\h\\lPlatform uyarlama desteği\\rTanıtım ve pazarlama\\n\\lSalvador Garcia\\rJustin Pfeiffer\\n\\n\\h\\lYayın yapımcısı\\rMuhasebe\\n\\lChad Porter\\rAnna Riko"
+
+msgid "@credits_small OneShot Console Version Translations\\n\\n\\h\\lFrench Translation\\rKorean Translation\\n\\lMahmoud Khabatou\\rSo-jung Jung\\n\\n\\h\\lFrench Proofreader\\rKorean Proofreading, LQA\\n\\lMohamed Khabatou\\rSeo-Mi Ha\\n\\n\\h\\lFrench LQA\\rBrazilian Portuguese Translation\\n\\lMahmoud Khabatou\\rJay Ruas\\n\\n\\h\\lSpanish Translation\\rBrazilian Portuguese Proofreading, LQA\\n\\lEdgar Rangel\\rKarina Peixe\\n\\l\\rJay Ruas\\n\\n\\h\\lSpanish Proofreader\\rJapanese Translation, LQA\\n\\lSebastián Herrera\\rSakura Yamaguchi\\n\\n\\h\\lSpanish LQA\\rJapanese Proofreading\\n\\lJair Casillas\\rYoshiki Kono"
+msgstr "@credits_small OneShot konsol sürümü çevirileri\\n\\n\\h\\lFransızca çeviri\\rKorece çeviri\\n\\lMahmoud Khabatou\\rSo-jung Jung\\n\\n\\h\\lFransızca düzeltmen\\rKorece düzeltme ve dil testi\\n\\lMohamed Khabatou\\rSeo-Mi Ha\\n\\n\\h\\lFransızca dil testi\\rBrezilya Portekizcesi çeviri\\n\\lMahmoud Khabatou\\rJay Ruas\\n\\n\\h\\lİspanyolca çeviri\\rBrezilya Portekizcesi düzeltme ve dil testi\\n\\lEdgar Rangel\\rKarina Peixe\\n\\l\\rJay Ruas\\n\\n\\h\\lİspanyolca düzeltmen\\rJaponca çeviri ve dil testi\\n\\lSebastián Herrera\\rSakura Yamaguchi\\n\\n\\h\\lİspanyolca dil testi\\rJaponca düzeltme\\n\\lJair Casillas\\rYoshiki Kono"
+
+msgid "@credits_small Gaming Quality Works\\n\\n\\hQA Manager\\nSalvador García\\n\\n\\h\\lFunctional Testing\\rCompliance Testing\\n\\lEdgar Rangel\\rBryan Carranza\\n\\lJair Casillas\\rFrancisco Uzárraga\\n\\lFrancisco Uzárraga\\rSebastián Herrera"
+msgstr "@credits_small Gaming Quality Works\\n\\n\\hTest yöneticisi\\nSalvador García\\n\\n\\h\\lİşlev testi\\rUyumluluk testi\\n\\lEdgar Rangel\\rBryan Carranza\\n\\lJair Casillas\\rFrancisco Uzárraga\\n\\lFrancisco Uzárraga\\rSebastián Herrera"
+
+msgid "@niko3 ...hey."
+msgstr "@niko3 ...Şey."
+
+msgid "@niko2 \\p... did you see that?"
+msgstr "@niko2 \\p... Bunu gördün mü?"
+
+msgid "@niko4 The squares just..."
+msgstr "@niko4 Kareler az önce..."
+
+msgid "@niko3 It just happened again..."
+msgstr "@niko3 Az önce yine oldu..."
+
+msgid "@niko2 I...\\.\\. think...\\>\\n\\@niko6 Something is making them go away!"
+msgstr "@niko2 Ben... \\.\\.galiba...\\>\\n\\@niko6 Bir şey onları yok ediyor!"
+
+msgid "@niko2 ...come on, let's try the rest."
+msgstr "@niko2 ...Hadi, kalanları deneyelim."
+
+msgid "@niko_speak It's another artifact, \\p!"
+msgstr "@niko_speak Bir yadigâr daha, \\p!"
+
+msgid "@niko5 I don't really know what they're supposed to do, but...\\> \\@niko_83c it's fun just looking around for them!"
+msgstr "@niko5 Ne işe yaradıklarını pek bilmiyorum ama...\\> \\@niko_83c sırf onları aramak bile eğlenceli!"
+
+msgid "@niko6 It's another one of those glowy things..."
+msgstr "@niko6 Şu ışıldayan şeylerden bir tane daha..."
+
+msgid "$If you are reading this, it means you were able to collect your first artifact successfully."
+msgstr "$Bunu okuyabiliyorsan ilk yadigârını toplamayı başardın demektir."
+
+msgid "$Good work."
+msgstr "$İyi iş çıkardın."
+
+msgid "$Now that you know what to do, keep in mind that some artifacts may be in locations that will be out of Niko's reach."
+msgstr "$Artık ne yapacağını biliyorsun. Bazı yadigârların Niko'nun erişemeyeceği yerlerde olabileceğini aklında tut."
+
+msgid "$Do not worry, you will still be able to collect them."
+msgstr "$Merak etme, onları yine de toplayabilirsin."
+
+msgid "$And with that, I wish you luck."
+msgstr "$Öyleyse bol şans."
+
+msgid "$Happy hunting."
+msgstr "$İyi avlar."
+
+msgid "@niko \"Artifacts\", huh..."
+msgstr "@niko \"Yadigâr\", ha..."
+
+msgid "@niko_pancakes Ooh! Sounds like some kind of treasure hunt! \\>\\n\\@niko_83c Like that one time my friends and I spent a whole day looking for cool rocks."
+msgstr "@niko_pancakes Ooo! Hazine avı gibi!\\>\\n\\@niko_83c Bir keresinde arkadaşlarımla güzel taşlar aramak için bütün gün dolaşmıştık."
+
+msgid "@niko2 ...?"
+msgstr "@niko2 ...?"
+
+msgid "@niko2 \\p? Do you see this... weird glowy thing floating here?"
+msgstr "@niko2 \\p? Burada havada duran... şu tuhaf, ışıldayan şeyi görüyor musun?"
+
+msgid "@niko I wanted to pick it up, but... \\>\\@niko_eyeclosed my hand just went right through the whole thing!"
+msgstr "@niko Almak istedim ama... \\>\\@niko_eyeclosed elim içinden geçiverdi!"
+
+msgid "@niko_pancakes Oh! Maybe it's like, a hologram!\\>\\n\\@niko_83c I've seen that in a cartoon once."
+msgstr "@niko_pancakes Aa! Yoksa hologram gibi bir şey mi bu?\\>\\n\\@niko_83c Bir çizgi filmde görmüştüm."
+
+msgid "@niko_speak ...wait, there's a note on it!"
+msgstr "@niko_speak ...Dur, üstünde bir not var!"
+
+msgid "$Occasionally, you may find special artifacts such as these scattered throughout this world."
+msgstr "$Bu dünyada dolaşırken zaman zaman bunun gibi özel yadigârlarla karşılaşabilirsin."
+
+msgid "$As these artifacts do not physically exist in this world, Niko will be unable to make use of them."
+msgstr "$Bu yadigârların bu dünyada fiziksel bir varlığı olmadığı için Niko onları kullanamaz."
+
+msgid "$However, your powers extend beyond Niko's, so why don't you try picking it up?"
+msgstr "$Ama senin gücün Niko'nun ötesine uzanıyor. Onu almayı denesene?"
+

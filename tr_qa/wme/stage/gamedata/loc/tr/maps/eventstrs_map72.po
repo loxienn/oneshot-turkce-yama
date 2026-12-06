@@ -1,0 +1,705 @@
+msgid "Hopefully one day he'll show up!"
+msgstr "Umarım bir gün ortaya çıkar!"
+
+msgid "I mean, I don't think many people have ever seen him in person."
+msgstr "Çok az kişi onu bizzat görmüştür herhâlde."
+
+msgid "...or know what he looks like!"
+msgstr "...Neye benzediğini de pek bilen yok!"
+
+msgid "Everyone's heard OF him through secondhand accounts, though."
+msgstr "Yine de herkes onu başkalarından duymuştur."
+
+msgid "...oh! But he did reply to my letter that one time!"
+msgstr "...Aa! Ama bir keresinde mektubuma cevap vermişti!"
+
+msgid "I got it framed immediately."
+msgstr "Cevabı hemen çerçevelettim."
+
+msgid "@niko Nice."
+msgstr "@niko Güzelmiş."
+
+msgid "Oh, hello! Do you need directions?"
+msgstr "Aa, merhaba! Bir yeri mi arıyorsun?"
+
+msgid "Let's see... this area here is mostly historical accounts, the reference section is downstairs, and, uh..."
+msgstr "Bir bakalım... Burada genelde tarih kitapları var. Başvuru kaynakları alt katta, bir de..."
+
+msgid "I'm not sure where the children's section is... sorry!"
+msgstr "Çocuk kitaplarının nerede olduğunu bilmiyorum... kusura bakma!"
+
+msgid "@niko_speak That's ok! \\.\\.\\@niko I'm not really looking for books."
+msgstr "@niko_speak Sorun değil! \\.\\.\\@niko Aslında buraya kitaplar için gelmedim."
+
+msgid "Oh! Are you here to... look for the Author, then?"
+msgstr "Aa! O zaman... Yazar'ı bulmaya mı geldin?"
+
+msgid "@niko ...no?"
+msgstr "@niko ...Hayır?"
+
+msgid "Oh, that's good!"
+msgstr "Bu harika!"
+
+msgid "Er, I mean... that means you won't be disappointed!"
+msgstr "Şey, yani... öyleyse hayal kırıklığına uğramazsın!"
+
+msgid "I've been volunteering here for months, and I've never seen him, not even once!"
+msgstr "Aylardır burada gönüllü olarak çalışıyorum ve onu bir kere bile görmedim!"
+
+msgid "He works together with the head librarian on publishing, so you'd think he would at least show up once in a while..."
+msgstr "Yayımladıkları kitaplar için başkütüphaneciyle çalışıyor. İnsan hiç değilse arada bir görünür sanıyor..."
+
+msgid "@niko_speak But... he doesn't?"
+msgstr "@niko_speak Ama... hiç uğramıyor mu?"
+
+msgid "Yeah... he seems kiiinda reclusive."
+msgstr "Evet... sanki biraz içine kapanık."
+
+msgid "...which is weird for a guy who supposedly travels the world."
+msgstr "...Dünyayı dolaştığı söylenen biri için tuhaf."
+
+msgid "Maybe it's just around people..."
+msgstr "Belki de sadece insanların yanında öyledir..."
+
+msgid "@niko Um..."
+msgstr "@niko Şey..."
+
+msgid "@niko_wtf What... are you doing... to that book?"
+msgstr "@niko_wtf O kitaba... ne yapıyorsun...?"
+
+msgid "Don't worry, these are my own books. That I wrote."
+msgstr "Merak etme, kitaplar benim. Kendim yazdım."
+
+msgid "I just pulled them off the shelves to modify them. I have to cross out some sections..."
+msgstr "Üstünde değişiklik yapmak için raftan aldım. Bazı bölümlerin üstünü çizmem gerek..."
+
+msgid "...most sections."
+msgstr "...Çoğu bölümün."
+
+msgid "@niko_speak Eh? How come?"
+msgstr "@niko_speak Ha? Neden ki?"
+
+msgid "Cuz otherwise they'll think I copied HIM."
+msgstr "Yoksa ONDAN kopyaladığımı sanırlar."
+
+msgid "@niko Him?"
+msgstr "@niko O mu?"
+
+msgid "The Author!"
+msgstr "Yazar!"
+
+msgid "I mean, I really don't see the point of writing anything anymore!"
+msgstr "Artık bir şey yazmanın ne anlamı var, bilmiyorum!"
+
+msgid "The Author is just gonna write about the same thing, and then everyone will love it!"
+msgstr "Yazar aynı şeyi yazacak, herkes onun kitabına bayılacak!"
+
+msgid "And nobody's gonna remember the books that came out before his!"
+msgstr "Ondan önce çıkan kitapları da kimse hatırlamayacak!"
+
+msgid "@niko Oh, uh..."
+msgstr "@niko Aa, şey..."
+
+msgid "I mean, I ain't hatin'."
+msgstr "Kötülemek için söylemiyorum."
+
+msgid "I can see why people go nuts over his stuff. That guy's got major talent."
+msgstr "İnsanlar yazdıklarına niye bayılıyor, anlıyorum. Adam çok yetenekli."
+
+msgid "But... it just... hurts, y'know?"
+msgstr "Ama... insanın zoruna gidiyor, biliyor musun?"
+
+msgid "It's never fun when people call you a copycat for something you wrote about first."
+msgstr "Bir şeyi önce sen yazmışken sana \"kopya kedi\" demeleri hiç hoş değil."
+
+msgid "@niko I can see that..."
+msgstr "@niko Anlıyorum..."
+
+msgid "@niko_speak People call me a cat all the time!"
+msgstr "@niko_speak Bana da hep kedi diyorlar!"
+
+msgid "@niko_eyeclosed Even though I'm a person, and cats are pets."
+msgstr "@niko_eyeclosed Ben de herkes gibi biriyim, kedilerse evcil hayvan."
+
+msgid "@niko ...and mousers."
+msgstr "@niko ...Bir de fare avlarlar."
+
+msgid "@niko_eyeclosed I sure hope people don't think I eat mice..."
+msgstr "@niko_eyeclosed Umarım fare yediğimi sanmazlar..."
+
+msgid "Heh, then I guess we're in the same boat, kiddo."
+msgstr "Heh, demek ikimiz de aynı durumdayız, evlat."
+
+msgid "Well, I think I changed at least half a book's worth of content."
+msgstr "Galiba en az yarım kitaplık metni değiştirdim."
+
+msgid "And even then, it's still too similiar!"
+msgstr "Yine de fazla benziyor!"
+
+msgid "Looks like I'll just have to accept my fate..."
+msgstr "Galiba kaderime razı olacağım..."
+
+msgid "@niko Well, I guess being a called a cat isn't all that bad..."
+msgstr "@niko Kedi demeleri de o kadar kötü değil galiba..."
+
+msgid "@niko_eyeclosed ...as long as people don't assume you eat mice."
+msgstr "@niko_eyeclosed ...Fare yediğimi sanmadıkları sürece."
+
+msgid "@niko It's an ink bottle, complete with a quill."
+msgstr "@niko Bir mürekkep şişesi. Tüy kalemi de var."
+
+msgid "@niko_83c Brings back memories, doesn't it, \\p?"
+msgstr "@niko_83c Eski anıları canlandırdı, değil mi, \\p?"
+
+msgid "...y'know, I've tried looking for the flying machine with my binoculars for ages!"
+msgstr "...biliyor musun, uçan makineyi yıllardır dürbünle arıyorum!"
+
+msgid "Never saw such a thing, though..."
+msgstr "Ama hiçbir zaman öyle bir şey görmedim..."
+
+msgid "The Author is so cool!"
+msgstr "Yazar çok havalı!"
+
+msgid "I heard he can travel all over the world with a flying machine!"
+msgstr "Uçan bir makineyle tüm dünyayı dolaşabildiğini duydum!!"
+
+msgid "That's how he gathers material for his books."
+msgstr "Kitaplarına yazacaklarını bu gezilerde topluyormuş."
+
+msgid "@niko_speak Wow!"
+msgstr "@niko_speak Vay be!"
+
+msgid "@niko A small pile of books."
+msgstr "@niko Küçük bir kitap yığını."
+
+msgid "@bookbot !"
+msgstr "@bookbot !"
+
+msgid "@bookbot [UNAUTHORIZED ENTRY.]"
+msgstr "@bookbot [YETKİSİZ GİRİŞ.]"
+
+msgid "@bookbot [LIBRARY CARD REQUIRED FOR FURTHER ACCESS.]"
+msgstr "@bookbot [İLERLEMEK İÇİN KÜTÜPHANE KARTI GEREKİR.]"
+
+msgid "@niko_eyeclosed I know, I know..."
+msgstr "@niko_eyeclosed Biliyorum, biliyorum..."
+
+msgid "@niko Wait, what?"
+msgstr "@niko Bekle, ne?"
+
+msgid "@niko_speak I don't have a library card, though!"
+msgstr "@niko_speak Benim kütüphane kartım yok!"
+
+msgid "@niko Where can I get one?"
+msgstr "@niko Nereden alabilirim?"
+
+msgid "@bookbot [THIS IS A QUESTION FOR THE HEAD LIBRARIAN, GEORGE.]"
+msgstr "@bookbot [BU SORUYU BAŞKÜTÜPHANECİ GEORGE'A YÖNELTİN.]"
+
+msgid "@bookbot [ALLOW ME TO CALL HER.]"
+msgstr "@bookbot [İZNİNİZLE, ONU ARAYAYIM.]"
+
+msgid "@niko_huh . . ."
+msgstr "@niko_huh . . ."
+
+msgid "@niko_wtf2 . . . . ."
+msgstr "@niko_wtf2 . . . . ."
+
+msgid "@bookbot [SHE IS NOT PICKING UP.]"
+msgstr "@bookbot [TELEFONU AÇMIYOR.]"
+
+msgid "@niko_eyeclosed I figured..."
+msgstr "@niko_eyeclosed Tahmin etmiştim..."
+
+msgid "@niko Are you sure you can't just... let me through?"
+msgstr "@niko Emin misiniz? Şöylece geçsem olmaz mı...?"
+
+msgid "@bookbot [LETTING YOU THROUGH WITHOUT A LIBRARY CARD IS AGAINST MY PROGRAMMING.]"
+msgstr "@bookbot [KÜTÜPHANE KARTI OLMADAN GEÇMENİZE İZİN VERMEK PROGRAMIMA AYKIRI.]"
+
+msgid "@niko_what Wh-"
+msgstr "@niko_what Ne-"
+
+msgid "@niko Even in an emergency?"
+msgstr "@niko Acil durumda bile mi?"
+
+msgid "@bookbot [MY PROGRAMMING IS NOT FLEXIBLE.]"
+msgstr "@bookbot [PROGRAMIM ESNEK DEĞİL.]"
+
+msgid "@bookbot [I HAVE NOT BEEN TAMED.]"
+msgstr "@bookbot [BEN EVCİLLEŞMEDİM.]"
+
+msgid "@niko_eyeclosed Sigh..."
+msgstr "@niko_eyeclosed Of..."
+
+msgid "[DO YOU NEED SOMETHING? PLEASE APPROACH FROM THE FRONT.]"
+msgstr "[BİR ŞEYE İHTİYACINIZ VAR MI? LÜTFEN ÖNDEN YAKLAŞIN.]"
+
+msgid "@niko_speak Oh!"
+msgstr "@niko_speak Ah!"
+
+msgid "@niko There's this book I found back in the barrens area."
+msgstr "@niko Çorak Topraklar'da bir kitap bulmuştum."
+
+msgid "@niko_speak Since this is a place for books, would you happen to know what it says?"
+msgstr "@niko_speak Burası kitaplarla dolu ya, bunda ne yazdığını biliyor musunuz acaba?"
+
+msgid "@bookbot [I DO NOT RECOGNIZE THIS LANGUAGE]"
+msgstr "@bookbot [BU DİLİ TANIMIYORUM]"
+
+msgid "@bookbot [BUT THE SYMBOL ON THE COVER IS OF IMPORTANCE]"
+msgstr "@bookbot [AMA KAPAKTAKİ İŞARET ÖNEMLİ]"
+
+msgid "@niko Oh?"
+msgstr "@niko Öyle mi?"
+
+msgid "@bookbot [THE HEAD LIBRARIAN, GEORGE, CAN EXPLAIN IT.]"
+msgstr "@bookbot [BAŞKÜTÜPHANECİ GEORGE BUNU AÇIKLAYABİLİR.]"
+
+msgid "@bookbot [WOULD YOU LIKE ME TO CALL HER?]"
+msgstr "@bookbot [ONU ARAMAMI İSTER MİSİNİZ?]"
+
+msgid "@niko_eyeclosed Please don't."
+msgstr "@niko_eyeclosed Lütfen aramayın."
+
+msgid "@bookbot [AUTHENTICATING BARCODE...]"
+msgstr "@bookbot [BARKOD DOĞRULANIYOR...]"
+
+msgid "@bookbot [EXECUTING FACIAL RECOGNITION...]"
+msgstr "@bookbot [YÜZ TANIMA BAŞLATILDI...]"
+
+msgid "@bookbot [PHOTO MATCH...\\. FAILED.]"
+msgstr "@bookbot [FOTOĞRAF EŞLEŞMESİ...\\. BAŞARISIZ.]"
+
+msgid "@bookbot [IT SEEMS YOU DO NOT RESEMBLE THE OWNER OF THE CARD.]"
+msgstr "@bookbot [KARTIN SAHİBİNE BENZEMİYORSUNUZ.]"
+
+msgid "@bookbot [YOU CANNOT USE THIS CARD.]"
+msgstr "@bookbot [BU KARTI KULLANAMAZSINIZ.]"
+
+msgid "@niko_eyeclosed Bummer..."
+msgstr "@niko_eyeclosed Tüh..."
+
+msgid "@bookbot [INVALID CARD!]"
+msgstr "@bookbot [GEÇERSİZ KART!]"
+
+msgid "@bookbot [PHOTO IS MISSING.]"
+msgstr "@bookbot [FOTOĞRAF EKSİK.]"
+
+msgid "@niko_eyeclosed ...why did I do that."
+msgstr "@niko_eyeclosed ...Bunu niye yaptım ki?"
+
+msgid "@bookbot [HAVE A NICE DAY, MISS KIP.]"
+msgstr "@bookbot [İYİ GÜNLER, KİP HANIM.]"
+
+msgid "@niko Yup, that's... totally me."
+msgstr "@niko Evet, bu... kesinlikle benim."
+
+msgid "@bookbot [PHOTO MATCH...\\. SUCCESSFUL]"
+msgstr "@bookbot [FOTOĞRAF EŞLEŞMESİ...\\. BAŞARILI]"
+
+msgid "@bookbot [YOU'RE GOOD TO GO!]"
+msgstr "@bookbot [GİREBİLİRSİNİZ!]"
+
+msgid "@niko_what ..."
+msgstr "@niko_what ..."
+
+msgid "@niko_eyeclosed ...maybe I should've changed the name."
+msgstr "@niko_eyeclosed ...Belki de karttaki adı değiştirmeliydim."
+
+msgid "@niko So I'm guessing you don't give out library cards?"
+msgstr "@niko Siz kütüphane kartı vermiyorsunuz galiba?"
+
+msgid "@bookbot [I ONLY HANDLE BOOK TRANSACTIONS.]"
+msgstr "@bookbot [BEN SADECE ÖDÜNÇ İŞLERİNE BAKARIM.]"
+
+msgid "@bookbot [...FOR PEOPLE WHO ALREADY POSSESS CARDS.]"
+msgstr "@bookbot [...KART SAHİPLERİ İÇİN.]"
+
+msgid "@niko Ah."
+msgstr "@niko Aa."
+
+msgid "@bookbot [TO ACQUIRE A CARD, YOU WOULD NEED TO CONTACT THE HEAD LIBRARIAN, GEORGE.]"
+msgstr "@bookbot [KART ALMAK İÇİN BAŞKÜTÜPHANECİ GEORGE'LA GÖRÜŞÜN.]"
+
+msgid "@bookbot [ALLOW ME TO CALL HER-"
+msgstr "@bookbot [İZİN VERİN DE ARAYAYIM-"
+
+msgid "@niko_surprised Don't!!"
+msgstr "@niko_surprised Aramayın!!"
+
+msgid "@bookbot [THE HEAD LIBRARIAN, GEORGE, IS IN THE ARCHIVAL ROOM UPSTAIRS.]"
+msgstr "@bookbot [BAŞKÜTÜPHANECİ GEORGE ÜST KATTAKİ ARŞİV ODASINDA.]"
+
+msgid "@niko Excuse me!"
+msgstr "@niko Affedersiniz!"
+
+msgid "@bookbot [OH. YOU ARE THE MESSIAH.]"
+msgstr "@bookbot [AH. MESİH SİZSİNİZ.]"
+
+msgid "@bookbot [WELCOME.]"
+msgstr "@bookbot [HOŞ GELDİNİZ.]"
+
+msgid "@niko_speak When I first entered the city, a big robot told me to look for a library on the surface!"
+msgstr "@niko_speak Şehre ilk girdiğimde büyük bir robot yüzeydeki kütüphaneyi bulmamı söyledi!"
+
+msgid "@niko This is the same library, right?"
+msgstr "@niko Aynı kütüphane burası, değil mi?"
+
+msgid "@bookbot [AFFIRMATIVE.]"
+msgstr "@bookbot [OLUMLU.]"
+
+msgid "@niko_speak Oh, goody!"
+msgstr "@niko_speak Ah, harika!"
+
+msgid "@niko Well... we're here... what do we do now?"
+msgstr "@niko Ee... Geldik. Şimdi ne yapacağız?"
+
+msgid "@niko_eyeclosed The big robot only said there'd be clues here..."
+msgstr "@niko_eyeclosed Büyük robot bana sadece burada ipuçları olduğunu söyledi..."
+
+msgid "@bookbot [THAT IS A QUESTION FOR THE HEAD LIBRARIAN, GEORGE.]"
+msgstr "@bookbot [BU SORUYU BAŞKÜTÜPHANECİ GEORGE'A SORMALISINIZ.]"
+
+msgid "@niko_speak Is she... not here?"
+msgstr "@niko_speak Yoksa... burada değil mi?"
+
+msgid "@bookbot [SHE IS HERE. SHE IS IN THE ARCHIVAL ROOM UPSTAIRS.]"
+msgstr "@bookbot [BURADA. ÜST KATTAKİ ARŞİV ODASINDA.]"
+
+msgid "@bookbot [WHEN SHE IS CONCENTRATING ON HER WORK, SHE WILL IGNORE ANY AND ALL PHONECALLS.]"
+msgstr "@bookbot [İŞİNE ODAKLANDIĞINDA GELEN HİÇBİR TELEFONA BAKMAZ.]"
+
+msgid "@bookbot [...FOR SEVERAL DAYS.]"
+msgstr "@bookbot [...BİRKAÇ GÜN BOYUNCA.]"
+
+msgid "@niko_what Yikes!"
+msgstr "@niko_what Vay!"
+
+msgid "@niko Can you go get her in person, then?"
+msgstr "@niko Peki yanına gidip onu çağırabilir misiniz?"
+
+msgid "@bookbot [LEAVING THIS POST IS NOT IN MY PROGRAMMING.]"
+msgstr "@bookbot [PROGRAMIM BU GÖREV YERİNDEN AYRILMAMA İZİN VERMİYOR.]"
+
+msgid "@niko Then... can I go myself?"
+msgstr "@niko Öyleyse... kendim gidebilir miyim?"
+
+msgid "@bookbot [OF COURSE.]"
+msgstr "@bookbot [ELBETTE.]"
+
+msgid "@bookbot [THE ARCHIVAL ROOM IS ACCESSIBLE THROUGH THE STAIRWELL BEHIND ME.]"
+msgstr "@bookbot [ARŞİV ODASINA ARKAMDAKİ MERDİVENLERDEN ÇIKABİLİRSİNİZ.]"
+
+msgid "@niko_speak Gotcha, thanks!"
+msgstr "@niko_speak Anladım, teşekkürler!"
+
+msgid "@niko A computer. It's currently off."
+msgstr "@niko Bir bilgisayar. Şu an kapalı."
+
+msgid "I guess that's why the library is always so packed."
+msgstr "Galiba bu yüzden kütüphane her zaman bu kadar dolu."
+
+msgid "...and this is a slow day, mind you!"
+msgstr "...Bugün tenha bile sayılır, haberin olsun!"
+
+msgid "The Author's books cover a wide range of topics."
+msgstr "Yazar'ın kitapları pek çok farklı konuyu ele alır."
+
+msgid "It seems there are no subjects he does not write about."
+msgstr "Yazmadığı konu yok gibi."
+
+msgid "Quite the renaissance man, don't you think?"
+msgstr "Her işten anlıyor, öyle değil mi?"
+
+msgid "@niko I guess so!"
+msgstr "@niko Galiba öyle!"
+
+msgid "But he's been focusing on documenting the world, as of late."
+msgstr "Fakat son zamanlarda dünyayı belgelemeye odaklandı."
+
+msgid "@niko_speak Oh?"
+msgstr "@niko_speak Öyle mi?"
+
+msgid "They say this city is the last bastion of civilization."
+msgstr "Dediklerine göre bu şehir uygarlığın son kalesi."
+
+msgid "Soon, these books may be the only thing we have to remember the rest of the world by."
+msgstr "Yakında dünyanın geri kalanını hatırlatan bir tek bu kitaplar kalabilir."
+
+msgid "@niko ...ah."
+msgstr "@niko ...Aa."
+
+msgid "@niko I haven't seen any superheroes in this world."
+msgstr "@niko Bu dünyada hiç süper kahraman görmedim."
+
+msgid "@niko_speak Saw a lot of robots, though!"
+msgstr "@niko_speak Yine de bir sürü robot gördüm!"
+
+msgid "Well, I guess robots are more plausible than superpowers..."
+msgstr "Evet, robotlar süper güçlerden akla daha yatkın geliyor..."
+
+msgid "@niko True!"
+msgstr "@niko Aynen!"
+
+msgid "The Author publishes books at a highly accelerated, almost inhuman pace."
+msgstr "Yazar neredeyse insanüstü bir hızda kitap yayımlıyor."
+
+msgid "In fact, he has put out more books in one year than most authors do in a lifetime."
+msgstr "Bir yılda, çoğu yazarın ömründe çıkardığından fazla kitap çıkardı."
+
+msgid "According to the head librarian, there is still a large amount of material he has written, but not yet published."
+msgstr "Başkütüphaneciye göre daha yayımlamadığı pek çok yazısı var."
+
+msgid "One cannot help but to wonder where he can get so much done in so little time."
+msgstr "Bu kadar kısa sürede bütün bunları nasıl yetiştiriyor, insan merak ediyor."
+
+msgid "I did the calculations, and the numbers simply do not add up."
+msgstr "Hesabını yaptım. Rakamlar birbirini tutmuyor."
+
+msgid "@niko Maybe he... \\.\\.\\@niko_speak can stop time?"
+msgstr "@niko Belki de... \\.\\.\\@niko_speak zamanı durdurabiliyordur?"
+
+msgid "No such mechanism exists in this world."
+msgstr "Bu dünyada bunu sağlayacak bir düzenek yok."
+
+msgid "...Is that actually possible in your home dimension?"
+msgstr "...Senin geldiğin boyutta bu gerçekten mümkün mü?"
+
+msgid "@niko_eyeclosed Nah, I just saw it in a movie once..."
+msgstr "@niko_eyeclosed Yok, bir filmde görmüştüm sadece..."
+
+msgid "@niko About... superheroes and stuff."
+msgstr "@niko Süper kahramanlarla falan ilgiliydi..."
+
+msgid "There's a couple of his books in this room that aren't occupied yet."
+msgstr "Bu odada daha kimsenin almadığı birkaç kitabı var."
+
+msgid "Hurry before someone takes them!"
+msgstr "Başkasından önce yetiş!"
+
+msgid "So, what do you think about the Author?"
+msgstr "Yazar hakkında ne düşünüyorsun?"
+
+msgid "@niko I... don't know?"
+msgstr "@niko Hmm... bilmem?"
+
+msgid "Have you read his stuff yet?"
+msgstr "Yazdıklarını hiç okudun mu?"
+
+msgid "If not, you should!"
+msgstr "Okumadıysan mutlaka oku!"
+
+msgid "@niko Books are neatly placed on the shelf."
+msgstr "@niko Kitaplar rafa özenle dizilmiş."
+
+msgid "@niko Books are placed neatly on the shelf."
+msgstr "@niko Kitaplar özenle dizilmiş rafa."
+
+msgid "@niko Placed books are neatly on the shelf."
+msgstr "@niko Dizilmiş kitaplar özenle duruyor rafta."
+
+msgid "@niko On the shelf are neatly placed books."
+msgstr "@niko Rafta özenle dizilmiş kitaplar var."
+
+msgid "@niko Neatly placed books are on the shelf."
+msgstr "@niko Özenle dizilmiş kitaplar var rafta."
+
+msgid "@niko On the shelf neatly are placed books."
+msgstr "@niko Rafta özenle durur dizilmiş kitaplar."
+
+msgid "@niko Placed books are on the shelf neatly."
+msgstr "@niko Dizilmiş kitaplar rafta, özenle."
+
+msgid "@niko Books are on the shelf, neatly placed."
+msgstr "@niko Kitaplar rafta, özenle dizilmiş."
+
+msgid "@niko A pile of books on the ground."
+msgstr "@niko Yerde bir kitap yığını var."
+
+msgid "@niko A book!"
+msgstr "@niko Bir kitap!"
+
+msgid "[RESHELVING IN PROGRESS...]"
+msgstr "[KİTAPLAR RAFLARA YERLEŞTİRİLİYOR...]"
+
+msgid "@niko A tall pile of books."
+msgstr "@niko Yüksek bir kitap yığını."
+
+msgid "[HELLO, PERSON.]"
+msgstr "[MERHABA, İNSAN.]"
+
+msgid "@niko Hi."
+msgstr "@niko Selam."
+
+msgid "[RESHELVING IN PROGRESS.]"
+msgstr "[KİTAPLAR RAFLARA YERLEŞTİRİLİYOR.]"
+
+msgid "[PLEASE WATCH OUT FOR POTENTIAL FALLING BOOKS.]"
+msgstr "[KİTAP DÜŞEBİLİR. LÜTFEN DİKKAT EDİN.]"
+
+msgid "@niko_speak I will!"
+msgstr "@niko_speak Peki!"
+
+msgid "@niko Coffee cups."
+msgstr "@niko Kahve fincanları."
+
+msgid "@niko_speak Coffee is for grown-ups!"
+msgstr "@niko_speak Kahveyi büyükler içer!"
+
+msgid "@niko_eyeclosed Yup... still scared of ladders."
+msgstr "@niko_eyeclosed Evet... hâlâ merdivenlerden korkuyorum."
+
+msgid "@niko A coffee machine."
+msgstr "@niko Bir kahve makinesi."
+
+msgid "@niko It's almost empty..."
+msgstr "@niko Neredeyse boş..."
+
+msgid "@niko A photo of some plants."
+msgstr "@niko Birkaç bitkinin fotoğrafı."
+
+msgid "@niko Some sort of plaque."
+msgstr "@niko Plakete benziyor."
+
+msgid "@niko_huh He just glared at me."
+msgstr "@niko_huh Bana ters ters baktı."
+
+msgid "@niko_eyeclosed I don't think we should bother him, \\p..."
+msgstr "@niko_eyeclosed Bence onu rahatsız etmemeliyiz, \\p..."
+
+msgid "..."
+msgstr "..."
+
+msgid ".....WHAT??!?"
+msgstr ".....NE??!?"
+
+msgid "@niko_huh Wh-\\.\\.\\@niko I didn't say anything."
+msgstr "@niko_huh N-ne-\\.\\.\\@niko Ben bir şey söylemedim ki."
+
+msgid "Well stop staring at me then!"
+msgstr "Bana bakmayı kes öyleyse!"
+
+msgid "@niko_speak I was just looking at your book..."
+msgstr "@niko_speak Ben sadece kitabına bakıyordum..."
+
+msgid "Yes. You are in a library. There's books. In the library."
+msgstr "Evet. Sen kütüphanedesin. Burada kitaplar var. Kütüphanede olur ya hani."
+
+msgid "...Go bug the chatty one upstairs."
+msgstr "...Git, üst kattaki gevezeyi rahatsız et."
+
+msgid "@niko A photo of some people."
+msgstr "@niko Birkaç kişinin fotoğrafı."
+
+msgid "@niko Looks like a list of book titles written here..."
+msgstr "@niko Buraya kitap adlarının listesini yazmışlar galiba..."
+
+msgid "@bookbot [IF YOU HAVE AN INQUIRY. PLEASE APPROACH FROM THE FRONT.]"
+msgstr "@bookbot [SORUNUZ VARSA LÜTFEN ÖNDEN YAKLAŞIN.]"
+
+msgid "@niko I'm good, thanks!"
+msgstr "@niko Yok, sağ olun!"
+
+msgid "@niko_speak A big book with a black clover on the cover."
+msgstr "@niko_speak Kapağında kara yonca olan büyük bir kitap."
+
+msgid "@niko The title says \"A Comprehensive Guide to Phosphors\"."
+msgstr "@niko Başlıkta \"Kapsamlı Fosfor Kılavuzu\" yazıyor."
+
+msgid "@niko A marker drawing of a clover."
+msgstr "@niko Keçeli kalemle yonca çizmişler."
+
+msgid "@niko A marker eraser."
+msgstr "@niko Tahta silgisi."
+
+msgid "@niko The title says \"Emergence of New Ecological Niches In A Post-Sun World\"."
+msgstr "@niko Başlıkta \"Güneş Sonrası Dünyada Yeni Ekolojik Nişlerin Ortaya Çıkışı\" yazıyor."
+
+msgid "@niko A green marker."
+msgstr "@niko Yeşil bir keçeli kalem."
+
+msgid "kip card"
+msgstr "Kip'in kartı"
+
+msgid "I just like looking at pictures."
+msgstr "Ben sadece resimlere bakmayı seviyorum."
+
+msgid "@niko Same."
+msgstr "@niko Ben de."
+
+msgid "@niko_speak You're going through these pages pretty fast!"
+msgstr "@niko_speak Sayfaları ne hızlı çeviriyorsun!"
+
+msgid "Actually, it's mostly pictures!"
+msgstr "Zaten çoğu resim!"
+
+msgid "Yeah! The author doesn't only write books, he also illustrates them!"
+msgstr "Evet! Yazar kitapları yazıyor, resimlerini de kendi çiziyor!"
+
+msgid "Sometimes he makes books out of only pictures."
+msgstr "Bazen kitabı baştan sona resimlerle anlatıyor."
+
+msgid "@niko Neat!"
+msgstr "@niko Güzel!"
+
+msgid "@niko A blue marker."
+msgstr "@niko Mavi bir keçeli kalem."
+
+msgid "niko card"
+msgstr "Niko'nun kartı"
+
+msgid "@niko A red marker."
+msgstr "@niko Kırmızı bir keçeli kalem."
+
+msgid "glittery"
+msgstr "ışıltılı"
+
+msgid "Oh, and picture books, those too."
+msgstr "Ha, resimli kitapları da var."
+
+msgid "@niko_speak I like pictures!"
+msgstr "@niko_speak Resimleri severim!"
+
+msgid "The Author's latest books are really something, yeah?"
+msgstr "Yazar'ın son kitapları bir başka, değil mi?"
+
+msgid "The head librarian just released a bunch last week!"
+msgstr "Başkütüphaneci geçen hafta bir sürü yeni kitap yayımladı!"
+
+msgid "They're big compendiums, you'll see them if you look around."
+msgstr "Koca koca derlemeler. Etrafına bakınca görürsün."
+
+msgid "Kinda different from his earlier works, though."
+msgstr "Yine de eskiden yazdıklarından biraz farklı."
+
+msgid "I'm used to reading his travel logs and novels, mostly."
+msgstr "Daha çok yolculuk notlarını ve romanlarını okumaya alışığım."
+
+msgid "I'm on my 3rd cup."
+msgstr "3. fincandayım."
+
+msgid "I can't feel my limbs..."
+msgstr "Ellerimi ayaklarımı hissetmiyorum..."
+
+msgid "@niko um..."
+msgstr "@niko Şey..."
+
+msgid "BUT I HAVE TO STAY AWAKE."
+msgstr "AMA UYANIK KALMAK ZORUNDAYIM."
+
+msgid "I NEED TO FIND OUT HOW THIS BOOK ENDS..."
+msgstr "BU KİTAP NASIL BİTİYOR, ÖĞRENMEM LAZIM..."
+
+msgid "@niko2 Ummm...."
+msgstr "@niko2 Şeeey...."
+
+msgid "CURSE THE AUTHOR AND HIS BEAUTIFUL CLIFFHANGERS..."
+msgstr "YAZAR'A DA TAM EN HEYECANLI YERDE BİTİRDİĞİ O MUHTEŞEM BÖLÜM SONLARINA DA LANET OLSUN..."
+
+msgid "@niko This dry erase board is made of metal."
+msgstr "@niko Bu yazı tahtası metalden yapılmış."
+
+msgid "cardquest + desk"
+msgstr "kart görevi + masa"
+

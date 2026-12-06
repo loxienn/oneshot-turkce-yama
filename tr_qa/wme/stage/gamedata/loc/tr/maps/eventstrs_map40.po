@@ -1,0 +1,84 @@
+msgid "@alula_gasp You saved me!"
+msgstr "@alula_gasp Beni kurtardın!"
+
+msgid "@alula Thank you!"
+msgstr "@alula Sağ ol!"
+
+msgid "@alula I was trapped in there for so long..."
+msgstr "@alula Orada çok uzun süre mahsur kaldım..."
+
+msgid "@niko So are you Alula?"
+msgstr "@niko Aa!\\> Sen Alula mısın?"
+
+msgid "@alula_gasp ..."
+msgstr "@alula_gasp ..."
+
+msgid "@alula_gasp You... knew my name?"
+msgstr "@alula_gasp Sen... adımı biliyor muydun?"
+
+msgid "@alula_speak Wow! The messiah really does know everything!"
+msgstr "@alula_speak Vay be! Mesih gerçekten her şeyi biliyor!"
+
+msgid "@niko_eyeclosed Actually...\\.\\. \\@niko_speak I just met your brother earlier."
+msgstr "@niko_eyeclosed Aslında...\\.\\. \\@niko_speak Abinle az önce tanıştım."
+
+msgid "@alula_oh Oh, right!"
+msgstr "@alula_oh Ah, doğru!"
+
+msgid "@alula_pout Gosh... Calamus must be so worried..."
+msgstr "@alula_pout Eyvah... Calamus çok merak etmiştir..."
+
+msgid "@alula Can you bring me to him?"
+msgstr "@alula Beni ona götürebilir misin?"
+
+msgid "@niko Wait a minute...\\>\\n\\@niko_speak How did you know that I was the,\\. um,\\. messiah?\\>\\n\\@niko_eyeclosed I don't have the sun with me..."
+msgstr "@niko Bir dakika...\\>\\n\\@niko_speak Şey,\\. benim Mesih olduğumu\\. nereden bildin?\\>\\n\\@niko_eyeclosed Güneş yanımda yok ki..."
+
+msgid "@alula Your eyes!"
+msgstr "@alula Gözlerin!"
+
+msgid "@niko Huh?"
+msgstr "@niko Ha?"
+
+msgid "@alula_speak They reminded me of the sun!"
+msgstr "@alula_speak Bana Güneş'i hatırlattılar!"
+
+msgid "@niko_speak Oh!"
+msgstr "@niko_speak Ah!"
+
+msgid "@alula That's why you're our messiah, right?"
+msgstr "@alula O yüzden bizim Mesih'imizsin, değil mi?"
+
+msgid "@niko Well...\\. I... \\>\\n\\@niko_speak A lot of people back in my home world have eyes like mine..."
+msgstr "@niko Şey...\\. Benim...\\>\\n\\@niko_speak Bizim dünyada pek çok kişinin gözleri benimkine benzer..."
+
+msgid "@alula_pout Home... world?"
+msgstr "@alula_pout Senin... dünyan mı?"
+
+msgid "@niko_speak Yeah! \\>\\@niko I'm actually from another world, you see!\\>\\nIt's a place where the sun is in the sky and not in a Tower."
+msgstr "@niko_speak Evet!\\> \\@niko Başka bir dünyadan geldim ben!\\>\\nBizde güneş Kule'de durmaz, gökyüzündedir."
+
+msgid "@alula Do you like this world too?"
+msgstr "@alula Bu dünyayı da seviyor musun?"
+
+msgid "@niko I...\\> \\@niko_speak Yeah."
+msgstr "@niko Ben...\\> \\@niko_speak Evet."
+
+msgid "@alula_speak Yay!\\>\\n\\@alula_pout Calamus keeps saying how this world is getting more dangerous by the minute."
+msgstr "@alula_speak Yaşasın!\\>\\n\\@alula_pout Calamus, dünya her dakika daha da tehlikeli oluyor deyip duruyor."
+
+msgid "@alula_speak But that's ok! You're here now!\\>\\n\\@alula You can make everything better!"
+msgstr "@alula_speak Ama önemli değil! Artık sen buradasın!\\>\\n\\@alula Her şeyi düzeltebilirsin!"
+
+msgid "@niko Yeah..."
+msgstr "@niko Evet..."
+
+msgid "@niko_speak W-What in the world is this thing in the doorway?"
+msgstr "@niko_speak K-kapıdaki o şey de ne öyle?"
+
+msgid "@niko It reminds me of what I saw a while ago, at the cliffs...\\nFor some reason, I'm afraid to touch it."
+msgstr "@niko Biraz önce uçurumlarda gördüğüm şeye benziyor...\\nNedense dokunmaya korkuyorum."
+
+msgid "@alula_oh Hey! Where are you going?"
+msgstr "@alula_oh Hey! Nereye gidiyorsun?"
+

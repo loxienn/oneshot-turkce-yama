@@ -1,0 +1,288 @@
+msgid "@shepherd My rams clock at 1333 megaherds."
+msgstr "@shepherd Koçlarımın hızı 1333 megasürü."
+
+msgid "@niko ...what?"
+msgstr "@niko ...Ne?"
+
+msgid "@shepherd You're heading to the city, aren't you?"
+msgstr "@shepherd Şehre gidiyorsun, değil mi?"
+
+msgid "@shepherd Been there, done that."
+msgstr "@shepherd Ben de gittim bir ara."
+
+msgid "@shepherd Too cramped, you know?"
+msgstr "@shepherd Fazla sıkışık, değil mi?"
+
+msgid "@shepherd But it's not like this place is getting any bigger with the rising waters and all."
+msgstr "@shepherd Gerçi sular yükselirken burası da genişleyecek değil ya."
+
+msgid "@shepherd Hm...maybe the city isn't so bad after all..."
+msgstr "@shepherd Hm...belki de şehir o kadar da kötü değildir..."
+
+msgid "@shepherd The rams are all standing in unfortunate spots.\\nYou need to move them onto the darker moss."
+msgstr "@shepherd Koçların hepsi yanlış yerlerde duruyor.\\nOnları daha koyu renkli yosunların üstüne götür."
+
+msgid "@shepherd If you get stuck, ring a bell and they'll all return to their original positions."
+msgstr "@shepherd Bir yerde takılırsan zili çal. Hepsi ilk durdukları yere döner."
+
+msgid "@shepherd Good luck."
+msgstr "@shepherd İyi şanslar."
+
+msgid "@niko Hello."
+msgstr "@niko Merhaba."
+
+msgid "@shepherd Hm...\\nI need someone to help me herd my rams..."
+msgstr "@shepherd Hm...\\nKoçlarımı gütmeme yardım edecek birine ihtiyacım var..."
+
+msgid "@niko_speak Oh! \\.\\@niko I can do that!"
+msgstr "@niko_speak Ah! \\.\\@niko Bunu yapabilirim!"
+
+msgid "@niko I've seen some grownups do it back home... \\@niko_speak You kinda just push them around!"
+msgstr "@niko Köyde büyükler böyle yapardı, gördüm... \\@niko_speak Hafifçe itiyorsun, gidiyorlar!"
+
+msgid "@shepherd Hmm...\\.\\. But you are carrying the sun."
+msgstr "@shepherd Hmm...\\.\\. Ama sen Güneş'i taşıyorsun."
+
+msgid "@niko_eyeclosed Ah..."
+msgstr "@niko_eyeclosed Ah..."
+
+msgid "@niko_speak Wait, can't you just... watch the sun for me?"
+msgstr "@niko_speak Bir dakika, sen Güneş'e göz kulak olamaz mısın?"
+
+msgid "@shepherd I cannot.\\nI am but a simple shepherd."
+msgstr "@shepherd Yapamam.\\nBen kendi hâlinde bir çobanım."
+
+msgid "@niko_eyeclosed Um... okay..."
+msgstr "@niko_eyeclosed Şey... peki..."
+
+msgid "@shepherd Come back when your hands are free. You will be rewarded if you can herd my rams."
+msgstr "@shepherd Elin boşalınca gel. Koçlarımı güdersen ödülün var."
+
+msgid "@shepherd Oh. I see your hands are now free."
+msgstr "@shepherd Ah. Görüyorum ki ellerin şimdi boş."
+
+msgid "@shepherd Would you like to help me herd my rams?\\nThere's a great reward in store for you, I promise."
+msgstr "@shepherd Koçlarımı gütmeme yardım etmek ister misin?\\nSenin için büyük bir ödülüm var, söz veriyorum."
+
+msgid "@niko Uh..."
+msgstr "@niko Eh..."
+
+msgid "[\"Yes\", \"No\"]"
+msgstr "[\"Evet\", \"Hayır\"]"
+
+msgid "@shepherd Excellent!\\nTo the south is a peninsula inhabited by my rams."
+msgstr "@shepherd Çok iyi!\\nGüneyde koçlarımın durduğu bir yarımada var."
+
+msgid "@shepherd They are all standing in unfortunate spots.\\nYou need to move them onto the darker moss."
+msgstr "@shepherd Hepsi yanlış yerlerde.\\nOnları daha koyu renkli yosunlara götürmelisin."
+
+msgid "@niko Looks like we gotta herd some rams now, Alula."
+msgstr "@niko Anlaşılan şimdi biraz koç gütmemiz gerekiyor, Alula."
+
+msgid "@alula Can I help?"
+msgstr "@alula Yardım edebilir miyim?"
+
+msgid "@niko_speak Sure!"
+msgstr "@niko_speak Elbette!"
+
+msgid "@shepherd Very well.\\> Come back when you reconsider."
+msgstr "@shepherd Peki öyleyse.\\> Fikrini değiştirirsen yine gel."
+
+msgid "The crops have been growing poorly without the sun...\\nAnd there's no telling how long our surpluses will last."
+msgstr "Güneş olmayınca ekinler pek büyümüyor...\\nStoktaki erzak ne kadar dayanır, belli değil."
+
+msgid "Please, savior, you have to hurry!"
+msgstr "Lütfen, kurtarıcı, acele et!"
+
+msgid "@niko_speak I..."
+msgstr "@niko_speak Ben..."
+
+msgid "@niko I'll do my best."
+msgstr "@niko Elimden geleni yapacağım."
+
+msgid "The light from these lanterns will have to do for now."
+msgstr "Şimdilik bu fenerlerin ışığıyla idare edeceğiz."
+
+msgid "I'm starting to see some very small sprouts."
+msgstr "Çok küçük filizler görmeye başladım."
+
+msgid "It will probably take some time for these to bear fruit..."
+msgstr "Bunların meyve vermesi muhtemelen biraz zaman alacak..."
+
+msgid "Most of the green moss covering our village has already lost its glow..."
+msgstr "Köyü kaplayan yeşil yosunların çoğu çoktan ışığını yitirdi..."
+
+msgid "If it wasn't for the thin strip left on the boundaries of the land, people could easily fall into the ocean."
+msgstr "Sınırları belli eden incecik şerit olmasa insanlar kolayca okyanusa düşebilir."
+
+msgid "Without light, land and water becomes indistinguishable here."
+msgstr "Işık olmayınca burada karayı sudan ayırmak mümkün değil."
+
+msgid "Wooow!"
+msgstr "Vayy!"
+
+msgid "Is that the sun?"
+msgstr "Bu Güneş mi?"
+
+msgid "@niko_speak Yeah!"
+msgstr "@niko_speak Evet!"
+
+msgid "And you're holding it?"
+msgstr "Hem de elinde mi tutuyorsun?"
+
+msgid "Isn't it hot?"
+msgstr "Sıcak değil mi?"
+
+msgid "@niko Not really!"
+msgstr "@niko Pek değil!"
+
+msgid "@niko It's nice and warm!"
+msgstr "@niko Ilık, mis gibi!"
+
+msgid "Your eyes glow in the dark!"
+msgstr "Gözlerin karanlıkta parıldıyor!"
+
+msgid "Just like the sun!"
+msgstr "Tıpkı Güneş gibi!"
+
+msgid "@alula_speak That's what I said!"
+msgstr "@alula_speak Ben de öyle dedim!"
+
+msgid "The land is fragmenting at an alarming rate..."
+msgstr "Toprak korkutucu bir hızla parçalanıyor..."
+
+msgid "I don't like to think about the day when this town finally loses to the intruding sea."
+msgstr "Denizin bu kasabayı yutacağı günü düşünmek bile istemiyorum."
+
+msgid "We'll have to find another place to settle..."
+msgstr "Yerleşmek için başka bir yer bulmamız gerekecek..."
+
+msgid "@niko_speak Apparently this moss tastes like fish!"
+msgstr "@niko_speak Bu yosun balık tadındaymış!"
+
+msgid "@niko_eyeclosed That's... actually kinda weird."
+msgstr "@niko_eyeclosed Bu... aslında biraz garip."
+
+msgid "@niko I suppose I could just eat one, but..."
+msgstr "@niko Sanırım bir tane yiyebilirim, ama..."
+
+msgid "@niko_speak You know what they say about curiosity and the cat!"
+msgstr "@niko_speak Hani derler ya, fazla merak kedinin başına iş açar!"
+
+msgid "@niko_eyeclosed Not that I'm a cat..."
+msgstr "@niko_eyeclosed Kedi olduğumdan değil..."
+
+msgid "@niko This ram is chewing on a ball of moss."
+msgstr "@niko Bu koç bir yosun topunu çiğniyor."
+
+msgid "@alula_speak Moss is tasty!"
+msgstr "@alula_speak Yosun çok lezzetli!"
+
+msgid "@niko_speak Oh? \\.\\.\\@niko What do they taste like?"
+msgstr "@niko_speak Öyle mi? \\.\\.\\@niko Tadı neye benziyor?"
+
+msgid "@alula Fish!"
+msgstr "@alula Balığa!"
+
+msgid "@niko_speak Seriously?"
+msgstr "@niko_speak Cidden mi?"
+
+msgid "@alula_pout Oh, but you have to pick out the darker ones to eat."
+msgstr "@alula_pout Ah, ama yemek için daha koyu olanları seçmelisin."
+
+msgid "@alula_speak Wouldn't wanna eat the glowy stuff!"
+msgstr "@alula_speak Parlayanları yemeyelim tabii!"
+
+msgid "@alula That'd be silly."
+msgstr "@alula O çok saçma olurdu."
+
+msgid "@alula_pout And wasteful!"
+msgstr "@alula_pout Yazık olur hem!"
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko_speak Now I'm curious!"
+msgstr "@niko_speak Şimdi meraklandım!"
+
+msgid "@niko_speak What do you think they taste like, \\p?"
+msgstr "@niko_speak Sence tadı nasıldır, \\p?"
+
+msgid "@niko_eyeclosed The moss, not the ram..."
+msgstr "@niko_eyeclosed Yosunun tadı diyorum... koçunki değil..."
+
+msgid "@niko An empty jar."
+msgstr "@niko Boş bir kavanoz."
+
+msgid "@niko This jar is full of milk."
+msgstr "@niko Bu kavanoz sütle dolu."
+
+msgid "@niko_speak Milk makes you grow taller!"
+msgstr "@niko_speak Süt boyunu uzatır!"
+
+msgid "@niko That's what mama always says."
+msgstr "@niko Annem hep öyle der."
+
+msgid "@niko This jar is full of dry beans."
+msgstr "@niko Bu kavanoz kuru fasulye ile dolu."
+
+msgid "@niko Two jars."
+msgstr "@niko İki kavanoz."
+
+msgid "@niko I don't know what's in this jar, but it smells kinda like pickles!"
+msgstr "@niko İçinde ne var bilmiyorum ama turşu gibi kokuyor!"
+
+msgid "@alula_speak I like pickles!"
+msgstr "@alula_speak Turşuyu severim!"
+
+msgid "@niko_eyeclosed I don't!"
+msgstr "@niko_eyeclosed Ben sevmem!"
+
+msgid "@niko These jars are filled with water."
+msgstr "@niko Bu kavanozlar suyla dolu."
+
+msgid "@niko This jar smells like alcohol."
+msgstr "@niko Bu kavanoz alkol gibi kokuyor."
+
+msgid "@niko_speak ...gross!"
+msgstr "@niko_speak ...ıy!"
+
+msgid "@niko I wonder why grown-ups like to drink this stuff?"
+msgstr "@niko Acaba yetişkinler neden böyle şeyler içmeyi seviyor?"
+
+msgid "@niko Alcohol is for setting things on fire."
+msgstr "@niko Alkol, bir şeyleri yakmaya yarar."
+
+msgid "@alula What's a fire?"
+msgstr "@alula Ateş ne demek?"
+
+msgid "@niko_eyeclosed We have much to discuss."
+msgstr "@niko_eyeclosed Konuşacak çok şeyimiz var."
+
+msgid "@niko It smells nice!"
+msgstr "@niko Bu harika kokuyor!"
+
+msgid "@niko It's a firefly jar."
+msgstr "@niko Bu bir ateş böceği kavanozu."
+
+msgid "@alula_gasp Gaaaaaaaasp!"
+msgstr "@alula_gasp Hiiiiiii!"
+
+msgid "@niko_speak There's peas in there!"
+msgstr "@niko_speak İçinde bezelye var!"
+
+msgid "@niko Some jars filled with grains."
+msgstr "@niko Tahıl dolu kavanozlar."
+
+msgid "@niko There's water in this jar."
+msgstr "@niko Bu kavanozda su var."
+
+msgid "@niko A jar full of small rocks."
+msgstr "@niko Küçük taşlarla dolu bir kavanoz."
+
+msgid "@shepherd You've provided a great service for all of ramkind.\\nIn return...\\.\\nTake this fine ram wool."
+msgstr "@shepherd Bütün koç soyuna büyük bir iyilik yaptın.\\nKarşılığında...\\.\\nŞu güzel koç yününü al."
+
+msgid "@niko Oh, uh... thanks."
+msgstr "@niko Aa, şey... Sağ ol."
+

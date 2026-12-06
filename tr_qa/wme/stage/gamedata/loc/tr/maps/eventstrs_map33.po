@@ -1,0 +1,39 @@
+msgid "@niko The fireflies light up this room."
+msgstr "@niko Ateş böcekleri bu odayı aydınlatıyor."
+
+msgid "Squares are bad news, man. \\>\\nStay away from 'em, kids!"
+msgstr "Kareler başa bela, dostum.\\>\\nUzak durun çocuklar!"
+
+msgid "@alula We will!"
+msgstr "@alula Uzak dururuz!"
+
+msgid "Stay away from the squares, okay?"
+msgstr "Karelerden uzak durun, tamam mı?"
+
+msgid "@niko Mhm!"
+msgstr "@niko Hı hı!"
+
+msgid "Last week, I saw more of those squares while out fishing."
+msgstr "Geçen hafta balık tutarken yine o karelerden gördüm."
+
+msgid "I knew better than to get too close, though."
+msgstr "Ama fazla yaklaşmamam gerektiğini biliyordum."
+
+msgid "@alula_oh Oh! \\>\\@alula_pout It was that stuff in the door..."
+msgstr "@alula_oh Aa!\\> \\@alula_pout Demek kapıdaki oydu..."
+
+msgid "Oh, so you saw it too, huh..."
+msgstr "Aa, sen de gördün demek..."
+
+msgid "@alula_oh Yeah! \\>\\@alula_pout My brother told me not to touch those!"
+msgstr "@alula_oh Evet!\\> \\@alula_pout Abim onlara dokunmamamı söyledi!"
+
+msgid "Yeup. He gets it."
+msgstr "Aynen. Abin haklı."
+
+msgid "@niko Squares?"
+msgstr "@niko Kareler?"
+
+msgid "Squares, man.\\nThey're bad news."
+msgstr "O kareler var ya, dostum.\\nBaşımıza bela."
+

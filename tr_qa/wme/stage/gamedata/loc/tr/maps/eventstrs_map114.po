@@ -1,0 +1,27 @@
+msgid "@niko I want to press all of the buttons...\\>\\n\\@niko_eyeclosed But I must resist!"
+msgstr "@niko Bütün düğmelere basasım var...\\>\\n\\@niko_eyeclosed Ama kendimi tutmalıyım!"
+
+msgid "@niko There sure are a lot of computers here...\\>\\nAnd they look important, too."
+msgstr "@niko Burada ne çok bilgisayar var...\\>\\nÖnemli şeylere benziyorlar."
+
+msgid "Monitoring... monitoring...."
+msgstr "İzliyorum... İzliyorum...."
+
+msgid "I'm picking up some more disruptions in sector 8 of the city."
+msgstr "Şehrin 8. sektöründe birkaç bozulma daha saptadım."
+
+msgid "This is consistent with our earlier findings... not good at all..."
+msgstr "Bu, önceki bulgularımızla tutarlı... hiç iyi değil..."
+
+msgid "The Barrens engineer just reported another sighting of the particles in the cliff area."
+msgstr "Çorak Topraklar'daki mühendis, uçurum civarında parçacıkların yeniden görüldüğünü bildirdi."
+
+msgid "...well, nothing unusal at this point."
+msgstr "...Gerçi artık buna şaşırmıyoruz."
+
+msgid "Ugh, those squares particles just took out two of my robots in the Glen."
+msgstr "Of, kare parçacıklar az önce Vadi'de iki robotumu devre dışı bıraktı."
+
+msgid "We might have to put off the water analysis project for now."
+msgstr "Su analizi projesini şimdilik ertelememiz gerekebilir."
+

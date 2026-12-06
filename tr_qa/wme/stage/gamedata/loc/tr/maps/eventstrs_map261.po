@@ -1,0 +1,120 @@
+msgid "@niko Um..."
+msgstr "@niko Şey..."
+
+msgid "@niko2 It's a big penguin....\\.\\.plush?"
+msgstr "@niko2 Kocaman bir penguen....\\.\\. pelüşü mü bu?"
+
+msgid "@niko6 No wait, it's just a penguin."
+msgstr "@niko6 Yok, bir dakika. Bu sadece bir penguen."
+
+msgid "@niko_speak Hello\\..\\..\\.. penguin?"
+msgstr "@niko_speak Merhaba\\..\\..\\.. penguen?"
+
+msgid "@niko_what ..."
+msgstr "@niko_what ..."
+
+msgid "@niko6 ...wait \\p didn't we see a plush like that in the apartments?"
+msgstr "@niko6 ...dur, \\p. Apartmanlarda böyle bir pelüş görmedik mi?"
+
+msgid "@niko3 H-hello?"
+msgstr "@niko3 M-merhaba?"
+
+msgid "@niko4 ..."
+msgstr "@niko4 ..."
+
+msgid "@niko_what Say... what is this place?"
+msgstr "@niko_what Ee... burası neresi?"
+
+msgid "@niko_eyeclosed I sure wasn't expecting all this to be behind that big door!"
+msgstr "@niko_eyeclosed O koca kapının arkasından bunların çıkacağını hiç düşünmezdim!"
+
+msgid "@niko_what This place doesn't even look like the rest of the world, come to think of it."
+msgstr "@niko_what Düşündüm de burası dünyanın başka hiçbir yerine benzemiyor."
+
+msgid "@niko_eyeclosed No answer, huh..."
+msgstr "@niko_eyeclosed Cevap yok, ha..."
+
+msgid "@niko2 \\p... Do YOU know where this is?"
+msgstr "@niko2 \\p... SEN burayı biliyor musun?"
+
+msgid "[\"Somewhere important\", \"I have no idea\", \"HELLO\"]"
+msgstr "[\"Önemli bir yer\", \"Hiçbir fikrim yok\", \"MERHABA\"]"
+
+msgid "@niko_speak Really?\\>\\n\\@niko ...where?"
+msgstr "@niko_speak Gerçekten mi?\\>\\n\\@niko ...neresi?"
+
+msgid "@niko_eyeclosed Worth a shot!"
+msgstr "@niko_eyeclosed Denemeye değerdi!"
+
+msgid "@niko_wtf ..."
+msgstr "@niko_wtf ..."
+
+msgid "@niko_eyeclosed Anyway."
+msgstr "@niko_eyeclosed Neyse."
+
+msgid "@niko_what2 ...the penguin won't stop staring at me!"
+msgstr "@niko_what2 ...penguen gözünü benden ayırmıyor!"
+
+msgid "@niko5 What... should I do now, \\p?"
+msgstr "@niko5 Peki... şimdi ne yapmalıyım, \\p?"
+
+msgid "[\"Story of penguin\", \"Play penguin's game\", \"HELLO\"]"
+msgstr "[\"Penguenin hikâyesini dinle\", \"Penguenin oyununu oyna\", \"MERHABA\"]"
+
+msgid "@niko_speak I like stories!"
+msgstr "@niko_speak Hikâyeleri severim!"
+
+msgid "[\"Once upon a time.\"]"
+msgstr "[\"Bir zamanlar.\"]"
+
+msgid "[\"There was a game.\"]"
+msgstr "[\"Bir oyun vardı.\"]"
+
+msgid "[\"Where you talk\"]"
+msgstr "[\"Penguenle\"]"
+
+msgid "[\"...To penguin.\"]"
+msgstr "[\"...konuştuğun bir oyun.\"]"
+
+msgid "@niko A game?\\> What happened when you talk to it?"
+msgstr "@niko Bir oyun mu?\\> Onunla konuştuğunda ne oluyordu ki?"
+
+msgid "[\"HELLO\"]"
+msgstr "[\"MERHABA\"]"
+
+msgid "@niko3 ...Hello."
+msgstr "@niko3 ...Merhaba."
+
+msgid "@niko2 Alright..."
+msgstr "@niko2 Peki..."
+
+msgid "[\"Fly penguin\", \"Melt penguin\", \"Become penguin\", \"HELLO\"]"
+msgstr "[\"Pengueni uçur\", \"Pengueni erit\", \"Penguen ol\", \"MERHABA\"]"
+
+msgid "@niko Fly penguin?"
+msgstr "@niko Pengueni uçurmak mı?"
+
+msgid "@niko_pancakes IT FLIES!"
+msgstr "@niko_pancakes UÇUYOR!"
+
+msgid "@niko_what2 ...wait."
+msgstr "@niko_what2 ...bir dakika."
+
+msgid "@niko_what I don't think... \\.\\.I don't think penguins are supposed to do that."
+msgstr "@niko_what Sanmıyorum... \\.\\.Penguenler böyle bir şey yapmaz ki."
+
+msgid "@niko3 ...\\.\\.Wait what?"
+msgstr "@niko3 ...\\.\\.Bir dakika, ne?"
+
+msgid "@niko_wtf2 ..."
+msgstr "@niko_wtf2 ..."
+
+msgid "...\\> ...\\> UM."
+msgstr "...\\> ...\\> ŞEY."
+
+msgid "@niko_eyeclosed ...we should go, \\p."
+msgstr "@niko_eyeclosed ...gitmeliyiz, \\p."
+
+msgid "@niko_speak Goodbye, penguin!"
+msgstr "@niko_speak Görüşürüz, penguen!"
+

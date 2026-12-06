@@ -1,0 +1,69 @@
+msgid "[HAVE YOU FOUND THE SOURCE OF THE DISTRESS?]"
+msgstr "[YARDIM ÇAĞRISININ KAYNAĞINI BULDUN MU?]"
+
+msgid "[THESE VINES APPEARED MERE MINUTES AGO.]"
+msgstr "[BU SARMAŞIKLAR SADECE BİRKAÇ DAKİKA ÖNCE ORTAYA ÇIKTI.]"
+
+msgid "@niko Really?"
+msgstr "@niko Gerçekten mi?"
+
+msgid "@niko_eyeclosed I've been seeing a lot of them in doorways and stuff..."
+msgstr "@niko_eyeclosed Kapı aralarında falan bir sürü gördüm..."
+
+msgid "@niko I just assumed it was cuz this place was abandoned..."
+msgstr "@niko Ben burası terk edildiği için çıktıklarını sanmıştım..."
+
+msgid "[A SIGN OF DISTRESS.]"
+msgstr "[YARDIM ÇAĞRISI.]"
+
+msgid "@niko ...huh?"
+msgstr "@niko ...Ha?"
+
+msgid "[A LIVING BEING IS IN NEED OF HELP.]"
+msgstr "[BİR CANLININ YARDIMA İHTİYACI VAR.]"
+
+msgid "[BUT I CANNOT TRACE THE SOURCE.]"
+msgstr "[AMA KAYNAĞI BULAMIYORUM.]"
+
+msgid "@niko ...ah."
+msgstr "@niko ...Aa."
+
+msgid "[THE VINES RECEDED.]"
+msgstr "[SARMAŞIKLAR GERİ ÇEKİLDİ.]"
+
+msgid "[DO YOU KNOW WHAT HAPPENED?]"
+msgstr "[NE OLDUĞUNU BİLİYOR MUSUN?]"
+
+msgid "@niko I found this... plant person."
+msgstr "@niko Böyle... bitkiden biriyle karşılaştım."
+
+msgid "@niko_eyeclosed She was barely holding on..."
+msgstr "@niko_eyeclosed Zar zor dayanıyordu..."
+
+msgid "@niko I gave her the sun for now, but..."
+msgstr "@niko Ona şimdilik Güneş'i verdim ama..."
+
+msgid "@niko_eyeclosed She said it was too late for her..."
+msgstr "@niko_eyeclosed Onun için çok geç olduğunu söyledi..."
+
+msgid "[I UNDERSTAND.]"
+msgstr "[ANLIYORUM.]"
+
+msgid "[I NEED TO REPORT THIS TO THE CITY.]"
+msgstr "[BUNU ŞEHRE BİLDİRMEM GEREK.]"
+
+msgid "@niko A cluster of vines are blocking the way..."
+msgstr "@niko Yolu sarmaşıklar kapatmış..."
+
+msgid "[HELLO, PEOPLE.]"
+msgstr "[MERHABA, İNSANLAR.]"
+
+msgid "[TWO CHILDREN RESIDE NEAR HERE.]"
+msgstr "[YAKINLARDA İKİ ÇOCUK YAŞIYOR.]"
+
+msgid "@alula_speak I'm one of 'em!"
+msgstr "@alula_speak Biri benim!"
+
+msgid "[HELLO, PERSON.]"
+msgstr "[MERHABA, İNSAN.]"
+

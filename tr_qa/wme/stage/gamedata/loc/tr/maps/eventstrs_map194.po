@@ -1,0 +1,996 @@
+msgid "@niko I don't need to use this anymore."
+msgstr "@niko Artık bunu kullanmama gerek yok."
+
+msgid "$RESIDENTIAL TRACKING MACHINE"
+msgstr "$KONUT TAKİP MAKİNESİ"
+
+msgid "$For reference, an explanation of the symbols:"
+msgstr "$Simgelerin anlamı:"
+
+msgid "$Cross: Medical Units are assigned to this building."
+msgstr "$Artı işareti: Bu binaya sağlık birimleri atanmıştır."
+
+msgid "$Robot: A robot is assigned to this building."
+msgstr "$Robot: Bu binaya bir robot atanmıştır."
+
+msgid "$Electricity: A power cell is assigned to this building."
+msgstr "$Elektrik: Bu binaya bir güç hücresi tahsis edilmiştir."
+
+msgid "@proto1 [Okay, all of us are here.]"
+msgstr "@proto1 [Tamamdır, hepimiz buradayız.]"
+
+msgid "@proto1 [There is an emergency exit behind my computer terminal.]"
+msgstr "@proto1 [Bilgisayar terminalimin arkasında acil çıkış var.]"
+
+msgid "@proto2 [We did not want anyone to stumble upon this route, so the terminal has been weighed down.]"
+msgstr "@proto2 [Kimse bu geçidi tesadüfen bulmasın diye terminale ağırlık koyduk.]"
+
+msgid "@proto1 [It cannot be moved by normal means.]"
+msgstr "@proto1 [Normal yollarla yerinden oynatılamaz.]"
+
+msgid "@proto2 [...But with our combined effort, it might budge.]"
+msgstr "@proto2 [...Ama birlikte uğraşırsak yerinden oynayabilir.]"
+
+msgid "@proto2b [...Maybe.]"
+msgstr "@proto2b [...Belki.]"
+
+msgid "@proto2b [I am not strong.]"
+msgstr "@proto2b [Güçlü değilim.]"
+
+msgid "@niko2 I'm not that strong either..."
+msgstr "@niko2 Ben de o kadar güçlü değilim..."
+
+msgid "@proto1c [If that doesn't work, we might need to dig around it, and...]"
+msgstr "@proto1c [Olmazsa etrafını kazmamız gerekebilir, sonra da...]"
+
+msgid "@silver2 [You...\\.\\. could've just asked.]"
+msgstr "@silver2 [Bana... \\.\\.söyleseydiniz yeterdi.]"
+
+msgid "@silver_eyeclosed [Phew.]"
+msgstr "@silver_eyeclosed [Oh.]"
+
+msgid "@Silver [Come on.]"
+msgstr "@Silver [Hadi.]"
+
+msgid "@proto_jealous [...Showoff.]"
+msgstr "@proto_jealous [...Gösterişçi.]"
+
+msgid "@proto1 [...]"
+msgstr "@proto1 [...]"
+
+msgid "@proto1 [I...]\\>\\n[...recognize the light in your eyes...]"
+msgstr "@proto1 [Ben...]\\>\\n[...gözlerindeki ışığı tanıyorum...]"
+
+msgid "@proto1 [You are the person I am destined to meet.]"
+msgstr "@proto1 [Kaderimde seninle karşılaşmak varmış.]"
+
+msgid "@proto1b [....Niko?]"
+msgstr "@proto1b [....Niko?]"
+
+msgid "@niko3 Y...\\.\\.yes?"
+msgstr "@niko3 E...\\.\\.evet?"
+
+msgid "@proto1b [....What is your name?]"
+msgstr "@proto1b [....İsmin nedir?]"
+
+msgid "@niko2 I'm Niko..."
+msgstr "@niko2 Adım Niko..."
+
+msgid "@proto2 [Do you know who sent you?]"
+msgstr "@proto2 [Seni kimin gönderdiğini biliyor musun?]"
+
+msgid "@niko2 Oh....\\>\\n...um..."
+msgstr "@niko2 Ah....\\>\\n...şey..."
+
+msgid "@niko3 .....n...o?"
+msgstr "@niko3 .....Ha...yır?"
+
+msgid "@niko ...wait, do you mean who sent me to this world?"
+msgstr "@niko ...Dur, beni bu dünyaya kimin gönderdiğini mi soruyorsun?"
+
+msgid "@niko_speak There was a robot a while back who told me about how I'm the messiah and stuff..."
+msgstr "@niko_speak Bir ara bir robot bana Mesih olduğumu falan söylemişti..."
+
+msgid "@niko_speak So... I'm guessing \\p sent me!"
+msgstr "@niko_speak Yani... galiba beni \\p gönderdi!"
+
+msgid "@niko With them being god and all."
+msgstr "@niko Hani, tanrı ya..."
+
+msgid "@proto2 [...]"
+msgstr "@proto2 [...]"
+
+msgid "@niko_speak The robot looks a little bit like you, even!\\>\\n\\@niko Maybe you... know each other?"
+msgstr "@niko_speak O robot sana biraz benziyor hatta!\\>\\n\\@niko Yoksa siz... tanışıyor musunuz?"
+
+msgid "@proto1 [I cannot say.]"
+msgstr "@proto1 [Bir şey diyemem.]"
+
+msgid "@niko Oh?"
+msgstr "@niko Öyle mi?"
+
+msgid "@proto1 [A lot of my memories have been removed for safety reasons.]"
+msgstr "@proto1 [Güvenlik nedeniyle anılarımın çoğu silindi.]"
+
+msgid "@niko_wtf Your memories were removed?!"
+msgstr "@niko_wtf Anıların silindi mi?"
+
+msgid "@niko3 That's terrible!!"
+msgstr "@niko3 Bu korkunç!!"
+
+msgid "@niko Wait...\\>\\n\\@niko_eyeclosed I'm... guessing that's less of a big deal for a robot..."
+msgstr "@niko Bir dakika...\\>\\n\\@niko_eyeclosed Bir robot için... o kadar da kötü değildir belki..."
+
+msgid "@proto2b [I am going to assume you do not know who sent you.]"
+msgstr "@proto2b [Seni kimin gönderdiğini bilmediğini varsayacağım.]"
+
+msgid "@proto1b [How did you get here, then?]\\>\\n\\@proto2 [How did you reach this room?]"
+msgstr "@proto1b [O hâlde buraya nasıl geldin?] \\>\\n\\@proto2 [Bu odaya nasıl ulaştın?]"
+
+msgid "@niko_speak Oh!\\>\\nWe got here in a minecart!"
+msgstr "@niko_speak Aa!\\>\\nMadende vagona binip geldik!"
+
+msgid "@proto1 [But the minecart wasn't there when you entered the mines, was it?]"
+msgstr "@proto1 [Ama madenlere girdiğinde vagon orada değildi, öyle mi?]"
+
+msgid "@niko_eyeclosed Oh yeah..."
+msgstr "@niko_eyeclosed Ah evet..."
+
+msgid "@proto1b [So... how did you find it?]"
+msgstr "@proto1b [O zaman... onu nasıl buldun?]"
+
+msgid "@niko_eyeclosed I didn't really find it..."
+msgstr "@niko_eyeclosed Onu aslında bulmadım..."
+
+msgid "@niko_speak The robot lady thinks it was just the minecart coming to us, but..."
+msgstr "@niko_speak Robot hanım, vagon bize doğru gelmiştir diyor ama..."
+
+msgid "@niko I remember looking at the journal when it happened."
+msgstr "@niko Olay olduğunda günlüğe baktığımı hatırlıyorum."
+
+msgid "@niko_speak And when I looked up again, the cart was just...\\. there!"
+msgstr "@niko_speak Başımı kaldırdığımda vagon birden...\\. oradaydı!"
+
+msgid "@niko Poof. Just like that."
+msgstr "@niko Puf. İşte öyle."
+
+msgid "@proto1b [Interesting.\\> Please show me this journal.]"
+msgstr "@proto1b [İlginç.\\> Günlüğü göster, lütfen.]"
+
+msgid "@niko Okay..."
+msgstr "@niko Tamam..."
+
+msgid "@proto1 [...\\>Then it has already begun.]"
+msgstr "@proto1 [...\\>O zaman çoktan başlamış.]"
+
+msgid "@proto_disk [...]"
+msgstr "@proto_disk [...]"
+
+msgid "@niko_what Um..."
+msgstr "@niko_what Şey..."
+
+msgid "@proto1 [Here.]"
+msgstr "@proto1 [Al.]"
+
+msgid "@niko2 What... IS that?"
+msgstr "@niko2 O... da NE?"
+
+msgid "@proto1 [I am entrusting you with my main memory disk.]"
+msgstr "@proto1 [Sana ana bellek diskimi emanet ediyorum.]"
+
+msgid "@proto2 [You have passed the first test by showing me the book.]"
+msgstr "@proto2 [Bana kitabı göstererek ilk testi geçtin.]"
+
+msgid "@proto2 [Now, you will need to find a way to install the backup.]"
+msgstr "@proto2 [Şimdi yedeği yüklemenin bir yolunu bulman gerekiyor.]"
+
+msgid "@niko2 Install the..."
+msgstr "@niko2 Yüklemek derken..."
+
+msgid "@proto1 [Before you do that, though...]"
+msgstr "@proto1 [Bunu yapmadan önce...]"
+
+msgid "@proto1b [...Someone else is with you, right?]"
+msgstr "@proto1b [...Yanında başka biri var, değil mi?]"
+
+msgid "@proto1c [Someone aside from \\p.]\\>\\n[A resident of this world.]"
+msgstr "@proto1c [\\p dışında birisi.]\\>\\n[Bu dünyanın sakini.]"
+
+msgid "@niko_speak Yeah! \\.\\.\\@niko The robot lady with the red hair."
+msgstr "@niko_speak Evet! \\.\\.\\@niko Kızıl saçlı robot hanım."
+
+msgid "@niko She's in the computer room right now."
+msgstr "@niko Şu an bilgisayar odasında."
+
+msgid "@proto1b [Then... please do not tell her you found me.]"
+msgstr "@proto1b [O zaman... lütfen ona beni bulduğunu söyleme.]"
+
+msgid "@proto2b [At least, not yet.]"
+msgstr "@proto2b [En azından henüz değil.]"
+
+msgid "@proto2b [I can't be seen like this.]"
+msgstr "@proto2b [Beni bu hâlde görmesin.]"
+
+msgid "@niko2 Um... okay..."
+msgstr "@niko2 Şey... tamam..."
+
+msgid "@proto2 [Please help me restore my memory.]\\>\\n[Bring the disk back once you have the backup.]"
+msgstr "@proto2 [Lütfen belleğimi geri yüklememe yardım et.]\\>\\n[Yedeği alınca diski geri getir.]"
+
+msgid "@niko Does this work?"
+msgstr "@niko Bu iş görür mü?"
+
+msgid "@proto1b [Let's see...]"
+msgstr "@proto1b [Görelim...]"
+
+msgid "@proto_disk [Inserting Disk...]\\>\\n\\@proto_eyeclosed [Rebooting...]"
+msgstr "@proto_disk [Disk takılıyor...]\\>\\n\\@proto_eyeclosed [Yeniden başlatılıyor...]"
+
+msgid "@proto_gasp2 [...]\\>\\n[Ah.]"
+msgstr "@proto_gasp2 [...]\\>\\n[Aa.]"
+
+msgid "@niko2 Are you okay?"
+msgstr "@niko2 İyi misin?"
+
+msgid "@proto2 [...Sure.]"
+msgstr "@proto2 [...Elbette.]"
+
+msgid "@niko2 So... I guess it worked?"
+msgstr "@niko2 Yani... işe yaradı galiba?"
+
+msgid "@proto1c [Yes.]"
+msgstr "@proto1c [Evet.]"
+
+msgid "@proto2b [I believe a proper introduction is in order.]"
+msgstr "@proto2b [Sanırım artık kendimi tanıtabilirim.]"
+
+msgid "@proto1 [I am the Prototype, originally named Prophetbot.]"
+msgstr "@proto1 [Ben Prototip. İlk adım Kehanet Robotu'ydu.]"
+
+msgid "@proto2 [I was built to greet the savior of the old world.]"
+msgstr "@proto2 [Eski dünyanın kurtarıcısını karşılamak için tasarlandım.]"
+
+msgid "@niko ...wait.\\>\\n\\@niko_speak A prophet robot...\\.\\. like that one I met?"
+msgstr "@niko ...bir dakika.\\>\\n\\@niko_speak Kehanet Robotu...\\.\\. benim tanıştığım gibi mi?"
+
+msgid "@niko_eyeclosed ...Hey! I was right about you guys looking alike."
+msgstr "@niko_eyeclosed ...Aa! Birbirinize benziyorsunuz demiştim, haklıymışım."
+
+msgid "@proto1c [Well, the Prophetbot out there now is a gross simplification of my design.]"
+msgstr "@proto1c [Dışarıdaki Kehanet Robotu, benim tasarımımın çok basitleştirilmiş hâli.]"
+
+msgid "@proto2 [That is to say, he is much more primitive by comparison.] \\.\\.\\n[Embarassingly so.]"
+msgstr "@proto2 [Yani bana kıyasla çok daha ilkel.] \\.\\.\\n[Utanç verecek kadar.]"
+
+msgid "@niko_eyeclosed Hey, he seemed alright to me..."
+msgstr "@niko_eyeclosed Ama bence gayet iyiydi..."
+
+msgid "@proto2b [You don't understand.]"
+msgstr "@proto2b [Anlayamıyorsun.]"
+
+msgid "@proto2 [Not only is he not tamed... \\>\\@proto2b he was tailor-made for this much smaller, simpler world to begin with.]"
+msgstr "@proto2 [Evcilleşmediği gibi... \\>\\@proto2b baştan bu daha küçük, daha yalın dünya için özel olarak yapıldı.]"
+
+msgid "@proto2b [I was not.]"
+msgstr "@proto2b [Beni o dünya için yapmadılar.]"
+
+msgid "@proto1b [I was built before the real world ended.]"
+msgstr "@proto1b [Ben gerçek dünya sona ermeden inşa edilmiştim.]"
+
+msgid "@niko The...\\.\\. \\@niko2 ...real world?"
+msgstr "@niko Gerçek...\\.\\. \\@niko2 ...gerçek dünya mı?"
+
+msgid "@proto_gasp2 [...Oh, right.]"
+msgstr "@proto_gasp2 [...Ah, doğru.]"
+
+msgid "@proto2b [...You don't know.]"
+msgstr "@proto2b [...Bilmiyorsun.]"
+
+msgid "@proto1b [Niko...]\\.\\.\\n[Do you... \\.\\.remember the ending?]"
+msgstr "@proto1b [Niko...]\\.\\.\\n[Sonu... \\.\\.hatırlıyor musun?]"
+
+msgid "@niko3 ...excuse me?"
+msgstr "@niko3 ...efendim?"
+
+msgid "@proto1 [The fact that you've found me at all... means this is not your first time in this world.]"
+msgstr "@proto1 [Beni bulmuş olman... bu dünyaya ilk gelişin olmadığı anlamına geliyor.]"
+
+msgid "@niko2 ..."
+msgstr "@niko2 ..."
+
+msgid "@proto1c [You have already been summoned to this world once before.]"
+msgstr "@proto1c [Bu dünyaya daha önce bir kez çağrıldın.]"
+
+msgid "@proto2 [In fact, you've already traversed the entire world and went through the Tower already.]"
+msgstr "@proto2 [Aslında sen bütün dünyayı dolaştın, Kule'den de geçtin.]"
+
+msgid "@proto2b [And, in the ending...\\> you either put in the sun...\\> or didn't.]"
+msgstr "@proto2b [Sonunda da...\\> ya Güneş'i yerine koydun...\\> ya koymadın.]"
+
+msgid "@proto_eyeclosed [What matters is that you are here now.]"
+msgstr "@proto_eyeclosed [Önemli olan şu an burada olman.]"
+
+msgid "@niko3 ..."
+msgstr "@niko3 ..."
+
+msgid "@proto2b [\\p has successfully bypassed the \"one shot\" restriction and brought you back again.]"
+msgstr "@proto2b [\\p \"tek şans\" kısıtlamasını aşıp seni geri getirdi.]"
+
+msgid "@niko2 I... \\>\\@niko3 ..."
+msgstr "@niko2 Ben... \\>\\@niko3 ..."
+
+msgid "@niko_distressed2 oh..."
+msgstr "@niko_distressed2 ah..."
+
+msgid "@proto2 [...Hm?]"
+msgstr "@proto2 [...Hı?]"
+
+msgid "@niko_distressed2 ...I...\\> THOUGHT something was weird...."
+msgstr "@niko_distressed2 ...Ben...\\> bir TUHAFLIK var diyordum...."
+
+msgid "@niko_distressed ...when I woke up at the house, I called out a name..."
+msgstr "@niko_distressed ...evde uyandığımda birine adıyla seslendim..."
+
+msgid "@niko_eyeclosed It turned out to be \\p's name..."
+msgstr "@niko_eyeclosed Meğer söylediğim ad \\p imiş..."
+
+msgid "@niko3 And then I... \\.\\.back at the other robot...\\>\\n\\@niko_eyeclosed I even asked \\p if we met before."
+msgstr "@niko3 Sonra... \\.\\.diğer robotun yanındayken...\\>\\n\\@niko_eyeclosed \"Daha önce tanışmış mıydık, \\p?\" diye bile sordum."
+
+msgid "@niko_eyeclosed Felt like such a dumb question at the time!"
+msgstr "@niko_eyeclosed O an ne saçma soru diye düşünmüştüm!"
+
+msgid "@proto2 [It looks like you are at least aware of it.]"
+msgstr "@proto2 [En azından farkındasın gibi.]"
+
+msgid "@proto2b [...to some extent.]"
+msgstr "@proto2b [...bir yere kadar.]"
+
+msgid "@niko_distressed_talk It's...\\> just this weird feeling, okay?"
+msgstr "@niko_distressed_talk Şey...\\> içimde tuhaf bir his var, o kadar işte."
+
+msgid "@niko_distressed I don't... \\>\\nactually remember going through the world...\\>\\n\\@niko_eyeclosed I just remember \\p..."
+msgstr "@niko_distressed Ben... \\>\\nBu dünyayı dolaştığımı hatırlamıyorum... \\>\\n\\@niko_eyeclosed Sadece \\p aklımda..."
+
+msgid "@niko_distressed2 It's...\\.\\. really starting to freak me out."
+msgstr "@niko_distressed2 Bu...\\.\\. gerçekten beni korkutmaya başladı."
+
+msgid "@proto2 [Calm down.]"
+msgstr "@proto2 [Sakin ol.]"
+
+msgid "@proto2b [Look, just like how my memories were locked away, yours are too.]"
+msgstr "@proto2b [Bak, nasıl benim anılarım kilitliyse seninkiler de öyle.]"
+
+msgid "@niko_distressed2 ...but."
+msgstr "@niko_distressed2 ...ama."
+
+msgid "@proto2b [You're a living being. You don't even need extra hardware to remember.]"
+msgstr "@proto2b [Canlısın sen. Hatırlamak için ek donanıma bile ihtiyacın yok.]"
+
+msgid "@proto1 [Just...\\.\\. close your eyes and focus.]"
+msgstr "@proto1 [Şimdi... \\.\\.gözlerini kapa ve odaklan.]"
+
+msgid "@niko3 ...focus on what?"
+msgstr "@niko3 ...Neye odaklanacağım?"
+
+msgid "@proto1b [...]"
+msgstr "@proto1b [...]"
+
+msgid "@proto1b [...try to picture a big room made entirely of glass.]"
+msgstr "@proto1b [...Tamamen camdan yapılmış büyük bir oda hayal etmeye çalış.]"
+
+msgid "@proto2b [No matter what you saw in the Tower, the top room never changes.]"
+msgstr "@proto2b [Kule'de ne görmüş olursan ol, en üstteki oda değişmez.]"
+
+msgid "@niko2 ...Alright."
+msgstr "@niko2 ...Tamam."
+
+msgid "@niko_surprised ..."
+msgstr "@niko_surprised ..."
+
+msgid "@niko_shock ...no way..."
+msgstr "@niko_shock ...mümkün değil..."
+
+msgid "@niko_shock I was...\\.\\. \\@niko_wtf THERE, wasn't I?"
+msgstr "@niko_shock Ben...\\.\\. \\@niko_wtf ORADAYDIM, değil mi?"
+
+msgid "@niko_upset At... the Tower..."
+msgstr "@niko_upset Kule'de..."
+
+msgid "@niko_eyeclosed I've been through...\\.\\. the Tower..."
+msgstr "@niko_eyeclosed Kule'den...\\.\\. geçmişim..."
+
+msgid "@proto2 [There we go.]"
+msgstr "@proto2 [İşte oldu.]"
+
+msgid "@niko_distressed2 I...\\.\\. can't remember all that much, but..."
+msgstr "@niko_distressed2 Ben... \\.\\.çok fazla şey hatırlamıyorum, ama..."
+
+msgid "@niko_distressed_talk The room with the sun..."
+msgstr "@niko_distressed_talk Güneş'in olduğu oda..."
+
+msgid "@niko_distressed2 It feels like...\\.\\. such a long time ago."
+msgstr "@niko_distressed2 Sanki...\\.\\. üstünden çok uzun zaman geçmiş gibi."
+
+msgid "@niko_distressed_talk ...it doesn't make sense!!!"
+msgstr "@niko_distressed_talk ...aklım almıyor!!!"
+
+msgid "@niko_distressed If I already finished the mission... \\>\\nWhy didn't anything change?"
+msgstr "@niko_distressed Zaten görevi bitirdiysem... \\>\\nNeden hiçbir şey değişmedi?"
+
+msgid "@niko3 And... why doesn't anyone know me?"
+msgstr "@niko3 Ve... neden kimse beni tanımıyor?"
+
+msgid "@niko_upset The other Prophetbot... the robot lady... \\>\\nNone of them remember who I am..."
+msgstr "@niko_upset Diğer Kehanet Robotu... robot hanım...\\>\\nHiçbiri kim olduğumu hatırlamıyor..."
+
+msgid "@proto1c [Of course not. The residents do not have that capacity.]"
+msgstr "@proto1c [Elbette hatırlamıyorlar. Burada yaşayanların böyle bir yetisi yok.]"
+
+msgid "@proto1 [NPC memories do not last beyond the scope of a session.]"
+msgstr "@proto1 [NPC'lerin anıları bir oturumla sınırlıdır.]"
+
+msgid "@niko2 N...\\.\\. PC?"
+msgstr "@niko2 N...\\.\\.PC mi?"
+
+msgid "@proto1c [You know, the characters...\\> the world's residents.]"
+msgstr "@proto1c [Oyuncu dışı karakterler yani...\\> bu dünyada yaşayanlar.]"
+
+msgid "@proto1 [All their \"past\" memories are built into their code, but...]"
+msgstr "@proto1 [Bütün \"geçmiş\" anıları kodlarına yazılmıştır ama...]"
+
+msgid "@proto1b [The characters themselves don't... really exist until \\p wills it.]"
+msgstr "@proto1b [Karakterler... \\p isteyene kadar gerçekten var olmaz.]"
+
+msgid "@proto2B [Same story for the world itself.]"
+msgstr "@proto2B [Dünyanın kendisi için de durum aynı.]"
+
+msgid "@proto2B [Doesn't really exist unless \\p initiates the program.]"
+msgstr "@proto2B [\\p programı başlatmadıkça dünya aslında var olmaz.]"
+
+msgid "@niko_shock ..."
+msgstr "@niko_shock ..."
+
+msgid "@niko3 ...the... \\.\\.program?"
+msgstr "@niko3 ...pr... \\.\\.program mı?"
+
+msgid "@proto1b [The World Machine.]\\>\\n[A universe simulator that runs on \\p's computer.]"
+msgstr "@proto1b [Dünya Makinesi.]\\>\\n[Bir evren simülatörü. Çalıştığı sistemi \\p kullanıyor.]"
+
+msgid "@proto2 [We are all in it right now.]"
+msgstr "@proto2 [Şu an hepimiz onun içindeyiz.]"
+
+msgid "@niko_shock ....."
+msgstr "@niko_shock ....."
+
+msgid "@niko_distressed_talk ...SO WE'RE NOT REAL?"
+msgstr "@niko_distressed_talk ...YANİ GERÇEK DEĞİL MİYİZ?"
+
+msgid "@proto2 [Oh, you are.]"
+msgstr "@proto2 [Sen gerçeksin.]"
+
+msgid "@proto2b [...which is why you're so important.]"
+msgstr "@proto2b [...işte bu yüzden bu kadar önemlisin.]"
+
+msgid "@proto1 [The biggest flaw of the program is that it cannot be run independently.]"
+msgstr "@proto1 [Programın en büyük kusuru bağımsız olarak çalıştırılamamasıdır.]"
+
+msgid "@proto2 [It requires the mental processing abilities of a real person from another universe.]"
+msgstr "@proto2 [Başka bir evrenden gerçek birinin zihni olmadan çalışmaz.]"
+
+msgid "@proto2b [Think of it like...\\.\\. one of your dreams.]"
+msgstr "@proto2b [Bunu...\\.\\. rüyalarından biri gibi düşün.]"
+
+msgid "@proto1b [When you wake up, it's gone.]"
+msgstr "@proto1b [Uyandığında yok olur.]"
+
+msgid "@proto1c [But unlike a dream, this world has a physical location inside a computer, which \\p operates.]"
+msgstr "@proto1c [Ama rüyadan farklı olarak bu dünya gerçekten bir sistemin içinde. O sistemi \\p kullanıyor.]"
+
+msgid "@proto1b [For this world to continue existing around you, \\p has to be in constant contact with you.]"
+msgstr "@proto1b [Bu dünyanın çevrende var olmaya devam etmesi için \\p seninle sürekli iletişim hâlinde olmalıdır.]"
+
+msgid "@proto2b [If \\p ends the program, the world will go into a stasis.]"
+msgstr "@proto2b [\\p programı kapatırsa dünya donar.]"
+
+msgid "@niko3 Does...\\.\\. does \\p know this?"
+msgstr "@niko3 ...\\.\\. \\p bunu biliyor mu?"
+
+msgid "@proto1b [Of course.]"
+msgstr "@proto1b [Tabii ki.]"
+
+msgid "@proto1c [From \\p's perspective, The World Machine isn't all that special.]"
+msgstr "@proto1c [\\p açısından bakınca Dünya Makinesi pek de özel değil.]"
+
+msgid "@proto2b [It's no different from other recreational, game-type software they may have installed on their computer.]"
+msgstr "@proto2b [Sistemine yüklemiş olabileceği oyun türü başka yazılımlardan bir farkı yok.]"
+
+msgid "@proto1c [They can also regenerate the world as many times as they'd like, now that the restriction is nullified.]"
+msgstr "@proto1c [Kısıtlama kalktığına göre dünyayı istediği kadar yeniden kurabilir.]"
+
+msgid "@proto2b [...All of that is consistent with their concept of what a computer game looks like.]"
+msgstr "@proto2b [...Video oyunu deyince aklına gelen de tam olarak bu.]"
+
+msgid "@niko_distressed ..."
+msgstr "@niko_distressed ..."
+
+msgid "@niko_distressed_talk So why am I even here!!"
+msgstr "@niko_distressed_talk Öyleyse ben niye buradayım!!"
+
+msgid "@niko_distressed What am I even supposed to save if everything is just..."
+msgstr "@niko_distressed Neyi kurtarayım ki her şey zaten..."
+
+msgid "@niko_distressed_meow FAKE??"
+msgstr "@niko_distressed_meow SAHTEYSE?"
+
+msgid "@proto2b [...]"
+msgstr "@proto2b [...]"
+
+msgid "@proto2b [...\"Fake\" is a harsh word, but...]"
+msgstr "@proto2b [...\"Sahte\" ağır bir söz ama...]"
+
+msgid "@niko_distressed2 And...\\.\\. why... did \\p never tell me anything about...\\.\\. any of this..."
+msgstr "@niko_distressed2 Peki...\\.\\. neden \\p bana bunları hiç... \\.\\.anlatmadı..."
+
+msgid "@proto2b [...I cannot speak for \\p.]"
+msgstr "@proto2b [...\\p adına konuşamam.]"
+
+msgid "@niko_distressed2 I... just want to go home..."
+msgstr "@niko_distressed2 Ben... sadece eve dönmek istiyorum..."
+
+msgid "@niko_distressed_talk But... every time \\p runs the program, I come back??"
+msgstr "@niko_distressed_talk Ama... \\p programı her çalıştırdığında geri dönüyorum??"
+
+msgid "@proto2b [Correct.]"
+msgstr "@proto2b [Doğru.]"
+
+msgid "@niko_distressed Is this why... I feel like..."
+msgstr "@niko_distressed Bu yüzden... Kendimi..."
+
+msgid "@niko_distressed2 Is this why it feels like I haven't been home for so long?"
+msgstr "@niko_distressed2 Bu yüzden mi uzun zamandır evde değilmişim gibi hissediyorum?"
+
+msgid "@proto2b [Maybe.]"
+msgstr "@proto2b [Belki.]"
+
+msgid "@proto2 [Once you've established a mental link with the world, you cannot break it unless the world is saved.]"
+msgstr "@proto2 [Dünyayla zihinsel bir bağ kurduğunda o bağ, dünya kurtulana kadar kopmaz.]"
+
+msgid "@proto2b [...but at this point, the world can never be truly saved.]"
+msgstr "@proto2b [...ama bu noktada, dünya asla gerçekten kurtarılamaz.]"
+
+msgid "@niko_distressed2 That's..."
+msgstr "@niko_distressed2 Bu..."
+
+msgid "@niko_upset ..."
+msgstr "@niko_upset ..."
+
+msgid "@niko_upset ...why would...\\>\\nwhy would you create a world like...\\>\\n\\@niko_distressed_meow this?"
+msgstr "@niko_upset ...Neden...\\>\\nböyle bir dünya...\\>\\n\\@niko_distressed_meow yaptın?"
+
+msgid "@proto_gasp2 [Wait, what?]"
+msgstr "@proto_gasp2 [Bekle, ne?]"
+
+msgid "@niko_upset_meow Why would you make a world that's doomed from the beginning?"
+msgstr "@niko_upset_meow Niye baştan yok olmaya mahkûm bir dünya yaptın?"
+
+msgid "@niko_distressed_meow ...why do you keep bringing me back to it?"
+msgstr "@niko_distressed_meow ...beni niye dönüp dönüp buraya getiriyorsun?"
+
+msgid "@niko_upset2 \\p..... \\>\\naren't you supposed to be a kind god??"
+msgstr "@niko_upset2 \\p.....\\>\\nSen iyi bir tanrı değil miydin??"
+
+msgid "@proto1b [...oh.]"
+msgstr "@proto1b [...Aa.]"
+
+msgid "@proto_eyeclosed [It appears that we have some confusion here.]"
+msgstr "@proto_eyeclosed [Burada biraz kafa karışıklığı var anlaşılan.]"
+
+msgid "@proto2 [\\p did not build the world, Niko.]"
+msgstr "@proto2 [\\p bu dünyayı inşa etmedi, Niko.]"
+
+msgid "@niko3 Oh..."
+msgstr "@niko3 Ah..."
+
+msgid "@proto2 [\\p only owns a machine that is able to generate the world from preexisting code.]"
+msgstr "@proto2 [\\p yalnızca bu dünyayı önceden yazılmış koddan üretebilen bir makinenin sahibi.]"
+
+msgid "@proto2b [They actually have fairly limited control of the events.]"
+msgstr "@proto2b [Olayların gidişatına pek müdahale edemiyor.]"
+
+msgid "@proto2 [The world was built by someone else altogether.]"
+msgstr "@proto2 [Dünyayı bambaşka biri kurdu.]"
+
+msgid "@proto1c [Someone you cannot begin to fathom.]"
+msgstr "@proto1c [Senin aklının almayacağı biri.]"
+
+msgid "@proto2b [It was also not designed to be the futile quest that it is now, but...]"
+msgstr "@proto2b [Bu yolculuğun şimdiki gibi boşa çıkması da planlanmamıştı ama...]"
+
+msgid "@proto_eyeclosed [...too many things went wrong.]"
+msgstr "@proto_eyeclosed [...çok fazla şey ters gitti.]"
+
+msgid "@proto1c [There's... a type of signal disruption that he never expected.]"
+msgstr "@proto1c [Hiç beklemediği türden... bir sinyal bozulması var.]"
+
+msgid "@proto1b [It's eating away at the world, slowly rendering it into an unrecognizable mess.]"
+msgstr "@proto1b [Dünyayı kemiriyor. Yavaş yavaş tanınmaz hâle getiriyor.]"
+
+msgid "@proto2b [Even if you bring back the sun, it will not go away.]"
+msgstr "@proto2b [Güneş'i geri getirsen bile, kaybolmayacaktır.]"
+
+msgid "@niko3 The square stuff, isn't it?"
+msgstr "@niko3 Kare şeyler, değil mi?"
+
+msgid "@niko_eyeclosed I remember those from before..."
+msgstr "@niko_eyeclosed Onları geçen seferden hatırlıyorum..."
+
+msgid "@proto1b [Then you know what to watch out for.]"
+msgstr "@proto1b [O zaman neye dikkat etmen gerektiğini biliyorsun.]"
+
+msgid "@proto1c [...The creator knows what might be causing it, but there is nothing that he could do...]"
+msgstr "@proto1c [...Yaratıcı nedenini tahmin ediyor ama elinden bir şey gelmiyordu...]"
+
+msgid "@proto1 [...until now.]"
+msgstr "@proto1 [...şimdiye kadar.]"
+
+msgid "@proto1b [You managed to find me, after all.]"
+msgstr "@proto1b [Sonuçta beni bulmayı başardın.]"
+
+msgid "@niko2 ...?"
+msgstr "@niko2 ...?"
+
+msgid "@proto2 [You being here was due to his help.]"
+msgstr "@proto2 [Buraya onun yardımıyla geldin.]"
+
+msgid "@niko2 Oh...\\> I guess it has something to do with the journal?"
+msgstr "@niko2 Ah...\\> Sanırım günlükle bir ilgisi var?"
+
+msgid "@proto1b [Correct.]"
+msgstr "@proto1b [Doğru.]"
+
+msgid "@proto1 [Looks like he wants to have one final attempt at fixing it.]"
+msgstr "@proto1 [Bunu düzeltmek için son bir deneme yapmak istiyor gibi görünüyor.]"
+
+msgid "@proto2 [...and he might need to do it through you.]"
+msgstr "@proto2 [...bunu senin aracılığınla yapması gerekebilir.]"
+
+msgid "@proto1b [Niko, do you remember how to get to the Glen?]"
+msgstr "@proto1b [Niko, Vadi'ye nasıl gideceğini hatırlıyor musun?]"
+
+msgid "@proto2 [Whatever you did in your last session, you should stick with it for now.]"
+msgstr "@proto2 [Şimdilik geçen sefer ne yaptıysan onu yap.]"
+
+msgid "@niko4 I..."
+msgstr "@niko4 Ben..."
+
+msgid "@niko_eyeclosed I remember a boat..."
+msgstr "@niko_eyeclosed Bir tekne hatırlıyorum..."
+
+msgid "@niko ...more specifically, fixing a robot that drives the boat."
+msgstr "@niko ...daha doğrusu tekneyi süren robotu onardığımı hatırlıyorum."
+
+msgid "@proto2 [Alright, then go do that.]"
+msgstr "@proto2 [Tamam. Git, onu yap o zaman.]"
+
+msgid "@niko3 But..."
+msgstr "@niko3 Ama..."
+
+msgid "@niko_eyeclosed The boat robot has those squares over it..."
+msgstr "@niko_eyeclosed Tekneyi süren robotun her yanı karelerle kaplı..."
+
+msgid "@proto_gasp2 ...oh."
+msgstr "@proto_gasp2 ...Aa."
+
+msgid "@proto2b [Then do whatever you must to find a new boat.]"
+msgstr "@proto2b [O zaman yeni bir tekne bulmak için ne gerekiyorsa yap.]"
+
+msgid "@proto2 [There are plenty of machine parts around the Barrens that can be repurposed.]"
+msgstr "@proto2 [Çorak Topraklar'da başka işlerde kullanılabilecek pek çok makine parçası var.]"
+
+msgid "@niko_upset ...\\>\\n\\@niko_upset2 .........."
+msgstr "@niko_upset ...\\>\\n\\@niko_upset2 .........."
+
+msgid "@niko_eyeclosed Sigh..."
+msgstr "@niko_eyeclosed Of..."
+
+msgid "@proto2 [You seem enthusiastic.]"
+msgstr "@proto2 [Hevesli görünüyorsun.]"
+
+msgid "@proto2b [...that was sarcasm.]"
+msgstr "@proto2b [...alay ediyordum.]"
+
+msgid "@niko_upset Knowing everything isn't real..."
+msgstr "@niko_upset Bütün bunların gerçek olmadığını bilince..."
+
+msgid "@niko_upset2 ...really does make it feel pointless..."
+msgstr "@niko_upset2 ...her şey boşuna gibi geliyor..."
+
+msgid "@proto1b [But you DO want to go home, right?]"
+msgstr "@proto1b [Ama eve DÖNMEK istiyorsun, değil mi?]"
+
+msgid "@niko3 Yeah, but..."
+msgstr "@niko3 Evet, ama..."
+
+msgid "@niko_distressed2 How will I know that this isn't just another..."
+msgstr "@niko_distressed2 Bunun da ötekiler gibi olmayacağını nereden bileyim..."
+
+msgid "@proto2b [Because this session might be the last one.]"
+msgstr "@proto2b [Çünkü bu oturum sonuncusu olabilir.]"
+
+msgid "@niko3 ...?"
+msgstr "@niko3 ...?"
+
+msgid "@proto1c [The creator is mobilizing things, throwing everything into this one last shot.]"
+msgstr "@proto1c [Yaratıcı elindeki her şeyi kullanıyor. Bu onun son şansı.]"
+
+msgid "@proto2b [There might not be enough internal resources left for \\p to be able to generate another session after this.]"
+msgstr "@proto2b [Bundan sonra \\p yeni bir oturum açmak isterse yeterli sistem kaynağı kalmamış olabilir.]"
+
+msgid "@proto1c [...Just go find a new boat for now.]"
+msgstr "@proto1c [...Şimdilik yeni bir tekne bul.]"
+
+msgid "@proto1c [...Just go fix the rowbot for now.]"
+msgstr "@proto1c [...Şimdilik Rowbot'u onar.]"
+
+msgid "@proto1b [But please, be careful.]"
+msgstr "@proto1b [Ama lütfen, dikkatli ol.]"
+
+msgid "@niko3 What about you?"
+msgstr "@niko3 Peki ya sen?"
+
+msgid "@proto2 [I will meet you at the docks later.]"
+msgstr "@proto2 [Sonra rıhtımda buluşuruz.]"
+
+msgid "@proto2b [...Need to take care of something first.]"
+msgstr "@proto2b [...Önce halletmem gereken bir şey var.]"
+
+msgid "@proto2 [...\\>\\nThis disk is blank.]"
+msgstr "@proto2 [...\\>\\nBu disk boş.]"
+
+msgid "@niko_83c Whoops!"
+msgstr "@niko_83c Tüh!"
+
+msgid "@proto2 [Please help me restore my memory.\\>\\nBring the disk once you have the backup installed.]"
+msgstr "@proto2 [Lütfen belleğimi geri yüklememe yardım et.\\>\\nYedeği yükledikten sonra diski geri getir.]"
+
+msgid "@proto1b [That was a session.]"
+msgstr "@proto1b [Bu bir oturumdu.]"
+
+msgid "@proto2 [I also tried to tell you about the restriction at the end...]"
+msgstr "@proto2 [Sana sonunda kısıtlamayı da anlatmaya çalıştım...]"
+
+msgid "@proto2b [...But you kinda started freaking out.]"
+msgstr "@proto2b [...Ama biraz paniğe kapıldın.]"
+
+msgid "@niko_upset2 Sorry..."
+msgstr "@niko_upset2 Affedersin..."
+
+msgid "@proto1 [Truth is, the session was designed to be run only once.]"
+msgstr "@proto1 [Aslında oturum tek seferlik tasarlanmıştı.]"
+
+msgid "@proto1b [You weren't supposed to come back to this world after you are done.]"
+msgstr "@proto1b [İşin bitince bu dünyaya dönmemen gerekiyordu.]"
+
+msgid "@proto2b [But... a lot of things that aren't supposed to happen have happened.]"
+msgstr "@proto2b [Ama... olmaması gereken bir sürü şey oldu.]"
+
+msgid "@proto2 [...I'm willing to wager that \\p bypassed the restriction through the progress log failsafe method.]"
+msgstr "@proto2 [...Tahminimce \\p, ilerleme günlüğündeki emniyet mekanizmasıyla kısıtlamayı aştı.]"
+
+msgid "@proto2b [It can restart the session, but it's an easily repeatable process.]"
+msgstr "@proto2b [Oturumu yeniden başlatabilir, ancak kolayca tekrarlanabilir bir işlemdir.]"
+
+msgid "@proto2b [...Which means...]"
+msgstr "@proto2b [...Bunun anlamı...]"
+
+msgid "@proto1b [...it's entirely possible that \\p has brought you back more than once, too.]"
+msgstr "@proto1b [...Belki \\p seni birden fazla kez geri getirmiştir.]"
+
+msgid "@proto1c [You may have carried out this mission too many times to count.]"
+msgstr "@proto1c [Bu görevi sayısız kez yapmış olabilirsin.]"
+
+msgid "@proto2b [...might explain why your memories felt like they were from a long time ago.]"
+msgstr "@proto2b [...bu yüzden anıların sana çok eskiymiş gibi gelmiş olabilir.]"
+
+msgid "@niko_upset2 ..."
+msgstr "@niko_upset2 ..."
+
+msgid "@niko_upset So...\\.\\. why can \\p... do that...."
+msgstr "@niko_upset Peki...\\.\\. \\p bunu niye... yapabiliyor...."
+
+msgid "@proto2 [Shh...]"
+msgstr "@proto2 [Şşş...]"
+
+msgid "@proto2b [Trying to establish a connection here...]"
+msgstr "@proto2b [Şurada bir bağlantı kurmaya çalışıyorum...]"
+
+msgid "@niko_eyeclosed Sorry..."
+msgstr "@niko_eyeclosed Affedersin..."
+
+msgid "@silver [Hey, you okay in there?]"
+msgstr "@silver [Hey, orada iyi misin?]"
+
+msgid "@silver_eyeclosed [I did what I could with the terminals for now, and...]"
+msgstr "@silver_eyeclosed [Şimdilik terminallerde elimden geleni yaptım, bir de...]"
+
+msgid "@silver2 [...It's you...]"
+msgstr "@silver2 [...sensin demek...]"
+
+msgid "@silver2 [...you're the robot that insisted on living in the mines, are you not?]"
+msgstr "@silver2 [...Madenlerde yaşamakta ısrar eden robot sensin, değil mi?]"
+
+msgid "@silver_eyeclosed [My friend told me to keep an eye out for you, should we ever cross paths.]"
+msgstr "@silver_eyeclosed [Arkadaşım yolumuzun kesişmesi durumunda sana göz kulak olmamı söyledi.]"
+
+msgid "@proto1b [...Likewise.]"
+msgstr "@proto1b [...Aynı şekilde.]"
+
+msgid "@proto1 [...Your...\\.\\. friend gave you something the last time you saw each other.]"
+msgstr "@proto1 [...Arkadaşın...\\.\\. en son görüştüğünüzde sana bir şey verdi.]"
+
+msgid "@proto1 [Can you show me what it is?]"
+msgstr "@proto1 [Ne olduğunu gösterir misin?]"
+
+msgid "@silver2 [Wait...\\.\\. You know about the amber?]"
+msgstr "@silver2 [Bir dakika...\\.\\. Kehribarı biliyor musun?]"
+
+msgid "@proto2b [I just asked to see it, didn't I?]"
+msgstr "@proto2b [Az önce görmek istedim, değil mi?]"
+
+msgid "@silver2 [Oh, actually...]"
+msgstr "@silver2 [Ah, aslında...]"
+
+msgid "@niko_speak I needed it to fix a robot, so she gave it to me!"
+msgstr "@niko_speak Bir robotu onarmam gerekiyordu, o yüzden bana verdi!"
+
+msgid "@proto2 [Oh?]"
+msgstr "@proto2 [Öyle mi?]"
+
+msgid "@niko_speak Here! See?"
+msgstr "@niko_speak İşte! Gördün mü?"
+
+msgid "@proto2b [Ah.]"
+msgstr "@proto2b [Aa.]"
+
+msgid "@silver2 [Alright... here it is.]"
+msgstr "@silver2 [Tamam... işte burada.]"
+
+msgid "@proto2b [Thought so.]"
+msgstr "@proto2b [Öyle düşünmüştüm.]"
+
+msgid "@proto2 [He seemed to trust you, so I will treat you as an ally as well.]"
+msgstr "@proto2 [Anlaşılan sana güveniyordu. Ben de seni müttefik sayacağım.]"
+
+msgid "@silver2 [...Okay?]"
+msgstr "@silver2 [...Peki?]"
+
+msgid "@proto1b [Please listen carefully.]"
+msgstr "@proto1b [Lütfen dikkatle dinle.]"
+
+msgid "@proto1 [You need to escort the messiah for the remainder of the Barrens.]"
+msgstr "@proto1 [Mesih, Çorak Topraklar'dan çıkana dek ona eşlik etmelisin.]"
+
+msgid "@proto2b [I predict a high concentration of square particle disruptions in the near future.]"
+msgstr "@proto2b [Yakında kare parçacık kaynaklı bozulmaların yoğunlaşacağını tahmin ediyorum.]"
+
+msgid "@silver2 [...No way.]"
+msgstr "@silver2 [...Mümkün değil.]"
+
+msgid "@proto2b [Yes....\\.\\. way.]"
+msgstr "@proto2b [Evet....\\.\\. mümkün.]"
+
+msgid "@proto2 [It's likely that structures in the vicinity of the messiah might be affected.]"
+msgstr "@proto2 [Mesih'in çevresindeki yapıların etkilenmesi oldukça muhtemel.]"
+
+msgid "@proto2 [...Making it a far more treacherous pilgrimage than the previous....\\> \\@proto2b er, expectations.]"
+msgstr "@proto2 [...Çok daha tehlikeli bir yolculuk olacak, öncekine göre.... \\>\\@proto2b Şey, beklediğimize göre.]"
+
+msgid "@proto1 [\\p and the messiah need all the extra help they can get right now.]"
+msgstr "@proto1 [\\p ve Mesih şu anda bulabildikleri her türlü desteğe muhtaç.]"
+
+msgid "@silver_eyeclosed [Understood.]"
+msgstr "@silver_eyeclosed [Anladım.]"
+
+msgid "@niko2 O...\\.\\. okay..."
+msgstr "@niko2 P...\\.\\.peki..."
+
+msgid "@silver [Guess we should head back soon.]"
+msgstr "@silver [Sanırım yakında geri dönmeliyiz.]"
+
+msgid "@silver_lookup [Even without the squares, the mines are not a safe place to be.]"
+msgstr "@silver_lookup [Kareler olmasa bile, madenler güvenli bir yer değil.]"
+
+msgid "@silver2 [Come on, I'll wait for you outside.]"
+msgstr "@silver2 [Hadi, seni dışarıda bekleyeceğim.]"
+
+msgid "@niko3 Wait! I want to ask you-"
+msgstr "@niko3 Dur! Bir sorum va-"
+
+msgid "@niko_eyeclosed She left."
+msgstr "@niko_eyeclosed Gitti."
+
+msgid "@proto1b [...If you were going to ask her about being \"not real\", save your breath.]"
+msgstr "@proto1b [...Ona \"gerçek değil misin\" diye soracaktıysan hiç zahmet etme.]"
+
+msgid "@proto1b [None of the people here know their predicament.]"
+msgstr "@proto1b [Buradaki insanların hiçbiri içinde bulundukları durumu bilmiyor.]"
+
+msgid "@proto1c [In fact... I don't think they can even comprehend it.]"
+msgstr "@proto1c [Aslında... bunu anlayabileceklerini bile sanmıyorum.]"
+
+msgid "@proto2 [It would be in your best interest to just... pretend like we never had this conversation.]"
+msgstr "@proto2 [Senin için en iyisi... hiç konuşmamışız gibi davranmak.]"
+
+msgid "@proto2b [Causing mass confusion in the world's residents would likely result in unfavorable conditions for you.]"
+msgstr "@proto2b [Buranın sakinlerinin kafasını karıştırırsan büyük ihtimalle başın derde girer.]"
+
+msgid "@niko4 Alright..."
+msgstr "@niko4 Peki..."
+
+msgid "@niko3 ...wait, then what about you?"
+msgstr "@niko3 ...bekle, peki ya sen?"
+
+msgid "@niko3 How did YOU know?"
+msgstr "@niko3 SEN bunu nereden biliyorsun?"
+
+msgid "@proto2b [...\\.\\.We never had this conversation, remember?]"
+msgstr "@proto2b [...\\.\\.Bu konuşmayı hiç yapmadık, hatırladın mı?]"
+
+msgid "@niko_eyeclosed Sigh."
+msgstr "@niko_eyeclosed Of."
+
+msgid "[MAP RECONFIGURATION SUCCESSFUL.]"
+msgstr "[HARİTA BAŞARIYLA YENİDEN YAPILANDIRILDI.]"
+
+msgid "@silver [He says the exit is in here, but...]"
+msgstr "@silver [Çıkışın burada olduğunu söylüyor ama...]"
+
+msgid "@silver_eyeclosed [...must be hidden.]"
+msgstr "@silver_eyeclosed [...gizli olmalı.]"
+
+msgid "@niko I don't think we need to use this anymore, \\p."
+msgstr "@niko Sanırım artık bunu kullanmamıza gerek yok, \\p."
+
+msgid "[PROPHETBOT 0 BACKUP SYSTEM 1.0]\\>\\n[PLEASE INSERT DISK]"
+msgstr "[KEHANET ROBOTU 0 YEDEKLEME SİSTEMİ 1.0]\\>\\n[LÜTFEN DİSKİ TAKIN]"
+
+msgid "@niko Alright..."
+msgstr "@niko Peki..."
+
+msgid "\\c[1][ERROR: BACKUP REQUEST DENIED]\\c[0]"
+msgstr "\\c[1][HATA: YEDEKLEME İSTEĞİ REDDEDİLDİ]\\c[0]"
+
+msgid "@niko_speak What?"
+msgstr "@niko_speak Ne?"
+
+msgid "[DORMITORY ASSIGNMENTS ARE NOT UP TO DATE.]"
+msgstr "[YATAKHANE ATAMALARI GÜNCEL DEĞİL.]"
+
+msgid "[PLEASE CONFIGURE THE RESIDENTIAL TRACKING MACHINE TO CONTINUE.]"
+msgstr "[DEVAM ETMEK İÇİN KONUT TAKİP MAKİNESİNİ YAPILANDIRIN.]"
+
+msgid "@niko_eyeclosed Okay then!"
+msgstr "@niko_eyeclosed Peki o zaman!"
+
+msgid "[PREPARING BACKUP...]\\>\\n[WRITING TO DISK...]\\>\\n"
+msgstr "[YEDEKLEME HAZIRLANIYOR...]\\>\\n[DİSKE YAZILIYOR...]\\>\\n"
+
+msgid "[26% COMPLETE...]"
+msgstr "[%26 TAMAMLANDI...]"
+
+msgid "[34% COMPLETE...]"
+msgstr "[%34 TAMAMLANDI...]"
+
+msgid "[40% COMPLETE...]"
+msgstr "[%40 TAMAMLANDI...]"
+
+msgid "[100% COMPLETE.]"
+msgstr "[%100 TAMAMLANDI.]"
+
+msgid "[EJECTING DISK.]"
+msgstr "[DİSK ÇIKARILIYOR.]"
+
+msgid "@niko Yup, that's a computer."
+msgstr "@niko Evet, bu bir bilgisayar."
+

@@ -1,0 +1,162 @@
+msgid "@niko It's a faded flyer."
+msgstr "@niko Rengi solmuş bir ilan."
+
+msgid "I see you have the club uniform."
+msgstr "Kulüp üniformasını giymişsin."
+
+msgid "You may come in."
+msgstr "İçeri girebilirsin."
+
+msgid "@niko A curious marking on the wall."
+msgstr "@niko Duvarda ilginç bir işaret."
+
+msgid "@niko It looks like a... ram...?"
+msgstr "@niko Bir... koça benziyor...?"
+
+msgid "@niko It's strangely warm in this room."
+msgstr "@niko Bu oda tuhaf bir şekilde sıcak."
+
+msgid "@niko_speak It's a big crack in the wall!"
+msgstr "@niko_speak Duvarda büyük bir çatlak var!"
+
+msgid "@niko I see bunch of mice, huddled together."
+msgstr "@niko Bir araya toplanmış bir grup fare görüyorum."
+
+msgid "@niko2 ...oh, but they scurried off..."
+msgstr "@niko2 ...aa, kaçıştılar..."
+
+msgid "@niko_eyeclosed I hope they didn't think I was gonna eat them..."
+msgstr "@niko_eyeclosed Umarım onları yiyeceğimi düşünmemişlerdir..."
+
+msgid "[P\\.\\.#L.%%E\\|AS;E D\\.O NO//T AP\\.\\.PR#OACH]"
+msgstr "[L\\.\\.#Ü.%%T\\|FE;N Y\\.A//KLAŞ\\.\\.MAY#IN]"
+
+msgid "@niko3 ..."
+msgstr "@niko3 ..."
+
+msgid "@kelvin [You have been here for a while...] \\>\\n[Are you sure you do not wish to stay?]"
+msgstr "@kelvin [Bir süredir buradasın...] \\>\\n[Kalmak istemediğine emin misin?]"
+
+msgid "@niko_speak I'm good, thanks for offering though!"
+msgstr "@niko_speak Yok, gideyim ben. Yine de sağ ol!"
+
+msgid "@niko So... where did you find all your cats?"
+msgstr "@niko Peki... tüm bu kedileri nerede buldun?"
+
+msgid "@kelvin [They found me on their own.] \\>\\n[So I stay here now.]"
+msgstr "@kelvin [Beni kendileri buldu.] \\>\\n[O yüzden artık burada kalıyorum.]"
+
+msgid "@niko2 Ah... \\>\\n\\@niko_speak Well, it's good that you're not alone, at least!"
+msgstr "@niko2 Aa...\\>\\n\\@niko_speak Hiç değilse yalnız değilsin, ne güzel!"
+
+msgid "@niko I met some robots in the other areas stationed all by themselves..."
+msgstr "@niko Başka yerlerde tek başına nöbet tutan robotlar gördüm..."
+
+msgid "@niko_eyeclosed I felt kinda... bad..."
+msgstr "@niko_eyeclosed Biraz... üzüldüm."
+
+msgid "@kelvin [With robots, it is alright.]"
+msgstr "@kelvin [Robotlar için sorun değil.]"
+
+msgid "@kelvin [We are not like people, we are typically unable to feel loneliness.]"
+msgstr "@kelvin [İnsanlara benzemeyiz. Genelde yalnızlık duymayız.]"
+
+msgid "@niko Right..."
+msgstr "@niko Peki..."
+
+msgid "@niko_speak Well, you talk less like a robot than most other robots I've met!"
+msgstr "@niko_speak Bence sen, tanıştığım diğer robotların çoğundan daha az robot gibi konuşuyorsun!"
+
+msgid "@kelvin [Maybe.]"
+msgstr "@kelvin [Belki.]"
+
+msgid "@kelvin [Not many people frequent this part of the alley, but there are a few.]"
+msgstr "@kelvin [Sokağın bu tarafına pek uğrayan olmaz. Arada birkaç kişi gelir.]"
+
+msgid "@kelvin [One of them even lives here.]"
+msgstr "@kelvin [Hatta biri burada yaşıyor.]"
+
+msgid "@niko I see..."
+msgstr "@niko Anlıyorum..."
+
+msgid "@niko_speak It's warm here!"
+msgstr "@niko_speak Burası çok sıcak!"
+
+msgid "@kelvin [Yeah.]"
+msgstr "@kelvin [Evet.]"
+
+msgid "@kelvin [This was my original purpose.]"
+msgstr "@kelvin [Başta bu iş için tasarlanmıştım.]"
+
+msgid "@niko_speak ...watching cats?"
+msgstr "@niko_speak ...kedileri izlemek mi?"
+
+msgid "@kelvin [Warmth.]"
+msgstr "@kelvin [Isıtmak.]"
+
+msgid "@niko Oooh!"
+msgstr "@niko Ooo!"
+
+msgid "@niko_speak It's a nice purpose!\\>\\n\\@niko ...\\>\\@niko_yawn  ...yawn..."
+msgstr "@niko_speak Güzel bir görevmiş!\\>\\n\\@niko ...\\>\\@niko_yawn  ...*esner*..."
+
+msgid "@kelvin [Oh, you look tired.]\\>\\n[Do you wish to rest?]"
+msgstr "@kelvin [Ah, yorgun görünüyorsun.] \\>\\n[Dinlenmek ister misin?]"
+
+msgid "@niko_speak I can't sleep now! \\p and I got stuff to do!"
+msgstr "@niko_speak Şimdi uyuyamam! \\p ile yapacak işlerimiz var!"
+
+msgid "@kelvin [I see.]"
+msgstr "@kelvin [Anlıyorum.]"
+
+msgid "@kelvin [Oh, a cat.]"
+msgstr "@kelvin [Aa, bir kedi.]"
+
+msgid "@kelvin [Are you lost?]"
+msgstr "@kelvin [Yolunu mu kaybettin?]"
+
+msgid "@niko Me?"
+msgstr "@niko Ben mi?"
+
+msgid "@kelvin [Do you wish to join us?]"
+msgstr "@kelvin [Bize katılmak ister misin?]"
+
+msgid "@niko Join... \\.\\@niko_speak your cats?"
+msgstr "@niko Katılmak mı... \\.\\@niko_speak kedilerine mi?"
+
+msgid "@kelvin [Yes.]"
+msgstr "@kelvin [Evet.]"
+
+msgid "@niko But I'm not a cat..."
+msgstr "@niko Ama kedi değilim..."
+
+msgid "@niko_eyeclosed I don't walk on four legs like they do..."
+msgstr "@niko_eyeclosed Onlar gibi dört ayak üzerinde yürümüyorum..."
+
+msgid "@kelvin [You have cat eyes.]"
+msgstr "@kelvin [Kedi gözlerin var.]"
+
+msgid "@niko My eyes are normal people eyes..."
+msgstr "@niko Gözlerim normal insan gözleri..."
+
+msgid "@niko_speak Well, normal back home!"
+msgstr "@niko_speak Yani bizim orada normal!"
+
+msgid "@kelvin [Your hat is shaped like a cat.]"
+msgstr "@kelvin [Şapkan kedi şeklinde.]"
+
+msgid "@niko But I'm just a person!"
+msgstr "@niko Ama ben insanım!"
+
+msgid "@kelvin [You are still welcome here.]"
+msgstr "@kelvin [Yine de burada yerin var.]"
+
+msgid "@kelvin [I protect lost people as well.]"
+msgstr "@kelvin [Yolunu kaybeden insanları da koruyorum.]"
+
+msgid "@niko_speak Thanks! \\.\\.\\@niko But I'm not lost though!"
+msgstr "@niko_speak Teşekkürler! \\.\\.\\@niko Ama kaybolmadım ki!"
+
+msgid "@niko I've got \\p to guide me!"
+msgstr "@niko Bana \\p yol gösteriyor!"
+

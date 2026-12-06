@@ -1,0 +1,6 @@
+msgid "THOU SHALT NOT PASS"
+msgstr "BURADAN GEÇEMEZSİN"
+
+msgid "@niko That sure is some books"
+msgstr "@niko Ne çok kitap varmış."
+

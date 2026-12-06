@@ -1,0 +1,54 @@
+msgid "@watcher Good morning."
+msgstr "@watcher Günaydın."
+
+msgid "@watcher Good afternoon."
+msgstr "@watcher İyi günler."
+
+msgid "@watcher Good evening."
+msgstr "@watcher İyi akşamlar."
+
+msgid "@watcher ...It's very late."
+msgstr "@watcher ...Çok geç oldu."
+
+msgid "@watcher But... good day, I suppose."
+msgstr "@watcher Ama iyi günler... sanırım."
+
+msgid "@watcher Your time here is precious."
+msgstr "@watcher Burada geçirdiğin zaman çok kıymetli."
+
+msgid "@watcher Please, do cherish it."
+msgstr "@watcher Lütfen kıymetini bil."
+
+msgid "@niko I will!"
+msgstr "@niko Bileceğim!"
+
+msgid "@watcher It's not healthy for children such as yourself to stay up at this hour."
+msgstr "@watcher Senin gibi çocukların bu saatte ayakta olması sağlıklı değil."
+
+msgid "@niko ...Really?"
+msgstr "@niko ...Gerçekten mi?"
+
+msgid "@niko_eyeclosed ...I... didn't realize..."
+msgstr "@niko_eyeclosed ...Ben... fark etmemişim..."
+
+msgid "@watcher Can't blame you."
+msgstr "@watcher Fark etmemen normal."
+
+msgid "@watcher With the sun gone, the night never seems to end."
+msgstr "@watcher Güneş gittiğinden beri gece hiç bitmeyecek gibi."
+
+msgid "@niko_speak Then... how can you tell?"
+msgstr "@niko_speak O zaman... sen nereden biliyorsun?"
+
+msgid "@niko Time, I mean."
+msgstr "@niko Zamanı, yani."
+
+msgid "@watcher I have my ways."
+msgstr "@watcher Kendime göre yöntemlerim var."
+
+msgid "@watcher ...Well, the time of day doesn't really mean anything now."
+msgstr "@watcher ...Gerçi artık günün hangi saati olduğu pek bir şey ifade etmiyor."
+
+msgid "@niko_speak Then... How can you tell?"
+msgstr "@niko_speak Peki... nereden anlıyorsun?"
+

@@ -1,0 +1,45 @@
+msgid "@niko_eyeclosed ..."
+msgstr "@niko_eyeclosed ..."
+
+msgid "@niko_upset2 ..."
+msgstr "@niko_upset2 ..."
+
+msgid "@niko_upset2 I... think I remember something..."
+msgstr "@niko_upset2 Galiba... bir şey hatırlıyorum..."
+
+msgid "@niko_eyeclosed I remember... what I did at the end."
+msgstr "@niko_eyeclosed Sonunda ne yaptığımı... hatırlıyorum."
+
+msgid "@niko_eyeclosed I remember... putting in the sun..."
+msgstr "@niko_eyeclosed Güneş'i yerine koyduğumu... hatırlıyorum..."
+
+msgid "@niko3 And then everything got really bright..."
+msgstr "@niko3 Sonra her yer ışıl ışıl oldu..."
+
+msgid "@niko_eyeclosed I... remember being in a dark room."
+msgstr "@niko_eyeclosed Ben... karanlık bir odada olduğumu hatırlıyorum."
+
+msgid "@niko3 There was a light at the end of a long hallway..."
+msgstr "@niko3 Uzun bir koridorun sonunda bir ışık vardı..."
+
+msgid "@niko_eyeclosed I thought I was going back home, but..."
+msgstr "@niko_eyeclosed Eve dönüyorum sanmıştım ama..."
+
+msgid "@niko_eyeclosed I... \\.\\.don't remember a lot of the details."
+msgstr "@niko_eyeclosed Ayrıntıların çoğunu...\\.\\. hatırlamıyorum."
+
+msgid "@niko_upset ..."
+msgstr "@niko_upset ..."
+
+msgid "@niko_distressed2 ...But none of it matters now, does it?"
+msgstr "@niko_distressed2 ...Ama şimdi hiçbirinin önemi yok, değil mi?"
+
+msgid "@niko_upset I just got brought back anyway...."
+msgstr "@niko_upset Ne de olsa beni geri getirdiler...."
+
+msgid "@niko_eyeclosed ....."
+msgstr "@niko_eyeclosed ....."
+
+msgid "@niko_eyeclosed We can't go back now, \\p."
+msgstr "@niko_eyeclosed Artık geri dönemeyiz, \\p."
+

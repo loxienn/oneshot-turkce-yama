@@ -1,0 +1,75 @@
+msgid "@niko Do you know where I could find a battery for a flying machine?"
+msgstr "@niko Uçan makineye pil lazım. Nerede bulabilirim?"
+
+msgid "[I HAVE A BATTERY INTEGRATED INTO MY SYSTEM.]"
+msgstr "[SİSTEMİMDE YERLEŞİK BİR PİL VAR.]"
+
+msgid "[IT CANNOT BE USED TO POWER OTHER THINGS.]"
+msgstr "[BAŞKA ŞEYLERE GÜÇ VERMEK İÇİN KULLANILAMAZ.]"
+
+msgid "@niko Ah..."
+msgstr "@niko Aa..."
+
+msgid "[STAY SAFE.]"
+msgstr "[DİKKATLİ OLUN.]"
+
+msgid "@niko_speak You too!"
+msgstr "@niko_speak Sana da!"
+
+msgid "[HELLO, PERSON.]"
+msgstr "[MERHABA, İNSAN.]"
+
+msgid "[THE RESEARCH STATION IS CURRENTLY EXPERIENCING SOME TECHNICAL DIFFICULTIES.]"
+msgstr "[ARAŞTIRMA İSTASYONUNDA ŞU ANDA BAZI TEKNİK SORUNLAR VAR.]"
+
+msgid "@niko2 I can tell..."
+msgstr "@niko2 Belli oluyor..."
+
+msgid "@niko_eyeclosed Even the bridge on the way here was..."
+msgstr "@niko_eyeclosed Yoldaki köprü bile..."
+
+msgid "[ARE YOU SENT HERE BY DR. SILVERPOINT?]"
+msgstr "[SİZİ BURAYA DR. SILVERPOINT Mİ GÖNDERDİ?]"
+
+msgid "@niko_speak ...no?"
+msgstr "@niko_speak ...hayır?"
+
+msgid "[OH, CARRY ON, THEN.]"
+msgstr "[ÖYLEYSE DEVAM EDİN.]"
+
+msgid "@niko By the way, do you know where I could find a battery for a flying machine?"
+msgstr "@niko Bu arada, uçan bir makine için pili nereden bulabileceğimi biliyor musun?"
+
+msgid "[I DO NOT.]"
+msgstr "[BİLMİYORUM.]"
+
+msgid "@niko Alright..."
+msgstr "@niko Peki..."
+
+msgid "[ANOMALIES ARE INCREASING...]"
+msgstr "[ANORMALLİKLER ARTIYOR...]"
+
+msgid "@niko_speak Do you know where I could find a battery for a flying machine?"
+msgstr "@niko_speak Uçan bir makine için pili nerede bulabileceğimi biliyor musun?"
+
+msgid "[HAVE YOU CHECKED THE POWER ROOM?]"
+msgstr "[GÜÇ ODASINA BAKTINIZ MI?]"
+
+msgid "@niko Would you happen to know where I can find a battery for a flying machine?"
+msgstr "@niko Uçan makineye nereden pil bulabileceğimi biliyor musun?"
+
+msgid "[WHAT IS A FLYING MACHINE.]"
+msgstr "[UÇAN MAKİNE NEDİR.]"
+
+msgid "@niko_eyeclosed Nevermind."
+msgstr "@niko_eyeclosed Boş ver."
+
+msgid "[SOME VINES JUST GREW AROUND THIS BRIDGE.]"
+msgstr "[KÖPRÜNÜN ETRAFINDA AZ ÖNCE SARMAŞIKLAR BÜYÜDÜ.]"
+
+msgid "[ALMOST AS IF IT WAS AN INTENTIONAL REPAIR EFFORT.]"
+msgstr "[SANKİ BİRİ KÖPRÜYÜ ONARMAYA ÇALIŞMIŞ.]"
+
+msgid "@niko_eyeclosed Yeah..."
+msgstr "@niko_eyeclosed Evet..."
+

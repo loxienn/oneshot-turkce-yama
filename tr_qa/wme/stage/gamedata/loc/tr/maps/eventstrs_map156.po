@@ -1,0 +1,54 @@
+msgid "@niko It's the lightbulb.\\>\\n\\@niko_eyeclosed2 Thank goodness it's safe..."
+msgstr "@niko Bu ampul.\\>\\n\\@niko_eyeclosed2 Çok şükür bir şey olmamış..."
+
+msgid "@niko_distressed2 ...\\>\\n\\@niko_sad ..."
+msgstr "@niko_distressed2 ...\\>\\n\\@niko_sad ..."
+
+msgid "@niko_distressed2 ...I guess \\p isn't coming back..."
+msgstr "@niko_distressed2 ...galiba \\p dönmeyecek..."
+
+msgid "[\"Niko, I'm here.\"]"
+msgstr "[\"Niko, buradayım.\"]"
+
+msgid "@niko_pancakes ...\\p?"
+msgstr "@niko_pancakes ...\\p?"
+
+msgid "[\"Yes?\"]"
+msgstr "[\"Evet?\"]"
+
+msgid "@niko_pancakes Is that... really you?"
+msgstr "@niko_pancakes Gerçekten... sen misin?"
+
+msgid "@niko_distressed2 I thought... you were gone..."
+msgstr "@niko_distressed2 Ben de... artık yoksun sandım..."
+
+msgid "[\"I never left you.\", \"I'm back now.\"]"
+msgstr "[\"Seni hiç bırakmadım.\", \"Şimdi geri döndüm.\"]"
+
+msgid "@niko_speak Oh! \\@niko_eyeclosed I was... feeling a bit scared back there..."
+msgstr "@niko_speak Aa! \\@niko_eyeclosed Ben... orada biraz korktum..."
+
+msgid "@niko_speak I thought I was completely alone!"
+msgstr "@niko_speak Bir başıma kaldım sandım!"
+
+msgid "@niko_eyeclosed But that was silly of me to assume, wasn't it?"
+msgstr "@niko_eyeclosed Öyle sanmam saçmaydı, değil mi?"
+
+msgid "@niko_speak Where did you go?"
+msgstr "@niko_speak Nereye gittin?"
+
+msgid "@niko_eyeclosed I was so scared all by myself..."
+msgstr "@niko_eyeclosed Bir başıma çok korktum..."
+
+msgid "@niko_speak ...but I guess... it's okay now."
+msgstr "@niko_speak ...ama sanırım... şimdi her şey yolunda."
+
+msgid "@niko Ah, guess we need to figure out where to go now, and-"
+msgstr "@niko Aa, şimdi nereye gideceğimizi bulmamız lazım, bir de-"
+
+msgid "@niko The sun!\\>\\n\\@niko_speak It lit up on its own!"
+msgstr "@niko Güneş!\\>\\n\\@niko_speak Kendi kendine yandı!"
+
+msgid "@niko Guess I should pick it up, right \\p?"
+msgstr "@niko Onu almam gerek, değil mi, \\p?"
+

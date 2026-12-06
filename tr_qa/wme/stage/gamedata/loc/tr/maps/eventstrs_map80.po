@@ -1,0 +1,78 @@
+msgid "[HELLO!]"
+msgstr "[MERHABA!]"
+
+msgid "@niko_speak Hi!"
+msgstr "@niko_speak Selam!"
+
+msgid "@niko What are you doing up there?"
+msgstr "@niko Yukarıda ne yapıyorsun?"
+
+msgid "[I AM STATIONED HERE.]"
+msgstr "[BURADA GÖREVLİYİM.]"
+
+msgid "@niko By yourself?"
+msgstr "@niko Tek başına mı?"
+
+msgid "[YES.]"
+msgstr "[EVET.]"
+
+msgid "@niko A picture of a robot."
+msgstr "@niko Bir robot resmi."
+
+msgid "@niko_speak ...Y'know, I've never been around so many robots before, \\p!"
+msgstr "@niko_speak Daha önce hiç bu kadar çok robotun arasında kalmamıştım, \\p!"
+
+msgid "@niko Or...\\.\\. any robots at all..."
+msgstr "@niko Hatta...\\.\\. hiç robot görmemiştim..."
+
+msgid "@niko_speak I mean, I see them in cartoons and stuff, but I've never seen one in person!"
+msgstr "@niko_speak Çizgi filmlerde falan gördüm tabii ama canlı canlı hiç görmedim!"
+
+msgid "@niko They're pretty neat, don't you think?"
+msgstr "@niko Çok havalılar, değil mi?"
+
+msgid "[\"Yeah.\", \"Hey Niko do a robot voice\"]"
+msgstr "[\"Evet.\", \"Niko, robot taklidi yapsana.\"]"
+
+msgid "@niko Yeah!"
+msgstr "@niko Evet!"
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko_speak ...What?"
+msgstr "@niko_speak ...Ne?"
+
+msgid "[\"Try talking like a robot!\"]"
+msgstr "[\"Robot gibi konuşmayı dene!\"]"
+
+msgid "@niko um..."
+msgstr "@niko Şey..."
+
+msgid "@niko_eyeclosed *ahem*"
+msgstr "@niko_eyeclosed *öhöm*"
+
+msgid "@niko [BEEEP BOOP]"
+msgstr "@niko [BİİİP BUP]"
+
+msgid "@niko_speak [I'M A ROBOT AND I...\\. EAT BATTERIES...\\. INSTEAD OF NORMAL PEOPLE FOOD!]"
+msgstr "@niko_speak [BEN ROBOTUM VE...\\. PİL YERİM...\\. İNSANLARIN YEDİĞİ YEMEKLERDEN YEMEM!]"
+
+msgid "@niko_83c Hehe..."
+msgstr "@niko_83c Hihi..."
+
+msgid "[THAT IS NOT CORRECT.]"
+msgstr "[BU DOĞRU DEĞİL.]"
+
+msgid "[ROBOTS DO NOT CONSUME BATTERIES IN THE SAME WAY PEOPLE CONSUME FOOD.]"
+msgstr "[ROBOTLAR, İNSANLARIN YEMEK YEDİĞİ GİBİ PİL TÜKETMEZ.]"
+
+msgid "[IN FACT, ROBOTS DO NOT POSSESS DIGESTIVE SYSTEMS.]"
+msgstr "[ASLINDA ROBOTLARIN SİNDİRİM SİSTEMİ YOKTUR.]"
+
+msgid "[SOME ROBOTS DO NOT EVEN HAVE MOUTHS.]"
+msgstr "[BAZI ROBOTLARIN AĞIZLARI BİLE YOKTUR.]"
+
+msgid "@niko \\p...\\. \\>\\@niko_eyeclosed you made me look silly..."
+msgstr "@niko \\p...\\.\\> \\@niko_eyeclosed Beni rezil ettin..."
+

@@ -1,0 +1,39 @@
+msgid "[PLEASE TAKE CARE TO NOT TOUCH THE SQUARES.\\>\\nI CANNOT GUARANTEE YOUR WELLBEING IF YOU DO.]"
+msgstr "[LÜTFEN KARELERE DOKUNMAMAYA DİKKAT EDİN.\\>\\nDOKUNURSANIZ CAN GÜVENLİĞİNİZİ GARANTİ EDEMEM.]"
+
+msgid "@niko Gotcha."
+msgstr "@niko Anladım."
+
+msgid "[THESE SQUARES APPEARED MERE MINUTES AGO.]"
+msgstr "[BU KARELER BİRKAÇ DAKİKA ÖNCE BURADA BELİRDİ.]"
+
+msgid "@niko Really?"
+msgstr "@niko Gerçekten mi?"
+
+msgid "@niko_eyeclosed I've been seeing a lot of them in doorways and stuff..."
+msgstr "@niko_eyeclosed Kapı aralarında falan bir sürü gördüm..."
+
+msgid "[NOT A GOOD SIGN.]"
+msgstr "[İYİYE İŞARET DEĞİL.]"
+
+msgid "@niko ...huh?"
+msgstr "@niko ...Ha?"
+
+msgid "[THE WORLD'S DETERIORATION IS ACCELERATING.]"
+msgstr "[DÜNYANIN BOZULMASI HIZLANIYOR.]"
+
+msgid "@niko2 ...oh."
+msgstr "@niko2 ...Aa."
+
+msgid "[HELLO, PEOPLE.]"
+msgstr "[MERHABA, İNSANLAR.]"
+
+msgid "[TWO CHILDREN RESIDE NEAR HERE.]"
+msgstr "[YAKINLARDA İKİ ÇOCUK YAŞIYOR.]"
+
+msgid "@alula_speak I'm one of 'em!"
+msgstr "@alula_speak Biri benim!"
+
+msgid "[HELLO, PERSON.]"
+msgstr "[MERHABA, İNSAN.]"
+

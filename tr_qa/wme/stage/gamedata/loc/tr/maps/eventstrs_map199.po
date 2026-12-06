@@ -1,0 +1,39 @@
+msgid "@niko3 The bridge is out..."
+msgstr "@niko3 Köprü yıkılmış..."
+
+msgid "@niko4 They're in the door..."
+msgstr "@niko4 Kapının içindeler..."
+
+msgid "@niko4 The bridge is broken..."
+msgstr "@niko4 Köprü yıkılmış..."
+
+msgid "@niko2 ...\\>\\nHe has no power..."
+msgstr "@niko2 ...\\>\\nElektriği yok..."
+
+msgid "@green_gatekeeper [P\\.#L.%%E\\.AS;E D\\.o No//t AP\\.PR#OACH.]"
+msgstr "@green_gatekeeper [L\\.#Ü.%%T\\.FE;N Y\\.a K//l AŞ\\.MAY#IN.]"
+
+msgid "@green_gatekeeper [TH\\.#e.%%G\\.AT;E IS\\. C//L OSE\\.D UN\\.T\\.#IL FU\\.#RT\\|HER N\\.%O\\.TIC\\.E.]"
+msgstr "@green_gatekeeper [KA\\.#P.%%I\\.; İKİN\\.Cİ // Bİ R\\. D UY\\.U\\.R U#YA \\.K#ADAR\\| K\\.%A\\.PA\\.LI.]"
+
+msgid "@niko3 ..."
+msgstr "@niko3 ..."
+
+msgid "@niko3 Isn't that...\\.\\. the city gate?"
+msgstr "@niko3 Bu şehir...\\.\\. kapısı değil mi?"
+
+msgid "@niko4 It's..."
+msgstr "@niko4 Bu..."
+
+msgid "@niko2 ...looks like parts of the ground is missing."
+msgstr "@niko2 ...yerin bazı kısımları eksik gibi görünüyor."
+
+msgid "@niko_eyeclosed I wonder if it's safe to walk across these vines..."
+msgstr "@niko_eyeclosed Acaba bu sarmaşıkların üstünden geçebilir miyim..."
+
+msgid "@niko6 ...one way to find out, I guess..."
+msgstr "@niko6 ...denemeden öğrenemem galiba..."
+
+msgid "@niko_eyeclosed They're safe..."
+msgstr "@niko_eyeclosed Üstlerinden geçilebiliyor..."
+

@@ -1,0 +1,111 @@
+msgid "@shepherd So....."
+msgstr "@shepherd Yani....."
+
+msgid "@shepherd We meet again."
+msgstr "@shepherd Yeniden karşılaştık."
+
+msgid "@niko Hello..."
+msgstr "@niko Merhaba..."
+
+msgid "@niko_speak Wait!"
+msgstr "@niko_speak Bir dakika!"
+
+msgid "@niko Aren't you from... the village?"
+msgstr "@niko Sen... köyden değil misin?"
+
+msgid "@shepherd Yes, but the rams are ever-present.\\>\\nIn the village, in the city..."
+msgstr "@shepherd Evet, fakat koçlar her yerde var.\\>\\nŞehirde de köyde de..."
+
+msgid "@shepherd even...\\.\\. in your heart."
+msgstr "@shepherd Hatta...\\.\\. kalbinde bile."
+
+msgid "@niko_eyeclosed ...okay."
+msgstr "@niko_eyeclosed ...Peki."
+
+msgid "@shepherd If rams wore shoes..."
+msgstr "@shepherd Koçlar ayakkabı giyseydi..."
+
+msgid "@shepherd They would have... \\.flip-flops."
+msgstr "@shepherd Ayaklarında... \\.flip-flop olurdu."
+
+msgid "@niko ...I don't get it."
+msgstr "@niko ...Anlamadım."
+
+msgid "@shepherd I used to host the official RAM club wiki site..."
+msgstr "@shepherd Eskiden RAM Kulübünün resmî viki sitesini ben barındırırdım..."
+
+msgid "@shepherd ...but we kept having page faults due to rams getting out of the server room."
+msgstr "@shepherd ...Ama koçlar sunucu odasından her kaçtığında RAM'de sayfa hatası çıkıyordu."
+
+msgid "@niko_speak ...what?"
+msgstr "@niko_speak ...Ne?"
+
+msgid "@shepherd 404 ram not found."
+msgstr "@shepherd 404 koç bulunamadı."
+
+msgid "@niko_eyeclosed I have no idea what any of that meant."
+msgstr "@niko_eyeclosed Bunlardan hiçbir şey anlamadım."
+
+msgid "@shepherd Hmph. I guess that's it for my jokes."
+msgstr "@shepherd Hıh. Şakalarım bu kadardı galiba."
+
+msgid "@shepherd It cannot be helped...\\n\\>\\@shepherd ...they were quite b-a-a-a-a-a-a-a-d."
+msgstr "@shepherd Elden ne gelir...\\n\\>\\@shepherd ...pek güldür-me-e-e-e-e-diler."
+
+msgid "@niko ..."
+msgstr "@niko ..."
+
+msgid "@niko_83c I got that one!"
+msgstr "@niko_83c İşte bunu anladım!"
+
+msgid "@niko_what Ow!"
+msgstr "@niko_what Ay!"
+
+msgid "@shepherd Careful, if you touch a SRAM... \\.\\.\\nYou're in for a shock!"
+msgstr "@shepherd Dikkat et, SRAM'e dokunursan... \\.\\.\\nFena çarpar!"
+
+msgid "@shepherd A STATIC shock!"
+msgstr "@shepherd STATİK elektrik!"
+
+msgid "@niko_eyeclosed Don't \"baa\" at me..."
+msgstr "@niko_eyeclosed Bana \"mee\" deme..."
+
+msgid "@niko_eyeclosed It's... good to see you too..."
+msgstr "@niko_eyeclosed Seni de görmek güzel..."
+
+msgid "@niko_speak This ram doesn't react to me at all..."
+msgstr "@niko_speak Bu koç bana hiçbir tepki göstermiyor..."
+
+msgid "@niko Instead, the word \"baa\" is written on its wool."
+msgstr "@niko Yününe \"MEE\" yazmışlar."
+
+msgid "@shepherd That one isn't a RAM."
+msgstr "@shepherd O, RAM değil."
+
+msgid "@shepherd That one is...\\.\\. Read-Only."
+msgstr "@shepherd O...\\.\\. salt okunur."
+
+msgid "@niko I... see..."
+msgstr "@niko Anlı...yorum..."
+
+msgid "@niko An electric kettle."
+msgstr "@niko Elektrikli bir su ısıtıcısı."
+
+msgid "@niko Looks like it's boiling water."
+msgstr "@niko Su kaynatıyor galiba."
+
+msgid "@shepherd Oh, right, it's almost lunch time."
+msgstr "@shepherd Evet, öğle yemeği vakti de geldi sayılır."
+
+msgid "@shepherd Would you like to stay for a nice cup of..."
+msgstr "@shepherd Kalır mısın? Bir kâse..."
+
+msgid "@shepherd \\....\\.RAMen?"
+msgstr "@shepherd \\....\\. RAMen?"
+
+msgid "@niko_eyeclosed I'll... pass..."
+msgstr "@niko_eyeclosed Ben... almayayım..."
+
+msgid "@shepherd Come to think of it, we're probably out of ramen."
+msgstr "@shepherd Dur, şimdi aklıma geldi. Ramenimiz kalmamış olabilir."
+

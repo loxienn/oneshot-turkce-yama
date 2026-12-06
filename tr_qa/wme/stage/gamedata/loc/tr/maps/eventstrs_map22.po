@@ -1,0 +1,147 @@
+msgid "@plight .\\..\\..\\..\\..\\..\\.."
+msgstr "@plight .\\..\\..\\..\\..\\..\\.."
+
+msgid "@niko .\\..\\..\\..\\..\\..\\.."
+msgstr "@niko .\\..\\..\\..\\..\\..\\.."
+
+msgid "@plight .\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\.."
+msgstr "@plight .\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\.."
+
+msgid "@niko .\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\.."
+msgstr "@niko .\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\.."
+
+msgid "@plight Sure is taking a while..."
+msgstr "@plight Epey sürdü ha..."
+
+msgid "@niko m-hm!"
+msgstr "@niko H-hı!"
+
+msgid "@plight_worry (oh goodness gracious I'm stuck in an elevator with the messiah and also literally god themself this is awkward)"
+msgstr "@plight_worry (aman aman, Mesih ve Tanrı'nın ta kendisi de benimle aynı asansörde kaldı, ne tuhaf durum)"
+
+msgid "@niko Oh, maybe we can chat to pass the time, then?"
+msgstr "@niko O zaman sohbet edip vakit geçirelim mi?"
+
+msgid "@plight_wtf You heard me??"
+msgstr "@plight_wtf Beni duydun mu??"
+
+msgid "@plight_worry I mean, sure..."
+msgstr "@plight_worry Yani... tabii..."
+
+msgid "@niko Alright, \\p, should I..."
+msgstr "@niko Peki, \\p, sence..."
+
+msgid "[\"Ask about his job\", \"Ask about this city\", \"Ask about the library\", \"Resume awkward silence\"]"
+msgstr "[\"İşini mi sorayım?\", \"Şehri mi sorayım?\", \"Kütüphaneyi mi sorayım?\", \"Garip sessizliğe devam mı edeyim?\"]"
+
+msgid "@niko So... what do you do at your job?"
+msgstr "@niko Ee... ne iş yapıyorsun?"
+
+msgid "@niko_speak You seem really busy!"
+msgstr "@niko_speak Gerçekten meşgul görünüyorsun!"
+
+msgid "@plight_2 I... uh...."
+msgstr "@plight_2 Ben... şey...."
+
+msgid "@plight I fix lights, mostly."
+msgstr "@plight Çoğunlukla ışıkları onarıyorum."
+
+msgid "@plight_2b But now I also deliver and refill high-energy phosphor to structures that need them."
+msgstr "@plight_2b Şimdi yüksek enerjili fosfora ihtiyacı olan binalara fosfor taşıyıp depolarını da dolduruyorum."
+
+msgid "@niko High energy?"
+msgstr "@niko Yüksek enerji?"
+
+msgid "@plight Y'know, the super concentrated glowy stuff they had to process in factories, it's what powers most of this city's stuff."
+msgstr "@plight Hani fabrikalarda işlenen o çok yoğun, parlayan madde var ya. Şehirdeki çoğu şey onunla çalışıyor."
+
+msgid "@niko Oooh!"
+msgstr "@niko Ooo!"
+
+msgid "@plight We used to have a small army of delivery robots doing that..."
+msgstr "@plight Eskiden bu işi küçük bir dağıtım robotu ordusu yapardı..."
+
+msgid "@plight_worry But lately a bunch of them have been breaking down?"
+msgstr "@plight_worry Ama son zamanlarda epey bir robot arızalandı, nedense."
+
+msgid "@plight_2 So until they fix them, I'll just have more work on my plate."
+msgstr "@plight_2 Tamir edilene kadar benim işim daha da artacak."
+
+msgid "@plight_why I haven't slept in so long..."
+msgstr "@plight_why Ne zamandır uyku uyumuyorum..."
+
+msgid "@niko_speak When will the robots get fixed?"
+msgstr "@niko_speak Robotlar ne zaman onarılır?"
+
+msgid "@plight_2 I have no idea, it's all up to the scientists over at the labs."
+msgstr "@plight_2 Hiç bilmiyorum, laboratuvardaki bilim insanlarına bağlı."
+
+msgid "@plight_worry But they seem REALLY concerned about something else lately..."
+msgstr "@plight_worry Son günlerde onları fena hâlde kaygılandıran başka bir şey var ama..."
+
+msgid "@niko_speak Oh?"
+msgstr "@niko_speak Öyle mi?"
+
+msgid "@plight_worry ...Never a good sign when even the smart folks are worried."
+msgstr "@plight_worry ...işin erbabı bile endişeleniyorsa hayra alamet değil."
+
+msgid "@niko This city is very big!"
+msgstr "@niko Bu şehir oldukça büyük!"
+
+msgid "@plight_2b It's smaller than it looks."
+msgstr "@plight_2b Göründüğünden küçük."
+
+msgid "@plight_2 Getting pretty crowded too..."
+msgstr "@plight_2 İyice kalabalıklaşıyor da..."
+
+msgid "@plight_2 First there was the refugees from the Barrens, and now more Glen folks are moving in too."
+msgstr "@plight_2 Önce Çorak Topraklar'dan gelen sığınmacılar vardı. Şimdi Vadi'den daha çok insan geliyor."
+
+msgid "@niko Oh?"
+msgstr "@niko Öyle mi?"
+
+msgid "@plight It's just safer here, y'know?"
+msgstr "@plight Burası daha güvenli ya, o yüzden."
+
+msgid "@plight I mean, it's not a haven by any means."
+msgstr "@plight Gerçi burada da kimse güvende sayılmaz."
+
+msgid "@plight_worry That square stuff that we just saw?"
+msgstr "@plight_worry Az önce o kareleri gördük ya?"
+
+msgid "@plight_worry We get more of that here than anywhere else, apparently."
+msgstr "@plight_worry Anlaşılan en çok burada çıkıyorlar."
+
+msgid "@niko_eyeclosed I noticed..."
+msgstr "@niko_eyeclosed Fark ettim..."
+
+msgid "@plight_2 ...We're lucky it only seems to affect the city's infrastructure."
+msgstr "@plight_2 ...Şanslıyız. Görünüşe göre yalnızca şehrin altyapısını vuruyor."
+
+msgid "@plight The landmass itself is still holding up."
+msgstr "@plight Hiç değilse üstüne kurulduğu kara parçası hâlâ yerinde."
+
+msgid "@plight_2b Which is good, since there isn't much solid land here in the first place."
+msgstr "@plight_2b Neyse ki. Zaten sağlam toprak pek yok burada."
+
+msgid "@niko Can you tell me about the library?"
+msgstr "@niko Bana kütüphaneden bahseder misin?"
+
+msgid "@niko_speak I'm supposed to go there!"
+msgstr "@niko_speak Oraya gitmem gerekiyor da!"
+
+msgid "@plight Oh yeah, that's one of my main delivery spots."
+msgstr "@plight Ha, evet. En çok malzeme götürdüğüm yerlerden biri."
+
+msgid "@plight Those reading lights are pretty high-maintenance."
+msgstr "@plight Kitap okuma lambaları durmadan bakım istiyor."
+
+msgid "@plight_worry But I always feel out of place surrounded by smart people!"
+msgstr "@plight_worry Ama etrafım akıllı insanlarla doluyken kendimi oraya ait hissetmiyorum!"
+
+msgid "@plight Well, I guess you're pretty smart yourself, so you'll fit in fine."
+msgstr "@plight Gerçi sen de bayağı akıllısın, aralarına karışırsın hemen."
+
+msgid "@plight_2b You and \\p."
+msgstr "@plight_2b Hem sen hem de \\p."
+

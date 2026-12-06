@@ -1,0 +1,39 @@
+msgid "@rue !"
+msgstr "@rue !"
+
+msgid "@rue You're here!!!"
+msgstr "@rue Geldin!!!"
+
+msgid "@niko2 Rue!"
+msgstr "@niko2 Rue!"
+
+msgid "@niko5 That's... you, right?"
+msgstr "@niko5 Bu... sensin, değil mi?"
+
+msgid "@rue Yes."
+msgstr "@rue Evet."
+
+msgid "@rue_talk Niko!"
+msgstr "@rue_talk Niko!"
+
+msgid "@niko2 Are you... are you Rue?"
+msgstr "@niko2 Sen... Rue musun?"
+
+msgid "@rue Did you... \\.\\.already meet the others?"
+msgstr "@rue Diğerleriyle... \\.\\.çoktan tanıştın mı?"
+
+msgid "@niko2 Yeah... \\.\\.\\@niko_distressed2 but..."
+msgstr "@niko2 Evet... \\.\\.\\@niko_distressed2 Ama..."
+
+msgid "@rue_sigh ...everything is in place, then."
+msgstr "@rue_sigh ...Her şey hazır o zaman."
+
+msgid "@rue Come on, let's go back to the clock room."
+msgstr "@rue Hadi, saat odasına dönelim."
+
+msgid "@niko There's no one here..."
+msgstr "@niko Burada kimse yok..."
+
+msgid "@niko It's a big tree, with leaves!\\>\\nHaven't seen one of these since I was back home..."
+msgstr "@niko Yapraklı kocaman bir ağaç!\\>\\nEvden ayrıldığımdan beri böyle bir ağaç görmemiştim..."
+
