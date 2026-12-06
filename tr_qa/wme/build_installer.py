@@ -93,14 +93,11 @@ def source_code():
     replace('appmanifest_420530.acf','appmanifest_2915460.acf')
     replace('File.Exists(System.IO.Path.Combine(candidate, "Data", "xScripts.rxdata"))',
             'File.Exists(System.IO.Path.Combine(candidate, "OneShotMG.exe"))')
-    replace('Text = "OneShot Türkçe Yama"','Text = "OneShot WME Türkçe Yama"')
-    replace('"OneShot — Türkçe yama"','"World Machine Edition — Türkçe yama"')
-    replace('"Normal OneShot\'ın Steam oyun klasörünü seç."','"World Machine Edition Steam oyun klasörünü seç."')
+    replace('GameTitle = "OneShot"', 'GameTitle = "OneShot: World Machine Edition"')
     replace('Steam > steamapps > common > OneShot klasörünü seçin.',
             'Steam > steamapps > common > OneShot World Machine Edition klasörünü seçin.')
-    replace('                + "\\nWorld Machine Edition için ayrı WME kurucusunu kullan."','')
-    replace('Kurulumdan sonra oyunun Ayarlar bölümünden Türkçe dilini seç.',
-            'Oyunda Customize > Change Language menüsünden Türkçe dilini seç.')
+    replace('Kurulumdan sonra ayarlardan Türkçe dilini seç.',
+            'Kurulumdan sonra Customize > Change Language menüsünden Türkçe dilini seç.')
     replace('Local\\OneShotTurkceYamaInstaller','Local\\OneShotWMETurkceYamaInstaller')
     needle='''                Application.EnableVisualStyles();'''
     replace(needle,'''                if (args.Length == 2 && args[0] == "--install-quiet") {

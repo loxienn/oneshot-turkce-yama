@@ -321,6 +321,8 @@ internal static class SteamFolders {
 }
 
 internal sealed class InstallerForm : Form {
+    private const string GameTitle = "OneShot";
+    private const string LanguageHint = "Kurulumdan sonra ayarlardan Türkçe dilini seç.";
     private readonly TextBox folder = new TextBox();
     private readonly Label status = new Label();
     private readonly Button install = new Button();
@@ -328,42 +330,47 @@ internal sealed class InstallerForm : Form {
     private readonly Button browse = new Button();
 
     public InstallerForm() {
-        Text = "OneShot Türkçe Yama";
-        ClientSize = new Size(680, 300);
+        Text = GameTitle;
+        ClientSize = new Size(600, 220);
         Font = new Font("Segoe UI", 10);
         StartPosition = FormStartPosition.CenterScreen;
         FormBorderStyle = FormBorderStyle.FixedDialog;
         MaximizeBox = false;
-        var title = new Label { Text = "OneShot — Türkçe yama", AutoSize = true, Location = new Point(24, 20), Font = new Font(Font.FontFamily, 17) };
-        var hint = new Label { Text = "Normal OneShot'ın Steam oyun klasörünü seç.", AutoSize = true, Location = new Point(24, 66) };
-        folder.SetBounds(24, 95, 510, 28);
+        var title = new Label {
+            Text = GameTitle,
+            TextAlign = ContentAlignment.MiddleCenter,
+            Font = new Font(Font.FontFamily, 19)
+        };
+        title.SetBounds(24, 12, 552, 44);
+        var hint = new Label { Text = "Steam klasörünü seç.", AutoSize = true, Location = new Point(24, 67) };
+        folder.SetBounds(24, 92, 438, 28);
         browse.Text = "Klasör seç";
-        browse.SetBounds(546, 94, 110, 30);
+        browse.SetBounds(474, 91, 102, 30);
         browse.Click += delegate {
             using (var picker = new FolderBrowserDialog()) {
                 picker.Description = "Steam > steamapps > common > OneShot klasörünü seçin.";
                 if (Directory.Exists(folder.Text)) picker.SelectedPath = folder.Text;
-                if (picker.ShowDialog(this) == DialogResult.OK) { folder.Text = picker.SelectedPath; UpdateStatus(); }
+                if (picker.ShowDialog(this) == DialogResult.OK) folder.Text = picker.SelectedPath;
             }
         };
-        status.SetBounds(24, 138, 632, 60);
-        install.Text = "Türkçe yamayı kur";
-        install.SetBounds(24, 220, 210, 42);
+        status.SetBounds(24, 133, 552, 38);
+        install.Text = "Yamayı kur";
+        install.SetBounds(138, 172, 156, 34);
         restore.Text = "Kurulumu geri al";
-        restore.SetBounds(250, 220, 190, 42);
+        restore.SetBounds(306, 172, 156, 34);
         install.Click += delegate { Run(false); };
         restore.Click += delegate { Run(true); };
         Controls.AddRange(new Control[] { title, hint, folder, browse, status, install, restore });
         var found = SteamFolders.Find();
         if (found.Count > 0) folder.Text = found[0];
+        folder.TextChanged += delegate { UpdateStatus(); };
         UpdateStatus();
     }
 
     private void UpdateStatus() {
-        status.Text = String.IsNullOrEmpty(folder.Text)
-            ? (SteamFolders.ReadWarning.Length > 0 ? SteamFolders.ReadWarning : "Steam kurulumu bulunamadı. Oyun klasörünü elle seçebilirsin.")
-                + "\nWorld Machine Edition için ayrı WME kurucusunu kullan."
-            : "Kurucu sürümü ve dosyaları doğrulayacak, kurulum öncesi yedek alacak.\nKurulumdan sonra oyunun Ayarlar bölümünden Türkçe dilini seç.";
+        status.Text = String.IsNullOrWhiteSpace(folder.Text) && SteamFolders.ReadWarning.Length > 0
+            ? SteamFolders.ReadWarning
+            : LanguageHint;
     }
 
     private void Run(bool undo) {
