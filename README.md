@@ -17,25 +17,67 @@ Kurucuları [Releases](https://github.com/mstfkdrsz/oneshot-turkce-yama/releases
 
 OneShot 2016 sürümün'de dili ayarlardan Türkçe yapın. WME'de dil seçimi Customize → Change Language altında.
 
-## Kendiniz derlemek isterseniz
+## Kurucuyu kendiniz derlemek isterseniz
 
-Python 3.10 veya üstü, Windows'taki .NET Framework 4.x C# derleyicisi ve yukarıdaki derlemelerden birine ait yamasız bir Steam kurulumu gerekiyor. İki kurucu da aynı [C# kaynağını](tr_qa/full/steam_release/Installer.cs) kullanıyor.
+### 1. Kaynak kodu indirin
 
-Steam kütüphaneniz başka bir diskteyse önce PowerShell'de oyun yollarını tanımlayın:
+[Releases](https://github.com/mstfkdrsz/oneshot-turkce-yama/releases) sayfasında derlemek istediğiniz sürümü açın. **Assets → Source code (zip)** dosyasını indirip bir klasöre çıkartın. `README.md` ve `tr_qa` klasörünü yan yana gördüğünüz yerde PowerShell açın. Aşağıdaki komutları bu pencerede çalıştırın.
+
+### 2. Gerekenleri kontrol edin
+
+Windows'ta Python 3.10 veya üstü, .NET Framework 4.x C# derleyicisi ve hangi kurucuyu derleyecekseniz o oyunun yamasız Steam kurulumu gerekiyor. Desteklenen Steam derlemeleri yukarıdaki tabloda. Python için ek paket gerekmiyor. İki kurucu da aynı [C# kaynak dosyasını](tr_qa/full/steam_release/Installer.cs) kullanıyor.
+
+~~~powershell
+python --version
+Test-Path 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe'
+~~~
+
+İlk komutta Python sürümünü, ikincisinde `True` görmelisiniz. İkincisi `False` dönerse betiğin kullandığı C# derleyicisi bu konumda bulunamadı.
+
+### 3. Oyun klasörünü gösterin
+
+Steam oyunlarınız `C:\Program Files (x86)\Steam\steamapps\common` altındaysa bu adımı geçin. Başka bir kütüphane kullanıyorsanız kendi sürümünüzün satırındaki yolu değiştirip çalıştırın.
 
 ~~~powershell
 $env:ONESHOT_CLASSIC_GAME = 'D:\SteamLibrary\steamapps\common\OneShot'
 $env:ONESHOT_WME_GAME = 'D:\SteamLibrary\steamapps\common\OneShot World Machine Edition'
 ~~~
 
-Sonra derleyin. WME'de derlemeden önce kataloğu denetlemek isterseniz ikinci komut bunun için:
+### 4. Kurucuyu derleyin
+
+**OneShot 2016** için tek komut yeterli.
 
 ~~~powershell
-python tr_qa/full/steam_release/build_installer.py
-python tr_qa/wme/qa_wme.py
-python tr_qa/wme/build_installer.py
+python .\tr_qa\full\steam_release\build_installer.py
 ~~~
 
-Kurucular ve SHA-256 dosyaları Turkce-Yama-Kurucu klasörüne yazılır. Kurulum testleri oyunun kendisinde değil, bir kopyasında çalışır.
+**World Machine Edition** için önce Türkçe metinleri ve dil dosyalarını kontrol edin.
+
+~~~powershell
+python .\tr_qa\wme\qa_wme.py
+~~~
+
+Sonuçta `"errors": 0` görürseniz kurucuyu derleyin. Hata çıkarsa ayrıntıları `tr_qa/wme/qa_issues.tsv` içinde bulabilirsiniz.
+
+~~~powershell
+python .\tr_qa\wme\build_installer.py
+~~~
+
+Her iki betik de Türkçe metinleri ve görselleri ilgili EXE'nin içine ekler. Sonra ayrı bir test klasöründe kurulum ve geri alma testlerini çalıştırır. Testler geçince çıktıda `PASS` görünür.
+
+### 5. Çıktıyı kontrol edin
+
+Derlediğiniz kurucu ve SHA-256 dosyası `Turkce-Yama-Kurucu` klasöründe olur.
+
+| Sürüm | Kurucu | SHA-256 dosyası |
+| --- | --- | --- |
+| OneShot 2016 | `OneShot-Turkce-Yama-Kur.exe` | `SHA256.txt` |
+| WME | `OneShot-WME-Turkce-Yama-Kur.exe` | `WME-SHA256.txt` |
+
+Kendi EXE'nizin SHA-256 değerini görmek için aşağıdaki komutu çalıştırın. Çıkan değeri aynı klasördeki ilgili TXT dosyasıyla karşılaştırabilirsiniz. Derleme sırasında yazılan zaman bilgileri nedeniyle GitHub'daki hazır EXE'nin özeti farklı olabilir.
+
+~~~powershell
+Get-FileHash .\Turkce-Yama-Kurucu\*.exe -Algorithm SHA256
+~~~
 
 Kurucu kodu ve derleme betikleri [MIT lisansı](LICENSE) kapsamındadır.
