@@ -1,6 +1,6 @@
 # OneShot Türkçe Yama
 
-OneShot ve OneShot: World Machine Edition (WME) için Türkçe yama. Yalnızca Windows'taki Steam sürümlerinde çalışır.
+OneShot 2016 Sürümü ve OneShot: World Machine Edition (WME) için Türkçe yama. Yalnızca Windows'taki Steam sürümlerinde çalışır.
 
 Yama şu derlemelere göre hazırlandı:
 
@@ -11,9 +11,11 @@ Yama şu derlemelere göre hazırlandı:
 
 ## Kurulum
 
-Önce oyunu kapatın. Sürümünüze uygun kurucuyu açıp Steam'deki oyun klasörünü gösterin, gerisini kurucu halleder. Değiştirdiği dosyaların yedeğini tarihli bir klasöre alır.
+Kurucuları [Releases](https://github.com/mstfkdrsz/oneshot-turkce-yama/releases/latest) sayfasından indirebilirsiniz.
 
-Normal OneShot'ta dili ayarlardan Türkçe yapın. WME'de dil seçimi Customize → Change Language altında.
+Önce oyunu kapatın. Sürümünüze uygun kurucuyu(.exe dosyasını) açıp Steam’deki oyun klasörünü seçin. Gerisini kurucu halleder. Değiştirdiği dosyaların yedeğini tarihli bir klasöre alır.
+
+OneShot 2016 sürümün'de dili ayarlardan Türkçe yapın. WME'de dil seçimi Customize → Change Language altında.
 
 ## Kendiniz derlemek isterseniz
 
@@ -35,3 +37,5 @@ python tr_qa/wme/build_installer.py
 ~~~
 
 Kurucular ve SHA-256 dosyaları Turkce-Yama-Kurucu klasörüne yazılır. Kurulum testleri oyunun kendisinde değil, bir kopyasında çalışır.
+
+Kurucu kodu ve derleme betikleri [MIT lisansı](LICENSE) kapsamındadır.
