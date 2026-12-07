@@ -13,9 +13,9 @@ Yama şu derlemelere göre hazırlandı:
 
 Kurucuları [Releases](https://github.com/mstfkdrsz/oneshot-turkce-yama/releases/latest) sayfasından indirebilirsiniz.
 
-Önce oyunu kapatın. Sürümünüze uygun kurucuyu(.exe dosyasını) açıp Steam’deki oyun klasörünü seçin. Gerisini kurucu halleder. Değiştirdiği dosyaların yedeğini tarihli bir klasöre alır.
+Önce oyunu kapatın. Sürümünüze uygun kurucuyu (`.exe` dosyasını) açıp Steam'deki oyun klasörünü seçin. Gerisini kurucu halleder. Değiştirdiği özgün dosyaları `.oneshot-tr-backup\inno-orig` klasörüne yedekler ve Windows **Ayarlar → Uygulamalar** üzerinden tek tıkla temiz biçimde kaldırılabilir.
 
-OneShot 2016 sürümün'de dili ayarlardan Türkçe yapın. WME'de dil seçimi Customize → Change Language altında.
+OneShot 2016 sürümünde dili **Ayarlar** bölümünden Türkçe yapın. WME'de dil seçimi **Customize → Change Language** altında.
 
 ## Kurucuyu kendiniz derlemek isterseniz
 
@@ -25,14 +25,14 @@ OneShot 2016 sürümün'de dili ayarlardan Türkçe yapın. WME'de dil seçimi C
 
 ### 2. Gerekenleri kontrol edin
 
-Windows'ta Python 3.10 veya üstü, .NET Framework 4.x C# derleyicisi ve hangi kurucuyu derleyecekseniz o oyunun yamasız Steam kurulumu gerekiyor. Desteklenen Steam derlemeleri yukarıdaki tabloda. Python için ek paket gerekmiyor. İki kurucu da aynı [C# kaynak dosyasını](tr_qa/full/steam_release/Installer.cs) kullanıyor.
+Windows'ta Python 3.10 veya üstü, [Inno Setup 6](https://jrsoftware.org/isinfo.php) (`ISCC.exe`) ve hangi kurucuyu derleyecekseniz o oyunun uyumlu Steam kurulumu gerekiyor. Desteklenen Steam derlemeleri yukarıdaki tabloda. Python için ek paket gerekmiyor. İki kurucu da ortak [Inno Setup oluşturucusunu](tr_qa/inno/inno_builder.py) kullanıyor.
 
 ~~~powershell
 python --version
-Test-Path 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe'
+(Test-Path "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe") -or (Test-Path 'C:\Program Files (x86)\Inno Setup 6\ISCC.exe')
 ~~~
 
-İlk komutta Python sürümünü, ikincisinde `True` görmelisiniz. İkincisi `False` dönerse betiğin kullandığı C# derleyicisi bu konumda bulunamadı.
+İlk komutta Python sürümünü görmelisiniz. Inno Setup 6 kurulu değilse PowerShell'de `winget install --id JRSoftware.InnoSetup -e` komutuyla kurabilirsiniz.
 
 ### 3. Oyun klasörünü gösterin
 
@@ -63,7 +63,7 @@ Sonuçta `"errors": 0` görürseniz kurucuyu derleyin. Hata çıkarsa ayrıntıl
 python .\tr_qa\wme\build_installer.py
 ~~~
 
-Her iki betik de Türkçe metinleri ve görselleri ilgili EXE'nin içine ekler. Sonra ayrı bir test klasöründe kurulum ve geri alma testlerini çalıştırır. Testler geçince çıktıda `PASS` görünür.
+Her iki betik de Türkçe metinleri ve görselleri ilgili Inno Setup 6 kurucusuna ekler. Sonra ayrı bir geçici test klasöründe kurulum, yeniden kurulum, kaldırma ve sürüm koruması testlerini çalıştırır. Testler geçince çıktıda `PASS` görünür.
 
 ### 5. Çıktıyı kontrol edin
 

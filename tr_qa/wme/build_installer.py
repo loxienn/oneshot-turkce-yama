@@ -1,173 +1,195 @@
-from datetime import datetime
+"""Build the WME Windows installer using Inno Setup 6 (clean native setup stub)."""
 from pathlib import Path
-import hashlib
 import json
+import re
 import shutil
 import subprocess
+import sys
+import tempfile
 import zipfile
+
 from wme_tools import HERE, GAME
 from stage_boot_art import BOOT_ART
 
-WORKSPACE=HERE.parents[1]
-BASE=HERE.parent/'full/steam_release/Installer.cs'
-STAGE=HERE/'stage'
-DELIVERY=WORKSPACE/'Turkce-Yama-Kurucu'
-SHARED=('gamedata/loc/language_metadata.json','content/terminus.xnb','content/terminus_doc.xnb',*BOOT_ART)
+WORKSPACE = HERE.parents[1]
+sys.path.insert(0, str(WORKSPACE / 'tr_qa/inno'))
+from inno_builder import (
+    build_wme_iss,
+    find_iscc,
+    pe_report,
+    run_inno_silent_install,
+    run_inno_silent_uninstall,
+    sha256_file,
+)
 
-def digest(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+STAGE = HERE / 'stage'
+DELIVERY = WORKSPACE / 'Turkce-Yama-Kurucu'
+ICON = WORKSPACE / 'tr_qa/inno/oneshot_wme.ico'
+SHARED = ('gamedata/loc/language_metadata.json', 'content/terminus.xnb', 'content/terminus_doc.xnb', *BOOT_ART)
+APP_VERSION = '1.0.2'
 
-def source_for(relative):
+
+def digest(path: Path) -> str:
+    return sha256_file(path)
+
+
+def source_for(relative: Path) -> Path:
+    path = GAME / relative
     if relative.as_posix() in SHARED:
         snapshot = HERE / 'source_snapshot' / relative
-        if snapshot.is_file():
-            return snapshot
-    return GAME / relative
+        if not snapshot.exists():
+            snapshot.parent.mkdir(parents=True, exist_ok=True)
+            source = path
+            inno_orig = GAME / '.oneshot-tr-backup' / 'inno-orig' / relative
+            if inno_orig.exists():
+                source = inno_orig
+            else:
+                bak_root = GAME / '.oneshot-tr-backup'
+                if bak_root.exists():
+                    for d in sorted(bak_root.iterdir()):
+                        cand = d / 'original' / relative
+                        if cand.exists():
+                            source = cand
+                            break
+            shutil.copy2(source, snapshot)
+        return snapshot
+    return path
 
 
-def source_code():
-    code=BASE.read_text(encoding='utf-8')
-    def replace(old,new):
-        nonlocal code
-        assert old in code,old
-        code=code.replace(old,new)
-    start=code.index('    private static bool Allowed(')
-    end=code.index('    public static string Resolve(',start)
-    code=code[:start]+'''    private static bool Allowed(string relative) {
-        return relative == "gamedata/loc/language_metadata.json"
-            || relative == "content/terminus.xnb" || relative == "content/terminus_doc.xnb"
-            || relative == "content/the_world_machine/languages/tr.xnb"
-            || relative == "content/the_world_machine/felix.xnb"
-            || relative == "content/the_world_machine/logo_full.xnb"
-            || (relative.StartsWith("gamedata/loc/tr/", StringComparison.Ordinal)
-                && (relative.EndsWith(".po") || relative.EndsWith(".txt")))
-            || (relative.StartsWith("content/", StringComparison.Ordinal)
-                && relative.Contains("/tr/") && relative.EndsWith(".xnb"));
+def snapshot_dir(root: Path) -> dict:
+    return {
+        p.relative_to(root).as_posix().lower(): digest(p)
+        for p in sorted(root.rglob('*'))
+        if p.is_file() and '.oneshot-tr-backup' not in p.relative_to(root).parts
     }
 
-    private static bool Config(string relative) { return false; }
-
-'''+code[end:]
-    replace('''        if (!File.Exists(System.IO.Path.Combine(root, "Data", "xScripts.rxdata"))
-            || !File.Exists(System.IO.Path.Combine(root, "oneshot.exe")))
-            throw new InvalidDataException("Normal OneShot Steam oyun klasörünü seçin. World Machine Edition için ayrı WME kurucusunu kullanın.");''',
-'''        if (!File.Exists(System.IO.Path.Combine(root, "OneShotMG.exe"))
-            || !Directory.Exists(System.IO.Path.Combine(root, "gamedata", "loc")))
-            throw new InvalidDataException("OneShot: World Machine Edition Steam klasörünü seçin.");''')
-    replace('''            if (!File.Exists(path) || Hash(File.ReadAllBytes(path)) != fields[0])''',
-'''            if (!File.Exists(path) || (Hash(File.ReadAllBytes(path)) != fields[0]
-                && !(Files.ContainsKey(fields[1])
-                    && (File.ReadAllBytes(path).SequenceEqual(Files[fields[1]])
-                        || BackedUpOriginalMatches(root, fields[1], fields[0])))))''')
-    replace('''    public static void Validate(string root) {''',
-'''    private static bool BackedUpOriginalMatches(string root, string relative, string expectedHash) {
-        string parent = System.IO.Path.Combine(root, ".oneshot-tr-backup");
-        if (!Directory.Exists(parent)) return false;
-        foreach (string dir in Directory.GetDirectories(parent)) {
-            string statePath = System.IO.Path.Combine(dir, "state.txt");
-            if (!File.Exists(statePath) || File.ReadAllText(statePath) != "installed") continue;
-            string saved = Resolve(dir, "original/" + relative);
-            if (File.Exists(saved) && Hash(File.ReadAllBytes(saved)) == expectedHash) return true;
-        }
-        return false;
-    }
-
-    public static void Validate(string root) {''')
-    start=code.index('    private static byte[] MergeConfig(')
-    end=code.index('    private static List<PatchFile> Plan(',start)
-    code=code[:start]+code[end:]
-    start=code.index('        string[] configs =',code.index('private static List<PatchFile> Plan('))
-    end=code.index('        foreach (var item in result)',start)
-    code=code[:start]+code[end:]
-    replace('new[] { "oneshot", "steamshim" }','new[] { "OneShotMG" }')
-    replace('Oyunu açıp Ayarlar bölümünden Türkçe dilini seçin.',
-            'Oyunu açıp Customize > Change Language menüsünden Türkçe dilini seçin.')
-    replace('"Languages/tr.po"','"gamedata/loc/tr/common_event_strs.po"')
-    start=code.index('        string[] configs =',code.index('public static void SelfTest('))
-    end=code.index('        if (Install(root)',start)
-    code=code[:start]+'''        string metadata = Utf8.GetString(File.ReadAllBytes(Resolve(root, "gamedata/loc/language_metadata.json")));
-        if (Regex.Matches(metadata, "\\\"lang_code\\\"\\\\s*:\\\\s*\\\"tr\\\"").Count != 1)
-            throw new Exception("Turkish language was not registered exactly once");
-'''+code[end:]
-    replace('"Languages/es.po"','"gamedata/loc/es/common_event_strs.po"')
-    replace('appmanifest_420530.acf','appmanifest_2915460.acf')
-    replace('File.Exists(System.IO.Path.Combine(candidate, "Data", "xScripts.rxdata"))',
-            'File.Exists(System.IO.Path.Combine(candidate, "OneShotMG.exe"))')
-    replace('GameTitle = "OneShot"', 'GameTitle = "OneShot: World Machine Edition"')
-    replace('Steam > steamapps > common > OneShot klasörünü seçin.',
-            'Steam > steamapps > common > OneShot World Machine Edition klasörünü seçin.')
-    replace('Kurulumdan sonra ayarlardan Türkçe dilini seç.',
-            'Kurulumdan sonra Customize > Change Language menüsünden Türkçe dilini seç.')
-    replace('Local\\OneShotTurkceYamaInstaller','Local\\OneShotWMETurkceYamaInstaller')
-    needle='''                Application.EnableVisualStyles();'''
-    replace(needle,'''                if (args.Length == 2 && args[0] == "--install-quiet") {
-                    Patch.Install(System.IO.Path.GetFullPath(args[1]));
-                    return 0;
-                }
-'''+needle)
-    replace('''                if (args.Length == 2 && args[0] == "--self-test") {
-                    File.WriteAllText''',
-'''                if (args.Length == 2 && args[0] == "--install-quiet") {
-                    Console.Error.WriteLine(error.ToString());
-                } else if (args.Length == 2 && args[0] == "--self-test") {
-                    File.WriteAllText''')
-    return code
 
 def main():
     from locale_resources import check
-    issues=check(STAGE)
+    issues = check(STAGE)
     if issues:
-        raise ValueError('Locale resources incomplete: '+repr(issues))
+        raise ValueError('Locale resources incomplete: ' + repr(issues))
     for relative in BOOT_ART:
-        if (STAGE/relative).read_bytes() == source_for(Path(relative)).read_bytes():
-            raise ValueError('Untranslated shared startup texture: '+relative)
-    checks={Path('OneShotMG.exe')}
-    checks.update(p.relative_to(GAME) for p in (GAME/'gamedata/loc/es').rglob('*') if p.is_file())
-    checks.update(p.relative_to(GAME) for p in (GAME/'gamedata/loc/en').rglob('*') if p.is_file())
-    checks.update(p.relative_to(GAME) for p in (GAME/'gamedata/txt').glob('*.txt'))
-    checks.update(p.relative_to(GAME) for p in (GAME/'gamedata/maps').glob('events_map*.json'))
-    checks.update(p.relative_to(GAME) for p in (GAME/'gamedata').glob('oneshot_*.json'))
-    checks.update(p.relative_to(GAME) for p in (GAME/'gamedata/twm').glob('*.json'))
-    checks.add(Path('gamedata/music/tracklist.json'))
-    checks.add(Path('content/the_world_machine/languages/en.xnb'))
-    checks.update(Path(p) for p in SHARED)
-    payload=sorted(p.relative_to(STAGE) for p in STAGE.rglob('*') if p.is_file())
-    for relative in payload:
-        if relative.parts[0]=='content' and 'tr' in relative.parts:
-            base=Path(*(x for x in relative.parts if x!='tr'))
-            if (GAME/base).exists():
-                checks.add(base)
-    manifest=''.join(f'{digest(STAGE/p)}\t{p.as_posix()}\n' for p in payload)
-    guards=''.join(f'{digest(source_for(p))}\t{p.as_posix()}\n' for p in sorted(checks))
-    archive=HERE/'payload.zip'
-    with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED) as output:
-        for relative in payload:
-            output.write(STAGE/relative,relative.as_posix())
-        output.writestr('manifest.tsv',manifest)
-        output.writestr('checks.tsv',guards)
-    (HERE/'Installer.cs').write_text(source_code(),encoding='utf-8')
-    DELIVERY.mkdir(exist_ok=True)
-    executable=DELIVERY/'OneShot-WME-Turkce-Yama-Kur.exe'
-    compiler='C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe'
-    subprocess.run([compiler,'/nologo','/target:winexe','/platform:anycpu','/optimize+',
-                    '/reference:System.Windows.Forms.dll','/reference:System.Drawing.dll',
-                    '/reference:System.IO.Compression.dll','/reference:System.IO.Compression.FileSystem.dll',
-                    '/out:'+str(executable),'/resource:'+str(archive)+',payload.zip',str(HERE/'Installer.cs')],check=True)
-    fixture=HERE/('test-game-'+datetime.now().strftime('%Y%m%d-%H%M%S-%f'))
-    fixture.mkdir()
-    for relative in checks:
-        target=fixture/relative
-        target.parent.mkdir(parents=True,exist_ok=True)
-        shutil.copyfile(source_for(relative),target)
-    subprocess.run([str(executable),'--self-test',str(fixture)],check=True)
-    assert (fixture/'test-result.txt').read_text()=='PASS'
-    result={'edition':'OneShot: World Machine Edition','Steam_appid':2915460,'Steam_buildid':18066744,
-            'installer':str(executable),'sha256':digest(executable),'payload_files':len(payload),
-            'source_guards':len(checks),'transactional_self_tests':'PASS',
-            'game_executed':False,'saves_modified':False}
-    (HERE/'build_result.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    (DELIVERY/'WME-SHA256.txt').write_text(digest(executable)+'  '+executable.name+'\n',encoding='utf-8')
-    print(json.dumps(result,ensure_ascii=False,indent=2))
+        if (STAGE / relative).read_bytes() == source_for(Path(relative)).read_bytes():
+            raise ValueError('Untranslated shared startup texture: ' + relative)
 
-if __name__=='__main__':
+    iscc = find_iscc()
+    checks_paths = {Path('OneShotMG.exe')}
+    checks_paths.update(p.relative_to(GAME) for p in (GAME / 'gamedata/loc/es').rglob('*') if p.is_file())
+    checks_paths.update(p.relative_to(GAME) for p in (GAME / 'gamedata/loc/en').rglob('*') if p.is_file())
+    checks_paths.update(p.relative_to(GAME) for p in (GAME / 'gamedata/txt').glob('*.txt'))
+    checks_paths.update(p.relative_to(GAME) for p in (GAME / 'gamedata/maps').glob('events_map*.json'))
+    checks_paths.update(p.relative_to(GAME) for p in (GAME / 'gamedata').glob('oneshot_*.json'))
+    checks_paths.update(p.relative_to(GAME) for p in (GAME / 'gamedata/twm').glob('*.json'))
+    checks_paths.add(Path('gamedata/music/tracklist.json'))
+    checks_paths.add(Path('content/the_world_machine/languages/en.xnb'))
+    checks_paths.update(Path(p) for p in SHARED)
+
+    payload = sorted(p.relative_to(STAGE) for p in STAGE.rglob('*') if p.is_file())
+    for relative in payload:
+        if relative.parts[0] == 'content' and 'tr' in relative.parts:
+            base = Path(*(x for x in relative.parts if x != 'tr'))
+            if (GAME / base).exists():
+                checks_paths.add(base)
+
+    checks = [(digest(source_for(p)), p.as_posix()) for p in sorted(checks_paths)]
+    shared_set = set(SHARED)
+    shared_hashes = {rel: digest(STAGE / rel) for rel in SHARED}
+
+    # Keep standalone payload.zip updated
+    manifest = ''.join(f'{digest(STAGE / p)}\t{p.as_posix()}\n' for p in payload)
+    guards = ''.join(f'{h}\t{rel}\n' for h, rel in checks)
+    archive = HERE / 'payload.zip'
+    with zipfile.ZipFile(archive, 'w', zipfile.ZIP_DEFLATED) as output:
+        for relative in payload:
+            output.write(STAGE / relative, relative.as_posix())
+        output.writestr('manifest.tsv', manifest)
+        output.writestr('checks.tsv', guards)
+
+    DELIVERY.mkdir(exist_ok=True)
+    iss_path = WORKSPACE / 'tr_qa/inno/oneshot_wme.iss'
+    iss_content = build_wme_iss(
+        stage_dir=STAGE,
+        out_dir=DELIVERY,
+        output_base_filename='OneShot-WME-Turkce-Yama-Kur',
+        icon_path=ICON,
+        payload=payload,
+        shared_set=shared_set,
+        checks=checks,
+        shared_hashes=shared_hashes,
+        app_version=APP_VERSION,
+    )
+    iss_path.write_text(iss_content, encoding='utf-8-sig')
+
+    if '--test-only' not in sys.argv:
+        subprocess.run([str(iscc), '/Q', str(iss_path)], check=True)
+    executable = DELIVERY / 'OneShot-WME-Turkce-Yama-Kur.exe'
+    assert executable.exists()
+
+    if '--compile-only' in sys.argv:
+        print(json.dumps({'compiled': str(executable), 'sha256': digest(executable), 'pe_analysis': pe_report(executable)}, ensure_ascii=False, indent=2))
+        return
+
+    # Full end-to-end automated verification on an isolated temporary fixture
+    with tempfile.TemporaryDirectory(prefix='oneshot-wme-selftest-') as tmp:
+        fixture = Path(tmp) / 'OneShot World Machine Edition'
+        fixture.mkdir()
+        for rel in checks_paths:
+            target = fixture / rel
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(source_for(rel), target)
+
+        before = snapshot_dir(fixture)
+
+        # 1) Fresh install
+        run_inno_silent_install(executable, fixture)
+        for rel in payload:
+            assert (fixture / rel).exists() and digest(fixture / rel) == digest(STAGE / rel), rel
+        metadata = (fixture / 'gamedata/loc/language_metadata.json').read_text(encoding='utf-8')
+        assert len(re.findall(r'"lang_code"\s*:\s*"tr"', metadata)) == 1
+
+        # 2) Idempotent re-install over already-patched shared files
+        run_inno_silent_install(executable, fixture)
+        for rel in payload:
+            assert digest(fixture / rel) == digest(STAGE / rel), rel
+
+        # 3) Clean uninstall restores byte-identical original fixture (including all 5 shared files!)
+        run_inno_silent_uninstall(fixture)
+        after = snapshot_dir(fixture)
+        assert before == after, f'Uninstall mismatch: diff keys={set(before)^set(after)}'
+
+        # 4) Altered game file must be rejected cleanly
+        es_po = fixture / 'gamedata/loc/es/common_event_strs.po'
+        saved_es = es_po.read_bytes()
+        es_po.write_bytes(b'altered version')
+        bad = subprocess.run(
+            [str(executable), '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', f'/DIR={str(fixture)}'],
+            capture_output=True, text=True
+        )
+        assert bad.returncode != 0, 'Version guard failed to reject altered es catalog'
+        assert not (fixture / 'gamedata/loc/tr/common_event_strs.po').exists()
+        es_po.write_bytes(saved_es)
+
+    pe = pe_report(executable)
+    result = {
+        'edition': 'OneShot: World Machine Edition',
+        'installer_engine': 'Inno Setup 6 (ISCC)',
+        'Steam_appid': 2915460,
+        'Steam_buildid': 18066744,
+        'installer': str(executable),
+        'sha256': digest(executable),
+        'bytes': executable.stat().st_size,
+        'payload_files': len(payload),
+        'source_guards': len(checks),
+        'pe_analysis': pe,
+        'transactional_self_tests': 'PASS',
+        'game_executed': False,
+        'saves_modified': False,
+    }
+    (HERE / 'build_result.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    (DELIVERY / 'WME-SHA256.txt').write_text(digest(executable) + '  ' + executable.name + '\n', encoding='utf-8')
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+
+
+if __name__ == '__main__':
     main()

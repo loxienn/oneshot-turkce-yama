@@ -9,6 +9,7 @@ test-game-*/
 source_snapshot/
 Turkce-Yama-Kurucu/
 /tr_qa/wme/Installer.cs
+/tr_qa/inno/*.iss
 /tr_qa/**/build_result.json
 /tr_qa/**/qa_result.json
 /tr_qa/**/qa_issues.tsv
