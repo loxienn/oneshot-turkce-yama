@@ -14,7 +14,6 @@ def title_strokes(original):
 
     glyphs = {c:extract(a,b) for c,a,b in (
         ('M',365,407),('a',412,443),('i',513,520),('n',525,556),('e',139,169))}
-    # “a”nın sağ alt ucunu tamamla. Bitişikteki “c” x=448'de başlıyor.
     glyphs['a'] |= rect(30,315,36,321)
     u = {(30-x,611-y) for x,y in glyphs['n']}
     glyphs['ü'] = u | rect(6,280,12,286) | rect(19,280,25,286)
@@ -39,7 +38,6 @@ def title_strokes(original):
         advance = 39 if c == 'a' else max(x for x,_ in glyph)+7
         cursor += advance
     return {(x+(640-cursor+6)//2,y) for x,y in line}
-
 
 def translate_logo(w, h, original):
     assert (w, h) == (640, 360)
@@ -82,7 +80,6 @@ def translate_logo(w, h, original):
                 row[pos+c]=(row[pos+c]*(255-alpha)+value*alpha+127)//255
     return rows
 
-
 def main():
     stage = HERE/'stage'
     for relative in BOOT_ART:
@@ -93,7 +90,6 @@ def main():
         w, h, original = texture(source)
         output = stage/relative
         if source.name == 'felix.xnb':
-            # Oyun Felix anmasını ortak dosya yolundan yüklüyor.
             localized = output.parent/'tr/felix.xnb'
             assert texture(localized)[:2] == (w, h)
             shutil.copyfile(localized, output)
@@ -102,7 +98,6 @@ def main():
         ow, oh, rows = texture(output)
         assert (w,h)==(ow,oh) and rows!=original
         png(HERE/('boot_tr_'+source.stem+'.png'),w,h,rows)
-
 
 if __name__ == '__main__':
     main()

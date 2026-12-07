@@ -1,4 +1,3 @@
-"""Shared Inno Setup 6 script generator & PE/self-test verification utilities."""
 from pathlib import Path
 import hashlib
 import math
@@ -8,7 +7,6 @@ import struct
 import subprocess
 import time
 from collections import Counter
-
 
 def find_iscc() -> Path:
     candidates = [
@@ -24,14 +22,12 @@ def find_iscc() -> Path:
             return p
     raise FileNotFoundError('Inno Setup 6 (ISCC.exe) bulunamadı.')
 
-
 def sha256_file(path: Path) -> str:
     h = hashlib.sha256()
     with path.open('rb') as f:
         for chunk in iter(lambda: f.read(1 << 20), b''):
             h.update(chunk)
     return h.hexdigest()
-
 
 def pe_report(exe_path: Path) -> dict:
     b = exe_path.read_bytes()
@@ -65,10 +61,8 @@ def pe_report(exe_path: Path) -> dict:
         'sections': sections,
     }
 
-
 def _pas_escape(s: str) -> str:
     return s.replace("'", "''")
-
 
 def build_classic_iss(
     source_dir: Path,
@@ -79,7 +73,6 @@ def build_classic_iss(
     checks: list,
     app_version: str = '1.0.1',
 ) -> str:
-    """Generate clean Inno Setup 6 .iss script for Classic OneShot (Steam build 15977536)."""
     files_lines = []
     for rel in payload:
         src = str((source_dir / rel).resolve())
@@ -90,7 +83,6 @@ def build_classic_iss(
         )
     files_block = '\n'.join(files_lines)
 
-    # Generate clean SHA-256 verification list (all 70 Steam source checks)
     check_calls = []
     for expected_hash, rel_posix in checks:
         rel_win = rel_posix.replace('/', '\\')
@@ -99,8 +91,7 @@ def build_classic_iss(
         )
     checks_code = '\n'.join(check_calls)
 
-    return f'''; OneShot (2016) Türkçe Yama Kurucusu — Inno Setup 6
-#define MyAppName "OneShot Türkçe Yama"
+    return f'''#define MyAppName "OneShot Türkçe Yama"
 #define MyAppVersion "{app_version}"
 #define MyAppPublisher "OneShot Türkçe Yama"
 
@@ -478,7 +469,6 @@ begin
 end;
 '''
 
-
 def build_wme_iss(
     stage_dir: Path,
     out_dir: Path,
@@ -490,7 +480,6 @@ def build_wme_iss(
     shared_hashes: dict,
     app_version: str = '1.0.1',
 ) -> str:
-    """Generate clean Inno Setup 6 .iss script for OneShot: World Machine Edition (build 18066744)."""
     files_lines = []
     for rel in payload:
         rel_posix = rel.as_posix()
@@ -528,8 +517,7 @@ def build_wme_iss(
         for rel_p in sorted(shared_set)
     )
 
-    return f'''; OneShot: World Machine Edition Türkçe Yama Kurucusu — Inno Setup 6
-#define MyAppName "OneShot: World Machine Edition Türkçe Yama"
+    return f'''#define MyAppName "OneShot: World Machine Edition Türkçe Yama"
 #define MyAppVersion "{app_version}"
 #define MyAppPublisher "OneShot Türkçe Yama"
 
@@ -891,7 +879,6 @@ begin
 end;
 '''
 
-
 def run_inno_silent_install(exe: Path, target_dir: Path) -> None:
     res = subprocess.run(
         [str(exe), '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', f'/DIR={str(target_dir)}'],
@@ -899,7 +886,6 @@ def run_inno_silent_install(exe: Path, target_dir: Path) -> None:
     )
     if res.returncode != 0:
         raise RuntimeError(f'Inno Setup silent install failed (rc={res.returncode}): {res.stdout} {res.stderr}')
-
 
 def run_inno_silent_uninstall(target_dir: Path) -> None:
     unins = target_dir / '.oneshot-tr-backup/uninstaller/unins000.exe'
@@ -910,7 +896,6 @@ def run_inno_silent_uninstall(target_dir: Path) -> None:
     )
     if res.returncode != 0:
         raise RuntimeError(f'Inno Setup silent uninstall failed (rc={res.returncode})')
-    # Inno Setup uninstaller spawns a helper in %TEMP% to delete itself; wait briefly until finished
     for _ in range(50):
         if not unins.exists():
             break

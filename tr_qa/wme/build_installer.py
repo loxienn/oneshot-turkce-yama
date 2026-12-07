@@ -1,4 +1,3 @@
-"""Build the WME Windows installer using Inno Setup 6 (clean native setup stub)."""
 from pathlib import Path
 import json
 import re
@@ -28,10 +27,8 @@ ICON = WORKSPACE / 'tr_qa/inno/oneshot_wme.ico'
 SHARED = ('gamedata/loc/language_metadata.json', 'content/terminus.xnb', 'content/terminus_doc.xnb', *BOOT_ART)
 APP_VERSION = '1.0.2'
 
-
 def digest(path: Path) -> str:
     return sha256_file(path)
-
 
 def source_for(relative: Path) -> Path:
     path = GAME / relative
@@ -55,14 +52,12 @@ def source_for(relative: Path) -> Path:
         return snapshot
     return path
 
-
 def snapshot_dir(root: Path) -> dict:
     return {
         p.relative_to(root).as_posix().lower(): digest(p)
         for p in sorted(root.rglob('*'))
         if p.is_file() and '.oneshot-tr-backup' not in p.relative_to(root).parts
     }
-
 
 def main():
     from locale_resources import check
@@ -96,7 +91,6 @@ def main():
     shared_set = set(SHARED)
     shared_hashes = {rel: digest(STAGE / rel) for rel in SHARED}
 
-    # Keep standalone payload.zip updated
     manifest = ''.join(f'{digest(STAGE / p)}\t{p.as_posix()}\n' for p in payload)
     guards = ''.join(f'{h}\t{rel}\n' for h, rel in checks)
     archive = HERE / 'payload.zip'
@@ -130,7 +124,6 @@ def main():
         print(json.dumps({'compiled': str(executable), 'sha256': digest(executable), 'pe_analysis': pe_report(executable)}, ensure_ascii=False, indent=2))
         return
 
-    # Full end-to-end automated verification on an isolated temporary fixture
     with tempfile.TemporaryDirectory(prefix='oneshot-wme-selftest-') as tmp:
         fixture = Path(tmp) / 'OneShot World Machine Edition'
         fixture.mkdir()
@@ -141,24 +134,20 @@ def main():
 
         before = snapshot_dir(fixture)
 
-        # 1) Fresh install
         run_inno_silent_install(executable, fixture)
         for rel in payload:
             assert (fixture / rel).exists() and digest(fixture / rel) == digest(STAGE / rel), rel
         metadata = (fixture / 'gamedata/loc/language_metadata.json').read_text(encoding='utf-8')
         assert len(re.findall(r'"lang_code"\s*:\s*"tr"', metadata)) == 1
 
-        # 2) Idempotent re-install over already-patched shared files
         run_inno_silent_install(executable, fixture)
         for rel in payload:
             assert digest(fixture / rel) == digest(STAGE / rel), rel
 
-        # 3) Clean uninstall restores byte-identical original fixture (including all 5 shared files!)
         run_inno_silent_uninstall(fixture)
         after = snapshot_dir(fixture)
         assert before == after, f'Uninstall mismatch: diff keys={set(before)^set(after)}'
 
-        # 4) Altered game file must be rejected cleanly
         es_po = fixture / 'gamedata/loc/es/common_event_strs.po'
         saved_es = es_po.read_bytes()
         es_po.write_bytes(b'altered version')
@@ -189,7 +178,6 @@ def main():
     (HERE / 'build_result.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     (DELIVERY / 'WME-SHA256.txt').write_text(digest(executable) + '  ' + executable.name + '\n', encoding='utf-8')
     print(json.dumps(result, ensure_ascii=False, indent=2))
-
 
 if __name__ == '__main__':
     main()

@@ -53,7 +53,6 @@ def main():
                 issues.append((str(relative),entry.line,'unknown-name vowel harmony',src,tr))
             if tokens(src)!=tokens(tr):
                 issues.append((str(relative),entry.line,'tokens',src,tr))
-            # Rowbot'un bozuk konuşmasında rakamlar harf yerine geçiyor.
             if not src.startswith('@rowbot [`') and Counter(re.findall(r'\d+',TOKEN.sub('',src)))!=Counter(re.findall(r'\d+',TOKEN.sub('',tr))):
                 issues.append((str(relative),entry.line,'numbers',src,tr))
             if tr.count(r'\n')!=src.count(r'\n'):

@@ -135,7 +135,6 @@ def extend(name):
     raw+=struct.pack('<if',line,spacing)+b'\x07'+struct.pack('<i',len(chars))
     raw+=b''.join(struct.pack('<3f',*glyphs[c].kern) for c in chars)
     raw+=b'\x01'+default.encode('utf-8') if default is not None else b'\x00'
-    # WME boşluk ve satır ölçülerini bu yazı tipi adlarıyla hesaplıyor.
     path=HERE/'stage/content'/f'{name}.xnb'
     path.parent.mkdir(parents=True,exist_ok=True)
     path.write_bytes(b'XNBd\x05\x00'+struct.pack('<I',len(raw)+10)+raw)

@@ -1,4 +1,3 @@
-"""Build the Classic OneShot Windows installer using Inno Setup 6 (clean native setup stub)."""
 from pathlib import Path
 import hashlib
 import json
@@ -29,10 +28,8 @@ DELIVERY = WORKSPACE / 'Turkce-Yama-Kurucu'
 ICON = WORKSPACE / 'tr_qa/inno/oneshot_classic.ico'
 APP_VERSION = '1.0.2'
 
-
 def digest(path: Path) -> str:
     return sha256_file(path)
-
 
 def snapshot_dir(root: Path) -> dict:
     return {
@@ -40,7 +37,6 @@ def snapshot_dir(root: Path) -> dict:
         for p in sorted(root.rglob('*'))
         if p.is_file() and '.oneshot-tr-backup' not in p.relative_to(root).parts
     }
-
 
 def main():
     iscc = find_iscc()
@@ -68,7 +64,6 @@ def main():
     )
     checks = [(digest(GAME / rel), rel.as_posix()) for rel in sorted(checks_paths)]
 
-    # Keep standalone payload.zip updated & deterministic
     manifest = ''.join(f'{digest(SOURCE / rel)}\t{rel.as_posix()}\n' for rel in payload)
     requirements = ''.join(f'{h}\t{rel}\n' for h, rel in checks)
     archive = ROOT / 'payload.zip'
@@ -78,7 +73,6 @@ def main():
         output.writestr('manifest.tsv', manifest)
         output.writestr('checks.tsv', requirements)
 
-    # Generate Inno Setup 6 script (UTF-8 with BOM required by ISCC for Turkish Unicode)
     iss_path = WORKSPACE / 'tr_qa/inno/oneshot_classic.iss'
     iss_content = build_classic_iss(
         source_dir=SOURCE,
@@ -91,7 +85,6 @@ def main():
     )
     iss_path.write_text(iss_content, encoding='utf-8-sig')
 
-    # Compile with ISCC.exe
     if '--test-only' not in sys.argv:
         subprocess.run([str(iscc), '/Q', str(iss_path)], check=True)
     executable = DELIVERY / 'OneShot-Turkce-Yama-Kur.exe'
@@ -101,7 +94,6 @@ def main():
         print(json.dumps({'compiled': str(executable), 'sha256': digest(executable), 'pe_analizi': pe_report(executable)}, ensure_ascii=False, indent=2))
         return
 
-    # Full end-to-end automated verification on an isolated temporary fixture
     with tempfile.TemporaryDirectory(prefix='oneshot-classic-selftest-') as tmp:
         fixture = Path(tmp) / 'OneShot'
         fixture.mkdir()
@@ -124,7 +116,6 @@ def main():
 
         before = snapshot_dir(fixture)
 
-        # 1) Fresh install
         run_inno_silent_install(executable, fixture)
         for rel in payload:
             assert (fixture / rel).exists() and digest(fixture / rel) == digest(SOURCE / rel), rel
@@ -139,7 +130,6 @@ def main():
             assert any(line.strip() == expected_val for line in text.splitlines()), f'Missing {expected_val} in {rel}'
         assert (fixture / 'Languages/internal/language_fonts.ini').read_bytes().startswith(b'\xef\xbb\xbf')
 
-        # 2) Idempotent re-install
         run_inno_silent_install(executable, fixture)
         for rel in payload:
             assert digest(fixture / rel) == digest(SOURCE / rel), rel
@@ -147,12 +137,10 @@ def main():
             text = (fixture / rel).read_bytes().decode('utf-8-sig')
             assert len(re.findall(r'(?m)^tr=', text)) == 1, f'Reinstall duplicated tr= in {rel}'
 
-        # 3) Clean uninstall restores byte-identical original fixture
         run_inno_silent_uninstall(fixture)
         after = snapshot_dir(fixture)
         assert before == after, f'Uninstall mismatch: diff keys={set(before)^set(after)}'
 
-        # 4) Altered game version must be rejected cleanly
         es_po = fixture / 'Languages/es.po'
         saved_es = es_po.read_bytes()
         es_po.write_bytes(b'altered version')
@@ -179,7 +167,6 @@ def main():
     (ROOT / 'build_result.json').write_text(json.dumps(proof, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     (DELIVERY / 'SHA256.txt').write_text(digest(executable) + '  ' + executable.name + '\n', encoding='utf-8')
     print(json.dumps(proof, ensure_ascii=False, indent=2))
-
 
 if __name__ == '__main__':
     main()
