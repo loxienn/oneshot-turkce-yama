@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 mstfkdrsz
+Copyright (c) 2026 loxienn
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -24,7 +24,7 @@ Lisans kapsamı
 
 Yukarıdaki MIT lisansı yalnızca şu kaynak dosyalarını kapsar:
 
-- tr_qa/full/steam_release/Installer.cs
+- tr_qa/inno/inno_builder.py
 - tr_qa/full/steam_release/build_installer.py
 - tr_qa/full/raster.py
 - tr_qa/game_paths.py

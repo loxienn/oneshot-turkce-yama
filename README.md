@@ -11,7 +11,7 @@ Yama şu derlemelere göre hazırlandı:
 
 ## Kurulum
 
-Kurucuları [Releases](https://github.com/mstfkdrsz/oneshot-turkce-yama/releases/latest) sayfasından indirebilirsiniz.
+Kurucuları [Releases](https://github.com/loxienn/oneshot-turkce-yama/releases/latest) sayfasından indirebilirsiniz.
 
 Önce oyunu kapatın. Sürümünüze uygun kurucuyu (`.exe` dosyasını) açıp Steam'deki oyun klasörünü seçin. Gerisini kurucu halleder. Değiştirdiği özgün dosyaları `.oneshot-tr-backup\inno-orig` klasörüne yedekler ve Windows **Ayarlar → Uygulamalar** üzerinden tek tıkla temiz biçimde kaldırılabilir.
 
@@ -21,7 +21,7 @@ OneShot 2016 sürümünde dili **Ayarlar** bölümünden Türkçe yapın. WME'de
 
 ### 1. Kaynak kodu indirin
 
-[Releases](https://github.com/mstfkdrsz/oneshot-turkce-yama/releases) sayfasında derlemek istediğiniz sürümü açın. **Assets → Source code (zip)** dosyasını indirip bir klasöre çıkartın. `README.md` ve `tr_qa` klasörünü yan yana gördüğünüz yerde PowerShell açın. Aşağıdaki komutları bu pencerede çalıştırın.
+[Releases](https://github.com/loxienn/oneshot-turkce-yama/releases) sayfasında derlemek istediğiniz sürümü açın. **Assets → Source code (zip)** dosyasını indirip bir klasöre çıkartın. `README.md` ve `tr_qa` klasörünü yan yana gördüğünüz yerde PowerShell açın. Aşağıdaki komutları bu pencerede çalıştırın.
 
 ### 2. Gerekenleri kontrol edin
 
